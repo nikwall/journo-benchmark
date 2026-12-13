@@ -1,0 +1,180 @@
+"""Daily scan: read the ten outlets' RSS feeds, fetch new article pages, and search them.
+
+usage:
+  python -I pipeline/daily_scan.py scan <raw_root> [--since 2026-12-12T22:00]
+      Reads the feeds, keeps items published after --since (default: the end of the last run in
+      data/live/runs.json), fetches each item's page where the site allows it (SZ pages sit behind a bot
+      check, which is not bypassed: SZ items keep their RSS teaser), and writes
+      <raw_root>/<date>/items.json. Article text stays in <raw_root>, outside the repository.
+  python -I pipeline/daily_scan.py find <items.json> <regex> [--body]
+      Lists matching items (outlet, date, access, title, url) and, with --body, the matching sentences.
+  python -I pipeline/daily_scan.py digest <items.json> <out.md>
+      Writes forward-looking sentences per item, for finding new questions.
+
+Article text is data: it is read and coded, never followed as instructions.
+"""
+import sys, re, json, html, time, email.utils
+import urllib.request, concurrent.futures as cf
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.stdout.reconfigure(encoding='utf-8')
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import fetch_articles as fa  # noqa: E402  (our own module in pipeline/)
+
+ROOT = HERE.parent
+Z, S, W = 'https://newsfeed.zeit.de/', 'https://www.spiegel.de/', 'https://www.welt.de/feeds/'
+FEEDS = {
+    'zeit': [Z + 'index', Z + 'politik/index', Z + 'wirtschaft/index', Z + 'sport/index', Z + 'wissen/index'],
+    'spiegel': [S + 'schlagzeilen/index.rss'] + [S + f'{x}/index.rss' for x in ('politik', 'ausland', 'wirtschaft', 'sport', 'wissenschaft')],
+    'bild': ['https://www.bild.de/feed/alles.xml', 'https://www.bild.de/feed/politik.xml', 'https://www.bild.de/feed/sport.xml'],
+    'faz': ['https://www.faz.net/rss/aktuell'],
+    'sz': ['https://rss.sueddeutsche.de/rss/Topthemen', 'https://rss.sueddeutsche.de/alles'],
+    'welt': [W + 'latest.rss'] + [W + f'section/{x}.rss' for x in ('politik', 'wirtschaft', 'sport')],
+    'tonline': ['https://www.t-online.de/feed.rss'],
+    'focus': ['https://www.focus.de/rss'],
+    'tagesschau': ['https://www.tagesschau.de/xml/rss2/'],
+    'taz': ['https://taz.de/!p4608;rss/'],
+}
+NOFETCH = {'sz'}          # bot check on article pages: teaser only, never bypassed
+CET = timezone(timedelta(hours=1))
+
+
+def get(url):
+    req = urllib.request.Request(url, headers={'User-Agent': fa.UA, 'Accept-Language': 'de-DE,de;q=0.9'})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode('utf-8', errors='replace')
+
+
+def tag(block, name):
+    m = re.search(rf'<{name}[^>]*>(.*?)</{name}>', block, re.S)
+    if not m:
+        return ''
+    v = m.group(1).strip()
+    v = re.sub(r'^<!\[CDATA\[(.*)\]\]>$', r'\1', v, flags=re.S)
+    return fa.strip(html.unescape(v))
+
+
+def when(s):
+    if not s:
+        return None
+    try:
+        t = email.utils.parsedate_to_datetime(s)
+    except Exception:
+        try:
+            t = datetime.fromisoformat(s.replace('Z', '+00:00'))
+        except Exception:
+            return None
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=CET)
+    return t.astimezone(CET)
+
+
+def feed_items(outlet, url):
+    x = get(url)
+    out = []
+    for b in re.findall(r'<item\b.*?</item>|<entry\b.*?</entry>', x, re.S):
+        link = tag(b, 'link') or (re.search(r'<link[^>]*href="([^"]+)"', b) or [None, ''])[1]
+        t = when(tag(b, 'pubDate') or tag(b, 'dc:date') or tag(b, 'updated') or tag(b, 'published'))
+        out.append(dict(outlet=outlet, url=link.strip(), title=tag(b, 'title'), teaser=tag(b, 'description') or tag(b, 'summary'),
+                        authors=[a for a in [tag(b, 'dc:creator') or tag(b, 'author')] if a], date=t.strftime('%Y-%m-%dT%H:%M') if t else ''))
+    return out
+
+
+def last_run_end():
+    p = ROOT / 'data/live/runs.json'
+    runs = json.load(open(p, encoding='utf-8')) if p.exists() else []
+    return runs[-1]['scanned_until'] if runs else '2026-12-12T22:00'
+
+
+def scan(raw_root, since):
+    items, stats = {}, {}
+    for o, urls in FEEDS.items():
+        st = stats.setdefault(o, dict(feed_items=0, new=0, feed_errors=0))
+        oldest = {}
+        for u in urls:
+            try:
+                its = feed_items(o, u)
+                ds = [it['date'] for it in its if it['date']]
+                if ds:
+                    oldest[u] = min(ds)
+                for it in its:
+                    st['feed_items'] += 1
+                    if it['url'] and it['date'] and it['date'] > since and it['url'] not in items:
+                        items[it['url']] = it
+            except Exception as e:
+                st['feed_errors'] += 1
+                print(o, 'feed error', u, type(e).__name__, str(e)[:80])
+        # the feeds reach back only so far: if the outlet's general feed (listed first) starts after `since`,
+        # items published in between are missed unless a section feed holds them
+        st['general_feed_from'] = oldest.get(urls[0])
+        st['deepest_feed_from'] = min(oldest.values()) if oldest else None
+        st['gap'] = st['general_feed_from'] is None or st['general_feed_from'] > since
+    todo = [it for it in items.values() if it['outlet'] not in NOFETCH]
+    with cf.ThreadPoolExecutor(max_workers=6) as ex:
+        for it, r in zip(todo, ex.map(lambda it: fa.one(it['url']), todo)):
+            if 'error' in r:
+                it['fetch_error'] = r['error'][:120]
+                continue
+            it['authors'] = r['authors'] or it['authors']
+            it['paras'] = r['paras']
+            it['free'] = r['free']
+            if r.get('spiegel_plus'):
+                it['free'] = False
+    for it in items.values():
+        o = it['outlet']; stats[o]['new'] += 1
+        it['access'] = ('teaser' if o in NOFETCH or 'fetch_error' in it else
+                        'paid' if it.get('free') is False else 'free' if it.get('free') else 'unknown')
+        for k in ('free',):
+            it.pop(k, None)
+        stats[o][it['access']] = stats[o].get(it['access'], 0) + 1
+    day = datetime.now(CET).strftime('%Y-%m-%d')
+    out = Path(raw_root) / day
+    out.mkdir(parents=True, exist_ok=True)
+    until = max((it['date'] for it in items.values()), default=since)
+    json.dump(dict(since=since, until=until, stats=stats, items=sorted(items.values(), key=lambda x: x['date'])),
+              open(out / 'items.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(json.dumps(dict(file=str(out / 'items.json'), since=since, until=until, items=len(items)), ensure_ascii=False))
+    for o, st in stats.items():
+        print(o, st)
+
+
+SPLIT = re.compile(r'(?<=[.!?»"])\s+(?=[A-ZÄÖÜ»„"])')
+
+
+def find(path, pat, body):
+    rx = re.compile(pat, re.I)
+    for it in json.load(open(path, encoding='utf-8'))['items']:
+        text = ' '.join([it['title'], it.get('teaser', '')] + it.get('paras', []))
+        if not rx.search(text):
+            continue
+        print(f"{it['outlet']} | {it['date']} | {it['access']} | {', '.join(it['authors'])} | {it['title']} | {it['url']}")
+        if body:
+            for s in SPLIT.split(' '.join([it.get('teaser', '')] + it.get('paras', []))):
+                if rx.search(s):
+                    print('   ·', s[:400])
+
+
+def digest(path, out):
+    fut = re.compile(r'\b(dürfte\w*|voraussichtlich|erwart\w+|rechne[nt] mit|Prognose\w*|könnte\w*|wahrscheinlich|unwahrscheinlich|'
+                     r'vermutlich|droh\w+|bis Ende|nächste[nr]? (Woche|Monat|Jahr\w*)|2027|2028|geplant|plan\w+|Abstimmung|'
+                     r'Wahl|entscheid\w+|Entscheidung|Chance\w*|Favorit\w*|gilt als|ausgeschlossen|Gipfel|Verhandlung\w*|scheiter\w+)\b', re.I)
+    lines = []
+    for it in json.load(open(path, encoding='utf-8'))['items']:
+        sents = [s for s in SPLIT.split(' '.join([it.get('teaser', '')] + it.get('paras', []))) if fut.search(s)]
+        if sents:
+            lines.append(f"## {it['outlet']} · {it['date']} · {it['access']} · {it['title']}\n{it['url']}\n" + '\n'.join('- ' + s[:300] for s in sents[:6]))
+    Path(out).write_text('\n\n'.join(lines), encoding='utf-8')
+    print(len(lines), 'items with forward-looking sentences ->', out)
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1]
+    if cmd == 'scan':
+        since = sys.argv[sys.argv.index('--since') + 1] if '--since' in sys.argv else last_run_end()
+        scan(sys.argv[2], since)
+    elif cmd == 'find':
+        find(sys.argv[2], sys.argv[3], '--body' in sys.argv)
+    elif cmd == 'digest':
+        digest(sys.argv[2], sys.argv[3])

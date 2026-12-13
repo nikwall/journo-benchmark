@@ -21,6 +21,35 @@ exclusions = json.load(open(D / 'exclusions.json', encoding='utf-8'))
 RULES = {r['code']: r for r in codebook['rules']}
 STD = codebook['scales']['standard']['p']
 
+# live data: daily runs since 13 Dec 2026, coded under codebook 1.1; the frozen pilot files above stay untouched
+L = D / 'live'
+def jl(name, default):
+    return json.load(open(L / name, encoding='utf-8')) if (L / name).exists() else default
+CB11 = json.load(open(D / 'codebook_1.1.json', encoding='utf-8')) if (D / 'codebook_1.1.json').exists() else None
+live_articles, live_questions = jl('articles.json', []), jl('questions.json', [])
+live_forecasts, live_exclusions = jl('forecasts.json', []), jl('exclusions.json', [])
+resolutions, runs = jl('resolutions.json', {}), jl('runs.json', [])
+n_pilot_articles = len(articles)
+articles = articles + live_articles
+questions = questions + live_questions
+exclusions = exclusions + live_exclusions
+RULES11 = {r['code']: r for r in CB11['rules']} if CB11 else {}
+EFF11 = {a['code']: a['effect'] for a in CB11['adjustments']} if CB11 else {}
+
+
+def level_of11(f):
+    """Codebook 1.1: the same rule levels; A1 one level towards 0, A2 caps at 1, A3 caps at 2 unless A2 applies."""
+    lv = RULES11[f['rule']]['level'] * (-1 if f.get('about') == 'complement' else 1)
+    for code in ('A1', 'A2', 'A3'):
+        if code not in f['adjust']:
+            continue
+        e = EFF11[code]
+        if e['type'] == 'toward0' and lv:
+            lv -= e['by'] if lv > 0 else -e['by']
+        elif e['type'] == 'cap' and not (code == 'A3' and 'A2' in f['adjust']):
+            lv = max(-e['max'], min(e['max'], lv))
+    return lv
+
 
 def level_of(f):
     """The level is computed from the rule and the adjustments, never typed by hand (codebook steps 4-6)."""
@@ -65,7 +94,9 @@ def people(authors):
 
 art_by_id = {a['id']: a for a in articles}
 errors, fc_out, journalists = [], [], {}
-for i, f in enumerate(forecasts):
+allfc = [(f, '1.0', f"F{i + 1:03d}") for i, f in enumerate(forecasts)] + [(f, '1.1', f"L{i + 1:03d}") for i, f in enumerate(live_forecasts)]
+for f, cbv, fid in allfc:
+    i = fid
     hits = [a for a in articles if f['art'] in a['url']]
     if len(hits) != 1:
         errors.append(f"forecast {i} ({f['q']}): fragment '{f['art']}' matches {len(hits)} articles")
@@ -79,12 +110,12 @@ for i, f in enumerate(forecasts):
         jids.append(j)
     bad = [k for k, ok in (('rule', f['rule'] in RULES), ('voice', f['voice'] in ('own', 'reported', 'quoted')),
                              ('src', f['src'] in ('body', 'headline', 'teaser')), ('about', f['about'] in ('event', 'complement')),
-                             ('adjust', set(f['adjust']) <= {'A1', 'A2'})) if not ok]
+                             ('adjust', set(f['adjust']) <= ({'A1', 'A2'} if cbv == '1.0' else {'A1', 'A2', 'A3'}))) if not ok]
     if bad:
         errors.append(f"forecast {i} ({f['q']}): invalid {bad}")
         continue
-    lv = level_of(f)
-    fc_out.append(dict(id=f"F{i + 1:03d}", q=f['q'], outlet=a['outlet'], article=a['id'], date=a['date'],
+    lv = level_of(f) if cbv == '1.0' else level_of11(f)
+    fc_out.append(dict(id=fid, codebook=cbv, coded=f.get('coded'), q=f['q'], outlet=a['outlet'], article=a['id'], date=a['date'],
                        rule=f['rule'], cls=RULES[f['rule']]['class'], about=f['about'], voice=f['voice'], src=f['src'],
                        cue=f['cue'], adjust=f['adjust'], evidence=f['evidence'], flag=f.get('flag', ''),
                        level=lv, p=STD[lv + 3] / 100, p_free=f.get('p_free'),
@@ -101,6 +132,11 @@ for q in questions:
     if not fs:
         errors.append(f"{q['id']}: no forecasts")
     q.setdefault('status', 'open'); q.setdefault('outcome', None); q.setdefault('resolved_on', None)
+    r = resolutions.get(q['id'])
+    if r:
+        if r.get('outcome') not in (0, 1):
+            errors.append(f"{q['id']}: resolution outcome must be 0 or 1")
+        q.update(status='resolved', outcome=r['outcome'], resolved_on=r['date'], resolution_source=r.get('source'), resolution_note=r.get('note'))
     q['opened'] = min(f['date'] for f in fs) if fs else None
     q['outlets'] = sorted({f['outlet'] for f in fs})
     if q['beat'] not in beats:
@@ -120,8 +156,8 @@ if (D / 'second_coder.json').exists():
         f['second'] = dict(rule=c['rule'], cls=RULES[c['rule']]['class'] if c['rule'] in RULES else None, about=c['about'],
                            voice=c['voice'], src=c['src'], cue=c['cue'], adjust=c['adjust'], statement=c['statement'],
                            flag=c['flag'], level=lv, input=c['input'], weak='A2' in c['adjust'], recoded=c.get('recoded', False))
-    if len(second['readings']) != len(fc_out):
-        errors.append(f"second coder covers {len(second['readings'])} of {len(fc_out)} readings")
+    if len(second['readings']) != len(forecasts):
+        errors.append(f"second coder covers {len(second['readings'])} of {len(forecasts)} pilot readings")
 
 ex_out = []
 for x in exclusions:
@@ -158,7 +194,10 @@ for j in journalists.values():
     j['outlets'] = sorted(j['outlets'])
 per_outlet = {o: sum(1 for f in fc_out if f['outlet'] == o) for o in outlets}
 used = [a for a in articles if a.get('forecasts')]
-data = dict(generated='2026-12-12', scan_window='9–12 Dec 2026 (round 1 scanned on 12 Dec about 20:40 CET, round 2 about 21:30 CET)',
+now = datetime.now(timezone.utc) + timedelta(hours=1)
+live = dict(runs=runs, n_readings=len(live_forecasts), n_questions=len(live_questions), n_articles=len(live_articles),
+            n_pilot_articles=n_pilot_articles, codebook=({k: CB11[k] for k in ('version', 'status', 'adopted', 'adjustments')} if CB11 else None))
+data = dict(generated=now.strftime('%Y-%m-%d %H:%M CET'), scan_window='9–12 Dec 2026 (round 1 scanned on 12 Dec about 20:40 CET, round 2 about 21:30 CET)', live=live,
             outlets=outlets, beats=beats, questions=questions, forecasts=fc_out, codebook=codebook,
             exclusions=ex_out, freeze=freeze,
             second={k: second.get(k) for k in ('created', 'coder', 'blinding', 'packets', 'stats')} if second else None,

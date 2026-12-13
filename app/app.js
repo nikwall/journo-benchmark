@@ -53,18 +53,20 @@ const state = { beat: '', mode: 'abs', scale: 'standard', strict: false, coder: 
 /* A variant v = scale × strict × coder. The second coder is blind to outlet and byline; 'NONE' (no statement found) has no level. */
 const SECOND = JB.second;
 const T11 = JB.test11;
+const LIVE = JB.live;
+const liveNote = () => LIVE && LIVE.runs.length ? ` Since 13 Dec 2026 a daily run reads the outlets' RSS feeds, codes new readings under codebook 1.1 and records outcomes (${LIVE.runs.length} run${LIVE.runs.length > 1 ? 's' : ''}, last ${esc(LIVE.runs[LIVE.runs.length - 1].finished || LIVE.runs[LIVE.runs.length - 1].date)}; ${LIVE.n_readings} new reading${LIVE.n_readings === 1 ? '' : 's'}).` : '';
 const V = () => ({ scale: state.scale, strict: state.strict, coder: state.coder });
 const vKey = v => v.scale + (v.strict ? '|strict' : '') + '|' + (v.coder || 'first');
 const lvOf = (f, v = V()) => (v.coder === 'second' ? (f.second ? f.second.level : null) : f.level);
 const pAt = (f, v = V()) => { const l = lvOf(f, v); return l == null ? null : SCALES[v.scale].p[l + 3] / 100; };
 const isStrictOut = (f, v = V()) => (v.coder === 'second'
-  ? f.teaser || f.second.weak || f.second.rule === 'C-1'
+  ? f.teaser || !f.second || f.second.weak || f.second.rule === 'C-1'
   : f.teaser || f.weak || f.rule === 'C-1');
 const counts = (f, v = V()) => lvOf(f, v) != null && (!v.strict || !isStrictOut(f, v));
 const variantNote = () => (state.scale !== 'standard' || state.strict || state.coder === 'second')
   ? `<span class="vnote">Shown with ${state.coder === 'second' ? 'the blind second coder\'s readings, ' : ''}the ${SCALES[state.scale].label.toLowerCase()} scale${state.strict ? ', strict readings only' : ''}</span>` : '';
 
-function ruleChip(f) { return codeChip(f.rule); }
+function ruleChip(f) { return codeChip(f.rule) + (f.codebook === '1.1' ? ' <span class="chip lite" data-tip="Coded under codebook 1.1, in force for readings from 13 Dec 2026">1.1</span>' : ''); }
 function codeChip(code) {
   if (code === 'NONE') return '<span class="chip lite" data-tip="The second coder found no statement on this question\'s event in the article">no statement</span>';
   const r = RULE[code];
@@ -182,7 +184,7 @@ const axisHead = () => `<div class="axhead" aria-hidden="true">${[0, 0.25, 0.5, 
 function pilotBanner() {
   const n = nResolved(), nl = QS.filter(q => isLocal(q.id)).length;
   document.getElementById('pilot').innerHTML =
-    `<b>Pilot, scans of 12 Dec 2026.</b> Each probability is read from article text with a fixed <a href="#/method">codebook</a>; the coder is a language model. They are not statements by the outlets or journalists. ` +
+    `<b>Pilot, ${LIVE && LIVE.runs.length ? `scans since 12 Dec 2026, updated ${esc(JB.generated)}` : 'scans of 12 Dec 2026'}.</b> Each probability is read from article text with a fixed <a href="#/method">codebook</a>; the coder is a language model. They are not statements by the outlets or journalists. ` +
     (n === 0 ? 'No question has resolved yet, so nobody is ranked.'
       : `${n} question${n > 1 ? 's' : ''} resolved${nl ? ` (${nl} set locally in this browser, not verified)` : ''}; with so few, scores test the measurement and are not evidence about outlets.`);
 }
@@ -250,7 +252,7 @@ function updateEvents() {
 
 function fcTip(f) {
   const a = A[f.article];
-  const sec = state.coder === 'second';
+  const sec = state.coder === 'second' && !!f.second;
   return `${OUT[f.outlet].short} · ${byline(f)}\n${a.title}\n${fmtD(f.date)} · ${sec ? 'second coder: ' : ''}${minus(sec ? f.second.rule : f.rule)} → ${pct(pAt(f))}${(sec ? f.second.weak : f.weak) ? ' · weak' : ''}${f.teaser ? ' · teaser' : ''}`;
 }
 
@@ -297,7 +299,7 @@ function pageHome() {
   <p class="lede">Open articles from ten German outlets imply <b class="val">${F.length}</b> checkable forecasts on <b class="val">${QS.length}</b> questions. Every probability comes from the same public codebook, applied in the same way to every outlet. ${nResolved() === 0 ? 'None has resolved yet, so this page ranks nobody.' : `${nResolved()} resolved so far, too few to rank anyone.`}</p>
   <p class="sub">Where outlets imply the same question, their standing forecasts differ by a median of ${medSpread == null ? '—' : Math.round(medSpread * 100)} percentage points. The first question closes on ${fmtD(soon[0] && soon[0].closes, false)}. <a href="#/checks">Bias checks →</a></p>
   <div class="tiles">
-    <div class="tile"><div class="v">${JB.articles.length}</div><div class="l">articles in the scan log (9–12 Dec)</div></div>
+    <div class="tile"><div class="v">${JB.articles.length}</div><div class="l">articles in the scan log (${LIVE && LIVE.runs.length ? 'since 9 Dec' : '9–12 Dec'})</div></div>
     <div class="tile"><div class="v">${usedArts}</div><div class="l">articles that imply a forecast</div></div>
     <div class="tile"><div class="v">${QS.length}</div><div class="l">questions, at least 6 per outlet</div></div>
     <div class="tile"><div class="v">${multi.length}</div><div class="l">covered by 2+ outlets</div></div>
@@ -555,7 +557,7 @@ function pageScan() {
   const opt = (v, cur, label) => `<option value="${v}" ${cur === v ? 'selected' : ''}>${esc(label)}</option>`;
   const rows = arts.slice(0, 600).map(a => `<tr><td class="num nowrap">${fmtD(a.date)}</td><td>${logo(a.outlet)}</td><td>${accessChip(a)}</td><td class="small">${esc(a.authors.join(', '))}</td><td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></td><td class="r num">${a.forecasts ? `<b class="val">${a.forecasts}</b>` : ''}</td></tr>`).join('');
   return `<h1>Scan log</h1>
-  <p class="sub">What was read on 12 Dec 2026: round 1 at about 20:40 CET, round 2 at about 21:30 CET. Only openly visible text is used: the full text of free articles, and headline plus teaser of paywalled or blocked ones. The log lists metadata only; times are Berlin time.</p>
+  <p class="sub">What was read on 12 Dec 2026: round 1 at about 20:40 CET, round 2 at about 21:30 CET. Only openly visible text is used: the full text of free articles, and headline plus teaser of paywalled or blocked ones. The log lists metadata only; times are Berlin time.${liveNote()} Daily runs add to this log only the articles they read for coding.</p>
   <div class="card tbl-wrap"><table><thead><tr><th>Outlet</th><th class="r">Round</th><th class="r">Links</th><th class="r">Read</th><th class="r">In log 9–12 Dec</th><th class="r">Free</th><th class="r">Paywalled</th><th class="r">Teaser only</th><th class="r">Not flagged</th><th class="r">Forecast articles</th><th>Access</th></tr></thead><tbody>${sumRows}</tbody></table></div>
   <section class="section">
     <div class="controls" style="margin-bottom:10px">
@@ -598,6 +600,7 @@ function pageMethod() {
   <p>The coder is a language model (Claude) working through these steps; it writes a paraphrase of the coded statement, the rule, the cue word and any adjustment. The build script computes the level from the rule and the adjustments and checks that every reading points to exactly one article in the scan log. ${nCue} of ${F.length} readings rest on a cue word; the rest on a fact pattern.</p>
 
   <h2 class="section">3 · The codebook (version ${esc(CB.version)})</h2>
+  ${LIVE && LIVE.codebook ? `<p class="sub">Readings coded from 13 Dec 2026 use codebook ${esc(LIVE.codebook.version)}, adopted after a test fixed in advance (see <a href="#/checks">Bias checks</a>). It keeps the levels and scale below, defines deciders, occasions and steps, and adds A3 (no timing: cap at level ±2). The pilot readings of 12 Dec stay under version ${esc(CB.version)}. Full text: data/codebook_1.1.json and CODEBOOK_1.1_DRAFT.md in the project.</p>` : ''}
   <p>Seven levels, mapped to fixed probabilities. The standard scale is used for every number on the site; the two other scales are robustness checks, selectable on the <a href="#/checks">checks page</a> and on the overview.</p>
   ${codebookTable()}
   <h3 style="margin-top:16px">Adjustments</h3>
@@ -628,7 +631,7 @@ function pageMethod() {
     : `<li><b>Missing:</b> a second coder who does not see the outlet's name, and an agreement statistic (Krippendorff's α) on the levels. Until then, the coding is one coder's application of the rules.</li>`}
     <li><b>Question selection:</b> questions come from what the articles bear on. Outlets that write fewer forward-looking statements get fewer questions, not lower scores; outlets with more paywalled text enter more often through teasers.</li>
     <li><b>Timing:</b> later articles know more. A fair comparison needs time-weighted scoring, which this pilot does not do.</li>
-    <li><b>Scope:</b> one evening of articles; no question has resolved. The data are not evidence about any outlet or journalist.</li>
+    <li><b>Scope:</b> ${LIVE && LIVE.runs.length ? `one evening of articles plus ${LIVE.runs.length} daily run${LIVE.runs.length > 1 ? 's' : ''}` : 'one evening of articles'}; ${nResolved() ? `${nResolved()} question${nResolved() > 1 ? 's' : ''} resolved` : 'no question has resolved'}. The data are not evidence about any outlet or journalist.</li>
   </ul>
 
   <h2 class="section">8 · Reproduce</h2>
@@ -658,7 +661,7 @@ function test11Section() {
   </tbody></table></div>`;
   const failed = Object.keys(C).filter(k => !C[k].ok);
   const verdict = T11.adopted
-    ? 'All five criteria hold. Codebook 1.1 can be adopted with its own freeze; its readings would count only for questions that close after that freeze, and the frozen 1.0 readings stay as they are.'
+    ? 'All five criteria hold, so codebook 1.1 is in force for readings coded from 13 Dec 2026; the frozen 1.0 readings of the pilot stay as they are. A and B are two instances of the same model, which can agree more with each other than two people would; a human coder on a sample remains the stronger test.'
     : `Criteria ${failed.join(', ')} ${failed.length > 1 ? 'are' : 'is'} not met, so codebook 1.1 is not adopted. Codebook 1.0 stays in force and every reading on this site remains a 1.0 reading.`;
   const cons = T11.consensus, qids = Object.keys(cons.A_1_1).filter(q => cons.first_1_0[q] != null && cons.second_1_0[q] != null && cons.B_1_1[q] != null);
   const spread = q => { const v = [cons.first_1_0[q], cons.second_1_0[q], cons.A_1_1[q], cons.B_1_1[q]]; return Math.max(...v) - Math.min(...v); };
@@ -853,7 +856,7 @@ function pageChecks() {
     <h3>Coding freeze</h3>
     <p class="small">Coding last changed: <b>${esc(fz.coded)}</b>, codebook version ${esc(fz.codebook)}, before any question closed. SHA-256 of the coded files:</p>
     <div class="kv mono">${Object.entries(fz.sha256).map(([k, v]) => `<div>${esc(k)}</div><div>${esc(v)}</div>`).join('')}</div>
-    <p class="sub" style="margin-top:8px">The freeze becomes verifiable once these hashes are stored outside this project before outcomes are known, for example in a dated email or a public commit.</p>
+    <p class="sub" style="margin-top:8px">The freeze becomes verifiable once these hashes are stored outside this project before outcomes are known, for example in a dated email or a public commit.${LIVE && LIVE.runs.length ? ' Readings of the daily runs are kept in separate files (data/live), so these hashes stay valid; each run records the hashes of its files and is committed to git before the questions it bears on close.' : ''}</p>
   </section>
 
   <section class="section card">
