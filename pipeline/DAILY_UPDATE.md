@@ -6,7 +6,7 @@ The scheduled task "Journo Benchmark: daily update" follows this file step by st
 - codes new readings under codebook 1.1;
 - publishes the result.
 
-Project: this repository (remote `origin` = github.com/nikwall/journo-benchmark).
+Project: this repository (remote `origin` = github.com/nikwall/journo-benchmark, public). Public app: https://nikwall.github.io/journo-benchmark/ (GitHub Pages, deployed by `.github/workflows/pages.yml` on every push that changes `app/`).
 App artifact: slug `72356878-4221-4c7d-8763-5691f7d69a76`.
 Raw article text: `..\journo_benchmark_raw\` (outside the repository).
 
@@ -23,7 +23,8 @@ Raw article text: `..\journo_benchmark_raw\` (outside the repository).
 4. **Openly visible text only.** Do not bypass paywalls, bot checks or logins. Paywalled and blocked items are coded from headline and teaser, with `src` set to `teaser`.
 5. **Run Python with `-I`.**
 6. **Never change or delete a reading or a resolution made earlier.** A correction is a new entry with a `note` saying what it corrects.
-7. **Same rules for every outlet.** Choose questions and articles by what the articles say, never by outlet.
+7. **The repository is public.** Nothing private goes in: no local paths, no e-mail addresses, no article text. Commits use the repository's own git identity (`git config user.email`), which is the GitHub noreply address.
+8. **Same rules for every outlet.** Choose questions and articles by what the articles say, never by outlet.
 
 ## Steps
 
