@@ -1,0 +1,1188 @@
+[
+ {
+  "q": "Q01",
+  "art": "a-1dc70335",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The party leadership nominated Schwesig unanimously; the January convention elects the new leadership.",
+  "p_free": 92
+ },
+ {
+  "q": "Q01",
+  "art": "manuela-schwesig-spd-parteivorsitz-kandidatur-gxe",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Unanimous nomination by the SPD bodies; the convention in Bremen decides in January.",
+  "p_free": 92
+ },
+ {
+  "q": "Q01",
+  "art": "6b1d32278324fcf23b7418e8",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Schwesig nominated unanimously as part of a dual leadership; the open dispute concerns only her partner.",
+  "p_free": 93
+ },
+ {
+  "q": "Q01",
+  "art": "li.3593961",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Comment teaser takes Schwesig as the coming SPD chair for granted (presupposition).",
+  "p_free": 85
+ },
+ {
+  "q": "Q01",
+  "art": "li.3594942",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Teaser: Schwesig is tasked with finding a partner while Klingbeil steps aside.",
+  "p_free": 90
+ },
+ {
+  "q": "Q01",
+  "art": "article6b1d83d9c406446a2f0045b8",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Presidium and executive nominated Schwesig unanimously; she is to be elected at the convention on 16–17 Jan."
+ },
+ {
+  "q": "Q01",
+  "art": "plus6b1bbaf7cb5b5040a94f5829",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Teaser of a paywalled piece: with Klingbeil gone, Schwesig has a largely free hand in reshaping the leadership."
+ },
+ {
+  "q": "Q01",
+  "art": "article6b1dacd68324fcf23b7422f6",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Agency text: Schwesig has the backing of the inner leadership; the convention elects in January."
+ },
+ {
+  "q": "Q01",
+  "art": "id_101573876",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The presidium stands united behind Schwesig; her candidacy is called settled; the convention elects in mid-January."
+ },
+ {
+  "q": "Q01",
+  "art": "id_101572448",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Before the nomination: Schwesig has declared and is the party's new strong figure, but must respect its power balance."
+ },
+ {
+  "q": "Q01",
+  "art": "id_101573466",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wahrscheinlich",
+  "adjust": [],
+  "evidence": "Refers to the probable new leadership team around Schwesig."
+ },
+ {
+  "q": "Q01",
+  "art": "53b62d45-3a2a-4a47-a50d-a3d90697af9d",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The SPD bodies nominated Schwesig unanimously; the convention starting 16 Jan elects the leadership."
+ },
+ {
+  "q": "Q01",
+  "art": "205036c7-5720-4582-9bd8-2b2006edfac6",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The presidium stands behind Schwesig's candidacy; the convention in mid-January elects the leadership."
+ },
+ {
+  "q": "Q02",
+  "art": "6b1d32278324fcf23b7418e8",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Heil is the only declared candidate besides Schwesig but meets heavy resistance, Klingbeil among his fiercest opponents.",
+  "p_free": 35
+ },
+ {
+  "q": "Q02",
+  "art": "6b1d8b798324fcf23b74208e",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The NRW branch wants to stop Heil and floats Burkhard Jung or Karl Lauterbach instead.",
+  "p_free": 25
+ },
+ {
+  "q": "Q02",
+  "art": "a-82bcaaee",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Headline of a paywalled piece: Schwesig values Heil, but the NRW leadership wants to block him (support and resistance, no lean).",
+  "p_free": 40
+ },
+ {
+  "q": "Q02",
+  "art": "article6b1d83d9c406446a2f0045b8",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Heil has applied, but several SPD mayors campaign for Burkhard Jung as Schwesig's partner."
+ },
+ {
+  "q": "Q02",
+  "art": "article6b1dacd68324fcf23b7422f6",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Agency text: who becomes co-chair is unclear; the leadership said nothing about Heil while mayors propose Jung. 'Unclear who' is not candidate-specific, so the facts set the level."
+ },
+ {
+  "q": "Q02",
+  "art": "id_101573876",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Heil meets resistance; the article says it is getting tight for him while opponents float Jung."
+ },
+ {
+  "q": "Q02",
+  "art": "id_101572448",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "According to t-online's information, Schwesig favours Heil as her co-chair."
+ },
+ {
+  "q": "Q02",
+  "art": "id_101573466",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "möglicherweise",
+  "adjust": [],
+  "evidence": "Same author, that evening: the new team is Schwesig 'and possibly Heil'."
+ },
+ {
+  "q": "Q02",
+  "art": "205036c7-5720-4582-9bd8-2b2006edfac6",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The presidium said nothing about Heil; prominent SPD local politicians campaign for Jung."
+ },
+ {
+  "q": "Q03",
+  "art": "6b1d32278324fcf23b7418e8",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "No agreement after hours of talks; the bodies meet again on 16 Dec, but the piece does not say a name will come then.",
+  "p_free": 55
+ },
+ {
+  "q": "Q03",
+  "art": "6b1d8b798324fcf23b74208e",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Describes a chaotic search, with the NRW branch pushing alternatives.",
+  "p_free": 45
+ },
+ {
+  "q": "Q03",
+  "art": "manuela-schwesig-spd-parteivorsitz-kandidatur-gxe",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Schwesig and Klingbeil are to hold further talks on a team; the bodies meet on 16 Dec.",
+  "p_free": 55
+ },
+ {
+  "q": "Q03",
+  "art": "53b62d45-3a2a-4a47-a50d-a3d90697af9d",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "wolle … am 16. Dezember",
+  "adjust": [],
+  "evidence": "The SPD leadership said it wants to present its personnel proposal on 16 Dec (the statute would allow a little more time)."
+ },
+ {
+  "q": "Q04",
+  "art": "6b1bb044045f645ee4f608f7",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "dürfte",
+  "adjust": [],
+  "evidence": "Experts expect the ECB to lift the deposit rate to 2.75 % next week.",
+  "p_free": 78
+ },
+ {
+  "q": "Q04",
+  "art": "immobilienfonds-in-der-krise",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Says in passing that central banks are raising rates again; no date and no ECB-specific statement.",
+  "p_free": 62
+ },
+ {
+  "q": "Q05",
+  "art": "a-86d32a22",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "geplant",
+  "adjust": [],
+  "evidence": "A dinner of Trump and Xi is planned around the Miami summit.",
+  "p_free": 90
+ },
+ {
+  "q": "Q05",
+  "art": "g20-gipfel-miami-einladung",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "will",
+  "adjust": [],
+  "evidence": "Trump wants to meet Xi at the G20 summit.",
+  "p_free": 90
+ },
+ {
+  "q": "Q05",
+  "art": "201754963",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Takes the bilateral Trump–Xi talk at the Miami summit for granted (presupposition).",
+  "p_free": 85
+ },
+ {
+  "q": "Q05",
+  "art": "usa-china-zollstreit-pause-trump-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "wollen sich … treffen",
+  "adjust": [],
+  "evidence": "Trump and Xi want to meet next week at the two-day G20 summit in Florida."
+ },
+ {
+  "q": "Q05",
+  "art": "id_101572832",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird",
+  "adjust": [],
+  "evidence": "Xi will meet Trump, for the fourth time this year."
+ },
+ {
+  "q": "Q06",
+  "art": "a-ee678ee6",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "soll",
+  "adjust": [],
+  "evidence": "Washington, Moscow and Kyiv announced limited ceasefires around the turn of the year.",
+  "p_free": 70
+ },
+ {
+  "q": "Q06",
+  "art": "li.3594981",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A1"
+  ],
+  "evidence": "Teaser: Putin agreed to temporary ceasefires, according to Trump.",
+  "p_free": 58
+ },
+ {
+  "q": "Q06",
+  "art": "li.3585810",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Liveblog teaser: Moscow and Kyiv signal openness to Trump's proposal.",
+  "p_free": 62
+ },
+ {
+  "q": "Q06",
+  "art": "article6b1d2467c7eb3296e00ebaa5",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1"
+  ],
+  "evidence": "Per Trump, Putin agreed to two short holiday ceasefires; Ukraine supports them. The teaser's 'possible ceasefire' is less specific and was not coded."
+ },
+ {
+  "q": "Q06",
+  "art": "trump-putin-feuerpause-100",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1"
+  ],
+  "evidence": "Per Trump, Putin agreed to two limited ceasefires and Zelensky agreed too; the Kremlin confirmed only the call."
+ },
+ {
+  "q": "Q06",
+  "art": "!6238042",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "zeichnet sich ab",
+  "adjust": [],
+  "evidence": "A nine-day ceasefire over the holidays and New Year is emerging after the Trump–Putin call."
+ },
+ {
+  "q": "Q07",
+  "art": "a-ee678ee6",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1"
+  ],
+  "evidence": "Trump spoke of carrying out a prisoner exchange that was already agreed.",
+  "p_free": 80
+ },
+ {
+  "q": "Q07",
+  "art": "article6b1d2467c7eb3296e00ebaa5",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "bevorstehend",
+  "adjust": [],
+  "evidence": "Reports an imminent prisoner exchange; Zelensky confirmed the details."
+ },
+ {
+  "q": "Q07",
+  "art": "trump-putin-feuerpause-100",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The exchange had already been agreed in Abu Dhabi; per Trump the details are now settled."
+ },
+ {
+  "q": "Q07",
+  "art": "!6238042",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Details of a prisoner exchange were agreed in the calls; the US envoy calls next week's exchange the largest of the war."
+ },
+ {
+  "q": "Q08",
+  "art": "201769964",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [],
+  "evidence": "A new election is possible, but a reshuffled coalition is presented as the alternative.",
+  "p_free": 45
+ },
+ {
+  "q": "Q08",
+  "art": "a-bc34d223",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Reports the collapse without a view on what follows.",
+  "p_free": 50
+ },
+ {
+  "q": "Q08",
+  "art": "261212-930-138104",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Agency text explains that elections follow only if a majority votes to dissolve the chamber.",
+  "p_free": 55
+ },
+ {
+  "q": "Q08",
+  "art": "belgien-ruecktritt-regierung-haushalt-100",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "ist offen",
+  "adjust": [],
+  "evidence": "Whether there will be new elections is open."
+ },
+ {
+  "q": "Q09",
+  "art": "6b1be5a3a7d2b2399fb9d20f",
+  "rule": "P-3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The AfD government, which once called it 'money of shame', now welcomes the €2.6bn for the state budget.",
+  "p_free": 5
+ },
+ {
+  "q": "Q09",
+  "art": "infrastruktur-sondervermoegen-anke-rehlinger",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Rehlinger demands a waiver; nothing suggests the state government will comply.",
+  "p_free": 10
+ },
+ {
+  "q": "Q09",
+  "art": "201769740",
+  "rule": "C+1",
+  "about": "complement",
+  "voice": "reported",
+  "src": "body",
+  "cue": "wohl",
+  "adjust": [],
+  "evidence": "Agency report: the state government will probably accept the funds. The cue is about the opposite event and is mirrored.",
+  "p_free": 10
+ },
+ {
+  "q": "Q10",
+  "art": "a-9b063c71",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The Länder first set up a working group that is to examine a ban's prospects until the end of 2027.",
+  "p_free": 15
+ },
+ {
+  "q": "Q10",
+  "art": "6b1d216dc406446a2f003c67",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Hesse's premier Rhein warns against a ban procedure.",
+  "p_free": 20
+ },
+ {
+  "q": "Q10",
+  "art": "afd-ministerpraesident-sachsen-anhalt-demonstrationen-pruefverfahren",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Ten Länder want an open-ended review of a ban's prospects first; protesters demand it.",
+  "p_free": 20
+ },
+ {
+  "q": "Q10",
+  "art": "li.3595171",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Teaser: dozens of demonstrations call for examining a ban procedure; nothing on an application.",
+  "p_free": 25
+ },
+ {
+  "q": "Q10",
+  "art": "9c2d4354-913f-4939-9b2b-cb253f06b827",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "A security expert warns against a ban; Lower Saxony only plans to push for examining a procedure in the Bundesrat."
+ },
+ {
+  "q": "Q10",
+  "art": "anti-afd-demonstrationen-100",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Tens of thousands demand a review of a ban procedure; no step towards an application is reported."
+ },
+ {
+  "q": "Q10",
+  "art": "!6237977",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Hamburg and nine other Länder push only for a review procedure, which is only now being started."
+ },
+ {
+  "q": "Q11",
+  "art": "201759977",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "The trial enters its final act after the prosecution demanded 13 years; the court has not ruled.",
+  "p_free": 85
+ },
+ {
+  "q": "Q11",
+  "art": "li.3593158",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Teaser: the prosecution demands 13 years; a verdict is in sight.",
+  "p_free": 80
+ },
+ {
+  "q": "Q12",
+  "art": "201767286",
+  "rule": "C-1",
+  "about": "complement",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [],
+  "evidence": "A dispute over conscription or another conflict could easily bring the coalition down within months. The cue is about the opposite event (a fall) and is mirrored.",
+  "p_free": 55
+ },
+ {
+  "q": "Q12",
+  "art": "li.3593509",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Comment teaser: Netanyahu is out of office but remains a threat to the new government; no lean on its survival.",
+  "p_free": 55
+ },
+ {
+  "q": "Q12",
+  "art": "israel-regierungsbildung-analyse-100",
+  "rule": "C-1",
+  "about": "complement",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnten … gefährden",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Small frictions over the budget, conscription or Gaza could endanger the thin majority (54 of 120 seats). Mirrored; no time frame."
+ },
+ {
+  "q": "Q13",
+  "art": "a-018268cf",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Election winner Feijóo (PP) has announced cooperation with Vox; nothing on the timing of the investiture.",
+  "p_free": 70
+ },
+ {
+  "q": "Q13",
+  "art": "spanien-vox-abascal-100",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Vox leader Abascal could secure Feijóo the majority."
+ },
+ {
+  "q": "Q13",
+  "art": "puigdemont-katalonien-spanien-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Refers to PP as the party that will form the next government with Vox; no date."
+ },
+ {
+  "q": "Q13",
+  "art": "!6238054",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Election winner Feijóo has announced cooperation with Vox; nothing on the timing."
+ },
+ {
+  "q": "Q14",
+  "art": "bvb-gewinnt-in-der-bundesliga-nach-historischer-halbzeit",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Dortmund extends its lead after a record first half; the title race is still framed as open.",
+  "p_free": 40
+ },
+ {
+  "q": "Q14",
+  "art": "li.3595189",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Teaser: an extremely efficient Dortmund stays top.",
+  "p_free": 35
+ },
+ {
+  "q": "Q14",
+  "art": "fussball-bundesliga-borussia-dortmund-glaenzt",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Headline of a paywalled report: masterly for one half only, doubts about consistency.",
+  "p_free": 35
+ },
+ {
+  "q": "Q14",
+  "art": "id_101574152",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Dortmund pulls four points clear; Bayern must win at Hoffenheim to keep it in sight."
+ },
+ {
+  "q": "Q14",
+  "art": "ac861393-b6a8-4706-b5d9-f5f681c9e973",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Dortmund defends the top spot and leads Bayern by four points for now."
+ },
+ {
+  "q": "Q15",
+  "art": "die-2-liga-im-ueberblick-hertha-patzt",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Despite a slip, Hertha remains the clear leader of the 2. Bundesliga.",
+  "p_free": 75
+ },
+ {
+  "q": "Q15",
+  "art": "article6b1d50e6c406446a2f0040b8",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Hertha drew again but remains the unbeaten, still dominant leader of the 2. Bundesliga."
+ },
+ {
+  "q": "Q16",
+  "art": "pflegereform-pflegeneuordnungsgesetz",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Passed by the Bundestag; only the Bundesrat's consent is outstanding.",
+  "p_free": 85
+ },
+ {
+  "q": "Q16",
+  "art": "was-sich-bei-der-pflege-aendert-bundestag-100",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "After the Bundestag vote, the Bundesrat is expected to deal with the law conclusively on 18 Dec."
+ },
+ {
+  "q": "Q17",
+  "art": "pflegereform-pflegeneuordnungsgesetz",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "soll … bis Ende Januar",
+  "adjust": [],
+  "evidence": "A commission is to present a concept for the next stage of the reform by the end of January.",
+  "p_free": 70
+ },
+ {
+  "q": "Q17",
+  "art": "!6237748",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "solle … bis Ende Januar",
+  "adjust": [],
+  "evidence": "A commission of experts is to present a concept by the end of January as the basis for a second law."
+ },
+ {
+  "q": "Q18",
+  "art": "afd-sachsen-anhalt-ministerpraesidentenwahl-verteilungsgerechtigkeit",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "The column says the AfD government will damage the state's economy; 'damage' is not 'growth below the German average in 2027'.",
+  "p_free": 80
+ },
+ {
+  "q": "Q19",
+  "art": "verbrenner-aus-vor-dem-aus",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Takes the rollback as given: the talks are only about how far the 2035 phase-out will be weakened (presupposition).",
+  "p_free": 85
+ },
+ {
+  "q": "Q19",
+  "art": "!6234327",
+  "rule": "C+3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "ist sicher",
+  "adjust": [],
+  "evidence": "That the existing phase-out will be watered down is certain."
+ },
+ {
+  "q": "Q20",
+  "art": "a-5207e043",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [],
+  "evidence": "Cites The Atlantic: a US operation could follow before New Year if Havana refuses exile.",
+  "p_free": 30
+ },
+ {
+  "q": "Q21",
+  "art": "a-61470477",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "A DWD forecaster is quoted: snow in the north-east on the third Advent.",
+  "p_free": 85
+ },
+ {
+  "q": "Q21",
+  "art": "201770109",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Agency text: snow in some regions; the north-east is the coldest part but is not named for snow.",
+  "p_free": 80
+ },
+ {
+  "q": "Q21",
+  "art": "zum-3-advent-wird-es-sogar-im-flachland-weiss",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird",
+  "adjust": [],
+  "evidence": "Even the lowlands are to turn white on the third Advent.",
+  "p_free": 80
+ },
+ {
+  "q": "Q22",
+  "art": "201767030",
+  "rule": "C-3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "kaum noch Chancen",
+  "adjust": [],
+  "evidence": "The project has hardly any chance left; the court hearing is in April 2027.",
+  "p_free": 5
+ },
+ {
+  "q": "Q23",
+  "art": "behaelt-bosch-das-werk-bretten",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "evidence": "BSH missed its own aim of selling by Christmas; the piece asks whether Bosch keeps the plant after all.",
+  "p_free": 30
+ },
+ {
+  "q": "Q24",
+  "art": "201754963",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Investigations are only beginning; the author asks whether removing Trump is even in the Democrats' interest.",
+  "p_free": 30
+ },
+ {
+  "q": "Q25",
+  "art": "201766896",
+  "rule": "C+1",
+  "about": "complement",
+  "voice": "own",
+  "src": "body",
+  "cue": "gute Chancen",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "There are good chances to win the race of switching to new encryption before attackers break the old one. Mirrored; covers passwords and accounts in general.",
+  "flag": "Coder note: the article's thrust is that a bitcoin key break is not imminent; the mirrored reading of 30 % probably overstates the risk the article implies.",
+  "p_free": 5
+ },
+ {
+  "q": "Q26",
+  "art": "li.3586826",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "evidence": "Teaser: EU leaders unexpectedly called off their budget talks.",
+  "p_free": 40
+ },
+ {
+  "q": "Q27",
+  "art": "b36eab5c-017d-4975-acb7-071469ad2de3",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "voraussichtlich, wohl",
+  "adjust": [],
+  "evidence": "The cap will probably first apply on Wednesday 6 Jan at noon, provided the law enters into force in time."
+ },
+ {
+  "q": "Q27",
+  "art": "7a2673c2-5597-4684-a2e9-6fc8d98e14f8",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "dürfte",
+  "adjust": [
+   "A2"
+  ],
+  "evidence": "Much is likely to change at the pump, provided the Bundesrat agrees on 18 Dec; no start date named."
+ },
+ {
+  "q": "Q27",
+  "art": "tankpreisdeckel-faq-100",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [],
+  "evidence": "The cap could first take effect on 6 Jan; the Bundesrat still has to pass the law on 18 Dec.",
+  "flag": "Coder note: here 'könnte' marks the pending Bundesrat vote rather than doubt; the rule still reads it as 30 %. The robustness check without C−1 readings drops it."
+ },
+ {
+  "q": "Q28",
+  "art": "article6b1c0a16496b28e5683f25c3",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "dürfte, gute Chancen",
+  "adjust": [],
+  "evidence": "The EPP nominated Metsola unanimously; she has good chances and should win a third term in January."
+ },
+ {
+  "q": "Q29",
+  "art": "article6b1d081a1c98e0877d80ee4a",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [],
+  "evidence": "Citing a person close to OpenAI's leadership: OpenAI could follow Anthropic with an IPO in the first half of 2027."
+ },
+ {
+  "q": "Q30",
+  "art": "id_101573750",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "steht kurz vor",
+  "adjust": [],
+  "evidence": "Headline: Bavaria Yachtbau is on the verge of insolvency. Caption ('could soon') and the CEO not ruling it out point lower; the headline is the most specific statement."
+ },
+ {
+  "q": "Q31",
+  "art": "id_101574206",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wohl, dürfte",
+  "adjust": [],
+  "evidence": "Urbig will probably miss the game again; Ulreich is expected in goal."
+ },
+ {
+  "q": "Q31",
+  "art": "6b1d79c8c406446a2f004501",
+  "rule": "C+3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Entscheidung gefallen",
+  "adjust": [],
+  "evidence": "Per BILD information the decision is made: Urbig will not be in goal at Hoffenheim."
+ },
+ {
+  "q": "Q32",
+  "art": "digitaler-euro-ezb-bezahlen-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird",
+  "adjust": [],
+  "evidence": "Next week the ECB will present its new banknotes."
+ }
+]

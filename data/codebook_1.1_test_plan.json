@@ -1,0 +1,33 @@
+{
+ "fixed": "2026-12-13 03:27 CET",
+ "note": "Recorded before either coder started. The comparison and the criteria are in pipeline/blind11_compare.py.",
+ "sha256": {
+  "data/codebook_1.1_draft.json": "f4c791a46cf9f5e1f16d808ff5516a7516cf9bad5627927da5d80bc04c7805cb",
+  "data/questions_1.1_fields.json": "dd974881d4414b687fb9c316369ad3fd6c34ad8d2d65ac83aa49ad65a3f1fff6",
+  "data/codebook_1.1_test_instructions.md": "a84ab3f0a6e0befdda442ab466fa4b01cb03901eb0bd18582c209a05c497aa90",
+  "pipeline/blind11_build.py": "a667a3ceb88a6b23d45be9c0e41c34bd7b96bb44c337d24353470000f0f33ef4",
+  "pipeline/blind11_compare.py": "306f37ae40292f58a8421c309816be3e74031e52c81ff0e990eca49764c892dd"
+ },
+ "packets": {
+  "A": {
+   "batch_1.md": "067016d7c8989c3125099ccaac7c7ced25b9057dc864ce86cc0499e0ecfe4d86",
+   "batch_2.md": "d5f4da0ce805a996211e91394edaa8dd9df48d8865a81abacef112254a7e64d3",
+   "batch_3.md": "3e36356263d503f82775dd32e16d29bf8ba4c24e287efbd246ed38269fc86e13",
+   "batch_4.md": "fdc3e6ee957e96dbe7120be032f2e1c0d68712d4640e88114df2e7d0133a5f03"
+  },
+  "B": {
+   "batch_1.md": "f14fedb7eaa455f91b3cd683345d45abe5adff27b534e8571a8ff94f28e74987",
+   "batch_2.md": "76695f4670c645e46c2db3bdca13e8960b1129016bb3ead0d711d188c1ca7a64",
+   "batch_3.md": "ab0c534e52b4e6bead2ff90f56d876986969648c49771b16245d21f609430fbb",
+   "batch_4.md": "cac5ced00ccc2b38835df8e4668e0c9420f14074a1c7e722b9086d756387d98e"
+  }
+ },
+ "criteria": [
+  "C1 alpha (interval) >= 0.83 and the lower end of its 95 % interval > 0.667",
+  "C2 same level on fact-pattern readings (either coder used a P rule) >= 70 %",
+  "C3 A2 agreement >= 85 % and A3 agreement >= 85 %",
+  "C4 outlet tilt: permutation p >= 0.05 for direction and for confidence",
+  "C5 inclusion agreement (both code or both exclude) >= 85 %, added before the test"
+ ],
+ "baseline_1_0": "Same functions on the 1.0 codings: alpha 0.8255 (0.73–0.90), fact-pattern 58 % of 55, A2 73 %, inclusion 94 %."
+}

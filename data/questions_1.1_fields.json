@@ -1,0 +1,223 @@
+{
+ "codebook": "1.1-draft",
+ "note": "Fields required by codebook 1.1 (definitions: Decider, Occasion). Kept apart from questions.json, whose hash is part of the 1.0 freeze. Occasions are given only where the question itself names a scheduled event. An empty decider list means no one decides the outcome (results, measurements or findings do).",
+ "questions": {
+  "Q01": {
+   "deciders": [
+    "SPD Bundesparteitag (delegates elect)",
+    "SPD Präsidium and Parteivorstand (nominate)",
+    "Manuela Schwesig (stands)"
+   ],
+   "occasion": "SPD Bundesparteitag, January 2027"
+  },
+  "Q02": {
+   "deciders": [
+    "SPD Bundesparteitag (delegates elect)",
+    "SPD Präsidium and Parteivorstand (nominate)",
+    "Hubertus Heil (stands)"
+   ],
+   "occasion": "SPD Bundesparteitag, January 2027"
+  },
+  "Q03": {
+   "deciders": [
+    "SPD Präsidium",
+    "SPD Parteivorstand",
+    "Manuela Schwesig (names a partner)"
+   ],
+   "occasion": null
+  },
+  "Q04": {
+   "deciders": [
+    "ECB Governing Council"
+   ],
+   "occasion": "ECB monetary policy meeting, 17 Dec 2026"
+  },
+  "Q05": {
+   "deciders": [
+    "Donald Trump and the US government",
+    "Xi Jinping and the Chinese government"
+   ],
+   "occasion": "G20 summit in the Miami area, 14–16 Dec 2026"
+  },
+  "Q06": {
+   "deciders": [
+    "Russian government",
+    "Ukrainian government",
+    "US government (mediator)"
+   ],
+   "occasion": null
+  },
+  "Q07": {
+   "deciders": [
+    "Russian government",
+    "Ukrainian government",
+    "mediators (US government, United Arab Emirates)"
+   ],
+   "occasion": null
+  },
+  "Q08": {
+   "deciders": [
+    "Belgian federal Chamber (a majority for dissolution)",
+    "the King",
+    "Belgian federal government"
+   ],
+   "occasion": null
+  },
+  "Q09": {
+   "deciders": [
+    "Sachsen-Anhalt state government",
+    "Landtag of Sachsen-Anhalt"
+   ],
+   "occasion": null
+  },
+  "Q10": {
+   "deciders": [
+    "Bundestag",
+    "Bundesrat",
+    "Federal Government (each can file)"
+   ],
+   "occasion": null
+  },
+  "Q11": {
+   "deciders": [
+    "Landgericht München I (court)",
+    "public prosecution",
+    "defence"
+   ],
+   "occasion": null
+  },
+  "Q12": {
+   "deciders": [
+    "Knesset (no-confidence vote, dissolution)",
+    "coalition parties",
+    "Gadi Eisenkot"
+   ],
+   "occasion": null
+  },
+  "Q13": {
+   "deciders": [
+    "Congreso de los Diputados (majority)",
+    "the King (proposes a candidate)",
+    "Partido Popular and the parties it needs for a majority"
+   ],
+   "occasion": null
+  },
+  "Q14": {
+   "deciders": [],
+   "occasion": "end of the 2026/27 Bundesliga season, May 2027"
+  },
+  "Q15": {
+   "deciders": [],
+   "occasion": "end of the 2026/27 2. Bundesliga season and the relegation play-off, May 2027"
+  },
+  "Q16": {
+   "deciders": [
+    "Bundesrat (Länder governments)"
+   ],
+   "occasion": null
+  },
+  "Q17": {
+   "deciders": [
+    "Pflegestrukturkommission",
+    "Federal Ministry of Health"
+   ],
+   "occasion": null
+  },
+  "Q18": {
+   "deciders": [],
+   "occasion": "first 2027 estimate of the Arbeitskreis VGR der Länder"
+  },
+  "Q19": {
+   "deciders": [
+    "European Parliament",
+    "Council of the EU",
+    "European Commission (proposes)"
+   ],
+   "occasion": null
+  },
+  "Q20": {
+   "deciders": [
+    "US President and US government"
+   ],
+   "occasion": null
+  },
+  "Q21": {
+   "deciders": [],
+   "occasion": "Sunday 13 Dec 2026"
+  },
+  "Q22": {
+   "deciders": [
+    "licensing authority",
+    "administrative courts, including the Bundesverwaltungsgericht",
+    "project developer",
+    "plaintiffs"
+   ],
+   "occasion": null
+  },
+  "Q23": {
+   "deciders": [
+    "BSH and Bosch",
+    "potential buyers"
+   ],
+   "occasion": null
+  },
+  "Q24": {
+   "deciders": [
+    "US House of Representatives (majority)"
+   ],
+   "occasion": null
+  },
+  "Q25": {
+   "deciders": [],
+   "occasion": null
+  },
+  "Q26": {
+   "deciders": [
+    "European Council (unanimity)"
+   ],
+   "occasion": null
+  },
+  "Q27": {
+   "deciders": [
+    "Bundestag",
+    "Bundesrat",
+    "Federal Government"
+   ],
+   "occasion": null
+  },
+  "Q28": {
+   "deciders": [
+    "European Parliament plenary (MEPs)",
+    "political groups",
+    "Roberta Metsola (stands)"
+   ],
+   "occasion": "election of the President of the European Parliament, January 2027"
+  },
+  "Q29": {
+   "deciders": [
+    "OpenAI board and holding company",
+    "securities regulators and the exchange"
+   ],
+   "occasion": null
+  },
+  "Q30": {
+   "deciders": [
+    "Bavaria Yachtbau management",
+    "creditors (can also file)"
+   ],
+   "occasion": null
+  },
+  "Q31": {
+   "deciders": [
+    "FC Bayern coach and medical staff"
+   ],
+   "occasion": "FC Bayern match at TSG Hoffenheim, 13 Dec 2026"
+  },
+  "Q32": {
+   "deciders": [
+    "European Central Bank"
+   ],
+   "occasion": null
+  }
+ }
+}

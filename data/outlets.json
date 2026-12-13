@@ -1,0 +1,22 @@
+{
+"zeit":   {"name":"DIE ZEIT","short":"Zeit","slot":1,"site":"zeit.de","logo":"logos/zeit.png","kind":"Weekly paper and news site","round":1,
+           "access":"Homepage read in the in-app browser; 96 linked article pages read in the browser (JSON-LD and paragraphs). Plain HTTP requests were refused (403)."},
+"spiegel":{"name":"DER SPIEGEL","short":"Spiegel","slot":2,"site":"spiegel.de","logo":"logos/spiegel.png","kind":"Weekly magazine and news site","round":1,
+           "access":"Homepage and the daily archive fetched over HTTP; 199 article pages read. Paywall detected from the page's purchase button."},
+"bild":   {"name":"BILD","short":"Bild","slot":3,"site":"bild.de","logo":"logos/bild.png","kind":"Tabloid daily and news site","round":1,
+           "access":"Homepage fetched over HTTP; 130 linked article pages, 124 read (6 returned 404)."},
+"faz":    {"name":"Frankfurter Allgemeine Zeitung","short":"FAZ","slot":4,"site":"faz.net","logo":"logos/faz.png","kind":"National daily and news site","round":1,
+           "access":"RSS and plain HTTP were blocked by bot protection; homepage and 77 linked article pages read in the in-app browser."},
+"sz":     {"name":"Süddeutsche Zeitung","short":"SZ","slot":5,"site":"sueddeutsche.de","logo":"logos/sz.png","kind":"National daily and news site","round":1,
+           "access":"Article pages were blocked (403, then a 'press and hold' bot check, which was not bypassed). Used instead: 14 article pages fetched before the block, agency pages, and the official RSS feeds (headline and teaser only)."},
+"welt":   {"name":"WELT","short":"Welt","slot":6,"site":"welt.de","logo":"logos/welt.png","kind":"National daily and news site","round":2,
+           "access":"Homepage fetched over HTTP; 114 linked article pages read. WELTplus pieces are flagged in the page data; for those only the teaser was readable."},
+"tonline":{"name":"t-online","short":"t-online","slot":7,"site":"t-online.de","logo":"logos/tonline.png","kind":"News portal (largest German news site by reach)","round":2,
+           "access":"Homepage fetched over HTTP; 159 linked article pages read. No paywall."},
+"focus":  {"name":"FOCUS online","short":"Focus","slot":8,"site":"focus.de","logo":"logos/focus.png","kind":"News portal of the weekly magazine","round":2,
+           "access":"Homepage fetched over HTTP; 109 linked article pages read. The page data has no paywall flag; every text used was readable without a login."},
+"tagesschau":{"name":"tagesschau.de","short":"tagesschau","slot":9,"site":"tagesschau.de","logo":"logos/tagesschau.png","kind":"Public broadcaster's news site (ARD)","round":2,
+           "access":"Homepage fetched over HTTP; 47 linked article pages read. No paywall."},
+"taz":    {"name":"taz","short":"taz","slot":10,"site":"taz.de","logo":"logos/taz.png","kind":"National daily and news site (cooperative)","round":2,
+           "access":"Homepage fetched over HTTP; 64 linked article pages read. No paywall (voluntary payment)."}
+}

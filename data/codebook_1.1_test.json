@@ -1,0 +1,3960 @@
+{
+ "created": "2026-12-13 13:49 CET",
+ "codebook": "1.1-draft",
+ "design": "Two fresh instances of the same language model (Claude), A and B, each in separate sessions per batch, blind to outlet, byline, each other and all earlier codings; corrected packets, each coder with its own article order and labels.",
+ "adopted": true,
+ "criteria": {
+  "C1": {
+   "text": "α ≥ 0.83 and lower end of its interval > 0.667",
+   "value": "0.96 (0.91–0.99)",
+   "ok": true
+  },
+  "C2": {
+   "text": "same level on fact-pattern readings ≥ 70 %",
+   "value": "82 % of 38",
+   "ok": true
+  },
+  "C3": {
+   "text": "A2 and A3 agreement ≥ 85 % each",
+   "value": "A2 97 %, A3 96 %",
+   "ok": true
+  },
+  "C4": {
+   "text": "no outlet tilt (p ≥ 0.05, direction and confidence)",
+   "value": "p = 0.74 and 0.36",
+   "ok": true
+  },
+  "C5": {
+   "text": "inclusion agreement ≥ 85 %",
+   "value": "98 %",
+   "ok": true
+  }
+ },
+ "test": {
+  "n_pairs": 90,
+  "inclusion": 0.9796,
+  "excluded_1": 7,
+  "excluded_2": 7,
+  "alpha": 0.9586,
+  "alpha_ci": [
+   0.9124,
+   0.9857
+  ],
+  "alpha_ordinal": 0.9494,
+  "exact": 0.9,
+  "within1": 0.9889,
+  "n_pattern": 38,
+  "pattern_exact": 0.8158,
+  "cue_exact": 0.9615,
+  "a1": 0.9889,
+  "a2": 0.9667,
+  "a3": 0.9556,
+  "mean_diff": 0.0222,
+  "mean_abs_p": 2,
+  "p_direction": 0.7354,
+  "p_confidence": 0.3573,
+  "by_outlet": {
+   "spiegel": {
+    "n": 11,
+    "mean": 0.091,
+    "exact": 0.909
+   },
+   "zeit": {
+    "n": 8,
+    "mean": 0,
+    "exact": 1.0
+   },
+   "bild": {
+    "n": 12,
+    "mean": 0.083,
+    "exact": 0.917
+   },
+   "sz": {
+    "n": 7,
+    "mean": 0,
+    "exact": 0.714
+   },
+   "welt": {
+    "n": 10,
+    "mean": 0,
+    "exact": 1.0
+   },
+   "tonline": {
+    "n": 10,
+    "mean": -0.1,
+    "exact": 0.9
+   },
+   "focus": {
+    "n": 8,
+    "mean": -0.125,
+    "exact": 0.875
+   },
+   "tagesschau": {
+    "n": 10,
+    "mean": 0,
+    "exact": 1.0
+   },
+   "taz": {
+    "n": 6,
+    "mean": 0,
+    "exact": 0.667
+   },
+   "faz": {
+    "n": 8,
+    "mean": 0.25,
+    "exact": 0.875
+   }
+  },
+  "by_input": {
+   "full": {
+    "n": 66,
+    "exact": 0.909
+   },
+   "teaser": {
+    "n": 8,
+    "exact": 0.75
+   },
+   "excerpt": {
+    "n": 16,
+    "exact": 0.938
+   }
+  },
+  "differ": [
+   "F087",
+   "F004",
+   "F083"
+  ]
+ },
+ "baseline_1_0": {
+  "n_pairs": 92,
+  "inclusion": 0.9388,
+  "excluded_1": 0,
+  "excluded_2": 6,
+  "alpha": 0.8255,
+  "alpha_ci": [
+   0.7295,
+   0.897
+  ],
+  "alpha_ordinal": 0.8146,
+  "exact": 0.6848,
+  "within1": 0.9239,
+  "n_pattern": 55,
+  "pattern_exact": 0.5818,
+  "cue_exact": 0.8378,
+  "a1": 0.9674,
+  "a2": 0.7283,
+  "a3": 1.0,
+  "mean_diff": -0.0761,
+  "mean_abs_p": 6.68,
+  "p_direction": 0.5518,
+  "p_confidence": 0.5354,
+  "by_outlet": {
+   "spiegel": {
+    "n": 11,
+    "mean": 0.091,
+    "exact": 0.727
+   },
+   "zeit": {
+    "n": 8,
+    "mean": -0.375,
+    "exact": 0.625
+   },
+   "bild": {
+    "n": 12,
+    "mean": -0.25,
+    "exact": 0.417
+   },
+   "sz": {
+    "n": 7,
+    "mean": 0.286,
+    "exact": 0.429
+   },
+   "welt": {
+    "n": 10,
+    "mean": 0,
+    "exact": 0.8
+   },
+   "tonline": {
+    "n": 10,
+    "mean": -0.1,
+    "exact": 0.9
+   },
+   "focus": {
+    "n": 8,
+    "mean": -0.25,
+    "exact": 0.875
+   },
+   "faz": {
+    "n": 10,
+    "mean": -0.4,
+    "exact": 0.8
+   },
+   "tagesschau": {
+    "n": 10,
+    "mean": 0.2,
+    "exact": 0.6
+   },
+   "taz": {
+    "n": 6,
+    "mean": 0.167,
+    "exact": 0.667
+   }
+  },
+  "by_input": {
+   "full": {
+    "n": 66,
+    "exact": 0.712
+   },
+   "teaser": {
+    "n": 8,
+    "exact": 0.375
+   },
+   "excerpt": {
+    "n": 18,
+    "exact": 0.722
+   }
+  },
+  "differ": [
+   "F024",
+   "F052",
+   "F053",
+   "F055",
+   "F080",
+   "F085",
+   "F087",
+   "F031",
+   "F054",
+   "F056",
+   "F061",
+   "F068",
+   "F069"
+  ]
+ },
+ "consensus": {
+  "first_1_0": {
+   "Q01": 83.9,
+   "Q02": 34,
+   "Q03": 55,
+   "Q04": 70,
+   "Q05": 85,
+   "Q06": 73,
+   "Q07": 81.2,
+   "Q08": 45,
+   "Q09": 16.7,
+   "Q10": 23.6,
+   "Q11": 70,
+   "Q12": 63.3,
+   "Q13": 70,
+   "Q14": 58,
+   "Q15": 70,
+   "Q16": 85,
+   "Q17": 85,
+   "Q19": 90,
+   "Q21": 80,
+   "Q27": 50,
+   "Q31": 82.5
+  },
+  "second_1_0": {
+   "Q01": 82.5,
+   "Q02": 30,
+   "Q03": 75,
+   "Q04": 70,
+   "Q05": 81.2,
+   "Q06": 79,
+   "Q07": 81.2,
+   "Q08": 50,
+   "Q09": 20,
+   "Q10": 51,
+   "Q11": 70,
+   "Q12": 70,
+   "Q13": 70,
+   "Q14": 56.7,
+   "Q15": 70,
+   "Q16": 70,
+   "Q17": 85,
+   "Q19": 70,
+   "Q21": 75,
+   "Q27": 50,
+   "Q31": 82.5
+  },
+  "A_1_1": {
+   "Q01": 85.4,
+   "Q02": 50,
+   "Q03": 70,
+   "Q05": 77.5,
+   "Q06": 73,
+   "Q07": 85,
+   "Q08": 55,
+   "Q09": 20,
+   "Q10": 43,
+   "Q11": 60,
+   "Q12": 70,
+   "Q13": 68.3,
+   "Q14": 60,
+   "Q15": 70,
+   "Q16": 70,
+   "Q17": 85,
+   "Q19": 90,
+   "Q21": 75,
+   "Q27": 50,
+   "Q31": 82.5
+  },
+  "B_1_1": {
+   "Q01": 83.2,
+   "Q02": 50,
+   "Q03": 75,
+   "Q05": 77.5,
+   "Q06": 73,
+   "Q07": 85,
+   "Q08": 55,
+   "Q09": 20,
+   "Q10": 40,
+   "Q11": 60,
+   "Q12": 70,
+   "Q13": 75,
+   "Q14": 60,
+   "Q15": 70,
+   "Q16": 70,
+   "Q17": 85,
+   "Q19": 90,
+   "Q21": 70,
+   "Q27": 50,
+   "Q31": 82.5
+  }
+ },
+ "a2_a3_both_dropped": {
+  "A": 0,
+  "B": 0
+ },
+ "readings": {
+  "F001": {
+   "A": {
+    "item": "K1519",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "Wer mit Mecklenburg-Vorpommerns Ministerpräsidentin an der Spitze stehen soll",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Wer mit ... an der Spitze stehen soll",
+    "statement": "After her unanimous nomination, the outlet treats Schwesig's place at the top as given; only her co-chair is still undecided.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6217",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "Wer mit Mecklenburg-Vorpommerns Ministerpräsidentin an der Spitze stehen soll",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Wer mit Mecklenburg-Vorpommerns Ministerpräsidentin an der Spitze stehen soll",
+    "statement": "The Präsidium backs Schwesig unanimously; who will lead alongside her is still undecided, which presupposes her leadership.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F002": {
+   "A": {
+    "item": "K5824",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "Partner für die künftige Doppelspitze",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Partner für die künftige Doppelspitze",
+    "statement": "After her unanimous nomination, Schwesig is to look for a partner for the future dual leadership, which presupposes she will be part of it.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9592",
+    "rule": "P+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "Präsidium and Parteivorstand unanimously nominated Schwesig as part of a dual leadership",
+     "convention scheduled for January in Bremen to decide"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The party leadership bodies have unanimously nominated Schwesig for the co-chair post, leaving only the January convention vote, with no rival named.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F003": {
+   "A": {
+    "item": "K4078",
+    "rule": "C+3",
+    "about": "event",
+    "adjust": [],
+    "level": 3,
+    "voice": "own",
+    "src": "body",
+    "cue": "Klar ist nur",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet states as clear that Schwesig will be the female half of the new dual leadership.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6263",
+    "rule": "C+3",
+    "about": "event",
+    "adjust": [],
+    "level": 3,
+    "voice": "own",
+    "src": "body",
+    "cue": "Klar ist nur",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet states it is clear that Schwesig will be the female half of the dual leadership; the bodies nominated her unanimously.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F004": {
+   "A": {
+    "item": "K2081",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "B": {
+    "item": "M2166",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "headline",
+    "cue": "Mit ihr als SPD-Chefin",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Mit ihr als SPD-Chefin",
+    "statement": "The commentary headline discusses what Merz faces with Schwesig as SPD leader and calls her the right choice, taking her election as given.",
+    "flag": "The phrase can also be read as a conditional, in which case the piece is only an opinion of a non-decider and would be NONE.",
+    "exclude_reason": ""
+   }
+  },
+  "F005": {
+   "A": {
+    "item": "K6138",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "headline",
+    "cue": "mit Partnersuche beauftragt",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "mit Partnersuche beauftragt",
+    "statement": "Schwesig has been tasked with finding a partner for the SPD co-chairmanship, which presupposes she will hold it.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8865",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "SPD leadership tasked Schwesig with finding a co-chair partner, backing her bid for the chair"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The headline says Schwesig has been tasked with finding a partner for the SPD leadership while Klingbeil steps down.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F006": {
+   "A": {
+    "item": "K2791",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "headline",
+    "cue": "an SPD-Spitze neben Schwesig",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "an SPD-Spitze neben Schwesig",
+    "statement": "The headline reports municipalities wanting Jung at the top alongside Schwesig, presupposing her leadership; she was unanimously nominated and the convention is on 16-17 January.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M5731",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "mit wem sie die Partei in einer Doppelspitze führen will",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "mit wem sie die Partei in einer Doppelspitze führen will",
+    "statement": "After her unanimous nomination, Schwesig decides with whom she will lead the party in a dual leadership, which presupposes her election at the January convention.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F007": {
+   "A": {
+    "item": "K4771",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "um die übrigen Posten gerungen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "die übrigen Posten",
+    "statement": "After Klingbeil's withdrawal Schwesig has a largely free hand in reshaping the leadership, and the struggle is already over the remaining posts.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9426",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "um die übrigen Posten gerungen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "die übrigen Posten",
+    "statement": "With Klingbeil stepping down, Schwesig has a free hand in reshaping the leadership and the struggle concerns only the remaining posts, presupposing she becomes chair.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F008": {
+   "A": {
+    "item": "K7763",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "Co-Vorsitzenden der SPD neben Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Co-Vorsitzenden der SPD neben ... Schwesig",
+    "statement": "The outlet frames the debate as who will chair the SPD alongside Schwesig, taking her election at the January convention for granted; the Praesidium backs her candidacy.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9537",
+    "rule": "P+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "SPD Praesidium unanimously backed Schwesig's candidacy as part of a dual leadership",
+     "two-day party convention set for mid-January to elect the new leadership",
+     "incumbent chair Klingbeil not running again"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The Praesidium closed ranks behind Schwesig's candidacy and the mid-January convention will elect the new leadership; no rival to her is named.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F009": {
+   "A": {
+    "item": "K9016",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "neben Schwesig",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "für die SPD-Spitze neben Schwesig",
+    "statement": "After her unanimous nomination, Jung is discussed as a possible candidate for the party leadership alongside Schwesig, which presupposes her election.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M4362",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "Kandidaten für die SPD-Spitze neben Schwesig",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Kandidaten für die SPD-Spitze neben Schwesig",
+    "statement": "The outlet discusses Jung as a possible candidate for the SPD leadership alongside Schwesig, presupposing her election; Präsidium and Parteivorstand unanimously nominated her for the January convention.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F010": {
+   "A": {
+    "item": "K5080",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "an Schwesigs Seite die Partei führen soll",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "wer ... künftig an Schwesigs Seite die Partei führen soll",
+    "statement": "The SPD presidium is to decide on Saturday who will lead the party alongside Schwesig, with the new leadership to be elected at the convention in mid-January.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M5405",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "an Schwesigs Seite",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "wer künftig an Schwesigs Seite die Partei führen soll",
+    "statement": "A special Präsidium session is to decide who will lead the party alongside Schwesig before the convention elects the leadership in mid-January, which takes her election as given.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F011": {
+   "A": {
+    "item": "K4939",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "wahrscheinliche",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The commentary refers to the likely new leadership team around Schwesig that follows Klingbeil after the January convention.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2527",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "wahrscheinliche",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The commentary calls a new leadership team around Schwesig likely after Klingbeil gave up running at the January convention.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F012": {
+   "A": {
+    "item": "K4114",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "Wer mit ihr an der Spitze stehen soll",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Wer mit ihr an der Spitze stehen soll",
+    "statement": "After the leadership unanimously nominated Schwesig, the outlet treats only her partner at the top as undecided, presupposing her election at the January convention.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3876",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "Wer mit ihr an der Spitze stehen soll",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Wer mit ihr an der Spitze stehen soll",
+    "statement": "Schwesig was unanimously nominated; who will stand at the top with her is still undecided, which presupposes her leadership.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F013": {
+   "A": {
+    "item": "K5516",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "headline",
+    "cue": "an Schwesigs Seite",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "an Schwesigs Seite",
+    "statement": "The headline reports mayors wanting Jung at Schwesig's side, presupposing she will lead the party; the Praesidium backs her candidacy.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8843",
+    "rule": "P+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "SPD Praesidium unanimously backed Schwesig's candidacy as part of a dual leadership",
+     "two-day party convention set for mid-January to elect the new leadership",
+     "incumbent chair Klingbeil not running again"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The Praesidium closed ranks behind Schwesig's candidacy and the mid-January convention will elect the new leadership; no rival to her is named.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F014": {
+   "A": {
+    "item": "K8500",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil declared his candidacy four weeks ago and is the only official candidate"
+    ],
+    "steps_no": [
+     "Praesidium and Parteivorstand failed to agree on a co-chair after hours of talks",
+     "acting chair Klingbeil, a leading opponent, sought a male candidate other than Heil"
+    ],
+    "presupposition": "",
+    "statement": "Heil is the only official candidate, but the leadership could not agree on him and the acting chair has been searching for an alternative.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3785",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil declared his candidacy four weeks ago and is the only official candidate"
+    ],
+    "steps_no": [
+     "Praesidium and Parteivorstand failed to agree on a co-chair, did not nominate Heil and passed the proposal right to Schwesig",
+     "party chair Klingbeil, a member of the nominating bodies, is among Heil's hardest opponents and sought alternatives"
+    ],
+    "presupposition": "",
+    "statement": "The party bodies could not agree on a co-chair alongside Schwesig, leaving Heil un-nominated amid massive resistance led by Klingbeil.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F015": {
+   "A": {
+    "item": "K7159",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil is the only official candidate (declared candidacy)"
+    ],
+    "steps_no": [
+     "Praesidium session could not agree on a co-chair alongside Schwesig"
+    ],
+    "presupposition": "",
+    "statement": "Heil is the only declared candidate, but the party leadership failed to agree on him and the NRW branch is preparing a rival bid to stop him.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M4107",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil is the only official candidate so far"
+    ],
+    "steps_no": [
+     "SPD Präsidium failed to agree on the co-chair candidate on Saturday",
+     "NRW state party opposes Heil and prepares counter-candidates (Jung or Lauterbach)"
+    ],
+    "presupposition": "",
+    "statement": "Heil is the only official candidate but meets hard resistance: the Präsidium could not agree and the NRW party seeks a rival to stop him.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F016": {
+   "A": {
+    "item": "K8245",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "reported",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [
+     "NRW SPD leadership is determined to block Heil"
+    ],
+    "presupposition": "",
+    "statement": "Schwesig values Heil, but the leadership of the NRW SPD wants to prevent his election at all costs.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1422",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [
+     "NRW SPD leadership is determined to block Heil"
+    ],
+    "presupposition": "",
+    "statement": "Schwesig values Heil, but the leadership of the NRW SPD wants to prevent him at all costs.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F017": {
+   "A": {
+    "item": "K2883",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil has applied for the party chair"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Besides Schwesig only Heil has applied for the chair, while mayors campaign for Jung, who is reportedly ready to serve.",
+    "flag": "The step test counts only Heil's application; the campaign for a rival comes from non-deciders, so the reading may overstate his chances.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3291",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil has applied for the party chair"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Heil has applied for the chair, while SPD mayors push Jung, who is reportedly ready to stand, and Schwesig holds the right to choose her partner.",
+    "flag": "A rival (Jung) reportedly ready to stand and Schwesig's proposal right are not decider steps against Heil, so the step test reads only his application and may overstate his chances.",
+    "exclude_reason": ""
+   }
+  },
+  "F018": {
+   "A": {
+    "item": "K3848",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil has declared he will run for co-chair at the January convention"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Heil wants to run for co-chair in January, but the Praesidium did not comment on him and municipal SPD figures promote Jung instead.",
+    "flag": "The step test counts only Heil's candidacy; the signals against him (leadership silence, a rival promoted by non-deciders) are not deciders' steps, so the reading may overstate his chances.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6672",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil has declared he will run for co-chair at the January convention"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Heil intends to stand for co-chair at the January convention, while the Praesidium, which backed Schwesig, made no statement on him.",
+    "flag": "The leadership backed Schwesig but withheld comment on Heil while other names are floated; the step test does not capture this tilt against him.",
+    "exclude_reason": ""
+   }
+  },
+  "F019": {
+   "A": {
+    "item": "K2126",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil has declared his candidacy for co-chair at the January convention"
+    ],
+    "steps_no": [
+     "NRW co-chair Achim Post spoke clearly against Heil's candidacy in the party bodies' session",
+     "NRW state association reportedly firmly opposed"
+    ],
+    "presupposition": "",
+    "statement": "Heil has declared his candidacy but meets firm resistance from the NRW party, whose leaders oppose him while others float Jung.",
+    "flag": "The step ranking puts Heil's own candidacy above the declared opposition, but the article's thrust (resistance, rival floated, bodies silent on Heil, nomination right with Schwesig) leans against him.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6036",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil declared his candidacy for co-chair at the January convention"
+    ],
+    "steps_no": [
+     "NRW SPD co-chair Post spoke out against Heil's candidacy in the party committee session",
+     "NRW Landesverband reported in firm opposition to Heil"
+    ],
+    "presupposition": "",
+    "statement": "Heil has declared his candidacy for co-chair but meets declared opposition from the NRW SPD leadership, while the bodies nominated only Schwesig and left the choice of partner to her.",
+    "flag": "The headline stresses resistance from the largest Landesverband and the proposal right lies with Schwesig; the rank order lets the candidacy (a plan) outweigh the opposition (a warning), which may overstate Heil's chances.",
+    "exclude_reason": ""
+   }
+  },
+  "F020": {
+   "A": {
+    "item": "K9632",
+    "rule": "P0",
+    "about": "event",
+    "adjust": [],
+    "level": 0,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil is a declared candidate",
+     "Schwesig favours Heil as her co-chair, not yet final"
+    ],
+    "steps_no": [
+     "Heil lacks backing from large parts of the party",
+     "Klingbeil and Miersch want to block Heil",
+     "NRW state party dissatisfied with Heil"
+    ],
+    "presupposition": "",
+    "statement": "Schwesig reportedly prefers Heil as co-chair but has not committed, while Heil lacks broad backing and party heavyweights want to block him; the presidium decides on Saturday.",
+    "flag": "The article also calls Heil a possible co-chair in its own voice ('möglicher Co-Vorsitzender'), which would give C-1 if that sentence were selected.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8473",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "favorisiert",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "According to the outlet's information, Schwesig favours Heil as her future co-chair but has not finally committed.",
+    "flag": "The article also reports that Klingbeil, Miersch and the NRW branch oppose Heil and that he lacks broad backing, which a step test would read as P0 or P-1.",
+    "exclude_reason": ""
+   }
+  },
+  "F021": {
+   "A": {
+    "item": "K1723",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "möglicherweise",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The commentary names Heil only as a possible member of the likely new leadership team around Schwesig.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8466",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "möglicherweise",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The commentary says Heil may possibly be part of the likely new leadership team around Schwesig.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F022": {
+   "A": {
+    "item": "K9756",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil has declared he will run for co-chair at the January convention"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Heil wants to run for co-chair, the Praesidium did not comment on him, and mayors and the NRW branch push Jung or Lauterbach instead.",
+    "flag": "The step test counts only Heil's candidacy; the rival bids come from non-deciders, so the reading may overstate his chances.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3159",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Heil has declared he will run for co-chair at the January convention"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Heil intends to stand for co-chair at the January convention; the Praesidium made no statement on him while other names are proposed.",
+    "flag": "The leadership backed Schwesig but not Heil, and the NRW party reportedly wants to field Lauterbach; the step test does not capture this tilt against him.",
+    "exclude_reason": ""
+   }
+  },
+  "F023": {
+   "A": {
+    "item": "K9772",
+    "rule": "P0",
+    "about": "event",
+    "adjust": [],
+    "level": 0,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "party bodies scheduled to meet again on 16 December"
+    ],
+    "steps_no": [
+     "Praesidium failed to agree on a co-chair; planned announcement postponed"
+    ],
+    "presupposition": "",
+    "statement": "The planned announcement of Schwesig's co-chair failed today, the search goes on, and the bodies meet again on 16 December.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1446",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Praesidium and Parteivorstand meet again as planned on 16 Dec"
+    ],
+    "steps_no": [
+     "on 12 Dec the bodies failed to agree on a co-chair and deferred the choice to Schwesig"
+    ],
+    "presupposition": "",
+    "statement": "The SPD bodies could not agree on a co-chair for Schwesig, the search continues, and they meet again on 16 Dec.",
+    "flag": "The 16 Dec session falls inside the window, so P0 would also be defensible.",
+    "exclude_reason": ""
+   }
+  },
+  "F024": {
+   "A": {
+    "item": "K8116",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "Bis dahin soll die Personalfrage geklärt sein",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The SPD leadership meets again on Wednesday and the personnel question is to be settled by then, but the leadership has just failed to agree and the search is described as chaotic.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M4164",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "Bis dahin soll die Personalfrage geklärt sein",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The leadership meets again on Wednesday and plans to settle the co-chair question by then, after failing to agree on Saturday amid NRW resistance.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F025": {
+   "A": {
+    "item": "K5955",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "sollten wie geplant am 16.",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The party bodies were, as planned, to act on the 16th, while a possible partner (Bovenschulte) declined on Friday.",
+    "flag": "The excerpt cuts the sentence after 'am 16.', so neither the month nor what the bodies planned to do on that date is visible.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3888",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "party bodies due to act as planned on the 16th (sentence truncated)"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The bodies mandated Schwesig and Klingbeil to hold talks on the leadership team and are to act as planned on the 16th, while one possible partner, Bovenschulte, declined.",
+    "flag": "The excerpt cuts off the sentence about the 16th, so it is not certain that a partner nomination is scheduled then; Bovenschulte's refusal is not counted because he is not a listed decider.",
+    "exclude_reason": ""
+   }
+  },
+  "F026": {
+   "A": {
+    "item": "K9825",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "wolle am 16. Dezember ihren Personalvorschlag",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The SPD leadership said it wants to present its personnel proposal on 16 December, but the co-chair is still open and the party statutes would allow it more time.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M7490",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "wolle am 16. Dezember ihren Personalvorschlag für den Bundesparteitag Mitte Januar vorstellen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The SPD leadership said it wants to present its personnel proposal for the January convention on 16 December, and the bodies next meet that Wednesday.",
+    "flag": "The article also notes that the statutes would leave more time and that the co-chair is still undecided, which could push the proposal past 17 December.",
+    "exclude_reason": ""
+   }
+  },
+  "F027": {
+   "A": {
+    "item": "K7916",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "dürfte auf 2,75 Prozent steigen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Experts expect an ECB rate rise next Thursday, and the deposit rate is likely to go up to 2.75 percent.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M4292",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "dürfte auf 2,75 Prozent steigen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Experts expect an ECB hike next Thursday, and the deposit rate is likely to rise to 2.75 percent.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F028": {
+   "A": {
+    "item": "K1368",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "topic only"
+   },
+   "B": {
+    "item": "M5214",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "topic only"
+   }
+  },
+  "F029": {
+   "A": {
+    "item": "K7850",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A1"
+    ],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "will ... zu einem Abendessen empfangen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The White House announced that Trump will host Xi for a small bilateral dinner after the G20 summit in Miami on Monday and Tuesday; no Chinese confirmation is reported.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8129",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A1"
+    ],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "will ... zu einem Abendessen empfangen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The White House announced that Trump will host Xi for a small bilateral dinner after the G20 summit in Miami; no Chinese confirmation is reported.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F030": {
+   "A": {
+    "item": "K1788",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A1"
+    ],
+    "level": 1,
+    "voice": "reported",
+    "src": "headline",
+    "cue": "will ... treffen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Trump wants to meet Xi after the G20 summit; the dinner he invited Xi to is planned for Tuesday evening at his Doral resort near Miami, with no Chinese confirmation reported.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1103",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A1"
+    ],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "ist für Dienstagabend in Trumps Golfresort Doral bei Miami geplant",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A Trump-Xi dinner is planned for Tuesday evening at Trump's Doral resort near Miami, resting on Trump's invitation; Chinese acceptance is not reported.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F031": {
+   "A": {
+    "item": "K5529",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "topic only"
+   },
+   "B": {
+    "item": "M3800",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "other (the article does not mention a Trump-Xi meeting; only a news-ticker line notes the G20 start)"
+   }
+  },
+  "F032": {
+   "A": {
+    "item": "K9562",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "wollen sich kommende Woche beim zweitägigen G20-Gipfel in Florida treffen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Trump and Xi intend to meet next week at the two-day G20 summit in Florida, where they are expected to discuss extending the tariff truce.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2380",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "wollen sich kommende Woche beim zweitägigen G20-Gipfel in Florida treffen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Trump and Xi both intend to meet next week at the two-day G20 summit in Florida, their fourth meeting this year.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F033": {
+   "A": {
+    "item": "K5140",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "geplantes Treffen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet refers to Trump's planned meeting with Xi on the sidelines of the G20 summit near Miami.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8383",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "geplantes Treffen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet refers to Trump's planned meeting with Xi on the sidelines of the Miami summit, and a caption says Xi will meet Trump.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F034": {
+   "A": {
+    "item": "K4007",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "Ankündigungen aus Washington, Moskau und Kyjiw über begrenzte Feuerpausen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Washington, Moscow and Kyiv have announced limited holiday ceasefires; Putin proposed and agreed to one from 31 Dec to 2 Jan, and Ukraine backs it.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3458",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "zugestimmt habe",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Trump reported that Putin agreed to a first ceasefire from 31 Dec to 2 Jan; the Kremlin side says Putin proposed the New Year ceasefire and Ukraine says it supports it.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F035": {
+   "A": {
+    "item": "K4612",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A1",
+     "A3"
+    ],
+    "level": 0,
+    "voice": "quoted",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "Putin agreed to temporary ceasefires, according to Trump"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "According to Trump, Putin has agreed to time-limited ceasefires; no dates and no Ukrainian position are given.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2925",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A1",
+     "A3"
+    ],
+    "level": 1,
+    "voice": "quoted",
+    "src": "headline",
+    "cue": "stimmt ... zu",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "According to Trump, Putin agrees to time-limited ceasefires; no dates and no confirmation by Russia or Ukraine are given.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F036": {
+   "A": {
+    "item": "K2484",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "teaser",
+    "cue": "sollen vom 31. Dezember bis 2. Januar ruhen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Trump's proposal has fighting pause from 31 Dec to 2 Jan; Moscow and Kyiv signal readiness, but the details are still unresolved, which is a named obstacle.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2621",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "sollen vom 31. Dezember bis 2. Januar ruhen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Under Trump's proposal fighting is to pause from 31 Dec to 2 Jan; Moscow and Kyiv signal readiness, but details remain unsettled.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F037": {
+   "A": {
+    "item": "K4056",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A1"
+    ],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "habe Trump zugesagt, die Kämpfe vom 31. Dezember bis 2. Januar ... einzustellen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "According to Trump, Putin promised to halt fighting from 31 Dec to 2 Jan and Ukraine supports the pauses; Russia's agreement rests only on the mediator's account.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M4544",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A1"
+    ],
+    "level": 1,
+    "voice": "quoted",
+    "src": "body",
+    "cue": "zugesagt",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "According to Trump, Putin committed to halting fighting from 31 Dec to 2 Jan; Ukraine supports the truces, but Russia's agreement rests only on Trump's account.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F038": {
+   "A": {
+    "item": "K4100",
+    "rule": "P+2",
+    "about": "event",
+    "adjust": [
+     "A1"
+    ],
+    "level": 1,
+    "voice": "quoted",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Putin agreed to halt fighting from 31 Dec to 2 Jan (per Trump)",
+     "Zelensky declared Ukraine's support for the ceasefire on those dates"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "According to Trump, Putin agreed in a call to a ceasefire from 31 Dec to 2 Jan; Zelensky backs the proposal, while the Kremlin confirmed only the call.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9792",
+    "rule": "P+2",
+    "about": "event",
+    "adjust": [
+     "A1"
+    ],
+    "level": 1,
+    "voice": "quoted",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "Putin agreed to ceasefires from 31 Dec to 2 Jan and 6 to 8 Jan (according to Trump)",
+     "Zelensky said Ukraine supports the holiday ceasefire including 31 Dec to 2 Jan"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "According to Trump, Putin agreed to a ceasefire from 31 December to 2 January; Ukraine backs it, but Russia's agreement rests on Trump's account alone (the Kremlin confirmed only the call).",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F039": {
+   "A": {
+    "item": "K7311",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "zeichnet sich ... ab",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet says a nine-day ceasefire over the holidays and the turn of the year is emerging after Trump's calls; Russia confirmed the dates and Ukraine supports it.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1585",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "zeichnet sich ... ab",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After the Trump-Putin call a nine-day holiday ceasefire including New Year is emerging; Russia confirmed the dates Trump named and Ukraine supports it, with details still to be worked out.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F040": {
+   "A": {
+    "item": "K5044",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "schlug Putin den kommenden Dienstag und Mittwoch für den Austausch vor",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The agreed exchange of 3404 prisoners has been finalised and is set for next Tuesday and Wednesday, as Russia, the US envoy and Ukraine all indicate.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6644",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "die kommende Woche für den Vollzug",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The exchange of 3,404 prisoners has been finalised; the Kremlin proposed next Tuesday and Wednesday and the US envoy named next week for carrying it out.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F041": {
+   "A": {
+    "item": "K8053",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "Vorkehrungen für einen Gefangenenaustausch mit der Ukraine in der kommenden Woche abgeschlossen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Trump said Putin had completed arrangements for a prisoner exchange next week, and Zelensky confirmed the details.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M5043",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "Vorkehrungen für einen Gefangenenaustausch mit der Ukraine in der kommenden Woche",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Trump said arrangements for a prisoner exchange next week had been completed with Putin, and Zelensky confirmed the details.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F042": {
+   "A": {
+    "item": "K4266",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "sollen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Under the exchange agreed earlier in Abu Dhabi, whose details were now settled, 3,404 prisoners are to return home; no date is given.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6636",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "sollen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The leaders agreed, per Trump, on details of an exchange already agreed in Abu Dhabi, under which 3,404 prisoners are to return home; no date is given.",
+    "flag": "No date for the exchange is given inside the short 12-31 Dec window and the details rest on Trump's account, so the A3 cap at level 2 may overstate.",
+    "exclude_reason": ""
+   }
+  },
+  "F043": {
+   "A": {
+    "item": "K3576",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "quoted",
+    "src": "body",
+    "cue": "Der Austausch in der nächsten Woche wird",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Der Austausch in der nächsten Woche",
+    "statement": "Trump's envoy says next week's exchange will be the largest of the war; the outlet itself reports that details of an exchange of 3,404 prisoners were agreed.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9599",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "quoted",
+    "src": "body",
+    "cue": "wird",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The details of a prisoner exchange were agreed in the calls, and the US envoy says next week's exchange will be the largest of the war.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F044": {
+   "A": {
+    "item": "K6813",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After De Wever's resignation Belgium could face a new election, with a coalition reshuffle as the other option.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M4387",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After De Wever's resignation Belgium could face a new election; replacing a coalition partner is the other option.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F045": {
+   "A": {
+    "item": "K8854",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Government offered its resignation and the King accepted it, after which the Chamber can be dissolved"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The King accepted De Wever's resignation; the article explains that he can then dissolve the Chamber with a majority's consent, with elections within 40 days.",
+    "flag": "The accepted resignation is a precondition rather than a step on dissolution itself; read as procedure only, this would be P0.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9729",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "King accepted Prime Minister De Wever's resignation"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The King accepted the prime minister's resignation after failed budget talks; the article explains that the Chamber is then dissolved if a majority agrees, with elections within 40 days.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F046": {
+   "A": {
+    "item": "K9891",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "government resigned after the budget talks failed",
+     "PM and King drew consequences (resignation apparently accepted)"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Belgium's government resigns over the failed budget; once accepted, the Chamber can be dissolved with a majority and elections must follow within 40 days.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M5116",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "PM De Wever offered the government's resignation after budget talks failed",
+     "headline: government resigns, PM and King draw consequences"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The Belgian government resigned over the failed budget; the article explains that acceptance leads to dissolution if a Chamber majority agrees and to elections within 40 days, but reports no dissolution yet.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F047": {
+   "A": {
+    "item": "K2806",
+    "rule": "C0",
+    "about": "event",
+    "adjust": [],
+    "level": 0,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "ist offen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After the government's resignation was accepted, the outlet says it is open whether there will be new elections.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8403",
+    "rule": "C0",
+    "about": "event",
+    "adjust": [],
+    "level": 0,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "ist offen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After the government's resignation was accepted, the outlet says it is open whether new elections will be held.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F048": {
+   "A": {
+    "item": "K7992",
+    "rule": "C+2",
+    "about": "complement",
+    "adjust": [
+     "A3"
+    ],
+    "level": -2,
+    "voice": "reported",
+    "src": "teaser",
+    "cue": "Nun will",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The new AfD premier wants to take the state's 2.6 billion euro share of the federal special fund rather than renounce it.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1012",
+    "rule": "C+2",
+    "about": "complement",
+    "adjust": [
+     "A3"
+    ],
+    "level": -2,
+    "voice": "reported",
+    "src": "teaser",
+    "cue": "will ... nehmen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Premier Siegmund now wants to take the 2.6 billion euros for the state; meeting participants report he said he would of course take the money.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F049": {
+   "A": {
+    "item": "K5975",
+    "rule": "C+2",
+    "about": "complement",
+    "adjust": [
+     "A3"
+    ],
+    "level": -2,
+    "voice": "reported",
+    "src": "teaser",
+    "cue": "will das Sondervermögen nutzen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The AfD head of government intends to use the special fund money, despite a demand from another state's leader to renounce it.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8700",
+    "rule": "C+2",
+    "about": "complement",
+    "adjust": [
+     "A3"
+    ],
+    "level": -2,
+    "voice": "reported",
+    "src": "teaser",
+    "cue": "will das Sondervermögen nutzen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The AfD state premier intends to use the special-fund money, i.e. not to renounce it; the demand to renounce comes from a non-decider.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F050": {
+   "A": {
+    "item": "K3688",
+    "rule": "C+1",
+    "about": "complement",
+    "adjust": [
+     "A3"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "wohl annehmen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Despite Rehlinger's demand, Siegmund apparently intends to accept Saxony-Anhalt's share of the special fund.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9532",
+    "rule": "C+1",
+    "about": "complement",
+    "adjust": [
+     "A3"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "wohl",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The teaser says Premier Siegmund probably intends to accept Saxony-Anhalt's share of the special fund despite the call to renounce it.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F051": {
+   "A": {
+    "item": "K7040",
+    "rule": "P-2",
+    "about": "event",
+    "adjust": [],
+    "level": -2,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [
+     "No majority for a ban in the Bundesrat at present",
+     "Chancellor Merz and other Union leaders sceptical of a ban procedure",
+     "None of the three organs has decided to file so far"
+    ],
+    "presupposition": "",
+    "statement": "A Bundesrat working group is only to examine until the end of 2027 whether a ban could succeed, and the evidence still has to be collected.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8213",
+    "rule": "P-2",
+    "about": "event",
+    "adjust": [],
+    "level": -2,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [
+     "Bundesrat majority for a ban procedure probably no longer there",
+     "Union leaders incl. Chancellor Merz sceptical of a ban procedure"
+    ],
+    "presupposition": "",
+    "statement": "Several Länder want a Bundesrat working group that is to examine until the end of 2027 whether a ban procedure could succeed, the evidence still has to be collected and no organ has decided to file, so an application could only follow after the window.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F052": {
+   "A": {
+    "item": "K7546",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "zeichnet sich eine klare Mehrheit im Bundesrat ab",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "With ten Laender plus Brandenburg backing an initiative to examine an AfD ban, a clear Bundesrat majority for that examination is emerging; this only points towards a later application.",
+    "flag": "The cue concerns a majority for an examination (preparation), while Hesse's head of government, a Bundesrat member, warns against a ban procedure; a step-test reading would give P-1.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3079",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "zeichnet sich eine klare Mehrheit im Bundesrat ab",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "With ten Länder plus Brandenburg backing an initiative to examine an AfD ban, a clear Bundesrat majority is emerging.",
+    "flag": "The majority is for an initiative to examine a ban, and Hessen's premier, whose government votes in the Bundesrat, warns against a procedure; a step-test reading would give P-1.",
+    "exclude_reason": ""
+   }
+  },
+  "F053": {
+   "A": {
+    "item": "K7483",
+    "rule": "P0",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 0,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Ten Laender have announced an open-ended examination of the prospects of an AfD ban procedure; protesters demand a ban.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1658",
+    "rule": "P0",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 0,
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Ten Länder governments announced an open-ended examination of the prospects of an AfD ban procedure; otherwise the article reports only demands by protest organisers.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F054": {
+   "A": {
+    "item": "K5944",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "B": {
+    "item": "M8587",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   }
+  },
+  "F055": {
+   "A": {
+    "item": "K9033",
+    "rule": "P0",
+    "about": "event",
+    "adjust": [],
+    "level": 0,
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Lower Saxony plans to push in the Bundesrat for an examination of an AfD ban procedure; beyond that the article reports only opinions and the legal procedure.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2347",
+    "rule": "P0",
+    "about": "event",
+    "adjust": [],
+    "level": 0,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Lower Saxony plans to push in the Bundesrat for an examination of a ban procedure, which is only preparation; the rest is an expert's argument against a ban and an explanation of the legal requirements.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F056": {
+   "A": {
+    "item": "K4489",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "B": {
+    "item": "M5624",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   }
+  },
+  "F057": {
+   "A": {
+    "item": "K6593",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "vielleicht",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The commentary says the Laender only launch an open-ended examination, at whose end an application to the Constitutional Court may perhaps stand.",
+    "flag": "The piece adds that the whole process will likely outlast the Saxony-Anhalt legislative term, which hints at a late filing, but it does not date the application itself.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8283",
+    "rule": "P-2",
+    "about": "event",
+    "adjust": [],
+    "level": -2,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The commentary says ten Länder are only now proposing an open-ended examination, at whose end an application might follow, and that the whole process will likely outlast Saxony-Anhalt's legislative term, so the necessary earlier step has not started.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F058": {
+   "A": {
+    "item": "K8965",
+    "rule": "P0",
+    "about": "event",
+    "adjust": [],
+    "level": 0,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "prosecution seeks prison terms, the longest for Braun"
+    ],
+    "steps_no": [
+     "defence demands acquittal"
+    ],
+    "presupposition": "",
+    "statement": "Braun faces the longest prison term demanded in the Wirecard trial, while his lawyer insists he is innocent and seeks acquittal; the verdict is imminent.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6400",
+    "rule": "P0",
+    "about": "event",
+    "adjust": [],
+    "level": 0,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "prosecution's sentencing demands: Braun faces the longest prison term of the defendants"
+    ],
+    "steps_no": [
+     "defence says Braun is innocent and demands acquittal"
+    ],
+    "presupposition": "",
+    "statement": "With the verdict imminent, the prosecution's demands point to the longest sentence for Braun while his lawyer demands acquittal.",
+    "flag": "The excerpt's framing (final act, verdict imminent, longest sentence looming) leans towards conviction, which the symmetric step test does not capture.",
+    "exclude_reason": ""
+   }
+  },
+  "F059": {
+   "A": {
+    "item": "K3651",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 1,
+    "voice": "reported",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "prosecution's closing plea demands 13 years in prison for Braun"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "As the trial nears its end, the prosecution opens closing arguments and demands a long prison sentence for Braun.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M5997",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "prosecution demands 13 years in prison for Braun in its closing plea"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The prosecution has opened closing pleas and demands 13 years in prison for Braun as the trial nears its end.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F060": {
+   "A": {
+    "item": "K6646",
+    "rule": "C-1",
+    "about": "complement",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A dispute over conscription or another conflict could easily bring the coalition down within a few months.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2663",
+    "rule": "C-1",
+    "about": "complement",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A dispute over conscription or another conflict could easily bring down Eisenkot's coalition within a few months.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F061": {
+   "A": {
+    "item": "K5474",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "topic only"
+   },
+   "B": {
+    "item": "M9138",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "topic only"
+   }
+  },
+  "F062": {
+   "A": {
+    "item": "K4993",
+    "rule": "C-1",
+    "about": "complement",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "könnten",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Even small frictions over the budget, conscription or Gaza could endanger the minority coalition's narrow majority.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1776",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Knesset voted confidence in Eisenkot's government 58 to 50"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The Knesset installed Eisenkot at the head of a minority government; the article names risks to its narrow majority but reports no step by a decider against him.",
+    "flag": "The outlet's own warning that small frictions could endanger the narrow majority is not a cue on the specific event, so the step test rests on the investiture vote alone and may overstate stability.",
+    "exclude_reason": ""
+   }
+  },
+  "F063": {
+   "A": {
+    "item": "K1230",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "PP leader Feijóo, the election winner, announced cooperation with Vox"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Election winner Feijóo has announced cooperation with Vox, while Sánchez's government is on its way out; no date for an investiture is given.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9296",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "PP won the 29 November election",
+     "Feijóo announced cooperation with Vox"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Election winner Feijóo (PP) has announced cooperation with Vox after Sánchez was voted out; no investiture date and no obstacle are reported.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F064": {
+   "A": {
+    "item": "K7245",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Vox leader Abascal could secure the majority for election winner Feijóo; no date for an investiture is given.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2031",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Vox leader Abascal could secure a majority for the conservative election winner Feijoo.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F065": {
+   "A": {
+    "item": "K1384",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "die nächste Regierung stellen wird",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet states that the PP, together with Vox, will form Spain's next government.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M7832",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "die nächste Regierung stellen wird",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet states without hedge that the PP, together with Vox, will form the next Spanish government, without giving a date.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F066": {
+   "A": {
+    "item": "K3754",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A1",
+     "A3"
+    ],
+    "level": 0,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "PP leader Feijoo, the election winner, announced cooperation with Vox"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Election winner Feijoo has announced cooperation with Vox, but the article gives no Vox confirmation and no investiture date.",
+    "flag": "A related-article teaser on the page says a PP-Vox alliance will probably follow; it was not coded because it is not this article's own text.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3686",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "PP leader Feijóo, winner of the 29 Nov election, announced cooperation with Vox"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Election winner Feijóo of the PP has announced cooperation with Vox after Sánchez was voted out; no investiture date is given.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F067": {
+   "A": {
+    "item": "K8769",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After the win that keeps Dortmund four points clear at the top, the outlet says the first title since 2012 could really happen.",
+    "flag": "In context (fans in title mood, a secure lead at the top) the 'könnte' reads as a hedged lean towards yes rather than a neutral possibility.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1786",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "With Dortmund four points clear at the top, the outlet says the first title since 2012 could really happen.",
+    "flag": "The phrase follows a four-point lead and reads as an optimistic lean, so C-1 likely understates; a league-lead reading would give P+1 with A2.",
+    "exclude_reason": ""
+   }
+  },
+  "F068": {
+   "A": {
+    "item": "K3216",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "league win reported in headline"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The headline reports that Dortmund won a league match with extreme efficiency.",
+    "flag": "The headline gives a single match result with a judgment of the performance and nothing on the table; it could also be read as a single-performance exclusion.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M5238",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "Dortmund won its Bundesliga match"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Dortmund won its Bundesliga match, described as absurdly efficient.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F069": {
+   "A": {
+    "item": "K4915",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "single performance"
+   },
+   "B": {
+    "item": "M6817",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "single performance"
+   }
+  },
+  "F070": {
+   "A": {
+    "item": "K6983",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "4:2 win over Augsburg",
+     "four-point lead over Bayern at the top of the table"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Dortmund beat Augsburg and pulled four points clear of Bayern at the top of the table, for now.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M7303",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "",
+    "steps_yes": [
+     "4:2 win over Augsburg",
+     "four-point lead over Bayern at the top of the table, for now"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Dortmund beat Augsburg and moved four points clear of Bayern at the top of the table, for the time being.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F071": {
+   "A": {
+    "item": "K5174",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Dortmund beat Augsburg 4:2",
+     "Dortmund top of the table, for now four points ahead of Bayern"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Dortmund won and defended first place, currently four points clear of Bayern; this is a league position, not a statement on the title itself.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9714",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "4:2 win over Augsburg",
+     "league leader, four points ahead of Bayern for now"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Dortmund beat Augsburg and defended first place with a four-point lead over Bayern after matchday 13.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F072": {
+   "A": {
+    "item": "K8899",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "schon die halbe Miete",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Topping the table at the halfway point is called half the battle; Hertha remain clear league leaders despite the draw.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M9517",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "remains clear league leader despite 1:1 draw with Darmstadt",
+     "half-season champion"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Hertha drew 1:1 with Darmstadt but stays the clear league leader and half-season champion.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F073": {
+   "A": {
+    "item": "K7976",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Hertha remain the clear and unbeaten league leaders"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Despite a home draw, Hertha remain the clear, unbeaten leaders of the second division.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M7317",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "",
+    "steps_yes": [
+     "Hertha leads the 2. Bundesliga, still unbeaten after 15 matchdays"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Hertha remains the unbeaten league leader despite a second straight draw.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F074": {
+   "A": {
+    "item": "K6804",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Bundestag passed the Pflege law (completed step in the legislative procedure)"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The Bundestag has passed the care reform, which still needs the Bundesrat's consent; no date or Bundesrat position is given.",
+    "flag": "The outlet describes the law's 2027 changes in unhedged future tense, which reads as stronger expectation than the step test captures.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3845",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Bundestag passed the care reform after amendments"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The Bundestag has passed the care reform, which still needs the Bundesrat's consent; no Bundesrat date is given.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F075": {
+   "A": {
+    "item": "K7637",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Bundestag passed the law",
+     "Bundesrat scheduled its final deliberation for 18 December"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The Bundestag has passed the law and the Bundesrat is expected to deal with it conclusively on 18 December; no Land opposition or mediation request is reported.",
+    "flag": "The teaser's unhedged future on who will pay more treats the law's passage as given, which reads higher than the step test.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M7367",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Bundestag passed the law",
+     "Bundesrat final deliberation scheduled for 18 December"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After the Bundestag passed the law, the Bundesrat is due to deal with it conclusively on 18 December; no Land objection is reported.",
+    "flag": "The teaser's unhedged statement that the insurance becomes more expensive presupposes the law takes effect (a C+2 reading), but the more specific Bundesrat sentence carries no cue.",
+    "exclude_reason": ""
+   }
+  },
+  "F076": {
+   "A": {
+    "item": "K5263",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "soll dazu bis Ende Januar ein Konzept vorlegen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The expert commission on care structures is to present a concept by the end of January.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M5825",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "soll dazu bis Ende Januar ein Konzept vorlegen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "An expert care structure commission is to present a concept for the larger reform by the end of January.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F077": {
+   "A": {
+    "item": "K3189",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "solle ... bis Ende Januar ein Konzept vorlegen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "An expert care structure commission is to present a concept by the end of January as the basis for a further care reform law.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1689",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "solle eine mit Fachleuten besetzte Pflegestrukturkommission bis Ende Januar ein Konzept vorlegen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "An expert care structure commission is to present a concept by the end of January as the basis for a further reform law.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F078": {
+   "A": {
+    "item": "K6767",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "schaden wird",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The piece says the AfD government will harm Saxony-Anhalt's economy, starting with lower investment; it does not speak of 2027 growth relative to Germany.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8113",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "wirtschaftlich schaden wird",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The piece forecasts that the AfD state government will harm Sachsen-Anhalt's economy (fewer investments), which only points towards weaker growth than the national rate.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F079": {
+   "A": {
+    "item": "K8035",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "nur noch darum geht, wie weit",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "nur noch darum geht, wie weit ... zurückgenommen werden soll",
+    "statement": "The outlet says the only remaining question is how far the 2035 combustion-engine phase-out will be rolled back, though the Council failed to agree on a compromise this week; no adoption date is given.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M5328",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "nur noch darum geht, wie weit",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "nur noch darum geht, wie weit ... zurückgenommen werden soll",
+    "statement": "Although the Council failed to agree on a compromise, the outlet says the only remaining question is how far the 2035 phase-out will be rolled back.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F080": {
+   "A": {
+    "item": "K3460",
+    "rule": "C+3",
+    "about": "event",
+    "adjust": [],
+    "level": 3,
+    "voice": "own",
+    "src": "body",
+    "cue": "ist sicher",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet says it is certain that the current combustion-engine phase-out will be watered down; Parliament votes on 15 December and final negotiations follow in early 2027.",
+    "flag": "The certainty concerns the weakening itself; the article does not say when the act will be adopted and published.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M7316",
+    "rule": "C+3",
+    "about": "event",
+    "adjust": [],
+    "level": 3,
+    "voice": "own",
+    "src": "body",
+    "cue": "ist sicher",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet states it is certain that the current combustion-engine phase-out will be watered down; Parliament votes on 15 Dec and final negotiations follow in early 2027.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F081": {
+   "A": {
+    "item": "K9801",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A US magazine reports that, after Cuba's leaders refused exile, a US military operation could take place before New Year.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1389",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A US magazine reports that after Havana's refusal to go into exile a US military operation could take place before New Year.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F082": {
+   "A": {
+    "item": "K3008",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "reported",
+    "src": "body",
+    "cue": "schneit es",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A DWD meteorologist forecasts, without hedging, snow in the northeast on the third Advent Sunday.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6866",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "im Nordosten und in Teilen Bayerns schneit es",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A German Weather Service meteorologist forecasts snow in the northeast of Germany on the third Advent Sunday.",
+    "flag": "The official forecast is worded without a hedge, so C+2 would also be defensible; coded C+1 as a reported expert forecast.",
+    "exclude_reason": ""
+   }
+  },
+  "F083": {
+   "A": {
+    "item": "K4919",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "schneit es",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Sunday will be mostly rainy with snow in some unnamed regions; the northeast is expected to stay at 0 to 2 degrees at most.",
+    "flag": "The article does not say which regions get snow, so the link to Berlin, Brandenburg and Mecklenburg-Vorpommern rests only on their near-freezing forecast.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2557",
+    "rule": "NONE",
+    "about": "event",
+    "adjust": [],
+    "level": null,
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "",
+    "flag": "",
+    "exclude_reason": "other (snow on Sunday is forecast only for unnamed regions; Berlin, Brandenburg and Mecklenburg-Vorpommern are not named)"
+   }
+  },
+  "F084": {
+   "A": {
+    "item": "K6428",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "sehen die Modelle",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A meteorologist says the models currently show snow on Sunday north-east of the Elbe, including Mecklenburg-Vorpommern and Berlin/Brandenburg.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3555",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "reported",
+    "src": "body",
+    "cue": "sehen die Modelle",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "A meteorologist says the weather models currently place snow on Sunday northeast of the Elbe, including Mecklenburg-Vorpommern and Berlin/Brandenburg.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F085": {
+   "A": {
+    "item": "K9419",
+    "rule": "C-3",
+    "about": "event",
+    "adjust": [],
+    "level": -3,
+    "voice": "own",
+    "src": "headline",
+    "cue": "kaum noch Chancen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet says the Hohe Wurzel wind project has hardly any chance left.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6486",
+    "rule": "C-3",
+    "about": "event",
+    "adjust": [],
+    "level": -3,
+    "voice": "own",
+    "src": "headline",
+    "cue": "kaum noch Chancen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The headline says the Hohe Wurzel project has hardly any chance left; the body calls the chance of turbines turning in the foreseeable future vanishingly small.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F086": {
+   "A": {
+    "item": "K6726",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "",
+    "steps_yes": [
+     "BSH spokesperson: search for an external partner continues as planned"
+    ],
+    "steps_no": [
+     "BSH currently not advancing talks with potential buyers",
+     "original plan to sell the plant by Christmas missed",
+     "buyer talks pushed into next year"
+    ],
+    "presupposition": "",
+    "statement": "BSH had meant to sell the Bretten plant by Christmas but has paused talks with buyers, which will only continue next year.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M8282",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [
+     "BSH currently not advancing talks with potential buyers",
+     "plan to sell by Christmas missed; talks to continue next year"
+    ],
+    "presupposition": "",
+    "statement": "BSH has stopped pushing talks with potential buyers and may keep running the plant itself, after originally aiming to sell it by Christmas.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F087": {
+   "A": {
+    "item": "K8456",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "gewillt sind",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Congress, not only the Democrats who will hold majorities in both chambers, is willing to investigate the Nvidia affair fully, which only points towards impeachment.",
+    "flag": "Weak link: the excerpt never names impeachment; besides the investigation it only mentions skeptics' earlier argument that a Senate trial would fail again, so an exclusion would also be defensible.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2082",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [
+     "Skeptics in the party's own ranks argued a Senate trial would fail again"
+    ],
+    "presupposition": "",
+    "statement": "Skeptics in their own ranks had argued that a Senate trial would fail again, while Congress shows cross-party will to investigate the Nvidia affair.",
+    "flag": "Excerpt only; the pluperfect suggests the skeptics' view is being overtaken and the cross-party push to investigate (preparation, not a step) points the other way, so P-1 may misread the article's thrust.",
+    "exclude_reason": ""
+   }
+  },
+  "F088": {
+   "A": {
+    "item": "K6127",
+    "rule": "C+1",
+    "about": "complement",
+    "adjust": [
+     "A2"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "gute Chancen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet says firms and IT departments have good chances of winning the race to switch to new encryption, which points away from keys being broken.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2689",
+    "rule": "C+1",
+    "about": "complement",
+    "adjust": [
+     "A2"
+    ],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "gute Chancen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The article says there are good chances of winning the race to switch to new encryption before the old one is broken, which points away from thefts via cracked keys.",
+    "flag": "The race statement concerns cryptographic migration in general; its link to a confirmed bitcoin theft via a derived key is indirect.",
+    "exclude_reason": ""
+   }
+  },
+  "F089": {
+   "A": {
+    "item": "K8363",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [
+     "EU budget summit talks called off and postponed to the new year"
+    ],
+    "presupposition": "",
+    "statement": "The planned EU budget negotiations were called off and postponed to next year because Spain has only a caretaker government.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2116",
+    "rule": "P-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "",
+    "steps_yes": [],
+    "steps_no": [
+     "EU budget talks at the summit called off and postponed to the new year"
+    ],
+    "presupposition": "",
+    "statement": "The EU called off the budget negotiations at the summit and postponed them to the new year because Spain has only a caretaker government.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F090": {
+   "A": {
+    "item": "K3603",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "wohl",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The new fuel price cap will probably take effect only on 6 January; the Bundesrat still has to approve the law and the cabinet the ordinance.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2369",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "greift wohl erst am 6. Januar",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The new fuel price cap will probably first apply on 6 January, provided the Bundesrat approves the law on 18 December and it enters into force in time.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F091": {
+   "A": {
+    "item": "K2694",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "dürfte sich so einiges ändern",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After the Bundestag passed the fuel price cap, much is likely to change at the pumps, provided the Bundesrat gives final approval on 18 December.",
+    "flag": "The article gives no start date for the cap, so the cue concerns the law taking effect rather than the 6 Jan timing.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M4706",
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "steps_yes": [
+     "Bundestag adopted the fuel price cap",
+     "Bundesrat to give final approval at its 18 Dec session"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The Bundestag has passed the fuel price cap and changes at the pump depend on the Bundesrat's approval on 18 December; no start date for the cap is given.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F092": {
+   "A": {
+    "item": "K5283",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The fuel price cap could take effect for the first time on 6 January, after the Bundesrat session on 18 December.",
+    "flag": "Here 'könnte' marks a scheduled start awaiting the Bundesrat; the headline says the cap is coming and the Bundestag has passed it.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M7159",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "body",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After the Bundestag vote and pending the Bundesrat session on 18 Dec, the fuel price cap could take effect for the first time on 6 Jan.",
+    "flag": "Here 'könnte' appears to mark a scheduled start awaiting a formal Bundesrat step; the step test would give P+2.",
+    "exclude_reason": ""
+   }
+  },
+  "F093": {
+   "A": {
+    "item": "K9671",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "dürfte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Metsola is likely to receive a third term as Parliament President in January.",
+    "flag": "The unanimous EPP nomination, continued S&D and Renew support and the phrase on her re-election in January read stronger than the hedged cue.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M7426",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "body",
+    "cue": "dürfte im Januar eine dritte Amtszeit als Präsidentin des EU-Parlaments erhalten",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "After the EPP nominated her unanimously and Social Democrats and Liberals kept their support, Metsola is likely to win a third term in January.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F094": {
+   "A": {
+    "item": "K5165",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet says OpenAI could go public as early as the start of next year.",
+    "flag": "The headline reports OpenAI's own aim for an early-2027 IPO and the body names valuation and revenue obstacles (a C+1 reading); the own-voice tie-break selects the teaser's noisy 'könnte'.",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M3836",
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [],
+    "level": -1,
+    "voice": "own",
+    "src": "teaser",
+    "cue": "könnte",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "OpenAI could go public as early as the beginning of next year.",
+    "flag": "The headline reports OpenAI's own aim of an IPO in early 2027; the tie rule picks the teaser's 'könnte', which may understate it.",
+    "exclude_reason": ""
+   }
+  },
+  "F095": {
+   "A": {
+    "item": "K5201",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "steht kurz vor der Insolvenz",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet says Bavaria Yachtbau is on the verge of insolvency.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M1189",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "steht kurz vor der Insolvenz",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "Bavaria Yachtbau is on the verge of insolvency; wages went unpaid and management does not rule out filing while it seeks an investor.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F096": {
+   "A": {
+    "item": "K3640",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "wohl",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The outlet says Urbig will probably miss the match at Hoffenheim again.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6622",
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [],
+    "level": 1,
+    "voice": "own",
+    "src": "headline",
+    "cue": "wohl",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The headline says Urbig will probably miss the Hoffenheim match again; the body cites matching media reports that the game comes too early for him.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F097": {
+   "A": {
+    "item": "K8609",
+    "rule": "C+3",
+    "about": "event",
+    "adjust": [],
+    "level": 3,
+    "voice": "own",
+    "src": "body",
+    "cue": "ist die Entscheidung gefallen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "From its own information the outlet states the decision is made: Bayern will be without Urbig in goal at Hoffenheim.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M6922",
+    "rule": "C+3",
+    "about": "event",
+    "adjust": [],
+    "level": 3,
+    "voice": "own",
+    "src": "body",
+    "cue": "Jetzt ist die Entscheidung gefallen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "From its own information the outlet reports the decision is made: Urbig will not be in goal at Hoffenheim and Ulreich plays instead.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  },
+  "F098": {
+   "A": {
+    "item": "K9933",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "Kommende Woche wird",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The ECB will present its new banknotes next week.",
+    "flag": "",
+    "exclude_reason": ""
+   },
+   "B": {
+    "item": "M2211",
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [],
+    "level": 2,
+    "voice": "own",
+    "src": "body",
+    "cue": "Kommende Woche wird die EZB außerdem ihre neuen Geldscheine vorstellen",
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "statement": "The ECB will present its new banknotes next week.",
+    "flag": "",
+    "exclude_reason": ""
+   }
+  }
+ }
+}

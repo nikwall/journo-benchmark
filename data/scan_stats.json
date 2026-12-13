@@ -1,0 +1,62 @@
+{
+ "spiegel": {
+  "links_found": 199,
+  "fetched": 199,
+  "access_free": 137,
+  "access_paid": 62
+ },
+ "bild": {
+  "links_found": 130,
+  "fetch_failed": 6,
+  "fetched": 124,
+  "access_free": 90,
+  "access_unknown": 21,
+  "access_paid": 13
+ },
+ "zeit": {
+  "links_found": 96,
+  "fetched": 96,
+  "access_free": 48,
+  "access_paid": 48
+ },
+ "faz": {
+  "links_found": 77,
+  "fetched": 77,
+  "access_free": 52,
+  "access_paid": 21,
+  "access_unknown": 4
+ },
+ "sz": {
+  "links_found": 199,
+  "fetched": 14,
+  "fetch_failed": 185,
+  "rss_teasers": 121
+ },
+ "welt": {
+  "links_found": 114,
+  "fetched": 114,
+  "access_paid": 26,
+  "access_free": 86,
+  "access_unknown": 2
+ },
+ "tonline": {
+  "links_found": 159,
+  "fetched": 159,
+  "access_free": 159
+ },
+ "focus": {
+  "links_found": 109,
+  "fetched": 109,
+  "access_unknown": 109
+ },
+ "tagesschau": {
+  "links_found": 47,
+  "fetched": 47,
+  "access_free": 47
+ },
+ "taz": {
+  "links_found": 64,
+  "fetched": 64,
+  "access_free": 64
+ }
+}

@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "adopted": "2026-12-12",
+  "levels": [-3, -2, -1, 0, 1, 2, 3],
+  "scales": {
+    "standard":   {"label": "Standard",   "p": [5, 15, 30, 50, 70, 85, 95], "note": "Used for all published numbers."},
+    "compressed": {"label": "Compressed", "p": [10, 25, 40, 50, 60, 75, 90], "note": "Assumes readers take hedged wording as less certain."},
+    "extended":   {"label": "Extended",   "p": [2, 8, 25, 50, 75, 92, 98],  "note": "Assumes readers take wording more literally."}
+  },
+  "rules": [
+    {"code": "C+3", "class": "cue", "level": 3,  "label": "Settled",
+     "cues": ["steht fest", "ist sicher", "ist beschlossen", "Entscheidung ist gefallen", "gilt als sicher"],
+     "text": "The outlet states the outcome as certain or decided."},
+    {"code": "C+2", "class": "cue", "level": 2,  "label": "Will",
+     "cues": ["wird", "kommt", "bevorstehend", "the decider's own plan: 'will', 'soll', 'geplant' with a date"],
+     "text": "Unhedged future, or the decider's own plan reported without an obstacle. An outcome the text takes for granted (presupposition) counts here."},
+    {"code": "C+1", "class": "cue", "level": 1,  "label": "Probably",
+     "cues": ["dürfte", "wohl", "wahrscheinlich", "voraussichtlich", "zeichnet sich ab", "gute Chancen", "gilt als Favorit", "steht kurz vor", "Experten erwarten"],
+     "text": "Hedged but leaning yes."},
+    {"code": "C0",  "class": "cue", "level": 0,  "label": "Open",
+     "cues": ["ist offen", "unklar", "ungewiss"],
+     "text": "The outlet says the specific outcome is open. 'Open who wins' among several candidates is not a cue for any one of them."},
+    {"code": "C-1", "class": "cue", "level": -1, "label": "Could",
+     "cues": ["könnte", "möglich", "möglicherweise", "nicht ausgeschlossen", "denkbar"],
+     "text": "Possibility without a lean. The noisiest class: German news writing also uses 'könnte' for scheduled events that await a formal step."},
+    {"code": "C-2", "class": "cue", "level": -2, "label": "Unlikely",
+     "cues": ["unwahrscheinlich", "dürfte nicht", "kaum zu erwarten", "eher nicht"],
+     "text": "Hedged but leaning no."},
+    {"code": "C-3", "class": "cue", "level": -3, "label": "Excluded",
+     "cues": ["ausgeschlossen", "kaum noch Chancen", "keine Chance"],
+     "text": "The outlet states the outcome is practically excluded."},
+    {"code": "P+3", "class": "pattern", "level": 3,  "label": "Done in effect",
+     "text": "A completed formal act locks in the outcome; only the calendar has to pass."},
+    {"code": "P+2", "class": "pattern", "level": 2,  "label": "Decided, routine step left",
+     "text": "The decider has formally decided, nominated or scheduled it; only a routine step remains (a vote with no rival, a second chamber with an assured majority)."},
+    {"code": "P+1", "class": "pattern", "level": 1,  "label": "Momentum",
+     "text": "The reported facts move towards yes, but the decision is still open or obstacles are named."},
+    {"code": "P0",  "class": "pattern", "level": 0,  "label": "No tilt",
+     "text": "Facts for and against are reported without a lean, or the article only explains the procedure."},
+    {"code": "P-1", "class": "pattern", "level": -1, "label": "Obstacles dominate",
+     "text": "The reported facts stress resistance or missing support; yes needs something not yet in sight."},
+    {"code": "P-2", "class": "pattern", "level": -2, "label": "Early step missing",
+     "text": "A necessary earlier step has not started or is planned to take longer than the question window."},
+    {"code": "P-3", "class": "pattern", "level": -3, "label": "Decider committed to no",
+     "text": "The decider has publicly committed to the opposite."}
+  ],
+  "adjustments": [
+    {"code": "A1", "label": "Single interested source",
+     "text": "The only basis is the claim of one party to the event that the outlet does not corroborate. Move one level towards 0."},
+    {"code": "A2", "label": "Weak inference",
+     "text": "The statement does not name the question's event or its time window, so the coder needs an extra step to reach it. Cap at level ±1 (30–70 %) and mark the reading as weak."}
+  ],
+  "steps": [
+    "Selection: every scanned article whose text makes a statement about the event of an open question is coded. Articles that mention the topic without a statement on the event are logged as excluded, with the reason.",
+    "Statement: if an article contains several statements about the event, the most specific one is coded (it names the event, its time window and the decider). Ties go to the headline or lead.",
+    "Voice: own (the outlet's narrative), reported (the outlet reports a decider's plan or an expert expectation without distance) or quoted (one party's claim).",
+    "Base level: a cue word on the specific event sets the level (rules C). Without a cue word, the reported facts set it (rules P).",
+    "Opposite event: if the statement is about the opposite event (for example 'will probably accept' for a question about renouncing), the level is mirrored.",
+    "Adjustments, in this order: A1, then A2. The level is computed by the build script from the rule code and the adjustments, never typed by hand.",
+    "Probability: the level is mapped to a fixed scale. Teaser readings (headline and teaser only, because of a paywall or a blocked page) use the same rules and are flagged.",
+    "Coder flag: where the coder thinks the rule misreads an article, the reading keeps the rule's level and carries a visible flag. The coder never overrides the rule."
+  ],
+  "anchors": [
+    {"ref": "Kent (1964), Words of Estimative Probability, CIA Studies in Intelligence",
+     "use": "Verbal ladder: almost certain 93 % ±6, probable 75 % ±12, chances about even 50 % ±10, probably not 30 % ±10, almost certainly not 7 % ±5."},
+    {"ref": "ODNI (2015), Intelligence Community Directive 203, Analytic Standards",
+     "use": "Seven bands: almost no chance 1–5, very unlikely 5–20, unlikely 20–45, roughly even 45–55, likely 55–80, very likely 80–95, almost certain 95–99 %."},
+    {"ref": "Vogel, Appelbaum, Haller & Ostermann (2022), The Interpretation of Verbal Probabilities: A Systematic Literature Review and Meta-Analysis, Stud Health Technol Inform",
+     "use": "21 studies, 35 expressions: mean readings run from about 7 % ('impossible') to about 95 % ('definite'), roughly linear, with high spread between people. Supports capping at 5 and 95 %."},
+    {"ref": "Mauboussin & Mauboussin (2018), If You Say Something Is 'Likely', How Likely Do People Think It Is?, Harvard Business Review",
+     "use": "1,700 respondents: 'likely' read anywhere between 55 and 90 %, 'real possibility' between 20 and 80 %. The reason for the robustness scales."}
+  ]
+}

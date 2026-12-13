@@ -1,0 +1,929 @@
+'use strict';
+/* Journo Benchmark (pilot): static single-page app over window.JB (data.js). */
+const JB = window.JB;
+const OUT = JB.outlets, BEATS = JB.beats, CB = JB.codebook;
+const OIDS = Object.keys(OUT).sort((a, b) => OUT[a].slot - OUT[b].slot);
+const QS = JB.questions;
+const Q = Object.fromEntries(QS.map(q => [q.id, q]));
+const A = Object.fromEntries(JB.articles.map(a => [a.id, a]));
+const J = Object.fromEntries(JB.journalists.map(j => [j.id, j]));
+const F = JB.forecasts;
+const RULE = Object.fromEntries(CB.rules.map(r => [r.code, r]));
+const ADJ = Object.fromEntries(CB.adjustments.map(a => [a.code, a]));
+const SCALES = CB.scales;
+const fByQ = {};
+F.forEach(f => (fByQ[f.q] = fByQ[f.q] || []).push(f));
+const view = document.getElementById('view');
+
+/* ---------- helpers ---------- */
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const mean = xs => (xs.length ? xs.reduce((s, x) => s + x, 0) / xs.length : null);
+const pct = p => (p == null ? '—' : Math.round(p * 100) + ' %');
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function fmtD(s, withTime = true) {
+  if (!s) return '—';
+  const [d, t] = s.split('T');
+  const [y, m, dd] = d.split('-');
+  return `${+dd} ${MON[+m - 1]}${y !== '2026' ? ' ' + y : ''}${withTime && t ? ' ' + t.slice(0, 5) : ''}`;
+}
+const minus = s => String(s).replace(/-/g, '−');
+const signed = x => (x == null ? '—' : (x > 0.5 ? '+' : x < -0.5 ? '−' : '±') + Math.abs(x).toFixed(0));
+const scoreTxt = x => (x == null ? '—' : (x < -0.5 ? '−' : '') + Math.abs(x).toFixed(0));
+const lvTxt = l => (l > 0 ? '+' + l : l < 0 ? '−' + -l : '0');
+const byline = f => {
+  if (f.journalists.length) return f.journalists.map(j => J[j].name).join(', ');
+  const au = (A[f.article].authors || []).join(' ');
+  return /\b(dpa|AFP|Reuters|epd|KNA|sid|rtr)\b/i.test(au) ? 'Agency copy' : 'Desk';
+};
+const bylineLinks = f => f.journalists.length
+  ? f.journalists.map(j => `<a href="#/j/${j}">${esc(J[j].name)}</a>`).join(', ')
+  : `<span class="muted">${byline(f)}</span>`;
+const accessChip = (a, used) => {
+  const m = { free: 'free', paid: used ? 'paywalled: teaser used' : 'paywalled', teaser: 'teaser only', unknown: 'access not flagged' };
+  return `<span class="chip ${a.access === 'paid' ? 'paid' : ''}">${m[a.access] || a.access}</span>`;
+};
+
+/* ---------- outlet identity: the outlets' own logos ---------- */
+const logo = (o, cls = '') => `<img class="logo ${cls}" src="${esc(OUT[o].logo)}" alt="" width="16" height="16" loading="lazy">`;
+const outletLink = o => `<a href="#/o/${o}" class="nowrap olink">${logo(o)}${esc(OUT[o].short)}</a>`;
+const legend = os => `<div class="legend">${os.map(o => `<span>${logo(o)}${esc(OUT[o].short)}</span>`).join('')}<span><svg width="14" height="16" aria-hidden="true"><line x1="7" y1="1" x2="7" y2="15" class="cons"/></svg>Consensus (mean of outlets)</span></div>`;
+
+/* ---------- codebook: readings -> probabilities ---------- */
+const state = { beat: '', mode: 'abs', scale: 'standard', strict: false, coder: 'first', qStatus: 'open', qBeat: '', qOutlet: '', scanOutlet: '', scanAccess: '', scanOnly: false, scanText: '' };
+/* A variant v = scale × strict × coder. The second coder is blind to outlet and byline; 'NONE' (no statement found) has no level. */
+const SECOND = JB.second;
+const T11 = JB.test11;
+const V = () => ({ scale: state.scale, strict: state.strict, coder: state.coder });
+const vKey = v => v.scale + (v.strict ? '|strict' : '') + '|' + (v.coder || 'first');
+const lvOf = (f, v = V()) => (v.coder === 'second' ? (f.second ? f.second.level : null) : f.level);
+const pAt = (f, v = V()) => { const l = lvOf(f, v); return l == null ? null : SCALES[v.scale].p[l + 3] / 100; };
+const isStrictOut = (f, v = V()) => (v.coder === 'second'
+  ? f.teaser || f.second.weak || f.second.rule === 'C-1'
+  : f.teaser || f.weak || f.rule === 'C-1');
+const counts = (f, v = V()) => lvOf(f, v) != null && (!v.strict || !isStrictOut(f, v));
+const variantNote = () => (state.scale !== 'standard' || state.strict || state.coder === 'second')
+  ? `<span class="vnote">Shown with ${state.coder === 'second' ? 'the blind second coder\'s readings, ' : ''}the ${SCALES[state.scale].label.toLowerCase()} scale${state.strict ? ', strict readings only' : ''}</span>` : '';
+
+function ruleChip(f) { return codeChip(f.rule); }
+function codeChip(code) {
+  if (code === 'NONE') return '<span class="chip lite" data-tip="The second coder found no statement on this question\'s event in the article">no statement</span>';
+  const r = RULE[code];
+  return `<span class="chip rule ${r.class}" data-tip="${esc(`${minus(r.code)} ${r.label} (${r.class === 'cue' ? 'cue word' : 'fact pattern'}): ${r.text}`)}">${minus(r.code)} ${esc(r.label)}</span>`;
+}
+function flagChips(f) {
+  const c = [];
+  if (f.voice !== 'own') c.push(`<span class="chip lite" data-tip="${f.voice === 'quoted' ? 'Based on one party\'s claim as quoted by the outlet' : 'The outlet reports a decider\'s plan or an expert expectation without distance'}">${f.voice}</span>`);
+  if (f.about === 'complement') c.push('<span class="chip lite" data-tip="The statement is about the opposite event, so its level is mirrored">mirrored</span>');
+  f.adjust.forEach(a => c.push(`<span class="chip lite" data-tip="${esc(ADJ[a].label + ': ' + ADJ[a].text)}">${a} ${a === 'A1' ? 'single source' : 'weak'}</span>`));
+  if (f.teaser) c.push('<span class="chip lite" data-tip="Only the headline and teaser were open (paywall or blocked page); same rules apply">teaser</span>');
+  if (f.src === 'headline') c.push('<span class="chip lite" data-tip="The headline was the most specific statement in the article">headline</span>');
+  return c.join(' ');
+}
+function ladder(level) {
+  const alt = ['compressed', 'extended'].map(k => `${SCALES[k].label.toLowerCase()} ${SCALES[k].p[level + 3]} %`).join(', ');
+  const cells = CB.levels.map(l => `<i class="${l === level ? 'on' : ''}"></i>`).join('');
+  return `<span class="ladder" data-tip="${esc(`Level ${lvTxt(level)} of −3…+3 → ${SCALES.standard.p[level + 3]} % on the standard scale (${alt})`)}" aria-label="level ${lvTxt(level)}">${cells}</span>`;
+}
+
+/* ---------- outcomes (data + local overrides in this browser) ---------- */
+const LS = 'jb_outcomes_v1';
+let local = {};
+try { local = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { local = {}; }
+const isLocal = qid => local[qid] === 0 || local[qid] === 1;
+const outcomeOf = qid => (isLocal(qid) ? local[qid] : (Q[qid].outcome == null ? null : Q[qid].outcome));
+function setLocal(qid, v) {
+  if (v == null) delete local[qid]; else local[qid] = v;
+  try { localStorage.setItem(LS, JSON.stringify(local)); } catch (e) { /* storage off: keep in memory */ }
+  render();
+}
+const nResolved = () => QS.filter(q => outcomeOf(q.id) != null).length;
+
+/* ---------- scoring ---------- */
+const clamp = p => Math.min(0.999, Math.max(0.001, p));
+const absScore = (p, o) => 100 * (1 + Math.log2(clamp(o ? p : 1 - p)));
+const relScore = (p, c, o) => 100 * (Math.log2(clamp(o ? p : 1 - p)) - Math.log2(clamp(o ? c : 1 - c)));
+const byDate = (a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+/* Competition ranking on rounded scores: ties (same whole point) share a rank. */
+const sharedRank = (v, vals) => 1 + vals.filter(x => Math.round(x) > Math.round(v)).length;
+
+const memo = new Map();
+/* Standing forecast: latest reading per byline unit; outlet = mean over its units; consensus = mean over outlets. */
+function standing(qid, v = V()) {
+  const key = qid + '|' + vKey(v);
+  if (memo.has(key)) return memo.get(key);
+  const fs = (fByQ[qid] || []).filter(f => counts(f, v));
+  const latest = {};
+  fs.forEach(f => { if (!latest[f.unit] || f.date >= latest[f.unit].date) latest[f.unit] = f; });
+  const outlets = {};
+  OIDS.forEach(o => {
+    const L = Object.values(latest).filter(f => f.outlet === o);
+    if (L.length) outlets[o] = mean(L.map(f => pAt(f, v)));
+  });
+  const journalists = {};
+  new Set(fs.flatMap(f => f.journalists)).forEach(j => {
+    const L = fs.filter(f => f.journalists.includes(j)).sort(byDate);
+    journalists[j] = pAt(L[L.length - 1], v);
+  });
+  const ps = Object.values(outlets);
+  const r = {
+    outlets, journalists, consensus: mean(ps), nOut: ps.length,
+    spread: ps.length > 1 ? Math.max(...ps) - Math.min(...ps) : null
+  };
+  memo.set(key, r);
+  return r;
+}
+
+function scoreRows(kind, beat, v = V()) {
+  const ids = kind === 'outlet' ? OIDS : JB.journalists.map(j => j.id);
+  return ids.map(id => {
+    const qs = QS.filter(q => !beat || q.beat === beat).filter(q => {
+      const s = standing(q.id, v);
+      return kind === 'outlet' ? id in s.outlets : id in s.journalists;
+    });
+    const pOf = q => (kind === 'outlet' ? standing(q.id, v).outlets[id] : standing(q.id, v).journalists[id]);
+    const res = qs.filter(q => outcomeOf(q.id) != null);
+    const relQ = res.filter(q => standing(q.id, v).nOut >= 2);
+    return {
+      id, n: qs.length, nRes: res.length, nRel: relQ.length, open: qs.length - res.length,
+      abs: mean(res.map(q => absScore(pOf(q), outcomeOf(q.id)))),
+      rel: mean(relQ.map(q => relScore(pOf(q), standing(q.id, v).consensus, outcomeOf(q.id))))
+    };
+  }).filter(r => r.n > 0);
+}
+
+/* ---------- dot strips with logo marks ---------- */
+/* HTML strip, so logos keep a fixed pixel size at any width. points: [{p, o, tip, old}].
+   Marks that would overlap stack upwards and downwards in lanes; overlap is judged for an assumed
+   strip width (minW), so on wider screens stacking is conservative. */
+const SPAD = 12, MK = 18;
+const xCss = p => `calc(${SPAD}px + ${(+p).toFixed(4)} * (100% - ${2 * SPAD}px))`;
+function strip(points, cons, { minW = 420 } = {}) {
+  const step = MK + 2, near = (MK + 1) / (minW - 2 * SPAD);
+  const order = k => (k === 0 ? 0 : k % 2 ? -(k + 1) / 2 : k / 2);
+  const placed = [];
+  points.slice().sort((a, b) => a.p - b.p || (a.old ? -1 : 1)).forEach(pt => {
+    let k = 0;
+    while (placed.some(q => q.lane === order(k) && Math.abs(q.p - pt.p) < near)) k++;
+    placed.push({ ...pt, lane: order(k) });
+  });
+  const maxLane = Math.max(0, ...placed.map(q => Math.abs(q.lane)));
+  const H = Math.max(MK + 12, (2 * maxLane + 1) * step + 8), mid = H / 2;
+  let h = [0, 0.25, 0.5, 0.75, 1].map(t => `<i class="gl${t === 0.5 ? ' mid' : ''}" style="left:${xCss(t)}"></i>`).join('');
+  h += `<i class="bl" style="top:${mid}px"></i>`;
+  if (cons != null) h += `<i class="cons" style="left:${xCss(cons)}" title="Consensus ${pct(cons)}"></i>`;
+  placed.forEach(pt => {
+    h += `<span class="mk${pt.old ? ' old' : ''}" tabindex="0" data-tip="${esc(pt.tip)}" style="left:${xCss(pt.p)};top:${mid + pt.lane * step}px"><img src="${esc(OUT[pt.o].logo)}" alt="${esc(OUT[pt.o].short)}"></span>`;
+  });
+  return `<div class="strip" role="img" aria-label="${esc(points.map(p => OUT[p.o].short + ' ' + pct(p.p)).join(', ') + (cons != null ? '; consensus ' + pct(cons) : ''))}" style="height:${H}px">${h}</div>`;
+}
+const axisHead = () => `<div class="axhead" aria-hidden="true">${[0, 0.25, 0.5, 0.75, 1].map(t => `<span style="left:${xCss(t)}">${t * 100} %</span>`).join('')}</div>`;
+
+/* ---------- shared blocks ---------- */
+function pilotBanner() {
+  const n = nResolved(), nl = QS.filter(q => isLocal(q.id)).length;
+  document.getElementById('pilot').innerHTML =
+    `<b>Pilot, scans of 12 Dec 2026.</b> Each probability is read from article text with a fixed <a href="#/method">codebook</a>; the coder is a language model. They are not statements by the outlets or journalists. ` +
+    (n === 0 ? 'No question has resolved yet, so nobody is ranked.'
+      : `${n} question${n > 1 ? 's' : ''} resolved${nl ? ` (${nl} set locally in this browser, not verified)` : ''}; with so few, scores test the measurement and are not evidence about outlets.`);
+}
+
+const robustCtl = () => `<div class="controls robust">${SECOND ? `<span class="muted small">Coder</span><div class="seg" role="group" aria-label="Coder"><button data-coder="first" class="${state.coder === 'first' ? 'on' : ''}" data-tip="The readings shown everywhere by default">First</button><button data-coder="second" class="${state.coder === 'second' ? 'on' : ''}" data-tip="An independent coder who saw the articles with outlet and bylines masked; see Bias checks">Second, blind</button></div>` : ''}<span class="muted small">Scale</span><div class="seg" role="group" aria-label="Probability scale">${Object.entries(SCALES).map(([k, s]) => `<button data-scale="${k}" class="${state.scale === k ? 'on' : ''}" data-tip="${esc(s.p.join(' / ') + ' % for levels −3 … +3. ' + s.note)}">${esc(s.label)}</button>`).join('')}</div>
+  <label data-tip="Leave out teaser readings, weak readings (A2) and 'könnte' readings (C−1), the three noisiest kinds"><input type="checkbox" data-strict ${state.strict ? 'checked' : ''}> strict readings only</label></div>`;
+function bindRobust() {
+  view.querySelectorAll('[data-scale]').forEach(b => (b.onclick = () => { state.scale = b.dataset.scale; render(); }));
+  view.querySelectorAll('[data-strict]').forEach(c => (c.onchange = e => { state.strict = e.target.checked; render(); }));
+  view.querySelectorAll('[data-coder]').forEach(b => (b.onclick = () => { state.coder = b.dataset.coder; render(); }));
+}
+
+function board(kind, beat, mode, limit) {
+  const rows = scoreRows(kind, beat);
+  const anyRes = rows.some(r => r.nRes > 0);
+  const key = mode === 'rel' ? 'rel' : 'abs';
+  rows.sort((a, b) => {
+    const av = a[key], bv = b[key];
+    if (anyRes && (av != null || bv != null)) {
+      if (av == null) return 1;
+      if (bv == null) return -1;
+      if (bv !== av) return bv - av;
+    }
+    return b.n - a.n || (kind === 'outlet' ? OUT[a.id].slot - OUT[b.id].slot : J[a.id].name.localeCompare(J[b.id].name));
+  });
+  const shown = limit ? rows.slice(0, limit) : rows;
+  const name = r => kind === 'outlet' ? outletLink(r.id)
+    : `<a href="#/j/${r.id}">${esc(J[r.id].name)}</a> <span class="logos">${J[r.id].outlets.map(o => logo(o)).join('')}</span>`;
+  const vals = rows.map(r => r[key]).filter(v => v != null);
+  const body = shown.map(r => {
+    const v = r[key];
+    const rk = v == null ? '—' : sharedRank(v, vals);
+    return `<tr><td class="rank">${rk}</td><td>${name(r)}</td>
+      <td class="r num val">${key === 'rel' ? signed(v) : scoreTxt(v)}</td>
+      <td class="r num">${r.nRes}${key === 'rel' && r.nRes ? `<span class="muted small"> (${r.nRel})</span>` : ''}</td>
+      <td class="r num">${r.open}</td></tr>`;
+  }).join('');
+  const note = !anyRes
+    ? `<p class="empty-note">No question in this view has resolved yet, so nobody is ranked. Listed by number of questions forecast. ${nextResolutions(beat)}</p>`
+    : (rows.some(r => r.nRes > 0 && r.nRes < 5) ? `<p class="empty-note">Fewer than 5 resolved questions per ${kind}: scores are noisy and not evidence of quality.</p>` : '');
+  return `<div class="tbl-wrap"><table><thead><tr><th></th><th>${kind === 'outlet' ? 'Outlet' : 'Journalist'}</th>
+    <th class="r" data-tip="${key === 'rel' ? 'Mean points relative to the consensus of all outlets on the same question; 0 = same as the consensus' : 'Mean log score: +100 confidently right, 0 at 50 %, about −900 confidently wrong'}">${key === 'rel' ? 'Relative' : 'Score'}</th>
+    <th class="r">Resolved</th><th class="r">Open</th></tr></thead><tbody>${body || '<tr><td colspan="5" class="muted">No forecasts in this beat.</td></tr>'}</tbody></table></div>${note}`;
+}
+
+function nextResolutions(beat) {
+  const qs = QS.filter(q => (!beat || q.beat === beat) && outcomeOf(q.id) == null).sort((a, b) => (a.closes < b.closes ? -1 : 1)).slice(0, 3);
+  return qs.length ? 'First to resolve: ' + qs.map(q => `<a href="#/q/${q.id}">${esc(q.title)}</a> (${fmtD(q.closes, false)})`).join('; ') + '.' : '';
+}
+
+function updateEvents() {
+  const ev = [];
+  QS.forEach(q => {
+    const fs = (fByQ[q.id] || []).filter(f => counts(f)).sort(byDate);
+    const last = {}, seenOut = new Set();
+    fs.forEach(f => {
+      const prev = last[f.unit];
+      if (prev && lvOf(prev) !== lvOf(f)) ev.push({ type: 'update', f, prev });
+      else if (!prev && seenOut.size && !seenOut.has(f.outlet)) ev.push({ type: 'join', f });
+      last[f.unit] = f; seenOut.add(f.outlet);
+    });
+  });
+  return ev.sort((a, b) => byDate(b.f, a.f));
+}
+
+function fcTip(f) {
+  const a = A[f.article];
+  const sec = state.coder === 'second';
+  return `${OUT[f.outlet].short} · ${byline(f)}\n${a.title}\n${fmtD(f.date)} · ${sec ? 'second coder: ' : ''}${minus(sec ? f.second.rule : f.rule)} → ${pct(pAt(f))}${(sec ? f.second.weak : f.weak) ? ' · weak' : ''}${f.teaser ? ' · teaser' : ''}`;
+}
+
+function questionRow(q) {
+  const s = standing(q.id), o = outcomeOf(q.id);
+  return `<tr><td><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small">${esc(BEATS[q.beat])}</div></td>
+    <td class="logos">${OIDS.filter(x => x in s.outlets).map(x => logo(x)).join('')}</td>
+    <td class="r num val">${pct(s.consensus)}</td>
+    <td class="r num">${s.spread == null ? '<span class="muted">one outlet</span>' : Math.round(s.spread * 100) + ' pts'}</td>
+    <td class="r num">${fmtD(q.closes, false)}</td>
+    <td>${o == null ? '<span class="status-open">open</span>' : `<span class="status-res">${o ? 'YES' : 'NO'}</span>${isLocal(q.id) ? ' <span class="tag-local">local</span>' : ''}`}</td></tr>`;
+}
+const questionTable = qs => `<div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Outlets</th><th class="r">Consensus</th><th class="r">Spread</th><th class="r">Closes</th><th>Status</th></tr></thead><tbody>${qs.map(questionRow).join('') || '<tr><td colspan="6" class="muted">None.</td></tr>'}</tbody></table></div>`;
+
+function agreementChart(qs) {
+  const rows = qs.map(q => {
+    const s = standing(q.id);
+    const pts = OIDS.filter(o => o in s.outlets).map(o => ({ p: s.outlets[o], o, tip: `${OUT[o].short}: ${pct(s.outlets[o])}\n${q.title}` }));
+    return `<div class="ql"><a href="#/q/${q.id}">${esc(q.title)}</a></div><div>${strip(pts, s.consensus)}</div><div class="sp" data-tip="Spread: highest minus lowest outlet">${Math.round(s.spread * 100)} pts</div>`;
+  }).join('');
+  return `<div class="agree"><div class="hd qlh">Question (closes soonest first)</div><div class="hd">${axisHead()}</div><div class="hd sp">Spread</div>${rows}</div>`;
+}
+
+/* ---------- pages ---------- */
+function pageHome() {
+  const multi = QS.filter(q => standing(q.id).nOut > 1).sort((a, b) => (a.closes < b.closes ? -1 : 1));
+  const usedArts = new Set(F.map(f => f.article)).size;
+  const sp = multi.map(q => standing(q.id).spread);
+  const medSpread = sp.length ? sp.slice().sort((a, b) => a - b)[Math.floor(sp.length / 2)] : null;
+  const beatOpts = `<option value="">All beats</option>` + Object.entries(BEATS).map(([k, v]) => `<option value="${k}" ${state.beat === k ? 'selected' : ''}>${esc(v)}</option>`).join('');
+  const opened = q => (fByQ[q.id] || []).map(f => f.date).sort()[0];
+  const newest = QS.slice().sort((a, b) => (opened(a) < opened(b) ? 1 : -1)).slice(0, 6);
+  const ev = updateEvents().slice(0, 7);
+  const soon = QS.filter(q => outcomeOf(q.id) == null).sort((a, b) => (a.closes < b.closes ? -1 : 1)).slice(0, 6);
+  const evTxt = e => {
+    const q = Q[e.f.q], who = `${OUT[e.f.outlet].short} · ${byline(e.f)}`;
+    const up = e.prev && pAt(e.f) > pAt(e.prev);
+    return e.type === 'update'
+      ? `<li><a href="#/q/${q.id}">${esc(q.title)}</a><div class="meta">${logo(e.f.outlet)} ${esc(who)}: ${pct(pAt(e.prev))} <span class="trend">${up ? '↑' : '↓'} ${pct(pAt(e.f))}</span> · ${fmtD(e.f.date)}</div></li>`
+      : `<li><a href="#/q/${q.id}">${esc(q.title)}</a><div class="meta">${logo(e.f.outlet)} ${esc(who)} joined at <span class="trend">${pct(pAt(e.f))}</span> · ${fmtD(e.f.date)}</div></li>`;
+  };
+  return `
+  <h1>Who tells readers what lies ahead?</h1>
+  <p class="lede">Open articles from ten German outlets imply <b class="val">${F.length}</b> checkable forecasts on <b class="val">${QS.length}</b> questions. Every probability comes from the same public codebook, applied in the same way to every outlet. ${nResolved() === 0 ? 'None has resolved yet, so this page ranks nobody.' : `${nResolved()} resolved so far, too few to rank anyone.`}</p>
+  <p class="sub">Where outlets imply the same question, their standing forecasts differ by a median of ${medSpread == null ? '—' : Math.round(medSpread * 100)} percentage points. The first question closes on ${fmtD(soon[0] && soon[0].closes, false)}. <a href="#/checks">Bias checks →</a></p>
+  <div class="tiles">
+    <div class="tile"><div class="v">${JB.articles.length}</div><div class="l">articles in the scan log (9–12 Dec)</div></div>
+    <div class="tile"><div class="v">${usedArts}</div><div class="l">articles that imply a forecast</div></div>
+    <div class="tile"><div class="v">${QS.length}</div><div class="l">questions, at least 6 per outlet</div></div>
+    <div class="tile"><div class="v">${multi.length}</div><div class="l">covered by 2+ outlets</div></div>
+    <div class="tile"><div class="v">${nResolved()}</div><div class="l">resolved</div></div>
+  </div>
+
+  <section class="section">
+    <div class="section-head"><h2>Top 10</h2>
+      <div class="controls">
+        <label>Beat <select id="beatSel">${beatOpts}</select></label>
+        <div class="seg" role="group" aria-label="Score type"><button data-mode="abs" class="${state.mode === 'abs' ? 'on' : ''}">Absolute</button><button data-mode="rel" class="${state.mode === 'rel' ? 'on' : ''}">Relative to consensus</button></div>
+      </div>
+    </div>
+    <div class="robust-row">${robustCtl()}${variantNote()}</div>
+    <div class="grid2">
+      <div class="card"><h3>Outlets</h3>${board('outlet', state.beat, state.mode, 10)}</div>
+      <div class="card"><h3>Journalists</h3>${board('journalist', state.beat, state.mode, 10)}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Current forecasts</h2><a href="#/questions">All questions →</a></div>
+    <div class="grid3">
+      <div class="card"><h3>New questions</h3><ul class="list">${newest.map(q => `<li><a href="#/q/${q.id}">${esc(q.title)}</a><div class="meta">consensus <span class="val">${pct(standing(q.id).consensus)}</span> · ${standing(q.id).nOut} outlet${standing(q.id).nOut === 1 ? '' : 's'} · since ${fmtD(opened(q))}</div></li>`).join('')}</ul></div>
+      <div class="card"><h3>Implicit updates</h3><p class="sub" style="margin:0">Same byline, new level; or another outlet joining a question.</p><ul class="list">${ev.map(evTxt).join('')}</ul></div>
+      <div class="card"><h3>Resolving soon</h3><ul class="list">${soon.map(q => `<li><a href="#/q/${q.id}">${esc(q.title)}</a><div class="meta">closes ${fmtD(q.closes, false)} · consensus <span class="val">${pct(standing(q.id).consensus)}</span></div></li>`).join('')}</ul></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>Do outlets imply the same?</h2><p class="sub" style="margin:0">Questions implied by two or more outlets. Each logo is one outlet's standing forecast; the magenta line is the consensus that sets 0 points for the relative score.</p></div></div>
+    ${legend(OIDS)}
+    <div class="card" style="margin-top:10px">${agreementChart(multi)}</div>
+  </section>`;
+}
+
+function bindHome() {
+  const sel = document.getElementById('beatSel');
+  if (sel) sel.onchange = e => { state.beat = e.target.value; render(); };
+  view.querySelectorAll('[data-mode]').forEach(b => (b.onclick = () => { state.mode = b.dataset.mode; render(); }));
+  bindRobust();
+}
+
+function pageQuestions() {
+  const opt = (v, cur, label) => `<option value="${v}" ${cur === v ? 'selected' : ''}>${esc(label)}</option>`;
+  const qs = QS.filter(q => {
+    const o = outcomeOf(q.id);
+    if (state.qStatus === 'open' && o != null) return false;
+    if (state.qStatus === 'resolved' && o == null) return false;
+    if (state.qBeat && q.beat !== state.qBeat) return false;
+    if (state.qOutlet && !(state.qOutlet in standing(q.id).outlets)) return false;
+    return true;
+  }).sort((a, b) => (a.closes < b.closes ? -1 : 1));
+  return `<h1>Questions</h1>
+  <p class="sub">Every question is implied by at least one open article; criteria are fixed in advance so that anyone can resolve it. Each question page shows how every probability was derived.</p>
+  <div class="controls" style="margin-bottom:12px">
+    <label>Status <select id="fStatus">${opt('open', state.qStatus, 'Open')}${opt('resolved', state.qStatus, 'Resolved')}${opt('all', state.qStatus, 'All')}</select></label>
+    <label>Beat <select id="fBeat">${opt('', state.qBeat, 'All beats')}${Object.entries(BEATS).map(([k, v]) => opt(k, state.qBeat, v)).join('')}</select></label>
+    <label>Outlet <select id="fOutlet">${opt('', state.qOutlet, 'All outlets')}${OIDS.map(o => opt(o, state.qOutlet, OUT[o].short)).join('')}</select></label>
+    <span class="muted small">${qs.length} question${qs.length === 1 ? '' : 's'}</span> ${variantNote()}
+  </div>
+  <div class="card">${questionTable(qs)}</div>`;
+}
+function bindQuestions() {
+  const on = (id, k) => { const el = document.getElementById(id); if (el) el.onchange = e => { state[k] = e.target.value; render(); }; };
+  on('fStatus', 'qStatus'); on('fBeat', 'qBeat'); on('fOutlet', 'qOutlet');
+}
+
+function readingsTable(fs) {
+  return `<div class="tbl-wrap"><table class="readings"><thead><tr><th>Outlet · byline</th><th>Article · the statement coded (our paraphrase)</th><th>Rule · cue</th><th>Level</th><th class="r">P(YES)</th>${SECOND ? '<th data-tip="An independent coder who saw the article with outlet and bylines masked">Second coder, blind</th>' : ''}</tr></thead><tbody>${fs.map(f => {
+    const a = A[f.article], dropped = !counts(f), F1 = { ...V(), coder: 'first' };
+    return `<tr class="${dropped ? 'dropped' : ''}"><td>${outletLink(f.outlet)}<div class="small">${bylineLinks(f)}</div><div class="muted small nowrap">${fmtD(f.date)}</div></td>
+      <td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a> ${accessChip(a, true)}<div class="evidence">${esc(f.evidence)}</div>${f.flag ? `<div class="flag">⚑ ${esc(f.flag)}</div>` : ''}</td>
+      <td>${ruleChip(f)}${f.cue ? `<div class="cueword">„${esc(f.cue)}“</div>` : ''}<div class="chips">${flagChips(f)}</div></td>
+      <td>${ladder(f.level)}</td>
+      <td class="r num"><b class="val">${pct(pAt(f, F1))}</b>${f.p_free != null ? `<div class="muted small nowrap" data-tip="Round 1 used free estimates; the codebook replaced them">round 1: ${f.p_free} %</div>` : ''}${dropped ? `<div class="muted small">left out (${f.second && state.coder === 'second' && f.second.level == null ? 'second coder: no statement' : 'strict'})</div>` : ''}</td>${SECOND ? secondCell(f) : ''}</tr>`;
+  }).join('')}</tbody></table></div>`;
+}
+
+function secondCell(f) {
+  const c = f.second;
+  if (!c) return '<td class="muted">—</td>';
+  const v2 = { ...V(), coder: 'second' }, d = c.level == null ? null : f.level - c.level;
+  const off = c.level == null || Math.abs(d) >= 2;
+  return `<td class="second${off ? ' off' : ''}">${codeChip(c.rule)}${c.level != null ? ` ${ladder(c.level)} <b class="val num nowrap">${pct(pAt(f, v2))}</b>` : ''}
+    ${c.adjust.length ? `<div class="chips">${c.adjust.map(x => `<span class="chip lite">${x}</span>`).join(' ')}</div>` : ''}
+    ${d !== 0 && c.statement ? `<div class="muted small" style="margin-top:4px">${esc(c.statement)}</div>` : ''}${c.flag ? `<div class="flag">⚑ ${esc(c.flag)}</div>` : ''}</td>`;
+}
+
+function pageQuestion(qid) {
+  const q = Q[qid];
+  if (!q) return `<h1>Not found</h1><p><a href="#/questions">All questions</a></p>`;
+  const s = standing(qid), o = outcomeOf(qid);
+  const all = (fByQ[qid] || []).slice().sort(byDate);
+  const fs = all.filter(f => counts(f));
+  const rowsOutlet = OIDS.filter(x => x in s.outlets).map(x => {
+    const mine = fs.filter(f => f.outlet === x);
+    const pts = mine.map(f => {
+      const old = mine.some(g => g.unit === f.unit && g.date > f.date);
+      return { p: pAt(f), o: x, old, tip: fcTip(f) + (old ? '\nSuperseded by a later reading of the same byline' : '') };
+    });
+    return `<div>${outletLink(x)}</div><div>${strip(pts, s.nOut > 1 ? s.consensus : null, { minW: 260 })}</div><div class="v val">${pct(s.outlets[x])}</div>`;
+  }).join('');
+  const consRow = s.nOut > 1 ? `<div class="consrow">Consensus</div><div>${strip([], s.consensus, { minW: 260 })}</div><div class="v val consrow">${pct(s.consensus)}</div>` : '';
+  const stakeRows = [
+    ...OIDS.filter(x => x in s.outlets).map(x => ({ who: outletLink(x), p: s.outlets[x] })),
+    ...Object.entries(s.journalists).map(([j, p]) => ({ who: `<a href="#/j/${j}">${esc(J[j].name)}</a>`, p }))
+  ].map(r => {
+    const cell = oc => {
+      const ab = absScore(r.p, oc), re = s.nOut > 1 ? relScore(r.p, s.consensus, oc) : null;
+      const real = o != null && o === oc;
+      return `<td class="r num val">${real ? '<b>' : ''}${scoreTxt(ab)}${real ? '</b>' : ''}</td><td class="r num val">${real ? '<b>' : ''}${signed(re)}${real ? '</b>' : ''}</td>`;
+    };
+    return `<tr><td>${r.who}</td><td class="r num val">${pct(r.p)}</td>${cell(1)}${cell(0)}</tr>`;
+  }).join('');
+  const ex = JB.exclusions.filter(x => x.q && x.q.split(/,\s*/).includes(qid));
+  const status = o == null ? `<span class="chip">open · closes ${fmtD(q.closes, false)}</span>`
+    : `<span class="chip"><b>Resolved ${o ? 'YES' : 'NO'}</b></span>${isLocal(qid) ? '<span class="tag-local">set locally in this browser, not verified</span>' : ''}`;
+  return `
+  <div class="qhead"><a href="#/b/${q.beat}" class="chip">${esc(BEATS[q.beat])}</a>${status}<span class="chip">${q.id}</span></div>
+  <h1>${esc(q.question)}</h1>
+  <div class="crit"><b>Resolves</b>: ${esc(q.criteria)} <span class="muted">Source of truth: ${esc(q.check)}.</span></div>
+  <div class="grid2 section" style="margin-top:16px">
+    <div class="card">
+      <div class="section-head"><h3>Implied probability of YES</h3>${s.nOut > 1 ? variantNote() : '<span class="muted small">one outlet, no relative score</span>'}</div>
+      ${s.nOut ? `<div class="dotrows"><div class="hd">Outlet</div><div class="hd">${axisHead()}</div><div class="hd v">Standing</div>${rowsOutlet}${consRow}</div>` : '<p class="muted small">No reading counts under the strict setting.</p>'}
+      <p class="sub" style="margin-top:10px">Each logo is one article; faded logos are superseded by a later article of the same byline. An outlet's standing forecast is the mean of the latest reading per byline; the magenta line is the consensus. Hover a logo for the article.</p>
+    </div>
+    <div class="card">
+      <h3>Same question across articles?</h3>
+      <p class="small">${esc(q.match)}</p>
+      <h3 style="margin-top:14px">Resolve (local test)</h3>
+      <p class="sub">Sets the outcome only in this browser to try the scoring; it is labelled as unverified everywhere.</p>
+      <div class="resolve"><button class="btn ${o === 1 && isLocal(qid) ? 'on' : ''}" data-res="1">YES</button><button class="btn ${o === 0 && isLocal(qid) ? 'on' : ''}" data-res="0">NO</button>${isLocal(qid) ? '<button class="btn" data-res="clear">Clear</button>' : ''}</div>
+    </div>
+  </div>
+  <section class="section card">
+    <div class="section-head"><h3>How the probabilities were derived</h3><a href="#/method" class="small">Codebook →</a></div>
+    <p class="derivation">${esc(q.derivation)}</p>
+    ${readingsTable(all)}
+    <p class="sub" style="margin-top:8px">The level is computed from the rule and the adjustments by the build script; the probability follows from the level on the fixed scale. Hover a chip for its definition.</p>
+    ${ex.length ? `<h3 style="margin-top:14px">Articles considered and not coded</h3><ul class="list">${ex.map(x => `<li>${outletLink(x.outlet)} <a href="${esc(A[x.article].url)}" target="_blank" rel="noopener">${esc(A[x.article].title)}</a><div class="meta">${esc(x.reason)}</div></li>`).join('')}</ul>` : ''}
+  </section>
+  <section class="section card">
+    <div class="section-head"><h3>Points at stake</h3><span class="muted small">${o == null ? 'Scenario: what each would score under either outcome' : 'Realised scores in bold'}</span></div>
+    <div class="tbl-wrap"><table><thead><tr><th>Forecaster</th><th class="r">Standing</th><th class="r">If YES</th><th class="r">rel.</th><th class="r">If NO</th><th class="r">rel.</th></tr></thead><tbody>${stakeRows}</tbody></table></div>
+    <p class="sub" style="margin-top:8px">Score = 100 × (1 + log₂ p of the outcome). Relative = 100 × (log₂ p − log₂ consensus) for the same outcome; the consensus itself scores 0.</p>
+  </section>`;
+}
+function bindQuestion(qid) {
+  view.querySelectorAll('[data-res]').forEach(b => (b.onclick = () => setLocal(qid, b.dataset.res === 'clear' ? null : +b.dataset.res)));
+}
+
+function forecastTable(fs, { showOutlet = true, showByline = true } = {}) {
+  const rows = fs.slice().sort(byDate).reverse().map(f => {
+    const q = Q[f.q], a = A[f.article], s = standing(f.q), o = outcomeOf(f.q);
+    const sc = o == null || pAt(f) == null ? null : absScore(pAt(f), o);
+    return `<tr class="${counts(f) ? '' : 'dropped'}"><td><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></div></td>
+      ${showOutlet ? `<td>${outletLink(f.outlet)}</td>` : ''}${showByline ? `<td>${bylineLinks(f)}</td>` : ''}
+      <td class="num nowrap">${fmtD(f.date)}</td><td>${ruleChip(f)}</td>
+      <td class="r num"><b class="val">${pct(pAt(f))}</b></td><td class="r num val">${s.nOut > 1 ? pct(s.consensus) : '<span class="muted">—</span>'}</td>
+      <td>${o == null ? '<span class="status-open">open</span>' : `<span class="status-res">${o ? 'YES' : 'NO'}</span> <span class="val num">${scoreTxt(sc)}</span>`}</td></tr>`;
+  }).join('');
+  return `<div class="tbl-wrap"><table><thead><tr><th>Question · article</th>${showOutlet ? '<th>Outlet</th>' : ''}${showByline ? '<th>Byline</th>' : ''}<th>Published</th><th>Rule</th><th class="r">P(YES)</th><th class="r">Consensus</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
+function scoreSummary(row) {
+  if (!row) return '';
+  return `<div class="tiles" style="grid-template-columns:repeat(4,1fr)">
+    <div class="tile"><div class="v">${row.n}</div><div class="l">questions forecast</div></div>
+    <div class="tile"><div class="v">${row.nRes}</div><div class="l">resolved</div></div>
+    <div class="tile"><div class="v">${scoreTxt(row.abs)}</div><div class="l">mean score</div></div>
+    <div class="tile"><div class="v">${signed(row.rel)}</div><div class="l">mean relative score (${row.nRel} shared)</div></div></div>`;
+}
+
+function pageOutlets() {
+  const st = JB.scan_stats;
+  const cards = OIDS.map(o => {
+    const fs = F.filter(f => f.outlet === o), qn = new Set(fs.map(f => f.q)).size;
+    const js = JB.journalists.filter(j => j.outlets.includes(o));
+    return `<div class="card"><h3 class="ohead"><a href="#/o/${o}">${logo(o, 'big')}${esc(OUT[o].name)}</a></h3><p class="muted small" style="margin:0 0 8px">${esc(OUT[o].kind)} · ${esc(OUT[o].site)} · round ${OUT[o].round}</p>
+      <div class="kv"><div>Forecasts</div><div class="num">${fs.length} on ${qn} questions</div><div>Journalists</div><div class="num">${js.length}</div><div>Pages read</div><div class="num">${st[o].fetched}${o === 'sz' ? ` (+ ${st.sz.rss_teasers} RSS teasers)` : ''}</div></div></div>`;
+  }).join('');
+  return `<h1>Outlets</h1><p class="sub">Ten outlets, scanned on 12 Dec 2026 in two rounds. Round 1: DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2: WELT, then the four next most important news sites by a stated rule (see <a href="#/method">Method</a>): t-online and FOCUS online (largest reach), tagesschau.de (public broadcaster) and taz (to cover the left end of the spectrum). Each outlet's page lists its open and resolved forecasts.</p><div class="grid3">${cards}</div>
+  <section class="section card"><h3>All outlets</h3>${board('outlet', '', state.mode)}</section>`;
+}
+
+function pageOutlet(o) {
+  if (!OUT[o]) return '<h1>Not found</h1>';
+  const fs = F.filter(f => f.outlet === o), st = JB.scan_stats[o];
+  const row = scoreRows('outlet', '').find(r => r.id === o);
+  const js = JB.journalists.filter(j => j.outlets.includes(o));
+  const openF = fs.filter(f => outcomeOf(f.q) == null), resF = fs.filter(f => outcomeOf(f.q) != null);
+  return `<div class="qhead"><span class="chip">${esc(OUT[o].kind)}</span><a class="chip" href="https://www.${esc(OUT[o].site)}" target="_blank" rel="noopener">${esc(OUT[o].site)}</a></div>
+  <h1 class="ohead">${logo(o, 'big')}${esc(OUT[o].name)}</h1>
+  ${scoreSummary(row)}
+  <div class="grid2 section" style="margin-top:14px">
+    <div class="card"><h3>How it was scanned</h3><p class="small">${esc(OUT[o].access)}</p>
+      <div class="kv"><div>Links found</div><div class="num">${st.links_found}</div><div>Pages read</div><div class="num">${st.fetched}</div>
+      ${st.access_free != null ? `<div>Free / paywalled</div><div class="num">${st.access_free} / ${st.access_paid || 0}${st.access_unknown ? ` / ${st.access_unknown} not flagged` : ''}</div>` : ''}
+      ${st.rss_teasers ? `<div>RSS teasers</div><div class="num">${st.rss_teasers}</div>` : ''}
+      <div>Forecast articles</div><div class="num">${new Set(fs.map(f => f.article)).size}</div></div>
+      <p class="sub" style="margin-top:8px"><a href="#/scan">Scan log →</a> · <a href="#/checks">Coding profile →</a></p></div>
+    <div class="card"><h3>Journalists with forecasts</h3><ul class="list">${js.map(j => { const n = F.filter(f => f.journalists.includes(j.id)).length; return `<li><a href="#/j/${j.id}">${esc(j.name)}</a> <span class="muted small">${n} forecast${n > 1 ? 's' : ''}</span></li>`; }).join('') || '<li class="muted">Desk and agency copy only.</li>'}</ul></div>
+  </div>
+  <section class="section card"><h3>Open forecasts (${openF.length})</h3>${forecastTable(openF, { showOutlet: false })}</section>
+  <section class="section card"><h3>Resolved forecasts (${resF.length})</h3>${resF.length ? forecastTable(resF, { showOutlet: false }) : '<p class="muted small">None yet.</p>'}</section>`;
+}
+
+function pageJournalists() {
+  return `<h1>Journalists</h1><p class="sub">Named authors of forecast-bearing articles. Agency copy (dpa, AFP, Reuters …) and desk credits count for the outlet only.</p>
+  <div class="card">${board('journalist', '', state.mode)}</div>`;
+}
+
+function pageJournalist(j) {
+  const p = J[j];
+  if (!p) return '<h1>Not found</h1>';
+  const fs = F.filter(f => f.journalists.includes(j));
+  const row = scoreRows('journalist', '').find(r => r.id === j);
+  const openF = fs.filter(f => outcomeOf(f.q) == null), resF = fs.filter(f => outcomeOf(f.q) != null);
+  return `<div class="qhead">${p.outlets.map(o => `<span class="chip">${outletLink(o)}</span>`).join('')}</div>
+  <h1>${esc(p.name)}</h1>${scoreSummary(row)}
+  <section class="section card"><h3>Open forecasts (${openF.length})</h3>${forecastTable(openF, { showByline: false })}</section>
+  <section class="section card"><h3>Resolved forecasts (${resF.length})</h3>${resF.length ? forecastTable(resF, { showByline: false }) : '<p class="muted small">None yet.</p>'}</section>`;
+}
+
+function pageBeats() {
+  const cards = Object.entries(BEATS).map(([k, v]) => {
+    const qs = QS.filter(q => q.beat === k), n = F.filter(f => Q[f.q].beat === k).length;
+    const outs = OIDS.filter(o => qs.some(q => o in standing(q.id).outlets));
+    return `<div class="card"><h3><a href="#/b/${k}">${esc(v)}</a></h3><div class="kv"><div>Questions</div><div class="num">${qs.length}</div><div>Forecasts</div><div class="num">${n}</div><div>Outlets</div><div class="logos">${outs.map(o => logo(o)).join('')}</div></div></div>`;
+  }).join('');
+  return `<h1>Beats</h1><p class="sub">Each question has one beat, assigned from its subject.</p><div class="grid3">${cards}</div>`;
+}
+
+function pageBeat(b) {
+  if (!BEATS[b]) return '<h1>Not found</h1>';
+  const qs = QS.filter(q => q.beat === b).sort((a, c) => (a.closes < c.closes ? -1 : 1));
+  return `<div class="qhead"><a class="chip" href="#/beats">Beats</a></div><h1>${esc(BEATS[b])}</h1>
+  <div class="grid2 section" style="margin-top:12px"><div class="card"><h3>Outlets</h3>${board('outlet', b, state.mode)}</div><div class="card"><h3>Journalists</h3>${board('journalist', b, state.mode)}</div></div>
+  <section class="section card"><h3>Questions</h3>${questionTable(qs)}</section>`;
+}
+
+function pageScan() {
+  const st = JB.scan_stats;
+  const inLog = o => JB.articles.filter(a => a.outlet === o);
+  const sumRows = OIDS.map(o => {
+    const L = inLog(o), fa = new Set(F.filter(f => f.outlet === o).map(f => f.article)).size;
+    const c = k => L.filter(a => a.access === k).length;
+    return `<tr><td>${outletLink(o)}</td><td class="r num">${OUT[o].round}</td><td class="r num">${st[o].links_found}</td><td class="r num">${st[o].fetched}</td><td class="r num">${L.length}</td><td class="r num">${c('free')}</td><td class="r num">${c('paid')}</td><td class="r num">${c('teaser')}</td><td class="r num">${c('unknown')}</td><td class="r num val">${fa}</td><td class="small muted">${esc(OUT[o].access)}</td></tr>`;
+  }).join('');
+  const t = state.scanText.trim().toLowerCase();
+  const arts = JB.articles.filter(a => (!state.scanOutlet || a.outlet === state.scanOutlet) && (!state.scanAccess || a.access === state.scanAccess) && (!state.scanOnly || a.forecasts) && (!t || (a.title + ' ' + a.authors.join(' ')).toLowerCase().includes(t)))
+    .sort((a, b) => (a.date < b.date ? 1 : -1));
+  const opt = (v, cur, label) => `<option value="${v}" ${cur === v ? 'selected' : ''}>${esc(label)}</option>`;
+  const rows = arts.slice(0, 600).map(a => `<tr><td class="num nowrap">${fmtD(a.date)}</td><td>${logo(a.outlet)}</td><td>${accessChip(a)}</td><td class="small">${esc(a.authors.join(', '))}</td><td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></td><td class="r num">${a.forecasts ? `<b class="val">${a.forecasts}</b>` : ''}</td></tr>`).join('');
+  return `<h1>Scan log</h1>
+  <p class="sub">What was read on 12 Dec 2026: round 1 at about 20:40 CET, round 2 at about 21:30 CET. Only openly visible text is used: the full text of free articles, and headline plus teaser of paywalled or blocked ones. The log lists metadata only; times are Berlin time.</p>
+  <div class="card tbl-wrap"><table><thead><tr><th>Outlet</th><th class="r">Round</th><th class="r">Links</th><th class="r">Read</th><th class="r">In log 9–12 Dec</th><th class="r">Free</th><th class="r">Paywalled</th><th class="r">Teaser only</th><th class="r">Not flagged</th><th class="r">Forecast articles</th><th>Access</th></tr></thead><tbody>${sumRows}</tbody></table></div>
+  <section class="section">
+    <div class="controls" style="margin-bottom:10px">
+      <label>Outlet <select id="sOutlet">${opt('', state.scanOutlet, 'All')}${OIDS.map(o => opt(o, state.scanOutlet, OUT[o].short)).join('')}</select></label>
+      <label>Access <select id="sAccess">${opt('', state.scanAccess, 'All')}${opt('free', state.scanAccess, 'Free')}${opt('paid', state.scanAccess, 'Paywalled')}${opt('teaser', state.scanAccess, 'Teaser only')}${opt('unknown', state.scanAccess, 'Not flagged')}</select></label>
+      <label><input type="checkbox" id="sOnly" ${state.scanOnly ? 'checked' : ''}> forecast articles only</label>
+      <input type="search" id="sText" placeholder="Search title or author" value="${esc(state.scanText)}">
+      <span class="muted small">${arts.length} articles${arts.length > 600 ? ', first 600 shown' : ''}</span>
+    </div>
+    <div class="card tbl-wrap"><table class="scanlist"><thead><tr><th>Published</th><th></th><th>Access</th><th>Byline</th><th>Title</th><th class="r">Forecasts</th></tr></thead><tbody>${rows}</tbody></table></div>
+  </section>`;
+}
+function bindScan() {
+  const on = (id, k, ev = 'onchange', get = e => e.target.value) => { const el = document.getElementById(id); if (el) el[ev] = e => { state[k] = get(e); render(); }; };
+  on('sOutlet', 'scanOutlet'); on('sAccess', 'scanAccess'); on('sOnly', 'scanOnly', 'onchange', e => e.target.checked);
+  const s = document.getElementById('sText');
+  if (s) s.onchange = e => { state.scanText = e.target.value; render(); };
+}
+
+/* ---------- method: the codebook, rendered from data ---------- */
+function codebookTable() {
+  const sc = k => SCALES[k].p;
+  const row = r => `<tr><td class="nowrap"><span class="chip rule ${r.class}">${minus(r.code)}</span></td><td><b>${esc(r.label)}</b><div class="small muted">${esc(r.text)}</div>${r.cues ? `<div class="cueword">${r.cues.map(c => /^[a-zäöü]/i.test(c) && !/^the /.test(c) ? '„' + esc(c) + '“' : esc(c)).join(', ')}</div>` : ''}</td>
+    <td class="r num">${lvTxt(r.level)}</td><td class="r num val"><b>${sc('standard')[r.level + 3]} %</b></td><td class="r num muted">${sc('compressed')[r.level + 3]} %</td><td class="r num muted">${sc('extended')[r.level + 3]} %</td></tr>`;
+  const head = `<thead><tr><th>Rule</th><th>Meaning · cue words</th><th class="r">Level</th><th class="r">Standard</th><th class="r">Compressed</th><th class="r">Extended</th></tr></thead>`;
+  return `<h3>C · cue words in the outlet's text</h3><div class="tbl-wrap card"><table>${head}<tbody>${CB.rules.filter(r => r.class === 'cue').map(row).join('')}</tbody></table></div>
+  <h3 style="margin-top:16px">P · fact patterns, used only when no cue word applies</h3><div class="tbl-wrap card"><table>${head}<tbody>${CB.rules.filter(r => r.class === 'pattern').map(row).join('')}</tbody></table></div>`;
+}
+
+function pageMethod() {
+  const nCue = F.filter(f => f.cls === 'cue').length;
+  return `<div class="prose">
+  <h1>Method</h1>
+  <p class="lede">Every probability on this site is the output of a fixed rule applied to one statement in one article. The rules are the same for every outlet and are published below, so a single reading can be wrong, but not in a way that favours one outlet over another.</p>
+  <h2 class="section">1 · Scan</h2>
+  <p>On 12 Dec 2026 the homepages of ten outlets were read and their linked article pages fetched where the site allowed it. Round 1 (about 20:40 CET): DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2 (about 21:30 CET): WELT, as requested, plus four outlets chosen by a stated rule: the two largest German news sites by reach (t-online, FOCUS online), the public broadcaster's news site (tagesschau.de), and taz, so that the left end of the spectrum is covered. n-tv.de was the runner-up. Only openly visible text is used. SZ article pages were blocked by a bot check, which was not bypassed; SZ enters through its RSS teasers and open agency pages. The <a href="#/scan">scan log</a> lists every article.</p>
+
+  <h2 class="section">2 · From an article to a probability</h2>
+  <ol>${CB.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+  <p>The coder is a language model (Claude) working through these steps; it writes a paraphrase of the coded statement, the rule, the cue word and any adjustment. The build script computes the level from the rule and the adjustments and checks that every reading points to exactly one article in the scan log. ${nCue} of ${F.length} readings rest on a cue word; the rest on a fact pattern.</p>
+
+  <h2 class="section">3 · The codebook (version ${esc(CB.version)})</h2>
+  <p>Seven levels, mapped to fixed probabilities. The standard scale is used for every number on the site; the two other scales are robustness checks, selectable on the <a href="#/checks">checks page</a> and on the overview.</p>
+  ${codebookTable()}
+  <h3 style="margin-top:16px">Adjustments</h3>
+  <ul>${CB.adjustments.map(a => `<li><b>${a.code} ${esc(a.label)}.</b> ${esc(a.text)}</li>`).join('')}</ul>
+  <h3 style="margin-top:16px">Why these numbers</h3>
+  <p>People read verbal probability words in fairly stable, roughly linear ways, but with wide individual spread. The scale follows four sources:</p>
+  <ul>${CB.anchors.map(a => `<li><b>${esc(a.ref)}.</b> ${esc(a.use)}</li>`).join('')}</ul>
+  <p class="sub">The Kent and ICD 203 values are given as widely reported; they were not checked against the original documents in this pilot.</p>
+  <p>The scale stops at 5 and 95 %: newspaper language rarely supports more, and a wrong 95 % already costs about −330 points.</p>
+
+  <h2 class="section">4 · Same question?</h2>
+  <p>Statements are mapped to one question when they bear on the same event with the same resolution, however they phrase it. Close neighbours stay separate when they can resolve differently: Heil's election (Q02) and the timing of a co-chair nomination (Q03); a ceasefire (Q06) and a prisoner exchange (Q07). Each question page shows its matching judgement and the articles considered but not coded.</p>
+
+  <h2 class="section">5 · Scoring</h2>
+  <p>For the outcome that occurs, with p the forecaster's probability of that outcome, clamped to [0.001, 0.999]:</p>
+  <span class="formula">score = 100 × (1 + log₂ p)</span>
+  <p>A confident correct forecast earns about +100, 50 % earns 0, and a confident wrong forecast earns about −900 (−330 at the codebook's 95 % cap). The rule is symmetric, so how a question is phrased (YES or NO) does not change anyone's score.</p>
+  <span class="formula">relative = 100 × (log₂ p − log₂ p̄)</span>
+  <p>p̄ is the consensus: the mean of the outlets' standing forecasts on that question, one vote per outlet, so five articles averaging 25 % make 25 % worth 0 points. It exists only where at least two outlets forecast the question. An outlet's standing forecast is the mean, over its bylines, of each byline's latest reading; a journalist's is their latest reading.</p>
+
+  <h2 class="section">6 · Attribution</h2>
+  <p>Named authors are credited as journalists, every co-author in full. Agency credits (dpa, AFP, Reuters, epd, KNA, SID) and desk credits (“DER SPIEGEL”, “WELT”, “tagesschau.de”, “FOCUS-online-Redaktion”, ARD studios) count for the outlet only.</p>
+
+  <h2 class="section">7 · Safeguards against bias, and what is still missing</h2>
+  <ul>
+    <li><b>In place:</b> one fixed scale; levels computed, not typed; mirrored cues for opposite events; a precedence rule for articles with several statements; a log of articles considered and not coded; coder flags where the rule seems to misread an article (the rule's value still stands); a hash of the coded files; robustness scales and a strict variant. All are shown on the <a href="#/checks">checks page</a>.</li>
+    ${SECOND ? `<li><b>Blind second coder:</b> every reading was coded again from the article text with outlet and bylines masked. Agreement on the levels: Krippendorff's α ${SECOND.stats.alpha_interval.toFixed(2)} (95 % interval ${SECOND.stats.alpha_interval_ci.map(x => x.toFixed(2)).join('–')}); ${SECOND.stats.p_outlet >= 0.05 && SECOND.stats.p_outlet_conf >= 0.05 ? 'no outlet stands out in direction or confidence' : 'the gap between the codings differs between outlets more than chance would explain'}. Both coders are the same language model, so a human coder on a sample is the stronger test still to come. Details on the <a href="#/checks">checks page</a>.</li>`
+    : `<li><b>Missing:</b> a second coder who does not see the outlet's name, and an agreement statistic (Krippendorff's α) on the levels. Until then, the coding is one coder's application of the rules.</li>`}
+    <li><b>Question selection:</b> questions come from what the articles bear on. Outlets that write fewer forward-looking statements get fewer questions, not lower scores; outlets with more paywalled text enter more often through teasers.</li>
+    <li><b>Timing:</b> later articles know more. A fair comparison needs time-weighted scoring, which this pilot does not do.</li>
+    <li><b>Scope:</b> one evening of articles; no question has resolved. The data are not evidence about any outlet or journalist.</li>
+  </ul>
+
+  <h2 class="section">8 · Reproduce</h2>
+  <p><code>data/codebook.json</code> holds the rules and scales; <code>data/questions.json</code> the questions with their derivation notes; <code>data/forecasts.json</code> the coded readings; <code>data/exclusions.json</code> the selection log. <code>pipeline/build_scanlog.py</code> builds the scan log, <code>pipeline/build_app_data.py</code> computes the levels and writes <code>app/data.js</code>. To resolve a question, set <code>outcome</code> (1 or 0) in <code>questions.json</code> and rebuild.</p>
+  </div>`;
+}
+
+/* ---------- checks: is the measure biased? ---------- */
+const VARIANTS = [['standard', false, 'first'], ['compressed', false, 'first'], ['extended', false, 'first'],
+  ['standard', true, 'first'], ['compressed', true, 'first'], ['extended', true, 'first'],
+  ['standard', false, 'second'], ['standard', true, 'second']]
+  .map(([scale, strict, coder]) => ({ scale, strict, coder })).filter(v => SECOND || v.coder === 'first');
+const varHead = (first, last) => `<tr><th rowspan="2">${first}</th><th class="grp" colspan="3">First coder, all readings</th><th class="grp" colspan="3">First coder, strict</th>${SECOND ? '<th class="grp" colspan="2">Second coder, blind</th>' : ''}<th rowspan="2" class="${last === 'Range' ? 'r' : ''}">${last}</th></tr>
+  <tr>${VARIANTS.map(v => `<th class="r">${v.coder === 'second' ? (v.strict ? 'Strict' : 'All') : SCALES[v.scale].label}</th>`).join('')}</tr>`;
+
+/* codebook 1.1 adoption test: two fresh blind coders under the draft, compared with each other */
+function test11Section() {
+  const T = T11.test, B = T11.baseline_1_0, C = T11.criteria, p100 = x => x == null ? '—' : `${Math.round(x * 100)} %`;
+  const ci = (a, c) => `${a.toFixed(2)} <span class="muted">(${c[0].toFixed(2)}–${c[1].toFixed(2)})</span>`;
+  const row = (k, label, now, base) => `<tr><td><b>${k}</b> ${esc(label)}</td><td class="r num val">${now}</td><td class="r num">${base}</td><td class="r">${C[k].ok ? 'met' : '<b class="miss">not met</b>'}</td></tr>`;
+  const crit = `<div class="tbl-wrap"><table><thead><tr><th>Criterion, fixed before coding</th><th class="r">1.1: coder A vs B</th><th class="r">1.0: first vs blind second</th><th class="r">Result</th></tr></thead><tbody>
+    ${row('C1', 'α on the levels ≥ 0.83, lower end of interval > 0.667', ci(T.alpha, T.alpha_ci), ci(B.alpha, B.alpha_ci))}
+    ${row('C2', 'same level on fact-pattern readings ≥ 70 %', `${p100(T.pattern_exact)} <span class="muted">of ${T.n_pattern}</span>`, `${p100(B.pattern_exact)} <span class="muted">of ${B.n_pattern}</span>`)}
+    ${row('C3', 'agreement on A2 and on A3 ≥ 85 % each', `${p100(T.a2)} · ${p100(T.a3)}`, `${p100(B.a2)} · <span class="muted">no A3</span>`)}
+    ${row('C4', 'no outlet tilt (p ≥ 0.05, direction and confidence)', `p = ${T.p_direction.toFixed(2)} · ${T.p_confidence.toFixed(2)}`, `p = ${B.p_direction.toFixed(2)} · ${B.p_confidence.toFixed(2)}`)}
+    ${row('C5', 'both code or both exclude ≥ 85 %', p100(T.inclusion), p100(B.inclusion))}
+  </tbody></table></div>`;
+  const failed = Object.keys(C).filter(k => !C[k].ok);
+  const verdict = T11.adopted
+    ? 'All five criteria hold. Codebook 1.1 can be adopted with its own freeze; its readings would count only for questions that close after that freeze, and the frozen 1.0 readings stay as they are.'
+    : `Criteria ${failed.join(', ')} ${failed.length > 1 ? 'are' : 'is'} not met, so codebook 1.1 is not adopted. Codebook 1.0 stays in force and every reading on this site remains a 1.0 reading.`;
+  const cons = T11.consensus, qids = Object.keys(cons.A_1_1).filter(q => cons.first_1_0[q] != null && cons.second_1_0[q] != null && cons.B_1_1[q] != null);
+  const spread = q => { const v = [cons.first_1_0[q], cons.second_1_0[q], cons.A_1_1[q], cons.B_1_1[q]]; return Math.max(...v) - Math.min(...v); };
+  const consRows = qids.sort((a, b) => spread(b) - spread(a)).map(q => `<tr><td><a href="#/q/${q}">${esc(Q[q].title)}</a></td>${['first_1_0', 'second_1_0', 'A_1_1', 'B_1_1'].map(k => `<td class="r num">${Math.round(cons[k][q])} %</td>`).join('')}<td class="r num val">${Math.round(spread(q))}</td></tr>`).join('');
+  const FB = Object.fromEntries(F.map(f => [f.id, f]));
+  const cell = x => `${codeChip(x.rule)}${x.level != null ? ` <b class="val num">${SCALES.standard.p[x.level + 3]} %</b>` : ''}${(x.adjust || []).map(a => ` <span class="chip">${a}</span>`).join('')}<div class="muted small" style="margin-top:4px">${esc(x.statement || x.exclude_reason || '')}</div>`;
+  const dRows = Object.entries(T11.differ).map(([id, d]) => { const f = FB[id]; return f ? `<tr><td><a href="#/q/${f.q}">${esc(Q[f.q].title)}</a><div class="small">${outletLink(f.outlet)} · ${fmtD(f.date)}</div></td><td>${cell(d.A)}</td><td>${cell(d.B)}</td></tr>` : ''; }).join('');
+  return `<section class="section card">
+    <div class="section-head"><h3>Codebook 1.1 adoption test</h3><span class="muted small">Plan fixed ${esc(T11.plan_fixed)} · compared ${esc(T11.created)}</span></div>
+    <p class="small">${esc(T11.design)} The criteria, the comparison script and hashes of every input were recorded before either coder started. The 1.0 column applies the same script to the two 1.0 codings above.</p>
+    <p class="small"><b>${T11.adopted ? 'Adopted.' : 'Not adopted.'}</b> ${verdict}</p>
+    ${crit}
+    <div class="tiles" style="margin-top:12px">
+      <div class="tile"><div class="v">${p100(T.exact)}</div><div class="l">same level, ${T.n_pairs} readings both coded (1.0: ${p100(B.exact)})</div></div>
+      <div class="tile"><div class="v">${p100(T.within1)}</div><div class="l">within one level (1.0: ${p100(B.within1)})</div></div>
+      <div class="tile"><div class="v">${T.mean_abs_p.toFixed(1)}</div><div class="l">mean gap in percentage points (1.0: ${B.mean_abs_p.toFixed(1)})</div></div>
+      <div class="tile"><div class="v">${T.excluded_1} · ${T.excluded_2}</div><div class="l">readings coder A and coder B found no statement in, of ${F.length}</div></div>
+    </div>
+    <h3 style="margin-top:16px">Consensus under each coding</h3>
+    <div class="tbl-wrap"><table><thead><tr><th>Question</th><th class="r">1.0 first</th><th class="r">1.0 blind</th><th class="r">1.1 A</th><th class="r">1.1 B</th><th class="r">Range</th></tr></thead><tbody>${consRows}</tbody></table></div>
+    <p class="sub" style="margin-top:8px">Standard scale, all readings, one vote per outlet. Only the 1.0 first coding is used on the rest of the site.</p>
+    ${dRows ? `<h3 style="margin-top:16px">Where A and B part by two levels or more, or one excludes</h3>
+    <div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Coder A</th><th>Coder B</th></tr></thead><tbody>${dRows}</tbody></table></div>` : ''}
+  </section>`;
+}
+
+/* blind second coder: agreement with the first coder */
+function secondSection() {
+  const S = SECOND.stats, fmt2 = x => (x < 0 ? '−' : '') + Math.abs(x).toFixed(2), sgn = x => (x > 0.005 ? '+' : x < -0.005 ? '−' : '±') + Math.abs(x).toFixed(2);
+  const a = S.alpha_interval, ci = S.alpha_interval_ci;
+  const verdict = a >= 0.8 && ci[0] >= 0.8 ? 'This meets the bar Krippendorff sets for reliable data (0.8).'
+    : a >= 0.8 ? `The estimate meets the bar Krippendorff sets for reliable data (0.8), but the interval reaches down to ${ci[0].toFixed(2)}, so these ${S.n_pairs} readings do not yet establish it.`
+    : a >= 0.667 ? 'This is above the floor Krippendorff names for tentative conclusions (0.667) but below his bar for reliable data (0.8).'
+      : 'This is below the floor Krippendorff names for tentative conclusions (0.667).';
+  const outs = OIDS.filter(o => S.by_outlet[o]);
+  const D = Math.max(1, Math.ceil(2 * Math.max(...outs.map(o => Math.abs(S.by_outlet[o].mean) + 2 * (S.by_outlet[o].se || 0)))) / 2);
+  const t = x => (x + D) / (2 * D);
+  const rows = outs.map(o => {
+    const g = S.by_outlet[o], lo = t(g.mean - 2 * (g.se || 0)), hi = t(g.mean + 2 * (g.se || 0));
+    return `<div>${outletLink(o)}</div><div><div class="strip" style="height:30px"><i class="gl" style="left:${xCss(0)}"></i><i class="gl mid" style="left:${xCss(0.5)}"></i><i class="gl" style="left:${xCss(1)}"></i>
+      <i class="wh" style="left:${xCss(lo)};width:calc(${(hi - lo).toFixed(4)} * (100% - ${2 * SPAD}px))"></i>
+      <span class="mk" tabindex="0" style="left:${xCss(t(g.mean))};top:15px" data-tip="${esc(`${OUT[o].short}: first minus second coder ${sgn(g.mean)} levels on average over ${g.n} readings; same level in ${Math.round(g.exact * 100)} %. Whisker: ±2 standard errors.`)}"><img src="${esc(OUT[o].logo)}" alt="${esc(OUT[o].short)}"></span></div></div>
+      <div class="v val">${sgn(g.mean)}</div><div class="v val">${sgn(g.conf)}</div><div class="v muted">${g.n}</div>`;
+  }).join('');
+  const multi = QS.filter(q => standing(q.id, { scale: 'standard', strict: false, coder: 'first' }).nOut > 1);
+  const cd = multi.map(q => ({ q, c1: standing(q.id, { scale: 'standard', strict: false, coder: 'first' }).consensus, c2: standing(q.id, { scale: 'standard', strict: false, coder: 'second' }).consensus }))
+    .filter(x => x.c2 != null).map(x => ({ ...x, d: Math.abs(x.c1 - x.c2) * 100 })).sort((x, y) => y.d - x.d);
+  const cdMean = mean(cd.map(x => x.d)), cdBig = cd.filter(x => x.d >= 15);
+  const hot = {};
+  [...S.big, ...S.none_items].forEach(id => { const f = F.find(x => x.id === id); if (f) hot[f.q] = (hot[f.q] || 0) + 1; });
+  const [hq, hn] = Object.entries(hot).sort((x, y) => y[1] - x[1])[0] || [];
+  const bc = S.by_class, bi = S.by_input;
+  const lessons = `<h3 style="margin-top:16px">Where the coders part</h3>
+    <ul class="small checks-list">
+      <li><b>Fact patterns more than cue words.</b> Readings resting on a cue word got the same level from both coders in ${Math.round(bc.cue.exact * 100)} % of cases, readings resting on a fact pattern in ${Math.round(bc.pattern.exact * 100)} %. Judging whether reported facts lean towards YES (P+1) or stress obstacles (P−1) leaves more room than recognising a word.</li>
+      ${bi.teaser ? `<li><b>Teasers.</b> On the ${bi.teaser.n} readings from headline and teaser, the first coder read the text ${sgn(bi.teaser.mean)} levels further towards YES and agreed on the level in ${Math.round(bi.teaser.exact * 100)} %; in ${S.none_items.filter(id => (F.find(x => x.id === id) || {}).teaser).length} more teaser readings the second coder found no statement at all. The strict variant leaves teaser readings out.</li>` : ''}
+      <li><b>The weak-inference cap.</b> The coders agree on whether A2 applies in ${Math.round(S.a2_agree * 100)} % of readings, the least of all coding decisions.</li>
+      ${hn > 1 && hq === 'Q10' ? `<li><b>One question.</b> ${hn} of the ${S.big.length + S.none_items.length} largest disagreements concern <a href="#/q/${hq}">${esc(Q[hq].title)}</a>: reports that Länder want to examine a ban were read by the first coder as a missing earlier step and by the blind coder as momentum. The codebook does not yet say how to code steps that only prepare a decision.</li>` : ''}
+    </ul>
+    <p class="sub">${T11 ? `A draft codebook 1.1 addresses these points (in the project folder: CODEBOOK_1.1_DRAFT.md). It was tested with two fresh blind coders against criteria fixed in advance; the result is in the next section.` : 'A draft codebook 1.1 addresses these points (in the project folder: CODEBOOK_1.1_DRAFT.md). It is not in force: it is adopted only if two fresh blind coders agree more under it, by criteria fixed in advance. Codebook 1.0 and its readings stay as frozen; 1.1 readings would get their own freeze and count only for questions that close after it.'}</p>`;
+  const axis = `<div class="axhead" aria-hidden="true"><span style="left:${xCss(0)}">−${D}</span><span style="left:${xCss(0.5)}">0</span><span style="left:${xCss(1)}">+${D}</span></div>`;
+  const L = CB.levels, maxc = Math.max(...Object.values(S.confusion));
+  const conf = `<table class="confusion"><thead><tr><th>First ↓ · Second →</th>${L.map(l => `<th class="r">${lvTxt(l)}</th>`).join('')}</tr></thead><tbody>${L.map(x => `<tr><th>${lvTxt(x)}</th>${L.map(y => {
+    const c = S.confusion[`${x}|${y}`];
+    return `<td class="r num${x === y ? ' diag' : ''}" style="${c ? `background:rgba(19,91,73,${(0.1 + 0.6 * c / maxc).toFixed(2)});${c / maxc > 0.5 ? 'color:#fff;' : ''}` : ''}">${c || ''}</td>`;
+  }).join('')}</tr>`).join('')}</tbody></table>`;
+  const grpTable = (title, g, label) => `<table><thead><tr><th>${title}</th><th class="r">n</th><th class="r">Same level</th><th class="r">Mean first − second</th></tr></thead><tbody>${Object.entries(g).map(([k, v]) => `<tr><td>${esc(label[k] || k)}</td><td class="r num">${v.n}</td><td class="r num">${Math.round(v.exact * 100)} %</td><td class="r num val">${sgn(v.mean)}</td></tr>`).join('')}</tbody></table>`;
+  const FB = Object.fromEntries(F.map(f => [f.id, f]));
+  const dis = [...S.big, ...S.none_items].map(id => FB[id]).filter(Boolean);
+  const v1 = { scale: 'standard', strict: false, coder: 'first' }, v2 = { ...v1, coder: 'second' };
+  const disRows = dis.map(f => `<tr><td><a href="#/q/${f.q}">${esc(Q[f.q].title)}</a><div class="small">${outletLink(f.outlet)} · ${fmtD(f.date)}</div></td>
+    <td>${ruleChip(f)} <b class="val num">${pct(pAt(f, v1))}</b><div class="muted small" style="margin-top:4px">${esc(f.evidence)}</div></td>
+    <td>${codeChip(f.second.rule)}${f.second.level != null ? ` <b class="val num">${pct(pAt(f, v2))}</b>` : ''}<div class="muted small" style="margin-top:4px">${esc(f.second.statement || '')}</div></td></tr>`).join('');
+  return `<section class="section card">
+    <div class="section-head"><h3>Blind second coder</h3><span class="muted small">Compared ${esc(SECOND.created)}</span></div>
+    <p class="small">${esc(SECOND.coder)}. ${esc(SECOND.blinding)} ${SECOND.packets ? esc(SECOND.packets) + ' ' : ''}Of the ${S.n_pairs} readings both coders coded, ${S.by_input.full ? S.by_input.full.n : 0} rest on full texts, ${S.by_input.teaser ? S.by_input.teaser.n : 0} on headline and teaser only, ${S.by_input.excerpt ? S.by_input.excerpt.n : 0} on excerpts (Zeit and FAZ: the first coder read the full text in the browser, which was not stored, so these are not a clean comparison).</p>
+    <div class="tiles">
+      <div class="tile"><div class="v">${a.toFixed(2)}</div><div class="l">Krippendorff's α on the levels, ${S.n_pairs} readings (95 % interval ${ci[0].toFixed(2)}–${ci[1].toFixed(2)})</div></div>
+      <div class="tile"><div class="v">${S.alpha_same_input.toFixed(2)}</div><div class="l">α where both coders had the same text (${S.n_same_input} full texts and teasers)</div></div>
+      <div class="tile"><div class="v">${Math.round(S.exact * 100)} %</div><div class="l">same level</div></div>
+      <div class="tile"><div class="v">${Math.round(S.within1 * 100)} %</div><div class="l">within one level</div></div>
+      <div class="tile"><div class="v">${S.mean_abs_p.toFixed(1)}</div><div class="l">mean gap in percentage points (standard scale)</div></div>
+      <div class="tile"><div class="v">${S.n_none}</div><div class="l">readings where the second coder found no statement</div></div>
+    </div>
+    <p class="small" style="margin-top:10px">${verdict} ${S.alpha_first_pass != null ? `Before the corrected packets were re-coded, α was ${S.alpha_first_pass.toFixed(2)}. ` : ''}Ordinal α: ${S.alpha_ordinal.toFixed(2)} (${S.alpha_ordinal_ci[0].toFixed(2)}–${S.alpha_ordinal_ci[1].toFixed(2)}). Same rule code in ${Math.round(S.same_rule * 100)} % of readings, same rule class (cue word or fact pattern) in ${Math.round(S.same_class * 100)} %; agreement on A1 ${Math.round(S.a1_agree * 100)} %, on A2 ${Math.round(S.a2_agree * 100)} %. Mean distance from 0 on the level scale: first coder ${S.mean_abs_level_first.toFixed(2)}, second coder ${S.mean_abs_level_second.toFixed(2)}.</p>
+    <h3 style="margin-top:16px">Did knowing the outlet tilt the first coding?</h3>
+    <p class="small">The first coder saw the outlet; the second did not. Favouring an outlet could show in two ways: reading its articles further toward YES or NO than the text supports, or reading them as more confident (further from 50 %), which the log score rewards when right and punishes when wrong. Both are tested by asking whether the gap between the coders differs more between outlets than chance would make it (permutation test, ${S.permutations.toLocaleString('en')} shuffles of the outlet labels).</p>
+    <ul class="small checks-list">
+      <li>Direction: the gaps differ across outlets ${S.p_outlet < 0.05 ? '<b>more than chance would explain</b>' : 'no more than chance would explain'} (p = ${S.p_outlet.toFixed(2)}). Overall the first coder sits ${sgn(S.mean_diff)} levels from the second.</li>
+      <li>Confidence: the gaps differ across outlets ${S.p_outlet_conf < 0.05 ? '<b>more than chance would explain</b>' : 'no more than chance would explain'} (p = ${S.p_outlet_conf.toFixed(2)}). Overall the first coder reads ${(S.mean_abs_level_first - S.mean_abs_level_second) >= 0 ? 'slightly more' : 'slightly less'} confidence into the articles (mean distance from level 0: ${S.mean_abs_level_first.toFixed(2)} against ${S.mean_abs_level_second.toFixed(2)}).</li>
+    </ul>
+    <div class="dotrows diffrows"><div class="hd">Outlet</div><div class="hd">${axis}</div><div class="hd v" data-tip="Mean of first minus second level">Toward YES</div><div class="hd v" data-tip="Mean of |first level| minus |second level|">More confident</div><div class="hd v">n</div>${rows}</div>
+    <p class="sub" style="margin-top:6px">The chart shows direction: mean difference in levels, first coder minus second, with ±2 standard errors; right of 0 means the first coder read the outlet's articles as leaning more toward YES. The next column gives the confidence gap in levels. With ${Math.min(...outs.map(o => S.by_outlet[o].n))} to ${Math.max(...outs.map(o => S.by_outlet[o].n))} readings per outlet the whiskers reach up to ±${Math.max(...outs.map(o => 2 * (S.by_outlet[o].se || 0))).toFixed(1)} levels, so a tilt of that size for a single outlet could go unnoticed.</p>
+    <p class="small" style="margin-top:10px">Effect on the consensus: on the ${cd.length} questions with two or more outlets, the consensus under the blind coder's readings differs from the first coder's by ${cdMean.toFixed(1)} points on average${cdBig.length ? `; by 15 points or more on ${cdBig.map(x => `<a href="#/q/${x.q.id}">${x.q.id}</a> (${pct(x.c1)} → ${pct(x.c2)})`).join(', ')}` : ''}. The consensus table further down shows every question.</p>
+    ${lessons}
+    <div class="grid2" style="margin-top:14px">
+      <div><h3>Levels: first coder against second coder</h3>${conf}<p class="sub" style="margin-top:6px">Counts of readings; the diagonal is agreement.</p></div>
+      <div><h3>By input and by rule class</h3>${grpTable('Text the second coder saw', S.by_input, { full: 'Full text', teaser: 'Headline and teaser', excerpt: 'Excerpt (Zeit, FAZ)' })}
+        <div style="height:12px"></div>${grpTable('First coder\'s rule class', S.by_class, { cue: 'Cue word (C)', pattern: 'Fact pattern (P)' })}</div>
+    </div>
+    ${dis.length ? `<h3 style="margin-top:16px">Largest disagreements: two levels or more, or no statement found (${dis.length})</h3>
+    <div class="tbl-wrap"><table class="readings"><thead><tr><th>Question · outlet</th><th>First coder</th><th>Second coder, blind</th></tr></thead><tbody>${disRows}</tbody></table></div>` : ''}
+  </section>`;
+}
+
+function levelHist(fs) {
+  const n = fs.length || 1, c = CB.levels.map(l => fs.filter(f => f.level === l).length);
+  const max = Math.max(...c, 1), W = 7 * 12, H = 26;
+  const bars = c.map((k, i) => `<rect x="${i * 12 + 1}" y="${H - 2 - (k / max) * (H - 6)}" width="10" height="${(k / max) * (H - 6) + 0.01}" rx="2" class="hb${CB.levels[i] === 0 ? ' mid' : ''}"><title>Level ${lvTxt(CB.levels[i])}: ${k} of ${n}</title></rect>`).join('');
+  return `<svg class="hist" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Levels −3 to +3: ${c.join(', ')}"><line x1="0" x2="${W}" y1="${H - 1.5}" y2="${H - 1.5}" class="base"/>${bars}</svg>`;
+}
+
+function pageChecks() {
+  const share = (fs, pred) => (fs.length ? Math.round(100 * fs.filter(pred).length / fs.length) + ' %' : '—');
+  const profRows = OIDS.map(o => {
+    const fs = F.filter(f => f.outlet === o);
+    const conf = mean(fs.map(f => Math.abs(pAt(f, { scale: 'standard', strict: false, coder: 'first' }) - 0.5))) * 100;
+    return `<tr><td>${outletLink(o)}</td><td class="r num">${fs.length}</td><td class="r num">${share(fs, f => f.cls === 'cue')}</td><td class="r num">${share(fs, f => f.teaser)}</td><td class="r num">${share(fs, f => f.weak)}</td><td class="r num">${share(fs, f => f.adjust.includes('A1'))}</td><td class="r num">${share(fs, f => f.rule === 'C-1')}</td><td class="r num">${fs.filter(f => f.flag).length || ''}</td>
+      <td class="r num val">${(m => (m > 0 ? '+' : m < 0 ? '−' : '') + Math.abs(m).toFixed(2))(mean(fs.map(f => f.level)))}</td><td class="r num val">${conf.toFixed(0)}</td><td>${levelHist(fs)}</td></tr>`;
+  }).join('');
+
+  const r1 = F.filter(f => f.p_free != null);
+  const dif = f => SCALES.standard.p[f.level + 3] - f.p_free;
+  const mae = mean(r1.map(f => Math.abs(dif(f))));
+  const big = r1.filter(f => Math.abs(dif(f)) >= 20).sort((a, b) => Math.abs(dif(b)) - Math.abs(dif(a)));
+  const r1Rows = OIDS.filter(o => r1.some(f => f.outlet === o)).map(o => {
+    const fs = r1.filter(f => f.outlet === o), d = mean(fs.map(dif));
+    return `<tr><td>${outletLink(o)}</td><td class="r num">${fs.length}</td><td class="r num">${mean(fs.map(f => f.p_free)).toFixed(0)} %</td><td class="r num">${mean(fs.map(f => SCALES.standard.p[f.level + 3])).toFixed(0)} %</td><td class="r num val">${(d > 0 ? '+' : d < 0 ? '−' : '±') + Math.abs(d).toFixed(1)}</td><td class="r num">${mean(fs.map(f => Math.abs(dif(f)))).toFixed(1)}</td></tr>`;
+  }).join('');
+
+  const multi = QS.filter(q => standing(q.id, VARIANTS[0]).nOut > 1).sort((a, b) => (a.closes < b.closes ? -1 : 1));
+  const consRows = multi.map(q => {
+    const cs = VARIANTS.map(v => standing(q.id, v).consensus);
+    const ok = cs.filter(c => c != null);
+    const range = ok.length ? Math.max(...ok) - Math.min(...ok) : null;
+    return `<tr><td><a href="#/q/${q.id}">${esc(q.title)}</a></td>${cs.map(c => `<td class="r num">${pct(c)}</td>`).join('')}<td class="r num val">${range == null ? '—' : Math.round(range * 100) + ' pts'}</td></tr>`;
+  }).join('');
+
+  const anyRes = nResolved() > 0;
+  let rankBlock;
+  if (!anyRes) {
+    rankBlock = `<p class="empty-note">No question has resolved, so there is no ranking to test yet. Once questions resolve, this table ranks every outlet under all ${VARIANTS.length} variants and marks outlets whose rank changes. ${nextResolutions('')} To try it now, set a test outcome on a question page (it stays in this browser and is labelled as unverified).</p>`;
+  } else {
+    const ranks = VARIANTS.map(v => {
+      const rows = scoreRows('outlet', '', v).filter(r => r.abs != null);
+      const vals = rows.map(r => r.abs);
+      return Object.fromEntries(rows.map(r => [r.id, { rank: sharedRank(r.abs, vals), abs: r.abs }]));
+    });
+    const ids = OIDS.filter(o => ranks[0][o]).sort((a, b) => ranks[0][a].rank - ranks[0][b].rank);
+    rankBlock = `<div class="tbl-wrap"><table class="variants"><thead>${varHead('Outlet', 'Stable?')}</thead><tbody>${ids.map(o => {
+      const rs = ranks.map(R => R[o] ? R[o].rank : null);
+      const stable = rs.every(x => x === rs[0]);
+      return `<tr><td>${outletLink(o)}</td>${ranks.map(R => `<td class="r num">${R[o] ? `<b>${R[o].rank}</b> <span class="val">${scoreTxt(R[o].abs)}</span>` : '—'}</td>`).join('')}<td>${stable ? 'yes' : '<b>rank changes</b>'}</td></tr>`;
+    }).join('')}</tbody></table></div>
+    <p class="sub" style="margin-top:8px">Rank (ties share a rank) and mean score per variant, on ${nResolved()} resolved question${nResolved() > 1 ? 's' : ''}${QS.some(q => isLocal(q.id)) ? ', including outcomes set locally in this browser (not verified)' : ''}. A ranking is reported only if it holds in all ${VARIANTS.length} columns.</p>`;
+  }
+
+  const fz = JB.freeze;
+  const exRows = JB.exclusions.map(x => `<tr><td>${outletLink(x.outlet)}</td><td>${x.q ? x.q.split(/,\s*/).map(id => `<a href="#/q/${id}">${id}</a>`).join(', ') : '<span class="muted">no question</span>'}</td><td><a href="${esc(A[x.article].url)}" target="_blank" rel="noopener">${esc(A[x.article].title)}</a><div class="muted small">${esc(x.reason)}</div></td></tr>`).join('');
+
+  return `<h1>Is the measure biased?</h1>
+  <p class="lede">Bias would show up as differences between outlets in how their readings were made, or as rankings that depend on arbitrary choices. This page shows both, computed from the coded data.</p>
+  ${SECOND ? '<p class="sub">A second coder, blind to outlet and byline, recoded every reading from the article text. The first section compares the two codings.</p>' : '<p class="sub">What it cannot show yet: whether a second coder, blind to the outlet, would assign the same levels.</p>'}
+  ${SECOND ? secondSection() : ''}
+  ${T11 ? test11Section() : ''}
+
+  <section class="section card">
+    <div class="section-head"><h3>Coding profile by outlet</h3><span class="muted small">All ${F.length} readings, standard scale</span></div>
+    <div class="tbl-wrap"><table><thead><tr><th>Outlet</th><th class="r">Readings</th><th class="r" data-tip="Share resting on a cue word (rules C) rather than a fact pattern (rules P)">Cue word</th><th class="r" data-tip="Only headline and teaser were open">Teaser</th><th class="r" data-tip="A2: the statement does not name the question's event or window">Weak</th><th class="r" data-tip="A1: one interested party's claim">Single source</th><th class="r" data-tip="Readings resting on 'könnte' (C−1), the noisiest class">'könnte'</th><th class="r" data-tip="Readings where the coder thinks the rule misreads the article">Flags</th><th class="r" data-tip="Mean level, −3 to +3. Depends on which questions an outlet's articles bear on, not only on tone">Mean level</th><th class="r" data-tip="Mean distance from 50 %, in percentage points">Confidence</th><th>Levels −3 … +3</th></tr></thead><tbody>${profRows}</tbody></table></div>
+    <p class="sub" style="margin-top:8px">How to read it: an outlet that is coded mostly from teasers, weak inferences or 'könnte' carries more measurement noise. Differences in mean level and confidence partly reflect which questions an outlet writes about, so they are not a bias by themselves; the relative score compares outlets on the same question only.</p>
+  </section>
+
+  <section class="section card">
+    <div class="section-head"><h3>Codebook versus the round-1 free estimates</h3><span class="muted small">${r1.length} readings of round 1</span></div>
+    <p class="small">Round 1 used free estimates by the same coder. Recoding them with the codebook changed them by <b class="val">${mae.toFixed(1)}</b> points on average; ${big.length} moved by 20 points or more. If the free estimates had favoured an outlet, its mean change would stand out here.</p>
+    <div class="tbl-wrap"><table><thead><tr><th>Outlet</th><th class="r">Readings</th><th class="r">Free estimate, mean</th><th class="r">Codebook, mean</th><th class="r">Mean change</th><th class="r">Mean absolute change</th></tr></thead><tbody>${r1Rows}</tbody></table></div>
+    ${big.length ? `<p class="small" style="margin-top:10px">Largest changes: ${big.slice(0, 6).map(f => `<a href="#/q/${f.q}">${f.q}</a> ${esc(OUT[f.outlet].short)} ${f.p_free} → ${SCALES.standard.p[f.level + 3]} %`).join('; ')}.</p>` : ''}
+  </section>
+
+  <section class="section card">
+    <div class="section-head"><h3>Consensus under other assumptions</h3><span class="muted small">${multi.length} questions with 2+ outlets</span></div>
+    <div class="tbl-wrap"><table class="variants"><thead>${varHead('Question', 'Range')}</thead><tbody>${consRows}</tbody></table></div>
+    <p class="sub" style="margin-top:8px">Standard, compressed and extended map the same levels to different probabilities; strict leaves out teaser, weak and 'könnte' readings.${SECOND ? ' The second-coder columns use the blind coder\'s levels on the standard scale.' : ''} A dash means no reading is left under that variant.</p>
+  </section>
+
+  <section class="section card">
+    <div class="section-head"><h3>Do rankings hold?</h3></div>
+    ${rankBlock}
+  </section>
+
+  <section class="section card">
+    <h3>Coding freeze</h3>
+    <p class="small">Coding last changed: <b>${esc(fz.coded)}</b>, codebook version ${esc(fz.codebook)}, before any question closed. SHA-256 of the coded files:</p>
+    <div class="kv mono">${Object.entries(fz.sha256).map(([k, v]) => `<div>${esc(k)}</div><div>${esc(v)}</div>`).join('')}</div>
+    <p class="sub" style="margin-top:8px">The freeze becomes verifiable once these hashes are stored outside this project before outcomes are known, for example in a dated email or a public commit.</p>
+  </section>
+
+  <section class="section card">
+    <div class="section-head"><h3>Selection log: articles considered and not coded</h3><span class="muted small">${JB.exclusions.length} entries, round 2</span></div>
+    <div class="tbl-wrap"><table><thead><tr><th>Outlet</th><th>Question</th><th>Article · reason</th></tr></thead><tbody>${exRows}</tbody></table></div>
+    <p class="sub" style="margin-top:8px">Round 1 kept no such log; its readings were recoded but its exclusions were not recorded.</p>
+  </section>
+
+  <section class="section card">
+    <h3>${SECOND ? 'Next tests' : 'Next test: a blind second coder'}</h3>
+    <p class="small">${SECOND ? 'Both coders are instances of the same language model, so they may share the same misreadings, and agreement between them overstates how far the codebook pins down a reading. The stronger test is a human coder on a sample, blind to the outlet, compared with both. Blinding is also imperfect: house style (for example a reporter\'s \'[outlet] knows\' or ages in brackets) can still hint at the outlet.' : 'A second, independent coder receives each article with the outlet and byline removed, applies the codebook, and the two codings are compared with Krippendorff\'s α on the levels. Until that is done, the levels are one coder\'s application of the rules.'}</p>
+  </section>`;
+}
+
+/* ---------- router ---------- */
+function render() {
+  memo.clear();
+  pilotBanner();
+  const h = location.hash.replace(/^#\/?/, '');
+  const [p, arg] = h.split('/');
+  const route = p || '';
+  document.querySelectorAll('#nav a').forEach(a => {
+    const t = a.getAttribute('href').replace(/^#\/?/, '');
+    const map = { q: 'questions', o: 'outlets', j: 'journalists', b: 'beats' };
+    a.classList.toggle('on', t === (map[route] || route));
+  });
+  let html, bind = () => {};
+  switch (route) {
+    case '': html = pageHome(); bind = bindHome; break;
+    case 'questions': html = pageQuestions(); bind = bindQuestions; break;
+    case 'q': html = pageQuestion(arg); bind = () => bindQuestion(arg); break;
+    case 'outlets': html = pageOutlets(); break;
+    case 'o': html = pageOutlet(arg); break;
+    case 'journalists': html = pageJournalists(); break;
+    case 'j': html = pageJournalist(arg); break;
+    case 'beats': html = pageBeats(); break;
+    case 'b': html = pageBeat(arg); break;
+    case 'scan': html = pageScan(); bind = bindScan; break;
+    case 'method': html = pageMethod(); break;
+    case 'checks': html = pageChecks(); break;
+    default: html = '<h1>Not found</h1><p><a href="#/">Overview</a></p>';
+  }
+  view.innerHTML = html;
+  bind();
+}
+let lastRoute = '';
+window.addEventListener('hashchange', () => {
+  render();
+  const r = location.hash.split('/')[1] || '';
+  if (r !== lastRoute) window.scrollTo(0, 0);
+  lastRoute = r;
+});
+
+/* ---------- tooltip ---------- */
+const tip = document.getElementById('tip');
+function showTip(el, x, y) {
+  tip.textContent = el.getAttribute('data-tip');
+  tip.hidden = false;
+  const r = tip.getBoundingClientRect();
+  tip.style.left = Math.max(8, Math.min(window.innerWidth - r.width - 8, x + 12)) + 'px';
+  tip.style.top = (y + 16 + r.height > window.innerHeight ? y - r.height - 10 : y + 16) + 'px';
+}
+document.addEventListener('mousemove', e => {
+  const el = e.target.closest && e.target.closest('[data-tip]');
+  if (el) showTip(el, e.clientX, e.clientY); else tip.hidden = true;
+});
+document.addEventListener('focusin', e => {
+  const el = e.target.closest && e.target.closest('[data-tip]');
+  if (el) { const b = el.getBoundingClientRect(); showTip(el, b.left + b.width / 2, b.bottom); }
+});
+document.addEventListener('focusout', () => { tip.hidden = true; });
+
+render();

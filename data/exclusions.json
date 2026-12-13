@@ -1,0 +1,110 @@
+[
+ {
+  "outlet": "welt",
+  "art": "article6b1d9a166249ab6fd155d455",
+  "q": "Q01, Q02",
+  "reason": "Second copy of the same agency text in another regional section; the later copy was coded once."
+ },
+ {
+  "outlet": "welt",
+  "art": "g-eines-verbotsverfahrens-waere-schlecht",
+  "q": "Q10",
+  "reason": "Opinion piece argues against a ban; no statement on whether an application will be filed."
+ },
+ {
+  "outlet": "welt",
+  "art": "spitzenteams-gehen-am-stock",
+  "q": "Q31",
+  "reason": "Lists Urbig among injured players; nothing on the Hoffenheim match."
+ },
+ {
+  "outlet": "welt",
+  "art": "will-beziehungen-zu-washington-vertiefen",
+  "q": "Q12",
+  "reason": "About foreign relations, not the coalition's survival."
+ },
+ {
+  "outlet": "welt",
+  "art": "arum-wir-netanjahu-noch-vermissen-werden",
+  "q": "Q12",
+  "reason": "About Netanyahu's legacy; no statement on the new government's survival."
+ },
+ {
+  "outlet": "welt",
+  "art": "rechnet-mit-einem-afd-kanzler",
+  "q": null,
+  "reason": "A survey of the public, not the outlet's forecast; no question derived."
+ },
+ {
+  "outlet": "taz",
+  "art": "!6234377",
+  "q": "Q12",
+  "reason": "About policy direction (occupation, settlements), not survival."
+ },
+ {
+  "outlet": "taz",
+  "art": "!6237622",
+  "q": "Q12",
+  "reason": "About policy direction, not survival."
+ },
+ {
+  "outlet": "taz",
+  "art": "!6237748",
+  "q": "Q16",
+  "reason": "Written before the Bundestag vote; nothing on the Bundesrat (coded for Q17 only)."
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "sa-israel-beziehungen-trump-eisenkot-100",
+  "q": "Q12",
+  "reason": "Trump's praise and invitation; no statement on survival."
+ },
+ {
+  "outlet": "tonline",
+  "art": "id_101574064",
+  "q": "Q08",
+  "reason": "Reports the resignation and the caretaker mandate; no statement on elections."
+ },
+ {
+  "outlet": "tonline",
+  "art": "id_101572778",
+  "q": "Q27",
+  "reason": "On the cap's small effect; no statement on its start date."
+ },
+ {
+  "outlet": "tonline",
+  "art": "id_101571128",
+  "q": "Q24",
+  "reason": "On the budget deal and a shutdown in spring; nothing on impeachment."
+ },
+ {
+  "outlet": "tonline",
+  "art": "id_101573840",
+  "q": null,
+  "reason": "Possible plant shutdowns at Leuna from January; not turned into a question because 'shutdowns of plants' cannot be resolved cleanly."
+ },
+ {
+  "outlet": "tonline",
+  "art": "id_101564812",
+  "q": null,
+  "reason": "French election 2027: reports poll results only; no forecast statement by the outlet."
+ },
+ {
+  "outlet": "focus",
+  "art": "63a7444b-d6cc-4f8b-82c7-5e1af31d8352",
+  "q": "Q08",
+  "reason": "Reports the resignation; no statement on elections."
+ },
+ {
+  "outlet": "focus",
+  "art": "d17252a3-eccd-460c-b402-165d91f51083",
+  "q": "Q31",
+  "reason": "Mentions Neuer's and Kane's injuries, not Urbig."
+ },
+ {
+  "outlet": "focus",
+  "art": "205036c7-5720-4582-9bd8-2b2006edfac6",
+  "q": "Q03",
+  "reason": "Coded for Q01 and Q02; no statement on when the proposal comes."
+ }
+]
