@@ -301,7 +301,7 @@ function pageHome() {
   <div class="tiles">
     <div class="tile"><div class="v">${JB.articles.length}</div><div class="l">articles in the scan log (${LIVE && LIVE.runs.length ? 'since 9 Dec' : '9–12 Dec'})</div></div>
     <div class="tile"><div class="v">${usedArts}</div><div class="l">articles that imply a forecast</div></div>
-    <div class="tile"><div class="v">${QS.length}</div><div class="l">questions, at least 6 per outlet</div></div>
+    <div class="tile"><div class="v">${QS.length}</div><div class="l">questions, at least ${Math.min(...OIDS.map(o => QS.filter(q => q.outlets.includes(o)).length))} per outlet</div></div>
     <div class="tile"><div class="v">${multi.length}</div><div class="l">covered by 2+ outlets</div></div>
     <div class="tile"><div class="v">${nResolved()}</div><div class="l">resolved</div></div>
   </div>
