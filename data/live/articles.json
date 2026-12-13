@@ -1,1 +1,677 @@
-[]
+[
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
+  "title": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-12T23:44",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-001"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/politik/spd-politiker-werben-fuer-burkhard-jung-als-co-parteichef-a-a6d49d88-3791-494a-8dff-16e307f5ee50#ref=rss",
+  "title": "SPD-Vorsitz: Politiker werben für Burkhard Jung als Co-Parteichef",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-13T00:26",
+  "access": "paid",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-002"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/video6b1e39438324fcf23b742779/lauterbach-und-jung-neue-konkurrenz-fuer-hubertus-heil-im-rennen-um-spd-vorsitz.html",
+  "title": "Neue Konkurrenz für Hubertus Heil im Rennen um SPD-Vorsitz",
+  "authors": [],
+  "date": "2026-12-13T07:46",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-003"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/die-debatte/der-anfang-vom-ende-der-schwarz-roten-koalition-leser-ueber-manuela-schwesigs-kandidatur-fuer-spd-bundesvorsitz_235ecf57-9640-47f5-9814-4d2da27f612a.html",
+  "title": "„Der Anfang vom Ende der schwarz-roten Koalition“ – Leser über Manuela Schwesigs Kandidatur für SPD-Bundesvorsitz",
+  "authors": [
+   "Fabienne Rzitki"
+  ],
+  "date": "2026-12-13T08:24",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-004"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-wie-die-spd-chefin-ihren-weg-nach-oben-freikaempfte-accg-201745348.html",
+  "title": "Designierte SPD-Chefin: Die Empörung im Fall Lea-Sophie machte Schwesig bekannt",
+  "authors": [
+   "Julian Staib, Hamburg"
+  ],
+  "date": "2026-12-13T09:31",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-005"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/schwesig-gegen-weidel-das-geheime-kanzler-duell-um-die-merz-nachfolge-6b1d793afac9e9a9dd41e64a",
+  "title": "Duell um die Merz-Nachfolge - Sehen wir hier die nächste Kanzlerin?",
+  "authors": [
+   "Angelika Hellemann",
+   "Peter Tiede"
+  ],
+  "date": "2026-12-13T11:20",
+  "access": "paid",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-006"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/unterhaltung/tv/id_101574312/manuela-schwesig-bremst-johannes-b-kerner-im-zdf-aus-spd-zukunft-offen.html",
+  "title": "Manuela Schwesig bremst Johannes B. Kerner im ZDF aus – SPD-Zukunft offen",
+  "authors": [
+   "Ricarda Heil",
+   "t-online"
+  ],
+  "date": "2026-12-13T11:23",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-007"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Wer-wird-SPD-Parteivorsitzender/!6238072/",
+  "title": "Wer wird SPD-Parteivorsitzender?: Ihr linker, linker Platz ist frei",
+  "authors": [
+   "Kersten Augustin"
+  ],
+  "date": "2026-12-13T11:41",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-008"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/wer-wird-neuer-co-chef-der-spd-schwesig-muss-in-nrw-suchen_e463cf41-7161-4deb-bae2-168474d65807.html",
+  "title": "Wer wird neuer Co-Chef der SPD? Schwesig muss in NRW suchen",
+  "authors": [
+   "Ulrich Reitz"
+  ],
+  "date": "2026-12-13T11:54",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-009"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/article6b1e749bf3313e1952cca4e2/klingbeil-nachfolge-spd-mitglieder-bringen-ex-gesundheitsminister-karl-lauterbach-fuer-den-parteivorsitz-ins-spiel.html",
+  "title": "SPD-Mitglieder bringen Ex-Gesundheitsminister Karl Lauterbach für den Parteivorsitz ins Spiel",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-13T12:10",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-010"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-muss-den-machtkampf-in-der-spd-eindaemmen-accg-201770927.html",
+  "title": "Parteivorsitz: Bis Mittwoch muss Schwesig das Chaos in der SPD sortieren",
+  "authors": [
+   "Mona Jaeger, Berlin"
+  ],
+  "date": "2026-12-13T13:06",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-011"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238073/",
+  "title": "+++ Nachrichten im Ukraine-Krieg +++: Videoschalte mit Putin bei G20",
+  "authors": [],
+  "date": "2026-12-13T09:37",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-012"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/video6b1e64508324fcf23b742a89/gipfeltreffen-in-miami-trump-empfaengt-die-welt-in-seinem-golfhotel-ukraine-krieg-nur-nebensache.html",
+  "title": "Trump empfängt die Welt in seinem Golfhotel – Ukraine-Krieg nur Nebensache",
+  "authors": [],
+  "date": "2026-12-13T10:59",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-013"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b1dff91d86eb1fbaaa1854f/treffen-in-florida-putin-nimmt-per-zoom-an-g-20-gipfel-teil-aussenminister-lawrow-reist-nach-miami.html",
+  "title": "Putin nimmt per Zoom an G-20-Gipfel teil – Außenminister Lawrow reist nach Miami",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-13T03:25",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-014"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325.html",
+  "title": "Liveblog Ukrainekrieg: Putin nimmt virtuell an G-20-Gipfel teil, Selenskyj nicht eingeladen",
+  "authors": [],
+  "date": "2026-12-13T03:32",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-015"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/g20-wladimir-putin-nimmt-laut-donald-trump-virtuell-an-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b#ref=rss",
+  "title": "G20: Wladimir Putin nimmt laut Donald Trump virtuell an Gipfel teil",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-13T03:33",
+  "access": "paid",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-016"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/g20-gipfel-in-miami-putin-schaltet-sich-per-video-zu-6b1e03e08324fcf23b7425a3",
+  "title": "G20-Gipfel bei Trump - Putin schaltet sich nur per Video zu",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-13T04:56",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-017"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
+  "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-13T09:28",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-018"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/belgiens-regierung-scheitert-am-haushalt_dc9d2dc4-d7e7-4975-b053-1611fc103326.html",
+  "title": "Belgiens Regierung scheitert am Haushalt",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-13T02:18",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-019"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Belgiens-Premier-de-Wever-tritt-zurueck/!6238123/",
+  "title": "Belgiens Premier de Wever tritt zurück: Politische Gräben und ein ratloser König",
+  "authors": [
+   "Eric Bonse"
+  ],
+  "date": "2026-12-13T13:42",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-020"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/machtantritt-eklats-haushaltssperre-siegmunds-verrueckte-erste-woche-6b1be0edea65d5dab7cfb074",
+  "title": "Protokoll seiner ersten Tage - Die verrückte Siegmund-Woche",
+  "authors": [
+   "Michael Engelberg",
+   "Josef Forster",
+   "Uwe Freitag",
+   "Peter Tiede",
+   "Burkhard Uhlenbroich",
+   "Moritz J. Müller",
+   "Nadja Aswad",
+   "Peter Hell",
+   "Frank Schneider"
+  ],
+  "date": "2026-12-13T12:11",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-021"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/article6b1bdc9eab5ac9bfce4ce009/pruefung-von-verbotsverfahren-die-afd-ist-so-gross-dass-man-sie-nicht-mehr-verbieten-kann.html",
+  "title": "„Die AfD ist so groß, dass man sie nicht mehr verbieten kann“",
+  "authors": [
+   "Ricarda Breyton",
+   "Jan Alexander Casper"
+  ],
+  "date": "2026-12-13T06:59",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-022"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/boris-rhein-warnt-vor-afd-verbotsverfahren-wir-waeren-fuenf-jahre-im-blindflug-6b1c0f35496b28e5683f2667",
+  "title": "Boris Rhein warnt vor AfD-Verbotsverfahren - „Wir wären fünf Jahre im Blindflug“",
+  "authors": [],
+  "date": "2026-12-13T07:16",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-023"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/rhein-warnt-vor-blindflug-durch-afd-verbotsverfahren_7b8e7b98-f175-430a-a536-269229e8bdeb.html",
+  "title": "Rhein warnt vor „Blindflug“ durch AfD-Verbotsverfahren",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-13T07:31",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-024"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/cdu-mann-boris-rhein-ueber-merz-markus-soeder-und-ein-afd-verbot-6b1c0bd3c7eb3296e00ea95a",
+  "title": "Hessens Ministerpräsident im Interview - Für Boris Rhein sind die V-Männer in der AfD das wahre Problem",
+  "authors": [
+   "Jan W. Schäfer",
+   "Lisa Windolph"
+  ],
+  "date": "2026-12-13T13:39",
+  "access": "paid",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-025"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/video6b1e61baab23a283f86b3f54/afd-verbotspruefung-nach-machtwechsel-in-sachsen-anhalt-ricarda-breyton-erklaert-warum-die-politik-jetzt-unter-zeitdruck-steht.html",
+  "title": "„Wer etwas machen will, der muss es eigentlich jetzt tun“ – Breyton über AfD-Verbot",
+  "authors": [],
+  "date": "2026-12-13T10:44",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-026"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/bvb-erster-aber-was-ist-mit-den-bossen-los-6b1d7c3ac406446a2f004528",
+  "title": "Lage der Liga - Erster! Aber was ist mit den BVB-Bossen los?",
+  "authors": [
+   "Walter M. Straten"
+  ],
+  "date": "2026-12-13T08:00",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-027"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/borussia-dortmund-feiert-fein-fuss-joey-veerman-6b1d9c57c406446a2f004729",
+  "title": "BVB thront weiter an der Spitze - Dortmund feiert Fein-Fuß Veerman",
+  "authors": [
+   "Jörg Weiler",
+   "Yannick Hüber"
+  ],
+  "date": "2026-12-13T11:52",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-028"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/sport/bundesliga-bvb-tabellenfuehrer-fc-augsburg-li.3595388",
+  "title": "Tabellenführer der Bundesliga: Dortmund schafft unumstößliche Fakten",
+  "authors": [
+   "Von Freddie Röckenhaus, Dortmund"
+  ],
+  "date": "2026-12-13T13:21",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-029"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/hertha-bsc-hinrundenmeister-aber-langsam-geht-hertha-die-puste-aus-6b1e472bd86eb1fbaaa187e7",
+  "title": "Hinrunden-Meister mit links - Überragender Erster! Aber geht Hertha langsam die Puste aus?",
+  "authors": [
+   "Carsten Priefer"
+  ],
+  "date": "2026-12-13T12:47",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-030"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/darmstadt-98-kohfeldt-lobt-hertha-beste-elf-die-ich-gesehen-habe-6b1e6cafab23a283f86b4060",
+  "title": "Nach Darmstadts 1:1 in Berlin - Trainer Kohfeldt mit Liebeserklärung an Hertha",
+  "authors": [
+   "Ulrika Sickenberger"
+  ],
+  "date": "2026-12-13T11:54",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-031"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/kinderlose-und-gutverdiener-zahlen-durch-die-pflegereform-kuenftig-mehr-auch-bei-pflegegrad-1-verhinderungspflege-und-mitversicherung-aendern-sich-die-regeln_67eabf1e-b7b7-4f99-9e1e-a629bc57f10b.html",
+  "title": "Kinderlose und Gutverdiener zahlen durch die Pflegereform künftig mehr, auch bei Pflegegrad 1, Verhinderungspflege und Mitversicherung ändern sich die Regeln",
+  "authors": [
+   "Hannah Petersohn"
+  ],
+  "date": "2026-12-13T09:01",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-032"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/die-debatte/immer-weniger-leistungen-fuer-immer-mehr-geld-leserdebatte-ueber-hoehere-beitraege-zur-pflegeversicherung_37568510-d0e9-4a63-8a20-d86cda0c1e5d.html",
+  "title": "„Immer weniger Leistungen für immer mehr Geld“ – Leserdebatte über höhere Beiträge zur Pflegeversicherung",
+  "authors": [
+   "Alexander Schiechel"
+  ],
+  "date": "2026-12-13T08:24",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-033"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/reformen/wer-angehoerige-pflegt-muss-sich-auf-weniger-geld-einstellen_c109faf6-569c-4275-8aa8-d8a618df4704.html",
+  "title": "Wer Angehörige pflegt, muss sich auf weniger Geld einstellen",
+  "authors": [
+   "Christoph Sackmann"
+  ],
+  "date": "2026-12-13T10:11",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-034"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Klimapolitik-der-EU/!6238086/",
+  "title": "Klimapolitik der EU: Keine Einigung bei Reform des Emissionshandels",
+  "authors": [],
+  "date": "2026-12-13T10:55",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-035"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
+  "title": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-13T11:34",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-036"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/friedrich-merz-mit-charlotte-vor-weihnachten-zum-g20-gipfel-in-miami-6b1e5c3dab23a283f86b3ec1",
+  "title": "Kanzlerpaar reist zu G20-Gipfel - Erst Schneegestöber, dann Gipfel-Gewitter!",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-13T13:28",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-037"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/sport/fussball/union-berlin-schneedienst-gesucht-bundesligist-bittet-um-hilfe-a-990501fb-45d4-4fd4-84bb-5be506a228fc#ref=rss",
+  "title": "Union Berlin: Schneedienst gesucht – Bundesligist bittet um Hilfe",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-13T10:56",
+  "access": "paid",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-038"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/vermischtes/video6b1e6d4ef3313e1952cca42d/a24-flixbus-kommt-bei-schnee-von-autobahn-ab-und-kippt-um-ein-toter-und-mehrere-verletzte.html",
+  "title": "Flixbus kommt bei Schnee von Autobahn ab und kippt um – Ein Toter und mehrere Verletzte",
+  "authors": [],
+  "date": "2026-12-13T11:09",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-039"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/news/inland/busunglueck-im-schnee-flixbus-kippt-auf-a24-zwei-tote-6b1e82e4d86eb1fbaaa18d8c",
+  "title": "Busunglück im Schnee - Flixbus kippt auf A24 – zwei Tote",
+  "authors": [],
+  "date": "2026-12-13T12:38",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-040"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-wolodymyr-selenskyj-donald-trump",
+  "title": "G20-Gipfel in Miami: Wladimir Putin nimmt virtuell am G20-Gipfel teil",
+  "authors": [
+   "Simon Sales Prado"
+  ],
+  "date": "2026-12-13T09:41",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-041"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-israel-ministerpraesident-untersuchung-hamas-gxe",
+  "title": "Israel: Gadi Eisenkot will Untersuchungskommission zum 7. Oktober einsetzen",
+  "authors": [
+   "Jona Spreter"
+  ],
+  "date": "2026-12-13T12:16",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-042"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-kuendigt-einrichtung-von-untersuchungskommission-zum-7-oktober-2023-an-a-c1a28b57-8631-405b-bac7-d2ad404832f0#ref=rss",
+  "title": "Israel: Gadi Eisenkot kündigt Einrichtung von Untersuchungskommission zum 7. Oktober 2023 an",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-13T13:06",
+  "access": "paid",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-043"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/article6b1e8870f3313e1952cca711/eisenkot-regierung-israel-will-verantwortung-fuer-den-angriff-vom-7-oktober-klaeren-und-seine-aussenpolitik-neu-gestalten.html",
+  "title": "Israel will Verantwortung für den Angriff vom 7. Oktober klären und seine Außenpolitik neu gestalten",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-13T13:24",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-044"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-israel-eisenkot-7-oktober-untersuchung-hamas-li.3591188",
+  "title": "Krieg in Nahost: Israel will Verantwortung für den 7. Oktober untersuchen",
+  "authors": [
+   "Alle Entwicklungen im Liveblog"
+  ],
+  "date": "2026-12-13T13:45",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-045"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/sport/fussball/thomas-mueller-fehlt-nur-noch-ein-sieg-zur-mls-krone_baeddf10-27f3-439a-9180-36ee586768b1.html",
+  "title": "Thomas Müller fehlt nur noch ein Sieg zur MLS-Krone",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-13T09:24",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-046"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/sport/fussball/mls-thomas-mueller-bekommt-die-zweite-chance-auf-den-titel-a-1d33cb40-326d-4df7-ae50-ded865f6cee0#ref=rss",
+  "title": "MLS: Thomas Müller bekommt die zweite Chance auf den Titel",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-13T10:39",
+  "access": "paid",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-047"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/thomas-mueller-finale-weltmeister-laesst-vancouver-jubeln-6b1e0b87d86eb1fbaaa185a2",
+  "title": "Vancouver jubelt über Final-Coup - Müller feiert mit Freundin und Bruder",
+  "authors": [
+   "Max Schrader"
+  ],
+  "date": "2026-12-13T10:53",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-048"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/fussball/article6b1e5581f3313e1952cca1a2/thomas-mueller-bis-ganz-nach-oben-bayern-ikone-steht-mit-whitecaps-wieder-im-mls-finale.html",
+  "title": "„Dieses Jahr wollen wir es bis ganz nach oben schaffen“ – Müller erreicht mit Whitecaps Finale",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-13T11:17",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-049"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/meinung/kommentar-spd-manuela-schwesig-parteivorsitz-kandidatur-li.3594966",
+  "title": "Sozialdemokratie: Mit diesem Hickhack gewinnt die SPD ihre Glaubwürdigkeit nicht zurück",
+  "authors": [
+   "Kommentar von Michael Bauchmüller"
+  ],
+  "date": "2026-12-13T12:44",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-050"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/inland/burkhard-jung-dieser-ueberraschungskandidat-ist-fuer-den-spd-vorsitz-im-gespraech-accg-201770949.html",
+  "title": "Burkhard Jung: Dieser Überraschungskandidat könnte SPD-Vorsitzender werden",
+  "authors": [
+   "Markus Wehner, Erfurt"
+  ],
+  "date": "2026-12-13T13:06",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-051"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/tagesthema/morgens/daily_1b0f5103-1a95-4efa-a903-49ff59fbff41.html",
+  "title": "Update am Morgen: 7.00 Uhr: Steinmeiers Doppelstandard + Heidenreichs schwieriges Gesundheitsjahr",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-13T07:00",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-052"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/video6b1e38da8324fcf23b74275f/bundesweite-proteste-ueber-130-000-menschen-demonstrieren-gegen-ersten-afd-ministerpraesidenten.html",
+  "title": "Über 130.000 Menschen demonstrieren gegen ersten AfD-Ministerpräsidenten",
+  "authors": [],
+  "date": "2026-12-13T08:15",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-053"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6234379/",
+  "title": "AfD-Regierung in Sachsen-Anhalt: Bitte komm zurück!",
+  "authors": [
+   "Dana Müller"
+  ],
+  "date": "2026-12-13T09:06",
+  "access": "free",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-054"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/israel-yair-lapid-hat-als-neuer-aussenminister-gleich-aerger-wegen-telefonieren-am-schabbat-a-f2e39030-5b34-4f7b-a9c0-e2f6e5779061#ref=rss",
+  "title": "Israel: Neuer Außenminister Yair Lapid hat ersten Ärger – wegen Telefonieren am Schabbat",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-13T09:48",
+  "access": "paid",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-055"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/trotz-vier-toren-was-beim-bvb-sorgen-macht-6b1dc0358324fcf23b742439",
+  "title": "Trotz vier Toren! - Was beim BVB Sorgen macht",
+  "authors": [],
+  "date": "2026-12-12T22:52",
+  "access": "unknown",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-056"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/mobilitaet/2026-12/glaette-gefahr-nordosten-wetter-frost-regen-gxe",
+  "title": "Glatteis: Deutscher Wetterdienst warnt vor Glättegefahr im Osten und Nordosten",
+  "authors": [
+   "Thordis Schreiber"
+  ],
+  "date": "2026-12-13T12:27",
+  "access": "teaser",
+  "source": "daily rss 2026-12-13",
+  "id": "L20261213-057"
+ }
+]

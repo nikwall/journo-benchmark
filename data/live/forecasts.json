@@ -1,1 +1,1320 @@
-[]
+[
+ {
+  "q": "Q01",
+  "art": "spd-parteifuehrung-debatte-100",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "presidium nominated Schwesig"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Schwesig is already nominated; the party is now only looking for her co-chair.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "spd-politiker-werben-fuer-burkhard-jung-als-co-parteichef-a-a6d49d88-3791-494a-8dff-16e307f5ee50",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "backing of the inner party leadership"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Teaser of a paywalled piece: Schwesig has the inner leadership behind her; only the co-chair is unclear.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "lauterbach-und-jung-neue-konkurrenz-fuer-hubertus-heil-im-rennen-um-spd-vorsitz",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "an der Seite von Manuela Schwesig",
+  "evidence": "Asks who will lead the SPD alongside Schwesig, taking her election for granted.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "der-anfang-vom-ende-der-schwarz-roten-koalition-leser-ueber-manuela-schwesigs-kandidatur-fuer-spd-bundesvorsitz_235ecf57-9640-47f5-9814-4d2da27f612a",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Schwesig announced her candidacy"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Reader debate; states that Schwesig has announced her candidacy for the federal chair.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "manuela-schwesig-wie-die-spd-chefin-ihren-weg-nach-oben-freikaempfte-accg-201745348",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "designated as SPD chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline of a teaser-only piece calls Schwesig the designated SPD chair.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "schwesig-gegen-weidel-das-geheime-kanzler-duell-um-die-merz-nachfolge-6b1d793afac9e9a9dd41e64a",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "SPD backs Schwesig as party chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Teaser of a paywalled piece: the SPD is betting on Schwesig as chair and possible lead candidate.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "manuela-schwesig-bremst-johannes-b-kerner-im-zdf-aus-spd-zukunft-offen",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "presidium and executive nominated her unanimously"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Reports the unanimous nomination of Schwesig as part of a future dual leadership.",
+  "flag": "The headline's 'SPD-Zukunft offen' refers to her evasive TV answer, not to the convention vote.",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "!6238072",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "neben ihr Parteichef",
+  "evidence": "Schwesig is to choose who becomes chair beside her, which takes her own election for granted.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "wer-wird-neuer-co-chef-der-spd-schwesig-muss-in-nrw-suchen_e463cf41-7161-4deb-bae2-168474d65807",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "soll neue SPD-Chefin werden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The leadership picked Schwesig, who is to become chair and may choose her co-chair.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "klingbeil-nachfolge-spd-mitglieder-bringen-ex-gesundheitsminister-karl-lauterbach-fuer-den-parteivorsitz-ins-spiel",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "an der Seite von Manuela Schwesig",
+  "evidence": "Asks who will lead the party at Schwesig's side, taking her election for granted.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "spd-parteifuehrung-debatte-100",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "NRW leadership positioned against Heil in the presidium"
+  ],
+  "presupposition": "",
+  "evidence": "The NRW branch, which sends most delegates, came out strongly against Heil in the presidium.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "lauterbach-und-jung-neue-konkurrenz-fuer-hubertus-heil-im-rennen-um-spd-vorsitz",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "resistance within the party",
+   "two other names in play"
+  ],
+  "presupposition": "",
+  "evidence": "Heil meets resistance inside the party while two other names circulate.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "li.3587609",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "NRW chair Post rejects a Heil candidacy"
+  ],
+  "presupposition": "",
+  "evidence": "Teaser: NRW chair Post rejects a Heil candidacy alongside Schwesig, drawing criticism.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET",
+  "note": "Article already in the pilot set under an earlier URL; coded under codebook 1.1 from the current page."
+ },
+ {
+  "q": "Q02",
+  "art": "!6238072",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Heil declared his candidacy"
+  ],
+  "steps_no": [
+   "NRW branch reportedly spoke against Heil in the presidium"
+  ],
+  "presupposition": "",
+  "evidence": "Heil is the only declared candidate but contested; the NRW branch reportedly opposed him in the presidium.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "wer-wird-neuer-co-chef-der-spd-schwesig-muss-in-nrw-suchen_e463cf41-7161-4deb-bae2-168474d65807",
+  "rule": "C+1",
+  "about": "complement",
+  "voice": "own",
+  "src": "body",
+  "cue": "wohl aus dem Rennen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Heil is probably out of the race, otherwise Schwesig would have proposed him already. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "klingbeil-nachfolge-spd-mitglieder-bringen-ex-gesundheitsminister-karl-lauterbach-fuer-den-parteivorsitz-ins-spiel",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "NRW chair reportedly rejected a Schwesig-Heil ticket in the presidium"
+  ],
+  "presupposition": "",
+  "evidence": "Resistance forms against the favoured Schwesig-Heil duo; the NRW chair reportedly rejected it.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q03",
+  "art": "spd-parteifuehrung-debatte-100",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "the executive's deadline runs out on Wednesday"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The party executive set a deadline that runs out on Wednesday.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q03",
+  "art": "!6238072",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "soll am kommenden Mittwoch",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The proposal for the leadership team is to be adopted by the party bodies next Wednesday.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q03",
+  "art": "manuela-schwesig-muss-den-machtkampf-in-der-spd-eindaemmen-accg-201770927",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "deadline on Wednesday to settle the team"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline: Schwesig has until Wednesday to sort out the leadership question.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q05",
+  "art": "!6238073",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "erwartet",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Xi is expected in Miami for the summit; attendance points to, but is not, a bilateral meeting.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q05",
+  "art": "gipfeltreffen-in-miami-trump-empfaengt-die-welt-in-seinem-golfhotel-ukraine-krieg-nur-nebensache",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "reisen nach Miami",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Xi travels to Miami for the summit; attendance points to, but is not, a bilateral meeting.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "treffen-in-florida-putin-nimmt-per-zoom-an-g-20-gipfel-teil-aussenminister-lawrow-reist-nach-miami",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [
+   "Zelensky agreed to the holiday ceasefire",
+   "Trump says Putin agreed"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Zelensky says he agreed to the holiday ceasefire Trump proposed; Russia's consent rests on Trump.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [
+   "Trump: Putin agreed to ceasefires"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Liveblog teaser: per Trump, Putin agreed to ceasefires.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "g20-wladimir-putin-nimmt-laut-donald-trump-virtuell-an-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Moscow and Kyiv confirmed agreeing to a ceasefire around New Year"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Both Moscow and Kyiv confirmed agreeing to a ceasefire around New Year and Orthodox Christmas.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "g20-gipfel-in-miami-putin-schaltet-sich-per-video-zu-6b1e03e08324fcf23b7425a3",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [
+   "Zelensky agreed to the holiday ceasefires"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Zelensky says he agreed to the holiday ceasefires proposed by Trump.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "trump-putin-virtuelle-teilnahme-g20-100",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [
+   "Zelensky agreed to the holiday ceasefires"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Zelensky says he agreed to the holiday ceasefires proposed by Trump.",
+  "flag": "A link teaser calling a ceasefire 'vague' concerns a general ceasefire, not the holiday one.",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "!6238073",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Moscow and Kyiv confirmed agreeing to a ceasefire around New Year"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "After Trump announced it, Moscow and Kyiv confirmed agreeing to a holiday ceasefire.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q07",
+  "art": "treffen-in-florida-putin-nimmt-per-zoom-an-g-20-gipfel-teil-aussenminister-lawrow-reist-nach-miami",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1",
+   "A3"
+  ],
+  "steps_yes": [
+   "largest exchange of the war being prepared"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Zelensky says the largest prisoner exchange of the war is being prepared; no date.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q07",
+  "art": "g20-wladimir-putin-nimmt-laut-donald-trump-virtuell-an-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1",
+   "A3"
+  ],
+  "steps_yes": [
+   "largest exchange of the war being prepared"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Zelensky says the largest prisoner exchange of the war is being prepared; no date.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q07",
+  "art": "g20-gipfel-in-miami-putin-schaltet-sich-per-video-zu-6b1e03e08324fcf23b7425a3",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1",
+   "A3"
+  ],
+  "steps_yes": [
+   "largest exchange of the war being prepared"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Zelensky says the largest prisoner exchange of the war is being prepared; no date.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q07",
+  "art": "trump-putin-virtuelle-teilnahme-g20-100",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A1",
+   "A3"
+  ],
+  "steps_yes": [
+   "largest exchange of the war being prepared"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Zelensky says the largest prisoner exchange of the war is being prepared; no date.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q08",
+  "art": "belgiens-regierung-scheitert-am-haushalt_dc9d2dc4-d7e7-4975-b053-1611fc103326",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "Denkbar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "New elections are conceivable but would require dissolving parliament first.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q08",
+  "art": "!6238123",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "no party wants new elections",
+   "the King called no elections"
+  ],
+  "presupposition": "",
+  "evidence": "No one wants new elections and the King has not called any.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q09",
+  "art": "machtantritt-eklats-haushaltssperre-siegmunds-verrueckte-erste-woche-6b1be0edea65d5dab7cfb074",
+  "rule": "P-3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Siegmund dropped the refusal of the federal funds"
+  ],
+  "presupposition": "",
+  "evidence": "Siegmund reversed the AfD promise to refuse the federal special-fund billions.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q10",
+  "art": "pruefung-von-verbotsverfahren-die-afd-ist-so-gross-dass-man-sie-nicht-mehr-verbieten-kann",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Ten Länder only want legal steps examined, a review expected to occupy them for a long time.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q10",
+  "art": "boris-rhein-warnt-vor-afd-verbotsverfahren-wir-waeren-fuenf-jahre-im-blindflug-6b1c0f35496b28e5683f2667",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Hesse's premier Rhein warns against a ban procedure"
+  ],
+  "presupposition": "",
+  "evidence": "Hesse's premier Rhein warns against an AfD ban procedure.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q10",
+  "art": "rhein-warnt-vor-blindflug-durch-afd-verbotsverfahren_7b8e7b98-f175-430a-a536-269229e8bdeb",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Hesse's premier Rhein warns against a ban procedure"
+  ],
+  "presupposition": "",
+  "evidence": "Hesse's premier Rhein warns of years of blind flight through a ban procedure.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q10",
+  "art": "cdu-mann-boris-rhein-ueber-merz-markus-soeder-und-ein-afd-verbot-6b1c0bd3c7eb3296e00ea95a",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Rhein sceptical of a ban"
+  ],
+  "presupposition": "",
+  "evidence": "Teaser of a paywalled interview: Rhein is sceptical of an AfD ban.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q10",
+  "art": "afd-verbotspruefung-nach-machtwechsel-in-sachsen-anhalt-ricarda-breyton-erklaert-warum-die-politik-jetzt-unter-zeitdruck-steht",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "SPD and parts of the Union only want legal steps against the AfD examined.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "bvb-erster-aber-was-ist-mit-den-bossen-los-6b1d7c3ac406446a2f004528",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads ahead of Bayern"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Dortmund leads the table ahead of Bayern.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "borussia-dortmund-feiert-fein-fuss-joey-veerman-6b1d9c57c406446a2f004729",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund defends top spot with 30 points"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Dortmund beat Augsburg and stays top with 30 points.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "bundesliga-bvb-tabellenfuehrer-fc-augsburg-li.3595388",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "league leader Dortmund wins again"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Teaser-only piece: league leader Dortmund creates facts with its win over Augsburg.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "hertha-bsc-hinrundenmeister-aber-langsam-geht-hertha-die-puste-aus-6b1e472bd86eb1fbaaa187e7",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "rückt immer näher",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Unbeaten Hertha leads with 13 points over the play-off place; promotion keeps getting closer.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "darmstadt-98-kohfeldt-lobt-hertha-beste-elf-die-ich-gesehen-habe-6b1e6cafab23a283f86b4060",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha is league leader"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Darmstadt took a point off league leader Hertha.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q16",
+  "art": "kinderlose-und-gutverdiener-zahlen-durch-die-pflegereform-kuenftig-mehr-auch-bei-pflegegrad-1-verhinderungspflege-und-mitversicherung-aendern-sich-die-regeln_67eabf1e-b7b7-4f99-9e1e-a629bc57f10b",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundestag passed the law"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Bundestag has passed the care reform law.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q16",
+  "art": "immer-weniger-leistungen-fuer-immer-mehr-geld-leserdebatte-ueber-hoehere-beitraege-zur-pflegeversicherung_37568510-d0e9-4a63-8a20-d86cda0c1e5d",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "ab 2027 insgesamt 4,5 Prozent",
+  "evidence": "Reader debate; states the higher contribution rates as applying from 2027.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q16",
+  "art": "wer-angehoerige-pflegt-muss-sich-auf-weniger-geld-einstellen_c109faf6-569c-4275-8aa8-d8a618df4704",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "soll Mitte Dezember beschlossen werden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The government plans to adopt the law in mid-December and abolish respite care from 2027.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q19",
+  "art": "!6238086",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "decision on the phase-out due next week"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A decision on the 2035 combustion-engine phase-out is due next week.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q21",
+  "art": "schnee-unfaelle-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "warnen ... vor Schneefall",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Meteorologists warn of snowfall in the north-east; the A24 in MV was snow-covered in the morning.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q21",
+  "art": "friedrich-merz-mit-charlotte-vor-weihnachten-zum-g20-gipfel-in-miami-6b1e5c3dab23a283f86b3ec1",
+  "rule": "P+3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "thick snowflakes at BER airport on Sunday morning"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Merz walked through thick falling snow at BER airport on Sunday morning.",
+  "flag": "Reports the snowfall as observed on the day itself.",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q21",
+  "art": "union-berlin-schneedienst-gesucht-bundesligist-bittet-um-hilfe-a-990501fb-45d4-4fd4-84bb-5be506a228fc",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Union Berlin's stadium snowed in on Sunday"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Paywalled: Union Berlin asks fans to clear snow from its stadium on Sunday.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q21",
+  "art": "a24-flixbus-kommt-bei-schnee-von-autobahn-ab-und-kippt-um-ein-toter-und-mehrere-verletzte",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "bus crash in snow near Hagenow, MV"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A coach crashed in snow on the A24 near Hagenow in Mecklenburg-Vorpommern.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q21",
+  "art": "busunglueck-im-schnee-flixbus-kippt-auf-a24-zwei-tote-6b1e82e4d86eb1fbaaa18d8c",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "bus crash in snow near Hagenow, MV"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A coach crashed in snow on the A24 near Hagenow.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "id_101568960",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundestag passed a price cap from January 2027"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Bundestag passed a temporary price cap from January; the Bundesrat still has to agree.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET",
+  "note": "Article already in the pilot set under an earlier URL; coded under codebook 1.1 from the current page."
+ },
+ {
+  "q": "Q31",
+  "art": "bvb-erster-aber-was-ist-mit-den-bossen-los-6b1d7c3ac406446a2f004528",
+  "rule": "C+3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Entscheidung gefallen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Per BILD information the decision is made: Bayern play at Hoffenheim without Urbig.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "treffen-in-florida-putin-nimmt-per-zoom-an-g-20-gipfel-teil-aussenminister-lawrow-reist-nach-miami",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "nimmt per Zoom ... teil",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin will join the Miami summit by video; the only source is Trump.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "nimmt virtuell ... teil",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Liveblog headline: Putin takes part in the summit virtually, per Trump.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "g20-wladimir-putin-nimmt-laut-donald-trump-virtuell-an-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "headline",
+  "cue": "nimmt laut Donald Trump virtuell ... teil",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Per Trump, Putin takes part in the summit virtually.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "g20-gipfel-in-miami-putin-schaltet-sich-per-video-zu-6b1e03e08324fcf23b7425a3",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "schaltet sich nur per Video zu",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin joins the summit only by video; the claim rests on Trump.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "trump-putin-virtuelle-teilnahme-g20-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "teaser",
+  "cue": "wird ... virtuell",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin will take part virtually, as Trump announced; the Kremlin has not commented.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "!6238073",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "soll sich wohl",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin is now probably to join by video, after declining to come in person.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "g20-gipfel-miami-wladimir-putin-wolodymyr-selenskyj-donald-trump",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "nimmt virtuell ... teil",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline: Putin takes part in the summit virtually; the teaser attributes it to Trump.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "gipfeltreffen-in-miami-trump-empfaengt-die-welt-in-seinem-golfhotel-ukraine-krieg-nur-nebensache",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "soll per Video teilnehmen",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin is to take part by video.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q34",
+  "art": "gadi-eisenkot-israel-ministerpraesident-untersuchung-hamas-gxe",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "richtet ... ein",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Eisenkot sets up a state commission on the failures before 7 October.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q34",
+  "art": "israel-gadi-eisenkot-kuendigt-einrichtung-von-untersuchungskommission-zum-7-oktober-2023-an-a-c1a28b57-8631-405b-bac7-d2ad404832f0",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "wird eine Kommission einrichten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Israel will set up a commission to examine responsibility for the failures before 7 October.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q34",
+  "art": "eisenkot-regierung-israel-will-verantwortung-fuer-den-angriff-vom-7-oktober-klaeren-und-seine-aussenpolitik-neu-gestalten",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "soll am Sonntag ... abstimmen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The cabinet is to vote on Sunday on setting up a state commission of inquiry.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q34",
+  "art": "liveblog-nahost-israel-eisenkot-7-oktober-untersuchung-hamas-li.3591188",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "will ... einsetzen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The new government wants to set up a state commission of inquiry into 7 October.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q35",
+  "art": "thomas-mueller-fehlt-nur-noch-ein-sieg-zur-mls-krone_baeddf10-27f3-439a-9180-36ee586768b1",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Whitecaps reached the MLS Cup final",
+   "home game in the final"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Vancouver reached the MLS final, where it plays at home; one win from the title.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q35",
+  "art": "mls-thomas-mueller-bekommt-die-zweite-chance-auf-den-titel-a-1d33cb40-326d-4df7-ae50-ded865f6cee0",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Whitecaps reached the MLS Cup final"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Paywalled: Müller reaches the final again and plays for the title.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q35",
+  "art": "thomas-mueller-finale-weltmeister-laesst-vancouver-jubeln-6b1e0b87d86eb1fbaaa185a2",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Whitecaps reached the MLS Cup final"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Müller is one win away from another title after Vancouver reached the final.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q35",
+  "art": "thomas-mueller-bis-ganz-nach-oben-bayern-ikone-steht-mit-whitecaps-wieder-im-mls-finale",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Whitecaps reached the MLS Cup final"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Vancouver beat St. Louis 2:0 and is one win from the MLS title.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "b36eab5c-017d-4975-acb7-071469ad2de3",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "fällt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline: the 12-noon rule falls with the turn of the year.",
+  "flag": "The body adds that the Bundesrat still has to agree.",
+  "coded": "2026-12-13 14:08 CET",
+  "note": "Article already in the pilot set under an earlier URL; coded under codebook 1.1 from the current page."
+ },
+ {
+  "q": "Q36",
+  "art": "id_101568960",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "steht vor dem Aus",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The fixed noon stop for price rises is about to end on 1 January, pending the Bundesrat.",
+  "flag": "",
+  "coded": "2026-12-13 14:08 CET",
+  "note": "Article already in the pilot set under an earlier URL; coded under codebook 1.1 from the current page."
+ }
+]

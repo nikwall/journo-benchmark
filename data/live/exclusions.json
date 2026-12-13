@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "outlet": "sz",
+  "art": "li.3587609",
+  "q": "Q01",
+  "reason": "topic only (teaser is about the dispute over Heil)"
+ },
+ {
+  "outlet": "sz",
+  "art": "kommentar-spd-manuela-schwesig-parteivorsitz-kandidatur-li.3594966",
+  "q": "Q01",
+  "reason": "other (comment on the chaos; no statement on whether Schwesig is elected)"
+ },
+ {
+  "outlet": "faz",
+  "art": "manuela-schwesig-muss-den-machtkampf-in-der-spd-eindaemmen-accg-201770927",
+  "q": "Q01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "faz",
+  "art": "burkhard-jung-dieser-ueberraschungskandidat-ist-fuer-den-spd-vorsitz-im-gespraech-accg-201770949",
+  "q": "Q01",
+  "reason": "topic only (teaser is about Burkhard Jung)"
+ },
+ {
+  "outlet": "focus",
+  "art": "daily_1b0f5103-1a95-4efa-a903-49ff59fbff41",
+  "q": "Q01, Q02",
+  "reason": "demands or opinions of non-deciders (reader comments)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "spd-politiker-werben-fuer-burkhard-jung-als-co-parteichef-a-a6d49d88-3791-494a-8dff-16e307f5ee50",
+  "q": "Q02",
+  "reason": "topic only (paywalled; teaser does not name Heil)"
+ },
+ {
+  "outlet": "faz",
+  "art": "burkhard-jung-dieser-ueberraschungskandidat-ist-fuer-den-spd-vorsitz-im-gespraech-accg-201770949",
+  "q": "Q02",
+  "reason": "topic only (teaser is about Burkhard Jung, not Heil)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "spd-politiker-werben-fuer-burkhard-jung-als-co-parteichef-a-a6d49d88-3791-494a-8dff-16e307f5ee50",
+  "q": "Q03",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "welt",
+  "art": "lauterbach-und-jung-neue-konkurrenz-fuer-hubertus-heil-im-rennen-um-spd-vorsitz",
+  "q": "Q03",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "welt",
+  "art": "bundesweite-proteste-ueber-130-000-menschen-demonstrieren-gegen-ersten-afd-ministerpraesidenten",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6234379",
+  "q": "Q10",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "israel-yair-lapid-hat-als-neuer-aussenminister-gleich-aerger-wegen-telefonieren-am-schabbat-a-f2e39030-5b34-4f7b-a9c0-e2f6e5779061",
+  "q": "Q12",
+  "reason": "topic only (a coalition partner protests a minister's conduct; nothing on the government's survival)"
+ },
+ {
+  "outlet": "bild",
+  "art": "trotz-vier-toren-was-beim-bvb-sorgen-macht-6b1dc0358324fcf23b742439",
+  "q": "Q14",
+  "reason": "single performance"
+ },
+ {
+  "outlet": "zeit",
+  "art": "glaette-gefahr-nordosten-wetter-frost-regen-gxe",
+  "q": "Q21",
+  "reason": "other (about early next week, not 13 Dec)"
+ }
+]

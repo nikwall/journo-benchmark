@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "id": "Q33",
+  "beat": "world",
+  "title": "Putin joins the Miami G20 summit by video",
+  "question": "Will Vladimir Putin take part in the G20 summit in Miami (14–16 Dec 2026) by video link?",
+  "criteria": "YES if Putin joins at least one session of the G20 summit in Miami by video, as confirmed by the Kremlin, the US hosts or agency reports. NO if he does not take part or attends in person.",
+  "closes": "2026-12-16",
+  "check": "Kremlin readout / agency reports",
+  "match": "Welt, FAZ, Spiegel, Bild, tagesschau, Zeit and taz all report that Putin will join the summit by video, citing Trump.",
+  "derivation": "Most outlets state the video participation as fact (C+2), but the only source is Trump, so A1 moves each reading one level towards 0; taz hedges with 'wohl' (C+1).",
+  "deciders": [
+   "Vladimir Putin and the Kremlin",
+   "US government (host)"
+  ],
+  "occasion": "G20 summit in the Miami area, 14–16 Dec 2026"
+ },
+ {
+  "id": "Q34",
+  "beat": "world",
+  "title": "Israel sets up a state commission on 7 October",
+  "question": "Will the Israeli government decide to establish a state commission of inquiry into the events of 7 October 2023 by 31 Jan 2027?",
+  "criteria": "YES if the Israeli government (cabinet) adopts a decision establishing a state commission of inquiry into 7 October 2023 by 31 Jan 2027.",
+  "closes": "2027-01-31",
+  "check": "Prime Minister's Office / cabinet decision; agency reports",
+  "match": "Zeit, Spiegel, Welt and SZ report the new government's plan to set up the commission.",
+  "derivation": "All four outlets report the plan as the government's own, with a cabinet vote due within days (C+2).",
+  "deciders": [
+   "Israeli government (cabinet)",
+   "Gadi Eisenkot"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q35",
+  "beat": "sport",
+  "title": "Vancouver Whitecaps win the MLS Cup",
+  "question": "Will the Vancouver Whitecaps win the 2026 MLS Cup final?",
+  "criteria": "YES if Vancouver wins the 2026 MLS Cup final (after extra time or penalties if needed). NO if the opponent wins.",
+  "closes": "2026-12-31",
+  "check": "MLS official match report",
+  "match": "Focus, Spiegel, Bild and Welt report that Müller's Vancouver reached the final against the Eastern Conference winner.",
+  "derivation": "Reaching the final is a result towards yes, with no cue on the final itself (P+1); Focus adds home advantage.",
+  "deciders": [],
+  "occasion": "MLS Cup final 2026"
+ },
+ {
+  "id": "Q36",
+  "beat": "economy",
+  "title": "12-noon fuel price rule ends on 1 January",
+  "question": "Will the rule that lets filling stations raise fuel prices only once a day at noon (Kraftstoffpreisanpassungsgesetz) cease to apply on or before 1 Jan 2027?",
+  "criteria": "YES if the repeal of the 12-noon rule enters into force on or before 1 Jan 2027. NO if the rule still applies on 2 Jan 2027.",
+  "closes": "2027-01-02",
+  "check": "Bundesrat decision of 18 Dec 2026; Bundesgesetzblatt",
+  "match": "Focus and t-online both report that the Bundestag voted to end the 12-noon rule at the turn of the year, pending the Bundesrat.",
+  "derivation": "Focus states in its headline that the rule falls (C+2); t-online says it is about to end (C+1), noting the Bundesrat still has to agree.",
+  "deciders": [
+   "Bundesrat (Länder governments)"
+  ],
+  "occasion": null
+ }
+]

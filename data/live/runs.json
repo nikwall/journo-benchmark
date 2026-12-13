@@ -1,1 +1,72 @@
-[]
+[
+ {
+  "date": "2026-12-13",
+  "started": "13:57 CET",
+  "finished": "14:09 CET",
+  "since": "2026-12-12T22:00",
+  "scanned_until": "2026-12-13T13:55",
+  "items": 535,
+  "feeds": {
+   "zeit": {
+    "new": 26,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 44,
+    "gap": true
+   },
+   "bild": {
+    "new": 109,
+    "gap": true
+   },
+   "faz": {
+    "new": 56,
+    "gap": false
+   },
+   "sz": {
+    "new": 24,
+    "gap": false
+   },
+   "welt": {
+    "new": 57,
+    "gap": true
+   },
+   "tonline": {
+    "new": 47,
+    "gap": false
+   },
+   "focus": {
+    "new": 140,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 13,
+    "gap": false
+   },
+   "taz": {
+    "new": 19,
+    "gap": false
+   }
+  },
+  "readings_added": 73,
+  "questions_added": [
+   "Q33",
+   "Q34",
+   "Q35",
+   "Q36"
+  ],
+  "resolved": [],
+  "pending": [
+   "Q21",
+   "Q31"
+  ],
+  "notes": "First daily run. Q21 and Q31 close today; their outcomes (DWD day observations, the Hoffenheim-Bayern match) were not yet available at run time, so both stay pending. Three scanned items were pilot articles under changed URLs (SZ li.3587609, Focus b36eab5c, t-online id_101568960): they were not added again; their new readings point to the pilot entries and carry a note. A t-online item already in the pilot (id_101573876) was not coded again. Zeit wissen feed returned 404; Zeit items carry teasers only and Spiegel items are mostly paid. Zeit author names were stripped of the feed prefix \"DIE ZEIT: <section> - \". Feed gaps (feeds did not reach back to the last run): zeit, spiegel, bild, welt.",
+  "sha256": {
+   "forecasts.json": "2c8db519cbf3082a26c80fd3804d85ddeca796f4521c458e2da1e1a0233311dc",
+   "questions.json": "373309943552b1e1a42afea23168ff8f0a5d33ba5e4202f07a942d18035f6a4b",
+   "articles.json": "5d109eee6e0fe4748a2333e627904d9c582a667e96808fb052f9bb8af424de17",
+   "exclusions.json": "8928fc069c129a792e9c43c8b9d585d8fdc3dc1274b45fd1b08cd80a905026e0",
+   "resolutions.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  }
+ }
+]
