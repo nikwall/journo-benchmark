@@ -128,6 +128,8 @@ def scan(raw_root, since):
                         'paid' if it.get('free') is False else 'free' if it.get('free') else 'unknown')
         for k in ('free',):
             it.pop(k, None)
+        if it['access'] in ('paid', 'teaser'):
+            it.pop('paras', None)   # a paywalled page may carry its text in the HTML; only headline and teaser are openly visible
         stats[o][it['access']] = stats[o].get(it['access'], 0) + 1
     day = datetime.now(CET).strftime('%Y-%m-%d')
     out = Path(raw_root) / day

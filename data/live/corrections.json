@@ -1,0 +1,130 @@
+{
+ "note": "Review of the daily runs. Corrections are appended here; data/live/forecasts.json is never edited. 'withdraw' drops a reading from scoring, 'recode' replaces the listed codes. Both stay visible on the checks page.",
+ "reviews": [
+  {
+   "date": "2026-12-13 14:23 CET",
+   "runs": [
+    "2026-12-13"
+   ],
+   "readings_checked": 73,
+   "questions_checked": [
+    "Q33",
+    "Q34",
+    "Q35",
+    "Q36"
+   ],
+   "by": "Claude, the session that set up the daily run; not blind and not independent of the coder",
+   "open_points": [
+    "Codebook 1.1 does not rank a decider's declared opposition against other steps (for example a declared candidacy, or a resignation that opens the way to elections). Readings L014 (Q02) and L033 (Q08) depend on it and stay as coded.",
+    "P+2 needs the remaining step to be routine. Reading L045 (Q16) is coded P+2 although the article does not mention the Bundesrat; it stays as coded.",
+    "Q35 (MLS Cup) rests on a result both finalists share; no outlet says anything about the final itself. New questions should need a statement on the outcome, not only a result on the way.",
+    "Q36 (end of the noon rule) and Q27 (start of the price cap) concern the same law package. They can resolve differently, so they stay separate, but their outcomes are correlated."
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "id": "L049",
+   "q": "Q21",
+   "action": "withdraw",
+   "reason": "Reports the event as observed on the question's own day (13 Dec): an outcome report, not a forecast. Codebook 1.1 counts only statements on whether the event will happen.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L050",
+   "q": "Q21",
+   "action": "withdraw",
+   "reason": "Reports the event as observed on the question's own day (13 Dec): an outcome report, not a forecast. Codebook 1.1 counts only statements on whether the event will happen.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L051",
+   "q": "Q21",
+   "action": "withdraw",
+   "reason": "Reports the event as observed on the question's own day (13 Dec): an outcome report, not a forecast. Codebook 1.1 counts only statements on whether the event will happen.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L052",
+   "q": "Q21",
+   "action": "withdraw",
+   "reason": "Reports the event as observed on the question's own day (13 Dec): an outcome report, not a forecast. Codebook 1.1 counts only statements on whether the event will happen.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L053",
+   "q": "Q21",
+   "action": "withdraw",
+   "reason": "Reports the event as observed on the question's own day (13 Dec): an outcome report, not a forecast. Codebook 1.1 counts only statements on whether the event will happen.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L013",
+   "q": "Q02",
+   "action": "withdraw",
+   "reason": "Article from the pilot scan (before the 12 Dec freeze) coded for a pilot question. The pilot's article selection is frozen; such articles enter only for questions opened later.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L054",
+   "q": "Q27",
+   "action": "withdraw",
+   "reason": "Article from the pilot scan (before the 12 Dec freeze) coded for a pilot question. The pilot's article selection is frozen; such articles enter only for questions opened later.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L024",
+   "q": "Q06",
+   "action": "withdraw",
+   "reason": "Coded from the body of a paywalled article. Only headline and teaser are openly visible, and they make no statement on this event.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L029",
+   "q": "Q07",
+   "action": "withdraw",
+   "reason": "Coded from the body of a paywalled article. Only headline and teaser are openly visible, and they make no statement on this event.",
+   "date": "2026-12-13 14:23 CET"
+  },
+  {
+   "id": "L068",
+   "q": "Q35",
+   "action": "recode",
+   "reason": "Reaching the final is a different event that only points to the title, like a league position (A2), as the same run coded for Q14 and Q15. Level unchanged; the reading is now marked weak.",
+   "date": "2026-12-13 14:23 CET",
+   "adjust": [
+    "A2"
+   ]
+  },
+  {
+   "id": "L069",
+   "q": "Q35",
+   "action": "recode",
+   "reason": "Reaching the final is a different event that only points to the title, like a league position (A2), as the same run coded for Q14 and Q15. Level unchanged; the reading is now marked weak.",
+   "date": "2026-12-13 14:23 CET",
+   "adjust": [
+    "A2"
+   ]
+  },
+  {
+   "id": "L070",
+   "q": "Q35",
+   "action": "recode",
+   "reason": "Reaching the final is a different event that only points to the title, like a league position (A2), as the same run coded for Q14 and Q15. Level unchanged; the reading is now marked weak.",
+   "date": "2026-12-13 14:23 CET",
+   "adjust": [
+    "A2"
+   ]
+  },
+  {
+   "id": "L071",
+   "q": "Q35",
+   "action": "recode",
+   "reason": "Reaching the final is a different event that only points to the title, like a league position (A2), as the same run coded for Q14 and Q15. Level unchanged; the reading is now marked weak.",
+   "date": "2026-12-13 14:23 CET",
+   "adjust": [
+    "A2"
+   ]
+  }
+ ]
+}

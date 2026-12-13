@@ -29,6 +29,12 @@ CB11 = json.load(open(D / 'codebook_1.1.json', encoding='utf-8')) if (D / 'codeb
 live_articles, live_questions = jl('articles.json', []), jl('questions.json', [])
 live_forecasts, live_exclusions = jl('forecasts.json', []), jl('exclusions.json', [])
 resolutions, runs = jl('resolutions.json', {}), jl('runs.json', [])
+review = jl('corrections.json', {})       # append-only review log: 'withdraw' or 'recode' a live reading
+CORR = {}
+for c in review.get('corrections', []):
+    CORR.setdefault(c['id'], []).append(c)
+CODES = ('rule', 'about', 'adjust', 'voice', 'src', 'cue')
+withdrawn = []
 n_pilot_articles = len(articles)
 articles = articles + live_articles
 questions = questions + live_questions
@@ -102,6 +108,23 @@ for f, cbv, fid in allfc:
         errors.append(f"forecast {i} ({f['q']}): fragment '{f['art']}' matches {len(hits)} articles")
         continue
     a = hits[0]
+    corrected = None
+    for c in CORR.get(fid, []):
+        if c['q'] != f['q']:
+            errors.append(f"correction for {fid}: question {c['q']} does not match {f['q']}")
+        if c['action'] == 'withdraw':
+            corrected = 'withdrawn'
+        elif c['action'] == 'recode':
+            before = {k: f.get(k) for k in CODES if k in c}
+            f = {**f, **{k: c[k] for k in CODES if k in c}}
+            corrected = dict(reason=c['reason'], date=c['date'], before=before)
+        else:
+            errors.append(f"correction for {fid}: unknown action {c['action']}")
+    if corrected == 'withdrawn':
+        c = CORR[fid][-1]
+        withdrawn.append(dict(id=fid, q=f['q'], outlet=a['outlet'], article=a['id'], date=a['date'], rule=f['rule'],
+                              adjust=f['adjust'], evidence=f['evidence'], reason=c['reason'], corrected_on=c['date']))
+        continue
     names = people(a['authors'])
     jids = []
     for n in names:
@@ -115,7 +138,7 @@ for f, cbv, fid in allfc:
         errors.append(f"forecast {i} ({f['q']}): invalid {bad}")
         continue
     lv = level_of(f) if cbv == '1.0' else level_of11(f)
-    fc_out.append(dict(id=fid, codebook=cbv, coded=f.get('coded'), q=f['q'], outlet=a['outlet'], article=a['id'], date=a['date'],
+    fc_out.append(dict(id=fid, codebook=cbv, coded=f.get('coded'), corrected=corrected, q=f['q'], outlet=a['outlet'], article=a['id'], date=a['date'],
                        rule=f['rule'], cls=RULES[f['rule']]['class'], about=f['about'], voice=f['voice'], src=f['src'],
                        cue=f['cue'], adjust=f['adjust'], evidence=f['evidence'], flag=f.get('flag', ''),
                        level=lv, p=STD[lv + 3] / 100, p_free=f.get('p_free'),
@@ -195,7 +218,15 @@ for j in journalists.values():
 per_outlet = {o: sum(1 for f in fc_out if f['outlet'] == o) for o in outlets}
 used = [a for a in articles if a.get('forecasts')]
 now = datetime.now(timezone.utc) + timedelta(hours=1)
-live = dict(runs=runs, n_readings=len(live_forecasts), n_questions=len(live_questions), n_articles=len(live_articles),
+known = {fid for _, _, fid in allfc if fid.startswith('L')}
+for fid in CORR:
+    if fid not in known:
+        errors.append(f'correction for unknown reading {fid}')
+if errors:
+    print('\n'.join(errors)); sys.exit(1)
+live = dict(runs=runs, n_readings=len(live_forecasts) - len(withdrawn), n_withdrawn=len(withdrawn),
+            review=dict(reviews=review.get('reviews', []), withdrawn=withdrawn,
+                        recoded=[f['id'] for f in fc_out if isinstance(f.get('corrected'), dict)]), n_questions=len(live_questions), n_articles=len(live_articles),
             n_pilot_articles=n_pilot_articles, codebook=({k: CB11[k] for k in ('version', 'status', 'adopted', 'adjustments')} if CB11 else None))
 data = dict(generated=now.strftime('%Y-%m-%d %H:%M CET'), scan_window='9–12 Dec 2026 (round 1 scanned on 12 Dec about 20:40 CET, round 2 about 21:30 CET)', live=live,
             outlets=outlets, beats=beats, questions=questions, forecasts=fc_out, codebook=codebook,

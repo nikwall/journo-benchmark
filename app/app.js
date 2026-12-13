@@ -54,7 +54,7 @@ const state = { beat: '', mode: 'abs', scale: 'standard', strict: false, coder: 
 const SECOND = JB.second;
 const T11 = JB.test11;
 const LIVE = JB.live;
-const liveNote = () => LIVE && LIVE.runs.length ? ` Since 13 Dec 2026 a daily run reads the outlets' RSS feeds, codes new readings under codebook 1.1 and records outcomes (${LIVE.runs.length} run${LIVE.runs.length > 1 ? 's' : ''}, last ${esc(LIVE.runs[LIVE.runs.length - 1].finished || LIVE.runs[LIVE.runs.length - 1].date)}; ${LIVE.n_readings} new reading${LIVE.n_readings === 1 ? '' : 's'}).` : '';
+const liveNote = () => LIVE && LIVE.runs.length ? ` Since 13 Dec 2026 a daily run reads the outlets' RSS feeds, codes new readings under codebook 1.1 and records outcomes (${LIVE.runs.length} run${LIVE.runs.length > 1 ? 's' : ''}, last ${esc(LIVE.runs[LIVE.runs.length - 1].finished || LIVE.runs[LIVE.runs.length - 1].date)}; ${LIVE.n_readings} new reading${LIVE.n_readings === 1 ? '' : 's'}${LIVE.n_withdrawn ? `, ${LIVE.n_withdrawn} more withdrawn on review` : ''}).` : '';
 const V = () => ({ scale: state.scale, strict: state.strict, coder: state.coder });
 const vKey = v => v.scale + (v.strict ? '|strict' : '') + '|' + (v.coder || 'first');
 const lvOf = (f, v = V()) => (v.coder === 'second' ? (f.second ? f.second.level : null) : f.level);
@@ -66,7 +66,10 @@ const counts = (f, v = V()) => lvOf(f, v) != null && (!v.strict || !isStrictOut(
 const variantNote = () => (state.scale !== 'standard' || state.strict || state.coder === 'second')
   ? `<span class="vnote">Shown with ${state.coder === 'second' ? 'the blind second coder\'s readings, ' : ''}the ${SCALES[state.scale].label.toLowerCase()} scale${state.strict ? ', strict readings only' : ''}</span>` : '';
 
-function ruleChip(f) { return codeChip(f.rule) + (f.codebook === '1.1' ? ' <span class="chip lite" data-tip="Coded under codebook 1.1, in force for readings from 13 Dec 2026">1.1</span>' : ''); }
+function ruleChip(f) {
+  return codeChip(f.rule) + (f.codebook === '1.1' ? ' <span class="chip lite" data-tip="Coded under codebook 1.1, in force for readings from 13 Dec 2026">1.1</span>' : '')
+    + (f.corrected && typeof f.corrected === 'object' ? ` <span class="chip lite" data-tip="${esc(`Corrected on review, ${f.corrected.date}: ${f.corrected.reason} Before: ${Object.entries(f.corrected.before).map(([k, v]) => `${k} ${Array.isArray(v) ? (v.join(', ') || 'none') : v}`).join('; ')}.`)}">corrected</span>` : '');
+}
 function codeChip(code) {
   if (code === 'NONE') return '<span class="chip lite" data-tip="The second coder found no statement on this question\'s event in the article">no statement</span>';
   const r = RULE[code];
@@ -688,6 +691,22 @@ function test11Section() {
   </section>`;
 }
 
+/* review of the daily runs: withdrawn and recoded readings, open points */
+function reviewSection() {
+  const R = LIVE.review, last = R.reviews[R.reviews.length - 1];
+  const FB = Object.fromEntries(F.map(f => [f.id, f]));
+  const wRows = R.withdrawn.map(w => `<tr><td><a href="#/q/${w.q}">${esc(Q[w.q].title)}</a><div class="small">${outletLink(w.outlet)} · ${fmtD(w.date)}</div></td><td>${codeChip(w.rule)}${w.adjust.map(x => ` <span class="chip lite">${x}</span>`).join('')}<div class="muted small" style="margin-top:4px">${esc(w.evidence)}</div></td><td class="small">${esc(w.reason)}</td></tr>`).join('');
+  const rc = R.recoded.map(id => FB[id]).filter(Boolean);
+  const rRows = rc.map(f => `<tr><td><a href="#/q/${f.q}">${esc(Q[f.q].title)}</a><div class="small">${outletLink(f.outlet)} · ${fmtD(f.date)}</div></td><td>${ruleChip(f)}${f.adjust.map(x => ` <span class="chip lite">${x}</span>`).join('')}</td><td class="small">${esc(f.corrected.reason)}</td></tr>`).join('');
+  return `<section class="section card">
+    <div class="section-head"><h3>Review of the daily runs</h3><span class="muted small">Last review ${esc(last.date)}</span></div>
+    <p class="small">Each run's readings are checked against the article text and the codebook. Readings are never edited: a correction is logged with its reason, and the original stays visible here. ${last.readings_checked} readings and ${last.questions_checked.length} new questions were checked; ${R.withdrawn.length} readings were withdrawn and ${R.recoded.length} recoded. Only clear breaches of a written rule are corrected; judgement calls stay as coded. Reviewer: ${esc(last.by)}.</p>
+    ${wRows ? `<h3 style="margin-top:12px">Withdrawn</h3><div class="tbl-wrap"><table><thead><tr><th>Question</th><th>As coded</th><th>Why withdrawn</th></tr></thead><tbody>${wRows}</tbody></table></div>` : ''}
+    ${rRows ? `<h3 style="margin-top:16px">Recoded</h3><div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Now</th><th>Why</th></tr></thead><tbody>${rRows}</tbody></table></div>` : ''}
+    ${last.open_points.length ? `<h3 style="margin-top:16px">Open points for the codebook</h3><ul class="small checks-list">${last.open_points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+  </section>`;
+}
+
 /* blind second coder: agreement with the first coder */
 function secondSection() {
   const S = SECOND.stats, fmt2 = x => (x < 0 ? '−' : '') + Math.abs(x).toFixed(2), sgn = x => (x > 0.005 ? '+' : x < -0.005 ? '−' : '±') + Math.abs(x).toFixed(2);
@@ -827,6 +846,7 @@ function pageChecks() {
   ${SECOND ? '<p class="sub">A second coder, blind to outlet and byline, recoded every reading from the article text. The first section compares the two codings.</p>' : '<p class="sub">What it cannot show yet: whether a second coder, blind to the outlet, would assign the same levels.</p>'}
   ${SECOND ? secondSection() : ''}
   ${T11 ? test11Section() : ''}
+  ${LIVE && LIVE.review && LIVE.review.reviews.length ? reviewSection() : ''}
 
   <section class="section card">
     <div class="section-head"><h3>Coding profile by outlet</h3><span class="muted small">All ${F.length} readings, standard scale</span></div>

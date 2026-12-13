@@ -77,6 +77,10 @@ Constraints:
 - `art` must match exactly one URL in all articles, pilot and live.
 - One reading per article and question.
 - Do not code articles published after the question's `closes` date.
+- **Forecasts only.** Do not code an article that reports the question's event as already happening or done: that is an outcome report. For a question about a single day (weather, a match), articles from that day that report what is happening are not coded.
+- **The pilot selection is frozen.** An article in `data/articles.json` (the pilot scan of 9 to 12 Dec), even when it reappears under a new URL, is coded only for questions opened after the pilot (Q33 and later).
+- **Paywalled items:** `daily_scan.py` keeps no page text for paid items. Code them from title and teaser only, with `src` set to `teaser` or `headline`.
+- **Results on the way** to the question's event, such as reaching a final, a league position or a poll lead, get A2.
 
 ### 4 · New questions (at most five per run)
 
@@ -86,13 +90,17 @@ Constraints:
    - it resolves within 13 months;
    - a public source settles it.
 
-   Prefer events several outlets cover, because the relative score needs two or more outlets on a question.
+   Prefer events several outlets cover, because the relative score needs two or more outlets on a question. At least one outlet must say something about the outcome itself; a result on the way that both sides share (both teams reached the final) is not enough.
 3. Write each question to `data/live/questions.json` in the pilot format:
    - `id`: Q33, Q34, … (continue the numbering);
    - `beat`: one of `data/beats.json`;
    - `title`, `question`, `criteria`, `closes`, `check`, `match`, `derivation`;
    - `deciders` (a list) and `occasion` (a string or null), as defined in codebook 1.1.
 4. Code every new question's readings as in step 3. A question with no reading fails the build.
+
+### Corrections
+
+A review, or a later run that finds a clear breach of a written rule, logs a correction in `data/live/corrections.json`. It goes under `corrections` as `{"id": "L012", "q": "Q05", "action": "withdraw" or "recode", "reason": "<the rule breached>", "date": "YYYY-MM-DD HH:MM CET"}`. A recode also gives the new codes, for example `"adjust": ["A2"]`. Never edit `forecasts.json`. Judgement calls are not corrected; list them under the review's `open_points`.
 
 ### 5 · Run record
 
