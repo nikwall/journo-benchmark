@@ -2,7 +2,7 @@
 
 **Message:** Open articles from ten German outlets imply checkable forecasts: 98 on 32 questions in the pilot of 12 Dec 2026, more with each daily update since. Each probability follows from a published rule. Until enough questions resolve, the app ranks nobody.
 
-**App:** https://nikwall.github.io/journo-benchmark/ (updated daily; the procedure is in `pipeline/DAILY_UPDATE.md`).
+**App:** https://nikwall.github.io/journo-benchmark/ (updated daily by `pipeline/DAILY_UPDATE.md`; each week a separate session reviews the runs by `pipeline/WEEKLY_REVIEW.md` and logs corrections in `data/live/corrections.json`).
 
 The idea: scan every openly published article of a set of outlets, derive the forecasting questions each article implies, and score outlets and journalists once the questions resolve. Scoring uses a log score scaled to +100 for a confident hit, 0 for 50/50 and about −900 for a confident miss. A relative score compares each forecaster with the consensus of all outlets on the same question.
 

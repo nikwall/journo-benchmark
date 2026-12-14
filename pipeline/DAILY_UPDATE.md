@@ -100,7 +100,7 @@ Constraints:
 
 ### Corrections
 
-A review, or a later run that finds a clear breach of a written rule, logs a correction in `data/live/corrections.json`. It goes under `corrections` as `{"id": "L012", "q": "Q05", "action": "withdraw" or "recode", "reason": "<the rule breached>", "date": "YYYY-MM-DD HH:MM CET"}`. A recode also gives the new codes, for example `"adjust": ["A2"]`. Never edit `forecasts.json`. Judgement calls are not corrected; list them under the review's `open_points`.
+The weekly review (`pipeline/WEEKLY_REVIEW.md`, Sundays at 10:00) checks every run's output. A daily run that finds a clear breach of a written rule in an earlier reading also logs a correction, in `data/live/corrections.json`. It goes under `corrections` as `{"id": "L012", "q": "Q05", "action": "withdraw" or "recode", "reason": "<the rule breached>", "date": "YYYY-MM-DD HH:MM CET"}`. A recode also gives the new codes, for example `"adjust": ["A2"]`. Never edit `forecasts.json`. Judgement calls are not corrected; list them under the review's `open_points`.
 
 ### 5 · Run record
 

@@ -693,17 +693,23 @@ function test11Section() {
 
 /* review of the daily runs: withdrawn and recoded readings, open points */
 function reviewSection() {
-  const R = LIVE.review, last = R.reviews[R.reviews.length - 1];
+  const R = LIVE.review, last = R.reviews[R.reviews.length - 1], n = R.reviews.length;
+  const sum = k => R.reviews.reduce((t, r) => t + (Array.isArray(r[k]) ? r[k].length : (r[k] || 0)), 0);
   const FB = Object.fromEntries(F.map(f => [f.id, f]));
-  const wRows = R.withdrawn.map(w => `<tr><td><a href="#/q/${w.q}">${esc(Q[w.q].title)}</a><div class="small">${outletLink(w.outlet)} · ${fmtD(w.date)}</div></td><td>${codeChip(w.rule)}${w.adjust.map(x => ` <span class="chip lite">${x}</span>`).join('')}<div class="muted small" style="margin-top:4px">${esc(w.evidence)}</div></td><td class="small">${esc(w.reason)}</td></tr>`).join('');
+  const qCell = (id, title) => Q[id] ? `<a href="#/q/${id}">${esc(Q[id].title)}</a>` : `${esc(title || id)} <span class="muted">(left the benchmark)</span>`;
+  const wRows = R.withdrawn.map(w => `<tr><td>${qCell(w.q, w.q_title)}<div class="small">${outletLink(w.outlet)} · ${fmtD(w.date)}</div></td><td>${codeChip(w.rule)}${w.adjust.map(x => ` <span class="chip lite">${x}</span>`).join('')}<div class="muted small" style="margin-top:4px">${esc(w.evidence)}</div></td><td class="small">${esc(w.reason)}</td></tr>`).join('');
   const rc = R.recoded.map(id => FB[id]).filter(Boolean);
-  const rRows = rc.map(f => `<tr><td><a href="#/q/${f.q}">${esc(Q[f.q].title)}</a><div class="small">${outletLink(f.outlet)} · ${fmtD(f.date)}</div></td><td>${ruleChip(f)}${f.adjust.map(x => ` <span class="chip lite">${x}</span>`).join('')}</td><td class="small">${esc(f.corrected.reason)}</td></tr>`).join('');
+  const rRows = rc.map(f => `<tr><td>${qCell(f.q)}<div class="small">${outletLink(f.outlet)} · ${fmtD(f.date)}</div></td><td>${ruleChip(f)}${f.adjust.map(x => ` <span class="chip lite">${x}</span>`).join('')}</td><td class="small">${esc(f.corrected.reason)}</td></tr>`).join('');
+  const yn = o => o === 1 ? 'Yes' : 'No';
+  const sRows = (R.resolutions_corrected || []).map(c => `<tr><td>${qCell(c.q, c.q_title)}</td><td>${yn(c.before.outcome)} → <b>${yn(c.outcome)}</b></td><td class="small">${esc(c.reason)}</td></tr>`).join('');
+  const nq = sum('questions_checked'), nr = sum('resolutions_checked'), dq = (R.dropped_questions || []).length;
   return `<section class="section card">
-    <div class="section-head"><h3>Review of the daily runs</h3><span class="muted small">Last review ${esc(last.date)}</span></div>
-    <p class="small">Each run's readings are checked against the article text and the codebook. Readings are never edited: a correction is logged with its reason, and the original stays visible here. ${last.readings_checked} readings and ${last.questions_checked.length} new questions were checked; ${R.withdrawn.length} readings were withdrawn and ${R.recoded.length} recoded. Only clear breaches of a written rule are corrected; judgement calls stay as coded. Reviewer: ${esc(last.by)}.</p>
+    <div class="section-head"><h3>Review of the daily runs</h3><span class="muted small">${n === 1 ? 'One review' : `${n} reviews`}, last ${esc(last.date)}</span></div>
+    <p class="small">Once a week a separate session checks the daily runs' readings against the article text and the codebook, and their resolutions against the sources. Readings and resolutions are never edited: a correction is logged with its reason, and the original stays visible here. Only clear breaches of a written rule are corrected; judgement calls stay as coded and are listed as open points. So far ${sum('readings_checked')} readings, ${nq} new question${nq === 1 ? '' : 's'} and ${nr} resolution${nr === 1 ? '' : 's'} were checked: ${R.withdrawn.length} readings withdrawn, ${R.recoded.length} recoded${sRows ? `, ${R.resolutions_corrected.length} resolution${R.resolutions_corrected.length === 1 ? '' : 's'} corrected` : ''}${dq ? `, ${dq} question${dq === 1 ? '' : 's'} left the benchmark because no reading remained` : ''}. Last reviewer: ${esc(last.by)}.</p>
     ${wRows ? `<h3 style="margin-top:12px">Withdrawn</h3><div class="tbl-wrap"><table><thead><tr><th>Question</th><th>As coded</th><th>Why withdrawn</th></tr></thead><tbody>${wRows}</tbody></table></div>` : ''}
     ${rRows ? `<h3 style="margin-top:16px">Recoded</h3><div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Now</th><th>Why</th></tr></thead><tbody>${rRows}</tbody></table></div>` : ''}
-    ${last.open_points.length ? `<h3 style="margin-top:16px">Open points for the codebook</h3><ul class="small checks-list">${last.open_points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+    ${sRows ? `<h3 style="margin-top:16px">Resolutions corrected</h3><div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Outcome</th><th>Why</th></tr></thead><tbody>${sRows}</tbody></table></div>` : ''}
+    ${last.open_points.length ? `<h3 style="margin-top:16px">Open points for the codebook and the procedure</h3><p class="muted small">From the last review; they wait for a decision and change nothing until then.</p><ul class="small checks-list">${last.open_points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
   </section>`;
 }
 

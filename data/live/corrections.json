@@ -1,11 +1,12 @@
 {
- "note": "Review of the daily runs. Corrections are appended here; data/live/forecasts.json is never edited. 'withdraw' drops a reading from scoring, 'recode' replaces the listed codes. Both stay visible on the checks page.",
+ "note": "Review of the daily runs (pipeline/WEEKLY_REVIEW.md). Corrections are appended here; data/live/forecasts.json and resolutions.json are never edited. 'withdraw' drops a reading from scoring, 'recode' replaces the listed codes; 'resolution_corrections' replace a recorded outcome. All stay visible on the checks page.",
  "reviews": [
   {
    "date": "2026-12-13 14:23 CET",
    "runs": [
     "2026-12-13"
    ],
+   "through": "L073",
    "readings_checked": 73,
    "questions_checked": [
     "Q33",
@@ -13,6 +14,7 @@
     "Q35",
     "Q36"
    ],
+   "resolutions_checked": [],
    "by": "Claude, the session that set up the daily run; not blind and not independent of the coder",
    "open_points": [
     "Codebook 1.1 does not rank a decider's declared opposition against other steps (for example a declared candidacy, or a resignation that opens the way to elections). Readings L014 (Q02) and L033 (Q08) depend on it and stay as coded.",
@@ -126,5 +128,6 @@
     "A2"
    ]
   }
- ]
+ ],
+ "resolution_corrections": []
 }

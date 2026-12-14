@@ -34,7 +34,9 @@ CORR = {}
 for c in review.get('corrections', []):
     CORR.setdefault(c['id'], []).append(c)
 CODES = ('rule', 'about', 'adjust', 'voice', 'src', 'cue')
-withdrawn = []
+withdrawn, res_fixed = [], []
+RES_CORR = {c['q']: c for c in review.get('resolution_corrections', [])}   # the last correction of a question counts
+QTITLE = {q['id']: q['title'] for q in questions}
 n_pilot_articles = len(articles)
 articles = articles + live_articles
 questions = questions + live_questions
@@ -122,7 +124,7 @@ for f, cbv, fid in allfc:
             errors.append(f"correction for {fid}: unknown action {c['action']}")
     if corrected == 'withdrawn':
         c = CORR[fid][-1]
-        withdrawn.append(dict(id=fid, q=f['q'], outlet=a['outlet'], article=a['id'], date=a['date'], rule=f['rule'],
+        withdrawn.append(dict(id=fid, q=f['q'], q_title=QTITLE.get(f['q'], f['q']), outlet=a['outlet'], article=a['id'], date=a['date'], rule=f['rule'],
                               adjust=f['adjust'], evidence=f['evidence'], reason=c['reason'], corrected_on=c['date']))
         continue
     names = people(a['authors'])
@@ -146,6 +148,10 @@ for f, cbv, fid in allfc:
                        journalists=jids, unit=a['outlet'] + ':' + ('+'.join(jids) if jids else 'desk')))
     a['forecasts'] = a.get('forecasts', 0) + 1
 
+# a live question whose readings were all withdrawn on review leaves the benchmark; it stays listed on the checks page
+has_fc = {f['q'] for f in fc_out}
+dropped_q = [q['id'] for q in questions if q['id'] not in has_fc and any(w['q'] == q['id'] for w in withdrawn)]
+questions = [q for q in questions if q['id'] not in dropped_q]
 qids = {q['id'] for q in questions}
 for f in fc_out:
     if f['q'] not in qids:
@@ -156,6 +162,16 @@ for q in questions:
         errors.append(f"{q['id']}: no forecasts")
     q.setdefault('status', 'open'); q.setdefault('outcome', None); q.setdefault('resolved_on', None)
     r = resolutions.get(q['id'])
+    rc = RES_CORR.get(q['id'])
+    if rc and not r:
+        errors.append(f"resolution correction for {q['id']}, which has no resolution")
+    elif rc:
+        if rc.get('outcome') not in (0, 1):
+            errors.append(f"{q['id']}: corrected outcome must be 0 or 1")
+        res_fixed.append(dict(q=q['id'], q_title=q['title'], before=dict(outcome=r['outcome'], date=r['date'], source=r.get('source')),
+                              outcome=rc['outcome'], source=rc.get('source'), reason=rc['reason'], corrected_on=rc['date']))
+        r = {**r, 'outcome': rc['outcome'], 'date': rc.get('resolved', r['date']), 'source': rc.get('source', r.get('source')),
+             'note': f"{rc['reason']} (corrected on review {rc['date']})"}
     if r:
         if r.get('outcome') not in (0, 1):
             errors.append(f"{q['id']}: resolution outcome must be 0 or 1")
@@ -188,7 +204,8 @@ for x in exclusions:
     if len(hits) != 1:
         errors.append(f"exclusion {x['art']}: matches {len(hits)} articles")
         continue
-    ex_out.append(dict(outlet=x['outlet'], article=hits[0]['id'], q=x['q'], reason=x['reason']))
+    if x['q'] in qids:
+        ex_out.append(dict(outlet=x['outlet'], article=hits[0]['id'], q=x['q'], reason=x['reason']))
 if errors:
     print('\n'.join(errors)); sys.exit(1)
 
@@ -225,8 +242,8 @@ for fid in CORR:
 if errors:
     print('\n'.join(errors)); sys.exit(1)
 live = dict(runs=runs, n_readings=len(live_forecasts) - len(withdrawn), n_withdrawn=len(withdrawn),
-            review=dict(reviews=review.get('reviews', []), withdrawn=withdrawn,
-                        recoded=[f['id'] for f in fc_out if isinstance(f.get('corrected'), dict)]), n_questions=len(live_questions), n_articles=len(live_articles),
+            review=dict(reviews=review.get('reviews', []), withdrawn=withdrawn, dropped_questions=dropped_q, resolutions_corrected=res_fixed,
+                        recoded=[f['id'] for f in fc_out if isinstance(f.get('corrected'), dict)]), n_questions=len(live_questions) - len(dropped_q), n_articles=len(live_articles),
             n_pilot_articles=n_pilot_articles, codebook=({k: CB11[k] for k in ('version', 'status', 'adopted', 'adjustments')} if CB11 else None))
 data = dict(generated=now.strftime('%Y-%m-%d %H:%M CET'), scan_window='9–12 Dec 2026 (round 1 scanned on 12 Dec about 20:40 CET, round 2 about 21:30 CET)', live=live,
             outlets=outlets, beats=beats, questions=questions, forecasts=fc_out, codebook=codebook,
