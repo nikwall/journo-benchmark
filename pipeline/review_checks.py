@@ -1,5 +1,6 @@
-"""Helpers for the weekly review of the daily runs (see pipeline/WEEKLY_REVIEW.md).
+"""Helpers for the weekly review (pipeline/WEEKLY_REVIEW.md) and the resolve run (pipeline/RESOLVE.md).
 
+  python -I pipeline/review_checks.py due              open questions, those past their close date first
   python -I pipeline/review_checks.py scope            what the next review covers
   python -I pipeline/review_checks.py flags            mechanical flags for the readings in scope
   python -I pipeline/review_checks.py list [Qnn]       readings in scope, grouped by question
@@ -115,6 +116,20 @@ def flags():
     print(f"\n{len(out)} flags on {len(ids)} readings")
 
 
+def due():
+    from datetime import datetime, timedelta, timezone
+    today = (datetime.now(timezone.utc) + timedelta(hours=1)).strftime('%Y-%m-%d')
+    open_q = sorted((q for q in Q.values() if q['id'] not in res), key=lambda q: (q.get('closes') or '9999', q['id']))
+    past = [q for q in open_q if (q.get('closes') or '9999') < today]
+    print(f"today {today}: {len(open_q)} open questions, {len(past)} past their close date\n")
+    for q in past:
+        print(f"{q['id']} closed {q['closes']}  {q['title']}\n      criteria: {q.get('criteria', '')}\n      check: {q.get('check', '')}")
+    print('\nstill open (resolve early only if the event has clearly happened or become impossible):')
+    for q in open_q:
+        if q not in past:
+            print(f"{q['id']} closes {q.get('closes')}  {q['title']}  | check: {q.get('check', '')}")
+
+
 def listing(qid=None):
     ids, _, _, _ = scope()
     by = {}
@@ -151,7 +166,9 @@ def text(fid, pat=None):
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'scope'
-    if cmd == 'scope':
+    if cmd == 'due':
+        due()
+    elif cmd == 'scope':
         ids, qs, rs, runs = scope()
         print(f"runs not yet reviewed: {', '.join(runs) or 'none'}")
         print(f"readings: {ids[0][0]}..{ids[-1][0]} ({len(ids)})" if ids else 'readings: none')

@@ -38,6 +38,8 @@ Pilot questions are in `data/questions.json` and new ones in `data/live/question
 
 Resolve only when the outcome is certain. Otherwise list the question as pending in the run record. An outcome comes from a report of the completed event, never from a forecast.
 
+`python -I pipeline/review_checks.py due` lists the open questions, those past their close date first. A separate resolve run (`pipeline/RESOLVE.md`, Sundays at 09:00 and by hand) follows this step on its own; skip questions it has already resolved.
+
 ### 2 · Scan
 
 ```
