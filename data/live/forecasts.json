@@ -1316,5 +1316,1279 @@
   "flag": "",
   "coded": "2026-12-13 14:08 CET",
   "note": "Article already in the pilot set under an earlier URL; coded under codebook 1.1 from the current page."
+ },
+ {
+  "q": "Q05",
+  "art": "g20-miami-perspektive-china-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Miami will be the fourth in-person meeting of Xi and Trump this year.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q05",
+  "art": "usa-g20-gipfel-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "lädt ... ein",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "After the summit Trump hosts Xi for a joint dinner, their fourth meeting this year.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q05",
+  "art": "video6b1fd5c1f2ae1d5916e08ed3",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "das Treffen mit Xi",
+  "evidence": "A quoted guest says Trump only cares about the meeting with Xi, taking it for granted.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "6b1e5c3dab23a283f86b3ec1",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird sich ... dazuschalten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin will join the summit by video while Zelensky was not invited.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "Gipfel-Treffen-in-Miami/!6238094",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "wird ... zugeschaltet",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Per Trump, Putin will be connected to the summit by video.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "f6610d43-a45f-4a86-96e1-ed1f78b57176",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "will sich ... hinzuschalten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Teaser of a paywalled piece: Putin plans to join an economic session by video.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "usa-g20-gipfel-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "soll",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin is not coming but is to be connected by video, according to Trump.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "6b1f8d1b8324fcf23b743b9f",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "darf sich ... zuschalten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin may join the G20 by video link while Zelensky stays out.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "-Nachrichten-im-Ukraine-Krieg-/!6238314",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "teilnehmen wird",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The summit opens Monday with a working session in which Putin will take part by video.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "99874fa0-0746-4819-8076-927c49e291e4",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "virtuelle Teilnahme Putins",
+  "evidence": "Burnham speaks of how to respond to Putin's virtual participation, taking it as given.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "id_101574334",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "soll sich ... dazuschalten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "According to the Kremlin and Trump, Putin is to join by video call.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "putin-wird-bei-g20-gipfel-nicht-ueber-ukraine-sprechen-201774461",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "werde ... zugeschaltet werden",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Per the Kremlin, Putin will focus on the economy and be connected by video.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "6b163d24-ef73-4558-b35a-049121caf130",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Putin will Botschaft senden",
+  "evidence": "Ticker headline: Putin wants to send a message at the summit, presupposing his participation.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "c7887bf8-9ecd-4f98-b414-7b1a43c242c5",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "bei G20-Schalte von Putin",
+  "evidence": "Headline: Merz plans to demand an end to fighting from Putin during the G20 video link.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q33",
+  "art": "grossbritannien-cyberangriff-russland-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "wollte ... teilnehmen",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "According to Trump, Putin wanted to take part in the summit by video conference.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "-Nachrichten-im-Ukraine-Krieg-/!6238314",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "ceasefires over New Year announced"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Limited ceasefires over New Year and Orthodox Christmas had already been announced.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "815d29e9-fb63-4ede-93b5-7e9243cb06d6",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Putin assured a ceasefire for New Year's Eve"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Putin has assured ceasefires for New Year's Eve and early January; an expert doubts his intent.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "id_101574334",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Trump announced an agreement on ceasefires around the turn of the year",
+   "Zelensky welcomed it"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump announced an agreement on short ceasefires around the turn of the year, which Zelensky welcomed.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "article6b1fe158f2ae1d5916e090cb",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "ceasefires over New Year announced"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Limited ceasefires over New Year had already been announced before the Christmas truce.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "14/russland-kuendigt-waffenruhe-ueber-weihnachten-an",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Putin orders three holiday ceasefires"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline: Putin orders three ceasefires over the holidays.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q04",
+  "art": "id_101575664",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "dürfte",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The ECB will probably raise rates again on Thursday.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q04",
+  "art": "marktbericht-dax-dow-fed-ezb-102",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "würde die Märkte überraschen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Anything but another hike on Thursday would surprise markets; a strategist calls a 25bp hike clear.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q04",
+  "art": "ba50a5ea-0941-4e38-aa65-1d9e10933877",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "möglichen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The ECB faces a possible rate increase.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "6b1e7c74d86eb1fbaaa18cc7",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "presidium nominated Schwesig unanimously"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The presidium unanimously nominated Schwesig as part of a future dual leadership.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "6b1e7c74d86eb1fbaaa18cc7",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Heil declared his candidacy"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Heil has declared he wants to run as co-chair; other names are also mentioned.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "21ce3409-fbf8-43ca-84a1-d9ff832feed2",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "SPD labour wing backs Heil"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Teaser of a paywalled piece: the SPD labour wing backs Heil as co-chair.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "spd-parteivorsitz-heil-100",
+  "rule": "C+3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "gilt als gesetzt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Schwesig is described as a settled choice for one of the two chairs.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "spd-parteivorsitz-heil-100",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "AfA executive backs Heil unanimously",
+   "deputy chair Zorn backs a Schwesig-Heil duo",
+   "Heil declared his candidacy"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Heil gains backing from the labour wing and a deputy chair; he is the only declared candidate.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "Debatte-um-SPD-Vorsitz/!6238317",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "presidium and executive nominated her unanimously"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Presidium and executive unanimously nominated Schwesig as part of a dual leadership.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "Debatte-um-SPD-Vorsitz/!6238317",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A caption says Schwesig and Heil could be the new leadership from January.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "spd-vorsitz-armand-zorn-hubertus-heil-manuela-schwesig-gxe",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "deputy chair Zorn backs a Schwesig-Heil team"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A deputy party chair backs Schwesig and Heil as a team.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "wer-rueckt-mit-an-die-spd-spitze-rueckenwind-fuer-heil",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "growing support for Heil"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline: Heil gets tailwind in the race to join the SPD leadership.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "wer-rueckt-mit-an-die-spd-spitze-rueckenwind-fuer-heil",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Wer rückt mit an die SPD-Spitze",
+  "evidence": "Headline asks who joins Schwesig at the top, taking her place for granted.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "e02e5f0a-dbf4-4fb6-b7c7-a0439ace84fd",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Schwesig is the designated co-chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Teaser of a paywalled piece calls Schwesig the designated co-chair.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "wer-wird-schwesigs-partner-fuer-die-wahl-zum-spd-parteivorsitz",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Schwesigs Partner für die Wahl",
+  "evidence": "Headline asks who will be Schwesig's partner in the chair election.",
+  "flag": "The phrase presupposes her candidacy rather than her election.",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "4fec6b37-6600-41ca-a052-c402d5523607",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "als künftige SPD-Chefin",
+  "evidence": "The briefing speaks of Schwesig as the future SPD chair.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "article6b1f9bf98324fcf23b743cf6",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "presidium and executive nominated her unanimously"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Presidium and executive have already nominated Schwesig unanimously for the dual leadership.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "article6b1f9bf98324fcf23b743cf6",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Heil applied for the chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Heil is also applying for the chair alongside Schwesig.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q03",
+  "art": "6b1e9570d86eb1fbaaa18f55",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "party finds no candidate for the co-chair"
+  ],
+  "presupposition": "",
+  "evidence": "Teaser of a paywalled piece: the SPD has found no co-chair candidate yet; three names are discussed.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "c82ccc6c-46c8-43a8-b0ba-448965278808",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "möglichen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Teaser of a paywalled piece: Schwesig is looking for a partner for her possible chairmanship.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "c82ccc6c-46c8-43a8-b0ba-448965278808",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "SPD women push for a female co-chair"
+  ],
+  "presupposition": "",
+  "evidence": "Headline: SPD women push for an all-female dual leadership.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "f4effc44-fca1-44b8-aa96-3a69847af1e1",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Schwesig nominated for the chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "After Schwesig's nomination the party is looking for a second chair.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "f4effc44-fca1-44b8-aa96-3a69847af1e1",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Heil is an official applicant"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Heil is already a further official applicant for the chair.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q34",
+  "art": "eisenkot-israel-untersuchungskommission-7-oktober-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "will am Montag ... einsetzen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The new government plans to set up a state commission of inquiry at Monday's cabinet meeting.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "bayern-verliert-in-hoffenheim-so-darf-man-sich-nicht-vorfuehren-lassen",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Bayern trail league leader Dortmund by four points.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b1f9ad58b14dffe6f1527f0",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Dortmund already leads by four points at the top.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b1f9ff18324fcf23b743d29",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Leverkusen is the first chaser of league leader Dortmund.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b1fbe3d0a225cf940a80ad1",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Leader Dortmund is two points ahead of Leverkusen.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "kompanys-grundsaetze-bringen-ihn-jetzt-in-ein-dilemma",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Bayern are four points behind Dortmund, whom Matthäus urges to embrace their title chances.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b1f9b968b14dffe6f152810",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Dortmund passed Bayern and leads the table.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "bc070609-1d4b-49c7-8233-78400c9bb449",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Bayern are four points behind league leader Dortmund.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "FC-Bayern-in-der-Krise/!6238459",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Bayern slipped to fourth, four points behind leader Dortmund.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b1fcff83ac23b09761a4416",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Leipzig next face league leader Dortmund.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "neuzugaenge-im-winter-die-moeglichen-optionen",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Bayern are fourth, four points behind leader Dortmund.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b1ef71643f732888aa45596",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Dortmund leads the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Dortmund keeps its four-point lead at the top after Bayern's defeat.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "wolfsburg-springt-auf-platz-drei",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha at the top of the 2. Bundesliga"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hertha stays at the top of the second division after a draw.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q13",
+  "art": "Vertagter-EU-Gipfel/!6238107",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "sein Nachfolger Alberto Núñez Feijóo",
+  "evidence": "Feijóo is called Sánchez's successor who will steer EU budget policy, taking his premiership for granted.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q10",
+  "art": "Bund-Laender-Arbeitsgruppe/!6238109",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Bundesrat is to set up a federal-state working group to examine a ban; only preparation is reported.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q10",
+  "art": "daily_f1a04e8c-97a6-4be6-9f47-54d2fd3752fa",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Hesse's premier warns against a ban procedure"
+  ],
+  "presupposition": "",
+  "evidence": "Hesse's premier considers a ban procedure lengthy and probably unsuccessful.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q09",
+  "art": "c1d56096-9a96-4b40-83f4-f7a9109878db",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "reported",
+  "src": "body",
+  "cue": "werde das Geld natürlich annehmen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Siegmund reportedly told fellow premiers he will of course accept the money. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q19",
+  "art": "eu-parlament-verbrenner-aus-umweltschutz-5vor8",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Das Aus vom Aus vom Aus",
+  "evidence": "Headline treats the reversal of the combustion-engine phase-out as under way.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q25",
+  "art": "quantencomputer-wie-gross-ist-die-gefahr-wirklich",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "experts expect a break only in the 2030s"
+  ],
+  "presupposition": "",
+  "evidence": "Experts expect the bitcoin code to be breakable in the 2030s at the earliest; some studies name 2027.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q37",
+  "art": "-Nachrichten-im-Ukraine-Krieg-/!6238314",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird ... einhalten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Russia will observe a limited ceasefire over Western Christmas on 24 and 25 December.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q37",
+  "art": "ukraine-krieg-news-liveblog",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Ukraine agreed to a Christmas ceasefire",
+   "Russia agreed to a Christmas ceasefire"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "After Ukraine, Russia has also agreed to a ceasefire over the Christmas holidays.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q37",
+  "art": "be1f34ae-2c00-483d-b28d-8b3276acfc93",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Russia announced a Christmas ceasefire"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Russia announces a limited ceasefire over Western Christmas.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q37",
+  "art": "waffenruhe-auch-ueber-weihnachtsfeiertage-im-dezember",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "ceasefire over Christmas announced"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline: the ceasefire also covers the Christmas holidays in December.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q37",
+  "art": "trump-putin-feuerpause-waffenruhe-weihnachten-kiew-li.3585810",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "wird ... einhalten",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Per the Russian defence ministry, Russia will hold a ceasefire on 24 and 25 December.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET",
+  "note": "Article already in the live set under an earlier URL; coded from the current teaser."
+ },
+ {
+  "q": "Q37",
+  "art": "li.3596219",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Russia committed to a Christmas ceasefire"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline: Russia commits to a ceasefire over Christmas.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q37",
+  "art": "ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Russia announced a Christmas ceasefire"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Liveblog headline: Russia announces a ceasefire over Christmas.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET",
+  "note": "Liveblog already in the live set under an earlier URL; coded from the current headline."
+ },
+ {
+  "q": "Q37",
+  "art": "article6b1fe158f2ae1d5916e090cb",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird ... einhalten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Russia will observe a limited ceasefire over Western Christmas on 24 and 25 December.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q37",
+  "art": "14/russland-kuendigt-waffenruhe-ueber-weihnachten-an",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Putin orders three holiday ceasefires"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Headline: Putin orders three holiday ceasefires.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "Krise-der-deutschen-Skispringer/!6238075",
+  "rule": "C-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "dürfte sich ... nicht ändern",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Germany has not won the tournament overall for 25 years, and that will probably not change this winter.",
+  "flag": "",
+  "coded": "2026-12-14 15:40 CET"
  }
 ]

@@ -673,5 +673,749 @@
   "access": "teaser",
   "source": "daily rss 2026-12-13",
   "id": "L20261213-057"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
+  "title": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
+  "authors": [
+   "Eva Lamby-Schmitt"
+  ],
+  "date": "2026-12-14T03:25",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-001"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
+  "title": "G20 in Miami - Trumps etwas anderer Gipfel",
+  "authors": [
+   "Nina Barth"
+  ],
+  "date": "2026-12-14T05:28",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-002"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/videos/video6b1fd5c1f2ae1d5916e08ed3/g-20-gipfel-einigermassen-irre-dass-die-ukraine-nicht-eingeladen-ist-aber-putin-zugeschaltet-wird.html",
+  "title": "„Einigermaßen irre, dass die Ukraine nicht eingeladen ist, aber Putin zugeschaltet wird“",
+  "authors": [],
+  "date": "2026-12-14T13:22",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-003"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Gipfel-Treffen-in-Miami/!6238094/",
+  "title": "Gipfel-Treffen in Miami: G20 oder G2? Auf jeden Fall America first",
+  "authors": [
+   "Hansjürgen Mai",
+   "Anna Lehmann"
+  ],
+  "date": "2026-12-13T19:33",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-004"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-andy-burnham-will-wladimir-putin-zur-rede-stellen-donald-trump-hofft-auf-respekt-a-f6610d43-a45f-4a86-96e1-ed1f78b57176#ref=rss",
+  "title": "G20-Gipfel in den USA: Andy Burnham will Wladimir Putin zur Rede stellen",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-14T01:48",
+  "access": "paid",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-005"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/trump-fordert-beim-g20-gipfel-respekt-fuer-putin-und-veraergert-europa-6b1f8d1b8324fcf23b743b9f",
+  "title": "G20-Gipfel in Miami - Trump will Respekt für Putin und verärgert Europa",
+  "authors": [
+   "Judith Görs"
+  ],
+  "date": "2026-12-14T08:00",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-006"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238314/",
+  "title": "+++ Nachrichten im Ukrainekrieg +++: Russland kündigt Waffenruhe über Weihnachten an",
+  "authors": [],
+  "date": "2026-12-14T08:41",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-007"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/burnham-moskau-hinter-angriff-auf-britischen-energiesektor_99874fa0-0746-4819-8076-927c49e291e4.html",
+  "title": "Burnham: Moskau hinter Angriff auf britischen Energiesektor",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-14T09:13",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-008"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101574334/g20-gipfel-in-miami-trump-hofiert-putin-und-setzt-selenskyj-unter-druck.html",
+  "title": "G20-Gipfel in Miami: Trump hofiert Putin und setzt Selenskyj unter Druck",
+  "authors": [
+   "Bastian Brauns"
+  ],
+  "date": "2026-12-14T12:57",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-009"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/video/putin-wird-bei-g20-gipfel-nicht-ueber-ukraine-sprechen-201774461.html",
+  "title": "Internationale Politik: Putin wird bei G20-Gipfel nicht über Ukraine sprechen",
+  "authors": [],
+  "date": "2026-12-14T13:28",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-010"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/g20-gipfel-im-ticker-merz-trifft-xi-und-modi-noch-vor-dem-start_6b163d24-ef73-4558-b35a-049121caf130.html",
+  "title": "G20-Gipfel im Ticker: Putin will Botschaft senden aber nicht über Krieg sprechen",
+  "authors": [
+   "Laura Thiel",
+   "Markus Altmann",
+   "Peter Althaus"
+  ],
+  "date": "2026-12-14T13:27",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-011"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/ukraine-friedrich-merz-will-bei-g20-schalte-von-putin-ende-der-kampfhandlungen-fordern-a-c7887bf8-9ecd-4f98-b414-7b1a43c242c5#ref=rss",
+  "title": "Ukraine: Friedrich Merz will bei G20-Schalte von Putin »Ende der Kampfhandlungen« fordern",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-14T14:16",
+  "access": "paid",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-012"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
+  "title": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-14T13:51",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-013"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/seht-her-ich-bin-doch-friedensbereit-so-wladimir-putin-ein-experte-zweifelt-ob-die-feuerpause-in-der-ukraine-ernst-gemeint-ist_815d29e9-fb63-4ede-93b5-7e9243cb06d6.html",
+  "title": "„Seht her, ich bin doch friedensbereit“, so Wladimir Putin - ein Experte zweifelt, ob die Feuerpause in der Ukraine ernst gemeint ist",
+  "authors": [
+   "Christian Gehrke"
+  ],
+  "date": "2026-12-14T12:54",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-014"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-russland-kuendigt-waffenruhe-an-merz-will-ein-thema-sehr-klar-ansprechen-liveticker.html",
+  "title": "Russland kündigt Waffenruhe an – Merz will ein Thema „sehr klar ansprechen“",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-14T14:52",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-015"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/news/2026-12/14/russland-kuendigt-waffenruhe-ueber-weihnachten-an",
+  "title": "Ukraine-Krieg: Putin ordnet dreimal Feuerpause an",
+  "authors": [],
+  "date": "2026-12-14T13:53",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-016"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/finanzen/ratgeber/banking/id_101575664/ezb-zinserhoehung-nur-jede-vierte-kommt-bei-sparern-voll-an.html",
+  "title": "EZB-Zinserhöhung: Nur jede vierte kommt bei Sparern voll an",
+  "authors": [
+   "Christine Holthoff",
+   "t-online"
+  ],
+  "date": "2026-12-14T12:08",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-017"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+  "title": "Marktbericht: Anleger tasten sich zum Wochenstart vor",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-14T10:47",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-018"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/fed-erhoeht-die-us-zinsen-mit-folgen-fuer-deutsche-bauzinsen_ba50a5ea-0941-4e38-aa65-1d9e10933877.html",
+  "title": "Fed erhöht die US-Zinsen mit Folgen für deutsche Bauzinsen",
+  "authors": [
+   "Hannah Petersohn"
+  ],
+  "date": "2026-12-14T07:37",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-019"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/schwesig-will-chefin-der-spd-werden-in-bild-erklaert-sie-warum-sie-jetzt-kandidiert-6b1e7c74d86eb1fbaaa18cc7",
+  "title": "Schwesig will SPD-Chefin werden - „Ich mache das als Zeichen an andere Frauen“",
+  "authors": [
+   "Tanja May",
+   "Nadja Aswad",
+   "Marcel Auermann"
+  ],
+  "date": "2026-12-13T13:59",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-020"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss",
+  "title": "Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden",
+  "authors": [
+   "Sophie Garbe"
+  ],
+  "date": "2026-12-13T18:30",
+  "access": "paid",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-021"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
+  "title": "Ringen um SPD-Vorsitz: Arbeitnehmerflügel will Heil als Co-Parteichef",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-14T09:29",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-022"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Debatte-um-SPD-Vorsitz/!6238317/",
+  "title": "Debatte um SPD-Vorsitz: Stimmen für Heil mehren sich",
+  "authors": [],
+  "date": "2026-12-14T09:00",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-023"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-vorsitz-armand-zorn-hubertus-heil-manuela-schwesig-gxe",
+  "title": "SPD-Vorsitz: SPD-Fraktionsvize spricht sich für Doppelspitze Schwesig und Heil aus",
+  "authors": [
+   "Alena Kammer"
+  ],
+  "date": "2026-12-14T10:53",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-024"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/news/2026-12/14/wer-rueckt-mit-an-die-spd-spitze-rueckenwind-fuer-heil",
+  "title": "Parteien: Wer rückt mit an die SPD-Spitze? Rückenwind für Heil",
+  "authors": [],
+  "date": "2026-12-14T13:46",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-025"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/politik/deutschland/news-g20-gipfel-in-miami-spd-streitet-ueber-schwesigs-co-vorsitzenden-lagarde-stellt-neue-euro-scheine-vor-a-e02e5f0a-dbf4-4fb6-b7c7-a0439ace84fd#ref=rss",
+  "title": "News: G20-Gipfel in Miami, Donald Trump, SPD, Christine Lagarde",
+  "authors": [
+   "Stefan Kuzmany"
+  ],
+  "date": "2026-12-14T05:42",
+  "access": "paid",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-026"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-wird-schwesigs-partner-fuer-die-wahl-zum-spd-parteivorsitz-faz-fruehdenker-201772633.html",
+  "title": "F.A.Z. Frühdenker: Wer wird Schwesigs Partner für die Wahl zum SPD-Parteivorsitz?",
+  "authors": [
+   "Cai Tore Philippsen"
+  ],
+  "date": "2026-12-14T05:52",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-027"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/briefing/frau-gegen-blau-das-waere-fuer-schwesig-der-voellig-falsche-weg_4fec6b37-6600-41ca-a052-c402d5523607.html",
+  "title": "„Frau gegen Blau“? Das wäre für Schwesig der völlig falsche Weg",
+  "authors": [
+   "Tanit Koch"
+  ],
+  "date": "2026-12-14T07:43",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-028"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/article6b1f9bf98324fcf23b743cf6/spd-vorsitz-kann-nur-hoffen-dass-manuela-schwesig-nicht-weiterhin-ihre-verbindung-nach-moskau-spielen-laesst-sagt-kiesewetter.html",
+  "title": "„Kann nur hoffen, dass Frau Schwesig nicht weiterhin ihre Verbindung nach Moskau spielen lässt“",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-14T10:03",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-029"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/spd-sucht-co-chef-neben-schwesig-comeback-geruechte-um-jungtalent-6b1e9570d86eb1fbaaa18f55",
+  "title": "SPD streitet über Co-Chef neben Schwesig - Comeback-Gerüchte um SPD-Jungtalent!",
+  "authors": [
+   "Gonne Garling",
+   "Michael Deutschmann",
+   "Angelika Hellemann"
+  ],
+  "date": "2026-12-14T10:49",
+  "access": "paid",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-030"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/politik/deutschland/spd-frauen-wuenschen-sich-erstmals-weibliche-doppelspitze-fuer-die-partei-a-c82ccc6c-46c8-43a8-b0ba-448965278808#ref=rss",
+  "title": "Manuela Schwesig: SPD-Frauen drängen auf weibliche Doppelspitze",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-14T11:58",
+  "access": "paid",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-031"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/die-debatte/die-zukunft-muss-von-jungen-leuten-gestaltet-werden-leser-ueber-schwesig-und-neue-spd-spitze_f4effc44-fca1-44b8-aa96-3a69847af1e1.html",
+  "title": "„Die Zukunft muss von jungen Leuten gestaltet werden“: Leser über Schwesig und neue SPD-Spitze",
+  "authors": [
+   "Alexander Schiechel"
+  ],
+  "date": "2026-12-14T11:48",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-032"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+  "title": "Israels Regierung plant Untersuchung des 7. Oktobers",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-13T14:43",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-033"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/fussball/article6b1ea93e8324fcf23b743010/fc-bayern-verliert-in-hoffenheim-so-darf-man-sich-nicht-vorfuehren-lassen.html",
+  "title": "„So darf man sich nicht vorführen lassen“ – Bayern verliert in Hoffenheim",
+  "authors": [
+   "Sven Flohr"
+  ],
+  "date": "2026-12-13T16:58",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-034"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/fc-bayern-jetzt-so-schlecht-wie-zuletzt-vor-corona-6b1f9ad58b14dffe6f1527f0",
+  "title": "Damals flog kurz zuvor der Trainer - So schlecht wie jetzt war Bayern zuletzt vor Corona",
+  "authors": [
+   "Johannes Berner",
+   "Heiko Niedderer",
+   "David Verhoff",
+   "Nico Linner"
+  ],
+  "date": "2026-12-14T11:00",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-035"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/leverkusen-titel-trumpf-bayer-bank-6b1f9ff18324fcf23b743d29",
+  "title": "„Das Maß aller Dinge!“ - Titel-Trumpf Bayer-Bank!",
+  "authors": [
+   "Phillip Arens"
+  ],
+  "date": "2026-12-14T11:23",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-036"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/bayer-leverkusen-afonso-moreira-weihnachts-meister-das-gibt-keine-trophaee-6b1fbe3d0a225cf940a80ad1",
+  "title": "Bayer „Weihnachts-Meister“? - Moreira: Das gibt keine Trophäe!",
+  "authors": [
+   "Phillip Arens"
+  ],
+  "date": "2026-12-14T11:36",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-037"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1fa09e867ac401b29b2d2f/krise-beim-fc-bayern-vincent-kompanys-grundsaetze-bringen-ihn-jetzt-in-ein-dilemma.html",
+  "title": "Kompanys Grundsätze bringen ihn jetzt in ein Dilemma",
+  "authors": [
+   "Julien Wolff"
+  ],
+  "date": "2026-12-14T12:11",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-038"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/rb-leipzig-das-gab-es-unter-ex-trainer-werner-nie-rb-leipzig-ploetzlich-schnarch-starter-6b1f9b968b14dffe6f152810",
+  "title": "Es kostete Leipzig viele Punkte - Welches Problem es unter Ex-Trainer Werner nicht gab",
+  "authors": [
+   "Sten Hornig"
+  ],
+  "date": "2026-12-14T12:15",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-039"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/die-debatte/jetzt-bekommen-sie-die-rechnung-fuer-ein-system-ohne-alternative-leser-bewerten-krise-des-fc-bayern-muenchen_bc070609-1d4b-49c7-8233-78400c9bb449.html",
+  "title": "„Jetzt bekommen sie die Rechnung für ein System ohne Alternative“: Leser bewerten Krise des FC Bayern München",
+  "authors": [
+   "Alexander Schiechel"
+  ],
+  "date": "2026-12-14T12:17",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-040"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/FC-Bayern-in-der-Krise/!6238459/",
+  "title": "FC Bayern in der Krise: O du fürchterliche",
+  "authors": [
+   "Maik Rosner"
+  ],
+  "date": "2026-12-14T13:49",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-041"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/beim-weihnachtssingen-in-der-red-bull-arena-trotzten-zehntausende-menschen-dem-dauerregen-6b1fcff83ac23b09761a4416",
+  "title": "Trotz Dauerregen - 31.000 feiern Leipziger Weihnachtssingen",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-14T14:25",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-042"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/sport/fussball/bundesliga/fc-bayern-muenchen/id_101575808/fc-bayern-neuzugaenge-im-winter-die-moeglichen-optionen-.html",
+  "title": "FC Bayern: Neuzugänge im Winter – die möglichen Optionen",
+  "authors": [
+   "Lukas Grybowski",
+   "Julian Buhl"
+  ],
+  "date": "2026-12-14T14:39",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-043"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/bvb-stadion-feiert-bayerns-pleite-und-dortmunds-tabellenfuehrung-6b1ef71643f732888aa45596",
+  "title": "Mit 73.500 Fans beim Weihnachtssingen - Das ganze BVB-Stadion feiert Bayerns Pleite",
+  "authors": [
+   "Yannick Hüber",
+   "Jörg Weiler"
+  ],
+  "date": "2026-12-14T14:43",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-044"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/fussball/2-bundesliga/article6b1ea9d9474072c725050e31/2-liga-reese-trifft-nach-zehn-sekunden-wolfsburg-springt-auf-platz-drei.html",
+  "title": "Reese trifft nach zehn Sekunden – Wolfsburg springt auf Platz drei",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-13T15:58",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-045"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Vertagter-EU-Gipfel/!6238107/",
+  "title": "Vertagter EU-Gipfel: Nichts mit Warten aufs Christkind",
+  "authors": [
+   "Tanja Tricarico"
+  ],
+  "date": "2026-12-13T16:04",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-046"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Bund-Laender-Arbeitsgruppe/!6238109/",
+  "title": "Bund-Länder-Arbeitsgruppe: Ein AfD-Verbot wäre eine Verstümmelung der Demokratie",
+  "authors": [
+   "Christian Rath"
+  ],
+  "date": "2026-12-14T07:15",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-047"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/tagesthema/abends/daily_f1a04e8c-97a6-4be6-9f47-54d2fd3752fa.html",
+  "title": "Update am Abend: 19.00 Uhr: Steinmeiers Doppelmoral und AfD mit zehn Punkten vorn",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-13T19:00",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-048"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/bei-drei-versprechen-muss-siegmund-schon-zurueckrudern_c1d56096-9a96-4b40-83f4-f7a9109878db.html",
+  "title": "Bei drei Versprechen muss Siegmund schon zurückrudern",
+  "authors": [
+   "Sebastian Scheffel"
+  ],
+  "date": "2026-12-14T13:55",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-049"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/eu-parlament-verbrenner-aus-umweltschutz-5vor8",
+  "title": "EU-Parlament: Das Aus vom Aus vom Aus ist nur der Anfang",
+  "authors": [
+   "Petra Pinzler"
+  ],
+  "date": "2026-12-14T06:47",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-050"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/finanzen/boersen-news/id_101571242/bitcoin-und-quantencomputer-wie-gross-ist-die-gefahr-wirklich-.html",
+  "title": "Bitcoin und Quantencomputer: Wie groß ist die Gefahr wirklich?",
+  "authors": [
+   "Antje Erhard"
+  ],
+  "date": "2026-12-14T10:55",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-051"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/wissen/mensch/mehr-als-36-jahre-angst-spaniens-duestere-franco-zeit_3fcb8451-3417-4aa2-9a48-054f7f1a2cdc.html",
+  "title": "Mehr als 36 Jahre Angst: Spaniens düstere Franco-Zeit",
+  "authors": [
+   "Armin Fuhrer"
+  ],
+  "date": "2026-12-13T14:56",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-052"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/politik-talkshows-im-tv-talk-kritik/bei-misoga-steinbrueck-wuetet-gegen-anti-afd-demos-6b1f2b668324fcf23b7438f6",
+  "title": "Moraltheater! Klamauk! - Steinbrück wütet gegen Anti-AfD-„Firlefanz“",
+  "authors": [
+   "Josef Nyary"
+  ],
+  "date": "2026-12-14T13:09",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-053"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/steinbrueck-will-afd-politiker-passives-wahlrecht-nehmen-bei-hoecke-anfangen_7797dbc8-705a-4055-9279-6b001f69097f.html",
+  "title": "Steinbrück will AfD-Politiker passives Wahlrecht nehmen: „Bei Höcke anfangen“",
+  "authors": [
+   "Sonja Zügner"
+  ],
+  "date": "2026-12-14T07:10",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-054"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101573316/umsturz-geplant-kuba-soll-donald-trumps-drohungen-nicht-mehr-glauben.html",
+  "title": "Umsturz geplant? Kuba soll Donald Trumps Drohungen nicht mehr glauben",
+  "authors": [
+   "David Schafbuch"
+  ],
+  "date": "2026-12-14T08:00",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-055"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/kuba-vs-usa-warum-marco-rubios-weg-ins-weisse-haus-ueber-havanna-fuehren-koennte-a-0ec93d98-de67-4bf0-aacf-9327b716951b#ref=rss",
+  "title": "Kuba vs. USA: Warum Marco Rubios Weg ins Weiße Haus über Havanna führen könnte",
+  "authors": [
+   "Claus Hecking"
+  ],
+  "date": "2026-12-14T13:48",
+  "access": "paid",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-056"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+  "title": "Krieg gegen die Ukraine: Russland stimmt US-Vorschlag zu Weihnachtsfeuerpause zu",
+  "authors": [
+   "Marlena Wessollek, Alena Kammer, Sarah Kohler"
+  ],
+  "date": "2026-12-14T13:51",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-057"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/russland-kuendigt-waffenruhe-ueber-weihnachten-an_be1f34ae-2c00-483d-b28d-8b3276acfc93.html",
+  "title": "Russland kündigt Waffenruhe über Weihnachten an",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-14T14:39",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-058"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/ukraine/id_101575738/ukraine-krieg-waffenruhe-auch-ueber-weihnachtsfeiertage-im-dezember.html",
+  "title": "Ukraine-Krieg: Waffenruhe auch über Weihnachtsfeiertage im Dezember",
+  "authors": [
+   "Paula Armbruster",
+   "Christoph Cöln"
+  ],
+  "date": "2026-12-14T14:40",
+  "access": "unknown",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-059"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/politik/krieg-in-der-ukraine-russland-sagt-waffenruhe-ueber-weihnachten-zu-li.3596219",
+  "title": "Krieg in der Ukraine: Russland sagt Waffenruhe über Weihnachten zu",
+  "authors": [],
+  "date": "2026-12-14T14:46",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-060"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Krise-der-deutschen-Skispringer/!6238075/",
+  "title": "Krise der deutschen Skispringer: Am Material liegt's, am Sprungstil und die Talente fehlen",
+  "authors": [
+   "Lars Becker"
+  ],
+  "date": "2026-12-13T16:59",
+  "access": "free",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-061"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/sport/wintersport/dsv-skispringer-vor-vierschanzentournee-neuer-anzug-soll-die-wende-bringen-201774512.html",
+  "title": "Deutsche Skispringer: Wettlauf um verlorene Meter",
+  "authors": [
+   "Stephan Klemm"
+  ],
+  "date": "2026-12-14T14:53",
+  "access": "teaser",
+  "source": "daily rss 2026-12-14",
+  "id": "L20261214-062"
  }
 ]

@@ -58,5 +58,35 @@
    "Bundesrat (Länder governments)"
   ],
   "occasion": null
+ },
+ {
+  "id": "Q37",
+  "beat": "world",
+  "title": "Christmas ceasefire in Ukraine on 24–25 Dec",
+  "question": "Will a ceasefire between Russia and Ukraine covering the Western Christmas holidays (24–25 Dec 2026) take effect?",
+  "criteria": "YES if by 26 Dec 2026 both the Russian and the Ukrainian government have declared a ceasefire in force that covers 24 or 25 Dec 2026, as reported by at least two of Reuters, AP, AFP and dpa. Violations do not change a YES. NO otherwise.",
+  "closes": "2026-12-26",
+  "check": "Agency reports; Russian Defence Ministry and Ukrainian government statements",
+  "match": "Zeit, SZ, FAZ, Focus, t-online, taz and Welt report that Russia announced a limited Christmas ceasefire on 24–25 Dec; Zeit adds that Ukraine had agreed first. Kept separate from Q06 (New Year).",
+  "derivation": "Announcements by a party are steps towards yes (P+2); unhedged 'wird ... einhalten' sentences are C+2.",
+  "deciders": [
+   "Russian government",
+   "Ukrainian government",
+   "US government (mediator)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q38",
+  "beat": "sport",
+  "title": "A German wins the Four Hills Tournament",
+  "question": "Will a German ski jumper win the overall 2026/27 Four Hills Tournament?",
+  "criteria": "YES if the overall winner of the 2026/27 Four Hills Tournament (Vierschanzentournee) is a German athlete, per the official FIS results. NO otherwise.",
+  "closes": "2027-01-07",
+  "check": "FIS official results / Vierschanzentournee",
+  "match": "Single outlet (taz), clear-cut resolution: the last German overall win was 25 years ago and taz expects that not to change this winter.",
+  "derivation": "'dürfte sich ... nicht ändern' on a German overall win is C-2.",
+  "deciders": [],
+  "occasion": "final event of the 2026/27 Four Hills Tournament, Bischofshofen, January 2027"
  }
 ]

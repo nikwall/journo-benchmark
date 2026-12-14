@@ -68,5 +68,72 @@
    "exclusions.json": "8928fc069c129a792e9c43c8b9d585d8fdc3dc1274b45fd1b08cd80a905026e0",
    "resolutions.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "started": "15:00 CET",
+  "finished": "15:09 CET",
+  "since": "2026-12-13T13:55",
+  "scanned_until": "2026-12-14T14:57",
+  "items": 791,
+  "feeds": {
+   "zeit": {
+    "new": 36,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 68,
+    "gap": true
+   },
+   "bild": {
+    "new": 148,
+    "gap": true
+   },
+   "faz": {
+    "new": 73,
+    "gap": false
+   },
+   "sz": {
+    "new": 28,
+    "gap": true
+   },
+   "welt": {
+    "new": 81,
+    "gap": true
+   },
+   "tonline": {
+    "new": 61,
+    "gap": false
+   },
+   "focus": {
+    "new": 223,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 31,
+    "gap": false
+   },
+   "taz": {
+    "new": 42,
+    "gap": false
+   }
+  },
+  "readings_added": 72,
+  "questions_added": [
+   "Q37",
+   "Q38"
+  ],
+  "resolved": [],
+  "pending": [
+   "Q34"
+  ],
+  "notes": "Run started late (scheduled 07:00, ran 15:00). No question was past its close date. Q34: Welt, taz, Focus, t-online and tagesschau report that the Israeli cabinet decided on 14 Dec to set up the state commission; no agency or official confirmation was found at run time, so it stays pending for the resolve run; today's reports of the decision were not coded. G20 items from the afternoon of 14 Dec that may report Putin's video participation as happening (Welt liveticker) were not coded for Q33. Reappearing articles under new URLs (Welt MLS piece, Focus care-reform piece, Bild G20 piece, SZ and FAZ Ukraine blogs) were not added again; new readings on them point to the existing entries. An SZ newsblog from the pilot (li.3591920) was left uncoded. Zeit wissen feed returned 404. Feed gaps: zeit, spiegel, bild, sz, welt.",
+  "sha256": {
+   "forecasts.json": "ffa397f6f85943625bb1cd43d73cf67d9f721f5de16ed7dfa277b9025d1b3ef0",
+   "questions.json": "a840daab21b9f2551f5e77233446563efeda4ae81ab1f9a91e8409e37b4394b4",
+   "articles.json": "01de32c0df0c6a42801c1e2d76c0564b6afe97fa5d6533fb5cccaa29946c4f8a",
+   "exclusions.json": "090b2172ab35fba6ea1fd49cbfd40a5720010ce86ddea51310ac19cb53efdfdc",
+   "resolutions.json": "f403962b2c7e0101a9892a18ae620b59444568d6d6c5ef13e5ce3dd6dfb6b7c9"
+  }
  }
 ]

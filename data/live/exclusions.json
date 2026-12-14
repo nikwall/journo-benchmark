@@ -82,5 +82,47 @@
   "art": "glaette-gefahr-nordosten-wetter-frost-regen-gxe",
   "q": "Q21",
   "reason": "other (about early next week, not 13 Dec)"
+ },
+ {
+  "outlet": "taz",
+  "art": "Gipfel-Treffen-in-Miami/!6238094",
+  "q": "Q05",
+  "reason": "topic only (Trump tends his relationship with Xi; no meeting named)"
+ },
+ {
+  "outlet": "focus",
+  "art": "3fcb8451-3417-4aa2-9a48-054f7f1a2cdc",
+  "q": "Q13",
+  "reason": "other (about Vox possibly joining a government; no statement on a PP investiture)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b1f2b668324fcf23b7438f6",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "focus",
+  "art": "7797dbc8-705a-4055-9279-6b001f69097f",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "tonline",
+  "art": "id_101573316",
+  "q": "Q20",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "0ec93d98-de67-4bf0-aacf-9327b716951b",
+  "q": "Q20",
+  "reason": "other (only asks whether a military operation could come)"
+ },
+ {
+  "outlet": "faz",
+  "art": "zentournee-neuer-anzug-soll-die-wende-bringen-201774512",
+  "q": "Q38",
+  "reason": "other (only asks whether a turnaround can succeed)"
  }
 ]
