@@ -14,5 +14,13 @@
   "note": "Hoffenheim beat Bayern 3:1; Sven Ulreich kept goal throughout and Urbig is not among Bayern's starters or substitutes (also bundesliga.com match report).",
   "recorded": "2026-12-14 02:12 CET",
   "by": "resolve run"
+ },
+ "Q34": {
+  "outcome": 1,
+  "date": "2026-12-14",
+  "source": "https://www.usnews.com/news/world/articles/2026-12-14/israels-new-government-launches-long-awaited-october-7-inquest",
+  "note": "Reuters reports that the new government voted on 14 Dec to set up an independent state commission into the failures before 7 October 2023; Times of Israel and Haaretz report the cabinet's unanimous decision establishing a state commission of inquiry. Resolved early: the event has happened.",
+  "recorded": "2026-12-14 15:27 CET",
+  "by": "set-up session, by hand (the resolve run had not checked it)"
  }
 }

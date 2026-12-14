@@ -122,6 +122,10 @@ def due():
     open_q = sorted((q for q in Q.values() if q['id'] not in res), key=lambda q: (q.get('closes') or '9999', q['id']))
     past = [q for q in open_q if (q.get('closes') or '9999') < today]
     print(f"today {today}: {len(open_q)} open questions, {len(past)} past their close date\n")
+    runs = jl(LIVE / 'runs.json', [])
+    pend = [q for q in (runs[-1].get('pending', []) if runs else []) if q not in res]
+    if pend:
+        print(f"pending from the last daily run ({runs[-1]['date']}): {', '.join(pend)}\n      its notes: {runs[-1].get('notes', '')}\n")
     for q in past:
         print(f"{q['id']} closed {q['closes']}  {q['title']}\n      criteria: {q.get('criteria', '')}\n      check: {q.get('check', '')}")
     print('\nstill open (resolve early only if the event has clearly happened or become impossible):')

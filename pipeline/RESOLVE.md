@@ -22,7 +22,7 @@ Never change an outcome that is already recorded. A wrong one is corrected by th
 1. **Sync.**
    - Run `git pull --ff-only origin main`.
    - Stop and report if it fails or the working tree is not clean (a daily run or a review may be writing).
-2. **List.** Run `python -I pipeline/review_checks.py due`. It lists the open questions, those past their close date first, with their criteria and named source.
+2. **List.** Run `python -I pipeline/review_checks.py due`. It lists the open questions, those past their close date first, with their criteria and named source. It also shows the questions the last daily run left pending, with its notes. Check each of these first: the daily run has usually seen reports that the event happened but lacked a confirming source.
 3. **Resolve.**
    - Follow step 1 of `DAILY_UPDATE.md` exactly:
      - the source named in `check`, or two of Reuters, AP, AFP and dpa, or an official source;
