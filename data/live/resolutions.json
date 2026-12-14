@@ -1,1 +1,18 @@
-{}
+{
+ "Q21": {
+  "outcome": 1,
+  "date": "2026-12-13",
+  "source": "https://www.presseportal.de/blaulicht/pm/108746/6409152",
+  "note": "Police in Mecklenburg-Vorpommern (official release) report ongoing snowfall at the A24 near Hagenow at 07:25 on 13 Dec; dpa reports snow in Berlin and Brandenburg the same morning (https://www.tagesspiegel.de/berlin/dpa-wetter-weisse-winterlandschaft-in-berlin-und-brandenburg-16401792.html). Resolved from an official source, not from DWD station data.",
+  "recorded": "2026-12-14 02:12 CET",
+  "by": "resolve run"
+ },
+ "Q31": {
+  "outcome": 1,
+  "date": "2026-12-13",
+  "source": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/starke-tsg-besiegt-die-bayern-verdient-31",
+  "note": "Hoffenheim beat Bayern 3:1; Sven Ulreich kept goal throughout and Urbig is not among Bayern's starters or substitutes (also bundesliga.com match report).",
+  "recorded": "2026-12-14 02:12 CET",
+  "by": "resolve run"
+ }
+}
