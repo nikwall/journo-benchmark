@@ -8,12 +8,12 @@
 
 Flags are prompts to look, not findings: each one is checked against the article text before anything is corrected.
 """
-import json, re, sys
+import json, os, re, sys
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = Path(__file__).resolve().parent.parent
-DATA, LIVE, RAW = ROOT / 'data', ROOT / 'data' / 'live', ROOT.parent / 'journo_benchmark_raw'
+DATA, LIVE, RAW = ROOT / 'data', ROOT / 'data' / 'live', Path(os.environ.get('JOURNO_RAW', ROOT.parent / 'journo_benchmark_raw'))
 
 
 def jl(p, default):
@@ -77,7 +77,7 @@ def flags():
     pilot_titles = {norm(a['title']) for a in pilot_art}
     pilot_urls = {a['url'] for a in pilot_art}
     seen = {(f['art'], f['q']) for f in pilot_fc if 'art' in f}
-    out = []
+    out, no_text = [], 0
     A2_HINT = re.compile(r'\b(final|semi-?final|league|table|standings|position|polls?|poll lead|qualif\w*|play-?offs?)\b', re.I)
     for fid, f in ids:
         a, q = art_of(f), Q.get(f['q'])
@@ -106,6 +106,8 @@ def flags():
         if A2_HINT.search(f.get('evidence', '')) and 'A2' not in f.get('adjust', []):
             flag('A2?', 'evidence mentions a result on the way (final, table, poll...) without A2')
         it = raw_item(a['url'])
+        if not it:
+            no_text += 1
         if it:
             text = norm(' '.join([it.get('title', ''), it.get('teaser', '')] + paras(it)))
             w = norm(f.get('evidence', '')).split()
@@ -113,7 +115,7 @@ def flags():
                 if ' '.join(w[k:k + 8]) in text:
                     flag('copied text', 'evidence repeats eight or more words of the article'); break
     print('\n'.join(out) if out else 'no flags')
-    print(f"\n{len(out)} flags on {len(ids)} readings")
+    print(f"\n{len(out)} flags on {len(ids)} readings" + (f"; copied-text check skipped for {no_text} without kept text" if no_text else ''))
 
 
 def due():
@@ -157,6 +159,13 @@ def text(fid, pat=None):
     f = live_fc[int(fid[1:]) - 1]
     a = art_of(f)
     it = raw_item(a['url']) if a else None
+    if not it and a and a.get('access') not in ('paid', 'teaser'):
+        sys.path.insert(0, str(Path(__file__).parent))
+        import fetch_articles as fa
+        r = fa.one(a['url'])
+        if 'error' not in r:
+            it = {'title': r.get('headline', ''), 'teaser': r.get('description', ''), 'paras': r.get('paras', [])}
+            print('(no text kept from the run: fetched again now; the page may have changed since it was coded)')
     if not it:
         print('no text kept for this article'); return
     print(f"{a['outlet']} {a['date']} access={a.get('access')}\n{it.get('title')}\n{it.get('teaser', '')}\n")
