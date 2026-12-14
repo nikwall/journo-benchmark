@@ -109,6 +109,7 @@ const absScore = (p, o) => 100 * (1 + Math.log2(clamp(o ? p : 1 - p)));
 const relScore = (p, c, o) => 100 * (Math.log2(clamp(o ? p : 1 - p)) - Math.log2(clamp(o ? c : 1 - c)));
 const byDate = (a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
 /* Competition ranking on rounded scores: ties (same whole point) share a rank. */
+const MIN_RES = 5;   // resolved questions an outlet or journalist needs before it is ranked
 const sharedRank = (v, vals) => 1 + vals.filter(x => Math.round(x) > Math.round(v)).length;
 
 const memo = new Map();
@@ -204,30 +205,29 @@ function board(kind, beat, mode, limit) {
   const rows = scoreRows(kind, beat);
   const anyRes = rows.some(r => r.nRes > 0);
   const key = mode === 'rel' ? 'rel' : 'abs';
+  const okR = r => r[key] != null && r.nRes >= MIN_RES;   // ranked only with enough resolved questions
   rows.sort((a, b) => {
-    const av = a[key], bv = b[key];
-    if (anyRes && (av != null || bv != null)) {
-      if (av == null) return 1;
-      if (bv == null) return -1;
-      if (bv !== av) return bv - av;
-    }
+    const ar = okR(a), br = okR(b);
+    if (ar !== br) return ar ? -1 : 1;
+    if (ar && b[key] !== a[key]) return b[key] - a[key];
     return b.n - a.n || (kind === 'outlet' ? OUT[a.id].slot - OUT[b.id].slot : J[a.id].name.localeCompare(J[b.id].name));
   });
   const shown = limit ? rows.slice(0, limit) : rows;
   const name = r => kind === 'outlet' ? outletLink(r.id)
     : `<a href="#/j/${r.id}">${esc(J[r.id].name)}</a> <span class="logos">${J[r.id].outlets.map(o => logo(o)).join('')}</span>`;
-  const vals = rows.map(r => r[key]).filter(v => v != null);
+  const vals = rows.filter(okR).map(r => r[key]);
   const body = shown.map(r => {
-    const v = r[key];
-    const rk = v == null ? '—' : sharedRank(v, vals);
+    const v = r[key], txt = key === 'rel' ? signed(v) : scoreTxt(v);
+    const rk = okR(r) ? sharedRank(v, vals) : '—';
     return `<tr><td class="rank">${rk}</td><td>${name(r)}</td>
-      <td class="r num val">${key === 'rel' ? signed(v) : scoreTxt(v)}</td>
+      <td class="r num val">${v == null || okR(r) ? txt : `<span class="muted" data-tip="Not ranked: fewer than ${MIN_RES} resolved questions">${txt}</span>`}</td>
       <td class="r num">${r.nRes}${key === 'rel' && r.nRes ? `<span class="muted small"> (${r.nRel})</span>` : ''}</td>
       <td class="r num">${r.open}</td></tr>`;
   }).join('');
   const note = !anyRes
     ? `<p class="empty-note">No question in this view has resolved yet, so nobody is ranked. Listed by number of questions forecast. ${nextResolutions(beat)}</p>`
-    : (rows.some(r => r.nRes > 0 && r.nRes < 5) ? `<p class="empty-note">Fewer than 5 resolved questions per ${kind}: scores are noisy and not evidence of quality.</p>` : '');
+    : !rows.some(okR) ? `<p class="empty-note">No ${kind} has ${MIN_RES} resolved questions yet, so nobody is ranked. Listed by number of questions forecast; scores so far in grey. ${nextResolutions(beat)}</p>`
+    : `<p class="empty-note">Ranked only with at least ${MIN_RES} resolved questions; the others follow in grey. Scores on few questions are noisy and not evidence of quality.</p>`;
   return `<div class="tbl-wrap"><table><thead><tr><th></th><th>${kind === 'outlet' ? 'Outlet' : 'Journalist'}</th>
     <th class="r" data-tip="${key === 'rel' ? 'Mean points relative to the consensus of all outlets on the same question; 0 = same as the consensus' : 'Mean log score: +100 confidently right, 0 at 50 %, about −900 confidently wrong'}">${key === 'rel' ? 'Relative' : 'Score'}</th>
     <th class="r">Resolved</th><th class="r">Open</th></tr></thead><tbody>${body || '<tr><td colspan="5" class="muted">No forecasts in this beat.</td></tr>'}</tbody></table></div>${note}`;
@@ -299,8 +299,8 @@ function pageHome() {
   };
   return `
   <h1>Who tells readers what lies ahead?</h1>
-  <p class="lede">Open articles from ten German outlets imply <b class="val">${F.length}</b> checkable forecasts on <b class="val">${QS.length}</b> questions. Every probability comes from the same public codebook, applied in the same way to every outlet. ${nResolved() === 0 ? 'None has resolved yet, so this page ranks nobody.' : `${nResolved()} resolved so far, too few to rank anyone.`}</p>
-  <p class="sub">Where outlets imply the same question, their standing forecasts differ by a median of ${medSpread == null ? '—' : Math.round(medSpread * 100)} percentage points. The first question closes on ${fmtD(soon[0] && soon[0].closes, false)}. <a href="#/checks">Bias checks →</a></p>
+  <p class="lede">Open articles from ten German outlets imply <b class="val">${F.length}</b> checkable forecasts on <b class="val">${QS.length}</b> questions. Every probability comes from the same public codebook, applied in the same way to every outlet. ${nResolved() === 0 ? 'None has resolved yet, so this page ranks nobody.' : `${nResolved()} resolved so far; an outlet or journalist is ranked only once ${MIN_RES} of its questions have resolved.`}</p>
+  <p class="sub">Where outlets imply the same question, their standing forecasts differ by a median of ${medSpread == null ? '—' : Math.round(medSpread * 100)} percentage points. ${soon[0] ? `The next open question closes on ${fmtD(soon[0].closes, false)}.` : ''} <a href="#/checks">Bias checks →</a></p>
   <div class="tiles">
     <div class="tile"><div class="v">${JB.articles.length}</div><div class="l">articles in the scan log (${LIVE && LIVE.runs.length ? 'since 9 Dec' : '9–12 Dec'})</div></div>
     <div class="tile"><div class="v">${usedArts}</div><div class="l">articles that imply a forecast</div></div>
@@ -434,9 +434,9 @@ function pageQuestion(qid) {
     <div class="card">
       <h3>Same question across articles?</h3>
       <p class="small">${esc(q.match)}</p>
-      <h3 style="margin-top:14px">Resolve (local test)</h3>
+      ${q.status === 'resolved' ? '' : `<h3 style="margin-top:14px">Resolve (local test)</h3>
       <p class="sub">Sets the outcome only in this browser to try the scoring; it is labelled as unverified everywhere.</p>
-      <div class="resolve"><button class="btn ${o === 1 && isLocal(qid) ? 'on' : ''}" data-res="1">YES</button><button class="btn ${o === 0 && isLocal(qid) ? 'on' : ''}" data-res="0">NO</button>${isLocal(qid) ? '<button class="btn" data-res="clear">Clear</button>' : ''}</div>
+      <div class="resolve"><button class="btn ${o === 1 && isLocal(qid) ? 'on' : ''}" data-res="1">YES</button><button class="btn ${o === 0 && isLocal(qid) ? 'on' : ''}" data-res="0">NO</button>${isLocal(qid) ? '<button class="btn" data-res="clear">Clear</button>' : ''}</div>`}
     </div>
   </div>
   <section class="section card">
