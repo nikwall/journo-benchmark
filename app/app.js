@@ -193,8 +193,11 @@ function pilotBanner() {
       : `${n} question${n > 1 ? 's' : ''} resolved${nl ? ` (${nl} set locally in this browser, not verified)` : ''}; with so few, scores test the measurement and are not evidence about outlets.`);
 }
 
-const robustCtl = () => `<div class="controls robust">${SECOND ? `<span class="muted small">Coder</span><div class="seg" role="group" aria-label="Coder"><button data-coder="first" class="${state.coder === 'first' ? 'on' : ''}" data-tip="The readings shown everywhere by default">First</button><button data-coder="second" class="${state.coder === 'second' ? 'on' : ''}" data-tip="An independent coder who saw the articles with outlet and bylines masked; see Bias checks">Second, blind</button></div>` : ''}<span class="muted small">Scale</span><div class="seg" role="group" aria-label="Probability scale">${Object.entries(SCALES).map(([k, s]) => `<button data-scale="${k}" class="${state.scale === k ? 'on' : ''}" data-tip="${esc(s.p.join(' / ') + ' % for levels −3 … +3. ' + s.note)}">${esc(s.label)}</button>`).join('')}</div>
-  <label data-tip="Leave out teaser readings, weak readings (A2) and 'könnte' readings (C−1), the three noisiest kinds"><input type="checkbox" data-strict ${state.strict ? 'checked' : ''}> strict readings only</label></div>`;
+const robustCtl = () => {
+  const changed = [state.coder === 'second' && 'second coder', state.scale !== 'standard' && SCALES[state.scale].label.toLowerCase() + ' scale', state.strict && 'strict'].filter(Boolean);
+  return `<details class="robust"${changed.length || state.robustOpen ? ' open' : ''}><summary>Robustness options${changed.length ? '' : ' <span class="muted small">coder, scale, strict readings</span>'}</summary><div class="controls">${SECOND ? `<span class="ctl"><span class="muted small">Coder</span><div class="seg" role="group" aria-label="Coder"><button data-coder="first" class="${state.coder === 'first' ? 'on' : ''}" data-tip="The readings shown everywhere by default">First</button><button data-coder="second" class="${state.coder === 'second' ? 'on' : ''}" data-tip="An independent coder who saw the articles with outlet and bylines masked; see Bias checks">Second, blind</button></div></span>` : ''}<span class="ctl"><span class="muted small">Scale</span><div class="seg" role="group" aria-label="Probability scale">${Object.entries(SCALES).map(([k, s]) => `<button data-scale="${k}" class="${state.scale === k ? 'on' : ''}" data-tip="${esc(s.p.join(' / ') + ' % for levels −3 … +3. ' + s.note)}">${esc(s.label)}</button>`).join('')}</div></span>
+  <label data-tip="Leave out teaser readings, weak readings (A2) and 'könnte' readings (C−1), the three noisiest kinds"><input type="checkbox" data-strict ${state.strict ? 'checked' : ''}> strict readings only</label></div></details>`;
+};
 function bindRobust() {
   view.querySelectorAll('[data-scale]').forEach(b => (b.onclick = () => { state.scale = b.dataset.scale; render(); }));
   view.querySelectorAll('[data-strict]').forEach(c => (c.onchange = e => { state.strict = e.target.checked; render(); }));
@@ -216,10 +219,11 @@ function board(kind, beat, mode, limit) {
   const name = r => kind === 'outlet' ? outletLink(r.id)
     : `<a href="#/j/${r.id}">${esc(J[r.id].name)}</a> <span class="logos">${J[r.id].outlets.map(o => logo(o)).join('')}</span>`;
   const vals = rows.filter(okR).map(r => r[key]);
+  const ranked = vals.length > 0;
   const body = shown.map(r => {
     const v = r[key], txt = key === 'rel' ? signed(v) : scoreTxt(v);
     const rk = okR(r) ? sharedRank(v, vals) : '—';
-    return `<tr><td class="rank">${rk}</td><td>${name(r)}</td>
+    return `<tr>${ranked ? `<td class="rank">${rk}</td>` : ''}<td>${name(r)}</td>
       <td class="r num val">${v == null || okR(r) ? txt : `<span class="muted" data-tip="Not ranked: fewer than ${MIN_RES} resolved questions">${txt}</span>`}</td>
       <td class="r num">${r.nRes}${key === 'rel' && r.nRes ? `<span class="muted small"> (${r.nRel})</span>` : ''}</td>
       <td class="r num">${r.open}</td></tr>`;
@@ -228,9 +232,9 @@ function board(kind, beat, mode, limit) {
     ? `<p class="empty-note">No question in this view has resolved yet, so nobody is ranked. Listed by number of questions forecast. ${nextResolutions(beat)}</p>`
     : !rows.some(okR) ? `<p class="empty-note">No ${kind} has ${MIN_RES} resolved questions yet, so nobody is ranked. Listed by number of questions forecast; scores so far in grey. ${nextResolutions(beat)}</p>`
     : `<p class="empty-note">Ranked only with at least ${MIN_RES} resolved questions; the others follow in grey. Scores on few questions are noisy and not evidence of quality.</p>`;
-  return `<div class="tbl-wrap"><table><thead><tr><th></th><th>${kind === 'outlet' ? 'Outlet' : 'Journalist'}</th>
+  return `<div class="tbl-wrap"><table><thead><tr>${ranked ? '<th></th>' : ''}<th>${kind === 'outlet' ? 'Outlet' : 'Journalist'}</th>
     <th class="r" data-tip="${key === 'rel' ? 'Mean points relative to the consensus of all outlets on the same question; 0 = same as the consensus' : 'Mean log score: +100 confidently right, 0 at 50 %, about −900 confidently wrong'}">${key === 'rel' ? 'Relative' : 'Score'}</th>
-    <th class="r">Resolved</th><th class="r">Open</th></tr></thead><tbody>${body || '<tr><td colspan="5" class="muted">No forecasts in this beat.</td></tr>'}</tbody></table></div>${note}`;
+    <th class="r">Resolved</th><th class="r">Open</th></tr></thead><tbody>${body || '<tr><td colspan="${ranked ? 5 : 4}" class="muted">No forecasts in this beat.</td></tr>'}</tbody></table></div>${note}`;
 }
 
 function nextResolutions(beat) {
@@ -898,7 +902,9 @@ function pageChecks() {
 }
 
 /* ---------- router ---------- */
+const focusKey = el => { if (!el || !view.contains(el)) return null; for (const a of ['data-mode', 'data-scale', 'data-coder', 'data-strict', 'data-qstatus', 'id']) if (el.hasAttribute(a)) return `[${a}${a === 'data-strict' ? '' : `="${el.getAttribute(a)}"`}]`; return null; };
 function render() {
+  const fk = focusKey(document.activeElement);
   memo.clear();
   pilotBanner();
   const h = location.hash.replace(/^#\/?/, '');
@@ -907,7 +913,9 @@ function render() {
   document.querySelectorAll('#nav a').forEach(a => {
     const t = a.getAttribute('href').replace(/^#\/?/, '');
     const map = { q: 'questions', o: 'outlets', j: 'journalists', b: 'beats' };
-    a.classList.toggle('on', t === (map[route] || route));
+    const on = t === (map[route] || route);
+    a.classList.toggle('on', on);
+    if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   let html, bind = () => {};
   switch (route) {
@@ -927,7 +935,11 @@ function render() {
   }
   view.innerHTML = html;
   bind();
+  view.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.classList.contains('on')));
+  const back = fk && view.querySelector(fk);
+  if (back) back.focus({ preventScroll: true });
 }
+document.addEventListener('toggle', e => { if (e.target.matches && e.target.matches('details.robust')) state.robustOpen = e.target.open; }, true);
 let lastRoute = '';
 window.addEventListener('hashchange', () => {
   render();

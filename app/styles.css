@@ -17,7 +17,7 @@
   --surface-2: var(--tint);
   --text-primary: var(--ink);
   --text-secondary: #5b6568;
-  --text-muted: #7c8589;
+  --text-muted: #677074;   /* 4.7:1 on --bg, 5.1:1 on white */
   --rule: #d7e1d2;
   --grid: #e8eee6;
   --link: var(--green);
@@ -64,7 +64,8 @@ a:hover { text-decoration: underline; }
 .brand { font: 500 18px/1 var(--font); color: #fff; letter-spacing: .1px; }
 .brand span { font-weight: 300; margin-left: 4px; color: #d7e1d2; }
 .brand:hover { text-decoration: none; }
-nav { display: flex; gap: 2px; overflow-x: auto; }
+nav { display: flex; gap: 2px; overflow-x: auto; align-items: center; }
+.nav-sep { width: 1px; align-self: stretch; margin: 10px 8px; background: rgba(255,255,255,.25); }
 nav a { color: #d7e1d2; padding: 6px 10px; border-radius: 6px; white-space: nowrap; font-size: 14px; }
 nav a:hover { background: rgba(255,255,255,.08); text-decoration: none; color: #fff; }
 nav a.on { color: #fff; background: rgba(255,255,255,.14); font-weight: 500; }
@@ -97,7 +98,13 @@ h3 { font: 500 15px/1.3 var(--font); margin: 0 0 6px; }
 
 /* KPI tiles: the number is the figure */
 .tiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 18px 0 4px; }
-@media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 900px) {
+  .tiles { grid-template-columns: repeat(3, 1fr); }
+  .top { position: static; }
+  .top-inner { flex-wrap: wrap; height: auto; padding-top: 10px; padding-bottom: 6px; row-gap: 2px; }
+  nav { flex-wrap: wrap; overflow: visible; width: calc(100% + 16px); margin: 0 -8px; gap: 1px; }
+  nav a { padding: 0 8px; min-height: 38px; display: inline-flex; align-items: center; }
+}
 .tile { background: var(--surface-1); border: 1px solid var(--rule); border-top: 3px solid var(--green); border-radius: var(--radius); padding: 10px 14px 12px; }
 .tile .v { font: 500 28px/1.1 var(--font); font-variant-numeric: tabular-nums; color: var(--num); }
 .tile .l { color: var(--text-secondary); font-size: 12.5px; margin-top: 4px; }
@@ -116,6 +123,19 @@ input[type=checkbox] { accent-color: var(--green); }
 .btn:hover { background: var(--surface-2); }
 .btn.on { background: var(--green); color: var(--on-accent); border-color: var(--green); }
 .robust-row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin: -2px 0 12px; }
+details.robust > summary { cursor: pointer; font-size: 13px; color: var(--link); padding: 4px 0; list-style: none; }
+details.robust > summary::-webkit-details-marker { display: none; }
+details.robust > summary::before { content: '\25B8'; display: inline-block; width: 1em; }
+details.robust[open] > summary::before { content: '\25BE'; }
+details.robust > summary .muted { margin-left: 4px; }
+details.robust[open] > summary { margin-bottom: 6px; }
+details.robust > .controls { padding: 8px 0 2px; }
+.ctl { display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; }
+
+/* focus: visible on every control, inside segmented groups too */
+:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 4px; }
+.top :focus-visible { outline-color: #fff; }
+.seg button:focus-visible { outline-offset: -4px; outline-color: var(--crimson); }
 .vnote { font-size: 12px; color: var(--num); border: 1px solid currentColor; border-radius: 999px; padding: 1px 8px; }
 
 /* tables */
@@ -238,6 +258,10 @@ td.second.off { box-shadow: inset 3px 0 0 var(--crimson); }
 .scanlist td:nth-child(4) { max-width: 200px; color: var(--text-secondary); }
 .scanlist td:nth-child(5) { min-width: 360px; }
 @media (max-width: 700px) {
+  nav a { padding: 0 6px; font-size: 13.5px; }
+  .tiles { gap: 8px; }
+  .tile { padding: 8px 10px 10px; }
+  .tile .l { font-size: 12px; }
   h1 { font-size: 23px; }
   .lede { font-size: 16px; }
   .top-inner { gap: 12px; }
@@ -251,3 +275,15 @@ td.second.off { box-shadow: inset 3px 0 0 var(--crimson); }
 }
 
 .miss { color: var(--crimson); }
+
+@media (max-width: 560px) { .nav-sep { flex-basis: 100%; height: 0; margin: 0; background: none; } }
+
+/* touch: 44 px targets where a finger is the pointer */
+@media (pointer: coarse) {
+  nav a { min-height: 44px; display: inline-flex; align-items: center; }
+  .seg button { min-height: 44px; padding: 8px 14px; }
+  select, input[type=search] { min-height: 44px; }
+  .controls label { min-height: 44px; }
+  input[type=checkbox] { width: 20px; height: 20px; }
+  details.robust > summary { min-height: 44px; display: flex; align-items: center; gap: 6px; }
+}
