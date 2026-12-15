@@ -22,5 +22,21 @@
   "note": "Reuters reports that the new government voted on 14 Dec to set up an independent state commission into the failures before 7 October 2023; Times of Israel and Haaretz report the cabinet's unanimous decision establishing a state commission of inquiry. Resolved early: the event has happened.",
   "recorded": "2026-12-14 15:27 CET",
   "by": "set-up session, by hand (the resolve run had not checked it)"
+ },
+ "Q32": {
+  "outcome": 1,
+  "date": "2026-12-14",
+  "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+  "note": "ECB press release of 14 Dec: the Governing Council selected the design for the new euro banknotes, and President Lagarde presented it in Frankfurt the same day.",
+  "recorded": "2026-12-15 14:38 CET",
+  "by": "daily run"
+ },
+ "Q33": {
+  "outcome": 1,
+  "date": "2026-12-14",
+  "source": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+  "note": "NPR reports that Putin addressed the G20 summit by video from his Valdai residence on 14 Dec; ABC News Australia (https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870) reports the same.",
+  "recorded": "2026-12-15 14:38 CET",
+  "by": "daily run"
  }
 }

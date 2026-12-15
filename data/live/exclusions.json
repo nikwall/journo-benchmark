@@ -124,5 +124,59 @@
   "art": "zentournee-neuer-anzug-soll-die-wende-bringen-201774512",
   "q": "Q38",
   "reason": "other (only asks whether a turnaround can succeed)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b207263f68742fe093ef5a7",
+  "q": "Q02",
+  "reason": "other (a former official declines to say whether Heil should succeed)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "g20-merz-attackiert-lawrow-100",
+  "q": "Q37",
+  "reason": "other (refers to agreed short ceasefires in a leader's statement without naming the period)"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b203c380a225cf940a81a54",
+  "q": "Q10",
+  "reason": "topic only (new evidence on the classification; a ruling might revive the debate)"
+ },
+ {
+  "outlet": "welt",
+  "art": "video6b20e098f68742fe093ef9c8",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "zeit",
+  "art": "so-will-bayern-ueber-eine-afd-verbots-arbeitsgruppe-abstimmen",
+  "q": "Q10",
+  "reason": "topic only (headline on the vote about a working group, no teaser)"
+ },
+ {
+  "outlet": "bild",
+  "art": "gewinner-verlierer-5c374fa54ae86300019b6bd4",
+  "q": "Q08",
+  "reason": "other (reports the prime minister's resignation; nothing on early elections)"
+ },
+ {
+  "outlet": "focus",
+  "art": "42d07aa1-8104",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader vows to bring the government down; no step or time named)"
+ },
+ {
+  "outlet": "focus",
+  "art": "6b2ea3c5-bd25",
+  "q": "Q25",
+  "reason": "topic only (adaptations to possible future quantum threats are discussed)"
+ },
+ {
+  "outlet": "focus",
+  "art": "49aafb2c-bda8",
+  "q": "Q26",
+  "reason": "other (the leaders' budget decision is moved to January; nothing on whether they will agree)"
  }
 ]

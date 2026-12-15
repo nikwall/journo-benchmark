@@ -1417,5 +1417,706 @@
   "access": "teaser",
   "source": "daily rss 2026-12-14",
   "id": "L20261214-062"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/markus-soeder-warnt-merz-union-koennte-zwischen-afd-und-spd-zerbroeseln-6b2000dff68742fe093eee43",
+  "title": "Söder warnt Merz und Wüst - Union könnte zwischen AfD und SPD „zerbröseln“",
+  "authors": [
+   "Jonathan Anda"
+  ],
+  "date": "2026-12-14T16:46",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-001"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/soeder-warnt-union-koennte-ein-stueck-weit-zerbroeseln_98b518ec-6791-42bd-99e4-e35e9652f162.html",
+  "title": "Söder warnt: Union könnte ein Stück weit „zerbröseln“",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-14T16:49",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-002"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/wer-der-spd-uebel-will-empfiehlt-ihr-zwei-ostdeutsche-chefs_2d79d60f-7073-4816-a5d9-5c9877480e81.html",
+  "title": "„Wer der SPD übel will, empfiehlt ihr zwei ostdeutsche Chefs“",
+  "authors": [
+   "Ulrich Reitz",
+   "Sonja Zügner"
+  ],
+  "date": "2026-12-14T17:58",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-003"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/spd-maenner-zerstritten-frauen-auf-der-zinne-hauen-und-stechen-um-schwesigs-co-chef-6b1fc8d6f68742fe093ee4c7",
+  "title": "BILD-Reporterin über neue SPD-Spitze - Schwesig hat ein Männer-Problem",
+  "authors": [],
+  "date": "2026-12-14T18:45",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-004"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/inland/merz-schwesig-und-soeder-im-bermudadreieck-der-macht-201773564.html",
+  "title": "Union und SPD: Merz, Schwesig und Söder im Bermudadreieck der Macht",
+  "authors": [
+   "Timo Frasch, Eckart Lohse"
+  ],
+  "date": "2026-12-14T19:04",
+  "access": "teaser",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-005"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/politik-talkshows-im-tv-talk-kritik/kevin-kuehnert-klare-ansage-zu-rueckkehr-als-spd-chef-6b207263f68742fe093ef5a7",
+  "title": "Klare Ansage bei „Hart aber fair“ - Kühnert will nicht SPD-Chef werden",
+  "authors": [
+   "Josef Nyary"
+  ],
+  "date": "2026-12-15T01:03",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-006"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/inland/spd-nrw-genossen-gelten-als-gegner-von-hubertus-heil-accg-201777610.html",
+  "title": "Parteivorsitz: Was die NRW-SPD gegen Hubertus Heil hat",
+  "authors": [
+   "Reiner Burger, Düsseldorf"
+  ],
+  "date": "2026-12-15T14:07",
+  "access": "teaser",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-007"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/die-debatte/da-sammelt-sich-jetzt-die-gute-alte-waehlbare-spd-eines-helmut-schmidt-leser-hoffen-auf-giffey_3032c41f-e93e-4559-999c-faffeb6bba8c.html",
+  "title": "„Da sammelt sich jetzt die gute alte wählbare SPD eines Helmut Schmidt“ – Leser hoffen auf Giffey",
+  "authors": [
+   "Fabienne Rzitki"
+  ],
+  "date": "2026-12-15T08:50",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-008"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/die-ezb-kaempft-gegen-inflation-und-bremst-damit-deutschlands-wirtschaft-aus_d7375989-c00f-4fb2-bf64-9fa78a9d573f.html",
+  "title": "Die EZB kämpft gegen Inflation und bremst damit Deutschlands Wirtschaft aus",
+  "authors": [
+   "Wallstreet-Online"
+  ],
+  "date": "2026-12-15T09:09",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-009"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+  "title": "Marktbericht: Verhaltene Stimmung vor dem EZB-Zinsentscheid",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-15T10:13",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-010"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/G20-Gipfel-in-Miami/!6238611/",
+  "title": "G20-Gipfel in Miami: Golf, Geld und Macht",
+  "authors": [
+   "Anna Lehmann",
+   "Hansjürgen Mai"
+  ],
+  "date": "2026-12-15T06:41",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-011"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101576914/g20-gipfel-trump-laedt-jensen-huang-zum-dinner-ein-doch-der-sagt-ab.html",
+  "title": "G20-Gipfel: Trump lädt Jensen Huang zum Dinner ein – doch der sagt ab",
+  "authors": [
+   "Christoph Cöln",
+   "t-online"
+  ],
+  "date": "2026-12-15T08:53",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-012"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
+  "title": "Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-14T16:53",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-013"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238624/",
+  "title": "+++ Nachrichten im Ukrainekrieg +++: Trump lobt den deutschen Kanzler",
+  "authors": [],
+  "date": "2026-12-15T09:59",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-014"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/g20-friedrich-merz-rechnet-mit-zugeschaltetem-putin-ab-6b2035c80a225cf940a819f0",
+  "title": "G20: Merz rechnet mit Putin ab - „Er hört nicht zu, er erfindet immer neue Kriegsgründe“",
+  "authors": [
+   "Marc Oliver Rühle"
+  ],
+  "date": "2026-12-14T20:28",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-015"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+  "title": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-15T10:43",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-016"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b20eb84f68742fe093efab7/serbien-explosion-in-sprengstoffwerk-prva-iskra-militaerexperte-reisner-haelt-sabotage-fuer-moeglich.html",
+  "title": "„Völlig verrückter Vorschlag“ – Militärexperte kritisiert Trumps Moskau-Idee für Selenskyj",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-15T10:20",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-017"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/deutschland/aussenpolitik/id_101576180/g20-gipfel-in-miami-merz-verbittet-sich-vergleich-lawrow-lacht-nur.html",
+  "title": "G20-Gipfel in Miami: Merz verbittet sich Vergleich – Lawrow lacht nur",
+  "authors": [
+   "Johannes Bebermeier",
+   "Bastian Brauns"
+  ],
+  "date": "2026-12-15T07:14",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-018"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/maischberger-am-15-dezember-2026-diese-gaeste-sind-heute-dabei-6b21022b0a225cf940a822d4",
+  "title": "Gäste und Thema am 15.12.2026 - Wer ist heute Abend bei Maischberger zu Gast?",
+  "authors": [
+   "Sarah Albrecht"
+  ],
+  "date": "2026-12-15T13:00",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-019"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+  "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-15T07:02",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-020"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/jetzt-schlaegt-auch-soeder-v-leute-alarm-6b1fdfe7f68742fe093ee8be",
+  "title": "Streit in der Union um AfD-Verbot - Jetzt schlägt auch Söder V-Leute-Alarm",
+  "authors": [
+   "Erwin Hitzler",
+   "Vinzenz Mayer",
+   "Wolfgang Ranft"
+  ],
+  "date": "2026-12-14T20:30",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-021"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/debatte/plus6b1faa663ac23b09761a3e3e/bundesverfassungsgericht-die-anleitung-fuer-ein-afd-verbot.html",
+  "title": "Die Anleitung für ein AfD-Verbot",
+  "authors": [
+   "Fatina Keilani"
+  ],
+  "date": "2026-12-15T11:10",
+  "access": "paid",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-022"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/article6b203c380a225cf940a81a54/afd-verfassungsschutz-legt-neue-belege-fuer-einstufung-als-gesichert-rechtsextremistisch-vor.html",
+  "title": "Verfassungsschutz legt neue Belege für Einstufung der AfD als „gesichert rechtsextremistisch“ vor",
+  "authors": [
+   "Josef Forster",
+   "Burkhard Uhlenbroich",
+   "Kai Weise"
+  ],
+  "date": "2026-12-15T10:48",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-023"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/video6b20e098f68742fe093ef9c8/amira-mohamed-ali-bsw-parteien-machen-staendig-dinge-die-dazu-fuehren-dass-die-afd-noch-mehr-zuspruch-bekommt.html",
+  "title": "„Parteien machen ständig Dinge, die dazu führen, dass die AfD noch mehr Zuspruch bekommt“",
+  "authors": [],
+  "date": "2026-12-15T08:03",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-024"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/news/2026-12/15/so-will-bayern-ueber-eine-afd-verbots-arbeitsgruppe-abstimmen",
+  "title": "Debatte um Parteien-Verbot: So will Bayern über eine AfD-Verbots-Arbeitsgruppe abstimmen",
+  "authors": [
+   "DIE ZEIT: News -"
+  ],
+  "date": "2026-12-15T13:18",
+  "access": "teaser",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-025"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/die-spanische-marine-weigert-sich-ihr-neues-u-boot-in-empfang-zu-nehmen-und-sagt-die-zeremonie-ab-aufgrund-dieser-verschiebung-koennte-sich-das-haushaltsdefizit-im-jahr-2027-um-1-milliarde-euro-erhoehen_5a7bfa28-61f9-428b-a7c0-ab930a3d414c.html",
+  "title": "Die spanische Marine weigert sich, ihr neues U-Boot in Empfang zu nehmen, und sagt die Zeremonie ab: Aufgrund dieser Verschiebung könnte sich das Haushaltsdefizit im Jahr 2027 um 1 Milliarde Euro erhöhen",
+  "authors": [
+   "Philine Ehmler"
+  ],
+  "date": "2026-12-15T10:56",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-026"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/sport/fussball/kompanys-sturheit-droht-fuer-bayern-schwere-folgen-zu-haben_af2d3d53-58d9-49da-b039-3ef30bb5306a.html",
+  "title": "Die Sturheit von Vincent Kompany wird für Bayern zur Gefahr",
+  "authors": [
+   "Martin Volkmar"
+  ],
+  "date": "2026-12-15T09:29",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-027"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/emre-can-bvb-comeback-erst-ende-januar-oder-anfang-februar-geplant-6b20f14e04944194581bd51a",
+  "title": "Kapitän minimal später zurück - Neues Comeback-Datum bei Can",
+  "authors": [
+   "Jörg Weiler",
+   "Yannick Hüber"
+  ],
+  "date": "2026-12-15T13:47",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-028"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/bayer-leverkusen-ibrahim-maza-ist-heiss-auf-seinen-kumpel-kampf-6b20f6ad0a225cf940a8218d",
+  "title": "„Er will mich auseinandernehmen“ - Bayer-Star Maza ist heiß auf Kumpel-Kampf",
+  "authors": [
+   "Elinor Hessenberger",
+   "Phillip Arens"
+  ],
+  "date": "2026-12-15T14:04",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-029"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/fc-st-pauli-sperre-nach-roter-karte-fuer-arkadiusz-pyrka-verkuendet-6b21138e04944194581bda5b",
+  "title": "Nach Roter Karte - So lange ist St. Paulis Pyrka gesperrt",
+  "authors": [
+   "Björn Glock"
+  ],
+  "date": "2026-12-15T14:12",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-030"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
+  "title": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
+  "authors": [
+   "Sarah López",
+   "zurzeit Straßburg"
+  ],
+  "date": "2026-12-15T03:42",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-031"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/article6b2130890a225cf940a82a22/eu-parlament-stimmt-fuer-abkehr-vom-verbrenner-aus.html",
+  "title": "EU-Parlament stimmt für Abkehr vom Verbrenner-Aus",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-15T13:33",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-032"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/eilmeldung-eu-kippt-verbrenner-aus-6b212d9021942aee3d535051",
+  "title": "Parlament stimmt für Kurswechsel - EU kippt Verbrenner-Aus",
+  "authors": [
+   "Jasper Bitter"
+  ],
+  "date": "2026-12-15T13:44",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-033"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/auto/eu-parlament-stimmt-gegen-verbrenner-aus-2035_75276858-fea4-4ab8-aba8-4a6ba1d44b28.html",
+  "title": "EU-Parlament stimmt gegen Verbrenner-Aus 2035",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-15T13:19",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-034"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/ausland/eu/id_101577898/verbrenner-aus-eu-parlament-lockert-regeln-was-ab-2035-noch-geht.html",
+  "title": "Verbrenner-Aus: EU-Parlament lockert Regeln – was ab 2035 noch geht",
+  "authors": [
+   "t-online"
+  ],
+  "date": "2026-12-15T13:34",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-035"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/mobilitaet/2026-12/verbrenner-aus-eu-parlament-co2-grenzwerte-autos-2035",
+  "title": "Verbrenner-Aus in der EU: Europäisches Parlament stimmt für Abkehr vom Verbrenner-Aus",
+  "authors": [
+   "DIE ZEIT: Mobilitaet - Mathis Gann"
+  ],
+  "date": "2026-12-15T13:12",
+  "access": "teaser",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-036"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus-accg-201777997.html",
+  "title": "Automobilindustrie: EU-Parlament stimmt für Lockerung des „Verbrenner-Aus“",
+  "authors": [],
+  "date": "2026-12-15T13:37",
+  "access": "teaser",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-037"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c#ref=rss",
+  "title": "Autoindustrie: EU-Parlament stimmt für Abkehr von Verbrenner-Aus",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-15T13:24",
+  "access": "paid",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-038"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
+  "title": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
+  "authors": [
+   "Jenny Barke"
+  ],
+  "date": "2026-12-15T01:55",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-039"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/gewinner-verlierer-5c374fa54ae86300019b6bd4",
+  "title": "Von BILD gekürt - Gewinner & Verlierer",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-14T22:47",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-040"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/tod-den-arabern-rufen-netanjahus-leute-in-den-strassen_42d07aa1-8104-4ed7-a1e6-16ff9565a719.html",
+  "title": "„Tod den Arabern“, rufen Netanjahus Leute in den Straßen",
+  "authors": [
+   "Isabel Kershner"
+  ],
+  "date": "2026-12-14T16:16",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-041"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/boerse/bitcoin-crash-warum-die-kryptowaehrung-kein-sicherer-wertspeicher-ist_6b2ea3c5-bd25-4429-8f5c-c6df75b8f20e.html",
+  "title": "Bitcoin-Crash: Warum die Kryptowährung kein sicherer Wertspeicher ist",
+  "authors": [
+   "Wallstreet-Online"
+  ],
+  "date": "2026-12-15T10:30",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-042"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/merz-sagt-regierungserklaerung-am-mittwoch-ab-gruene-sauer_49aafb2c-bda8-4c1f-b654-80d6a38f020e.html",
+  "title": "Merz sagt Regierungserklärung am Mittwoch ab – Grüne sauer",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-14T16:38",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-043"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/bsw-unterstuetzt-afd-bei-rundfunkstaatsvertrag-kuendigung_6905e119-9a6d-4ead-9541-26d0415e52ec.html",
+  "title": "BSW unterstützt AfD bei Rundfunkstaatsvertrag-Kündigung",
+  "authors": [
+   "Leopold Schroers"
+  ],
+  "date": "2026-12-14T15:44",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-044"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Sachsen-Anhalt-BSW-will-Kuendigung-der-Medienstaatsvertraege-zustimmen/!6238526/",
+  "title": "Öffentlicher Rundfunk in Sachsen-Anhalt: BSW will Kündigung der Medienstaatsverträge zustimmen",
+  "authors": [],
+  "date": "2026-12-14T16:27",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-045"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
+  "title": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-14T17:36",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-046"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/bsw-und-afd-mehrheit-fuer-kuendigung-der-medienstaatsvertraege-6b20013d3ac23b09761a4c1a",
+  "title": "Vereint gegen den MDR - Mehrheit gegen ÖRR-Verträge steht! BSW hilft Siegmund",
+  "authors": [
+   "Stefan Schlagenhaufer",
+   "Uwe Freitag"
+  ],
+  "date": "2026-12-14T17:38",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-047"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/auch-bei-kuendigung-muessten-sie-rundfunkbeitrag-weiter-zahlen_33faa82d-0fa4-4cf9-9bb4-fd6f29f7f2e7.html",
+  "title": "Auch bei Kündigung müssten Sie Rundfunkbeitrag weiter zahlen",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-14T17:57",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-048"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/article6b210bfd0a225cf940a8243a/sachsen-anhalt-finanzielle-situation-ist-noch-viel-dramatischer-sagt-siegmund-und-spricht-eine-einladung-aus.html",
+  "title": "„Finanzielle Situation ist noch viel dramatischer“, sagt Siegmund und spricht eine Einladung aus",
+  "authors": [
+   "Sandra Hackenberg"
+  ],
+  "date": "2026-12-15T10:59",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-049"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/BSW-will-Rundfunk-umbauen/!6238613/",
+  "title": "BSW will Rundfunk umbauen: Niemand hat die Absicht, den ÖRR zu zerschlagen",
+  "authors": [
+   "David Muschenich"
+  ],
+  "date": "2026-12-15T11:32",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-050"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/so-sieht-der-afd-plan-zu-oerr-aus-waehler-werden-sich-wundern-201771618.html",
+  "title": "Kündigung der Verträge: So sieht der AfD-Plan zum ÖRR aus, die Wähler werden staunen",
+  "authors": [
+   "Helmut Hartung"
+  ],
+  "date": "2026-12-14T15:59",
+  "access": "teaser",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-051"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/oerr-intendanten-antworten-afd-und-bsw-accg-201777879.html",
+  "title": "ÖRR gegen AfD: „Ein Angriff auf die gesamte Medienordnung“",
+  "authors": [
+   "Helmut Hartung"
+  ],
+  "date": "2026-12-15T14:09",
+  "access": "teaser",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-052"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/mehr-sport/handball-em-so-zieht-deutschland-ins-halbfinale-ein-6b1feae0f68742fe093eea8d",
+  "title": "Bereits im vorletzten Spiel - So ziehen wir ins EM-Halbfinale ein",
+  "authors": [
+   "Ulrike Krieger",
+   "Laura Wolf"
+  ],
+  "date": "2026-12-15T02:00",
+  "access": "free",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-053"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/sport/handball/handball-em-im-liveticker-deutschland-kroatien_8108a908-e38b-4206-ab10-3e71905fff90.html",
+  "title": "Handball-EM im Liveticker: Deutschland – Kroatien",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-14T16:27",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-054"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/politik/deutschland/koalition-muss-reformen-bei-einkommensteuer-und-arbeitsrecht-wohl-verschieben-a-040a6972-06b1-4ea0-a69c-a93efc40babc#ref=rss",
+  "title": "CDU/CSU und SPD müssen Reformen von Einkommensteuer und Arbeitsrecht wohl verschieben",
+  "authors": [
+   "Paul-Anton Krüger",
+   "Andreas Niesmann",
+   "Gerald Traufetter"
+  ],
+  "date": "2026-12-15T08:06",
+  "access": "paid",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-055"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/koalition-verschiebt-einkommenssteuer-reform-wohl-auf-2027_448080d9-f060-483d-bab8-5d3ac6ec2978.html",
+  "title": "Koalition verschiebt Einkommenssteuer-Reform wohl auf 2027",
+  "authors": [
+   "Markus Altmann"
+  ],
+  "date": "2026-12-15T10:07",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-056"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101577766/einkommensteuer-reform-schwarz-rot-kann-sich-nicht-einigen.html",
+  "title": "Einkommensteuer-Reform: Schwarz-Rot kann sich nicht einigen",
+  "authors": [
+   "Florian Schmidt"
+  ],
+  "date": "2026-12-15T14:15",
+  "access": "unknown",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-057"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/deutschland/2026-12/einkommensteuerreform-bundestag-lautsprecher-entlastung-spitzensteuersatz-gxe",
+  "title": "Einkommensteuerreform: Union erwartet Beschluss zur Einkommensteuerreform erst 2027",
+  "authors": [
+   "DIE ZEIT: Deutschland - Marlena Wessollek"
+  ],
+  "date": "2026-12-15T10:15",
+  "access": "teaser",
+  "source": "daily rss 2026-12-15",
+  "id": "L20261215-058"
  }
 ]
