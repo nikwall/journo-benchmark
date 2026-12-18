@@ -1,6 +1,8 @@
 # Weekly review: procedure
 
-The daily runs code readings, open questions and record outcomes without anyone checking them. In the first run, 13 of 73 readings broke a written rule. Once a week, a separate session checks everything the runs added since the last review and logs corrections. It runs on Sunday at 10:00, after that day's daily run.
+The daily runs code readings, open questions and record outcomes without anyone checking them. In the first run, 13 of 73 readings broke a written rule. Once a week, a separate session checks everything the runs added since the last review and logs corrections. It runs as a cloud scheduled task on Sunday at 09:30 Berlin time, after that day's daily run; the laptop task at 10:00 is the fallback.
+
+In a cloud run, the raw text of earlier runs is not kept: `review_checks.py text` then fetches the page again and says so (the page may have changed since it was coded), and `flags` says for how many readings the copied-text check had no text.
 
 Project: this repository (remote `origin` = github.com/nikwall/journo-benchmark, public). Public app: https://nikwall.github.io/journo-benchmark/. App artifact slug: `72356878-4221-4c7d-8763-5691f7d69a76`.
 
@@ -21,7 +23,7 @@ git pull --ff-only origin main
 python -I pipeline/review_checks.py scope
 ```
 
-Stop and report if the pull fails, the working tree is not clean, or a daily run is still writing (its commit for today is missing although it is after 07:30). `scope` names the runs, readings, new questions and resolutions that no review has covered yet. If there is nothing in scope, report that and stop.
+Stop and report if the pull fails, the working tree is not clean, or a daily run is still writing (its commit for today is missing although it is after 07:30). `scope` names the runs, readings, new questions and resolutions that no review has covered yet. If there is nothing in scope, report that and stop. If `data/live/corrections.json` already has a review dated today, report `already reviewed today` and stop.
 
 ### 2 · Mechanical flags
 
@@ -90,7 +92,7 @@ Follow `DAILY_UPDATE.md` steps 6 and 7:
 - check the syntax;
 - commit as `Weekly review <date>: <n> readings checked, <w> withdrawn, <r> recoded, <s> resolutions corrected`, followed by the `Co-Authored-By` line;
 - push;
-- republish the artifact.
+- republish the artifact (only where the artifact tools exist).
 
 Finish with five lines at most:
 - what was checked;

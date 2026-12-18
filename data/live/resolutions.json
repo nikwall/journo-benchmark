@@ -22,5 +22,69 @@
   "note": "Reuters reports that the new government voted on 14 Dec to set up an independent state commission into the failures before 7 October 2023; Times of Israel and Haaretz report the cabinet's unanimous decision establishing a state commission of inquiry. Resolved early: the event has happened.",
   "recorded": "2026-12-14 15:27 CET",
   "by": "set-up session, by hand (the resolve run had not checked it)"
+ },
+ "Q32": {
+  "outcome": 1,
+  "date": "2026-12-14",
+  "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+  "note": "ECB press release of 14 Dec: the Governing Council selected the design for the new euro banknotes, and President Lagarde presented it in Frankfurt the same day.",
+  "recorded": "2026-12-15 14:38 CET",
+  "by": "daily run"
+ },
+ "Q33": {
+  "outcome": 1,
+  "date": "2026-12-14",
+  "source": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+  "note": "NPR reports that Putin addressed the G20 summit by video from his Valdai residence on 14 Dec; ABC News Australia (https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870) reports the same.",
+  "recorded": "2026-12-15 14:38 CET",
+  "by": "daily run"
+ },
+ "Q03": {
+  "outcome": 1,
+  "date": "2026-12-16",
+  "source": "https://www.vorwaerts.de/parteileben/schwesig-und-heil-sollen-spd-vorsitzende-werden",
+  "note": "SPD Praesidium and Parteivorstand unanimously nominated Hubertus Heil on the evening of 16 Dec as co-chair candidate alongside Schwesig, on her proposal; Tagesspiegel reports the same (https://www.tagesspiegel.de/politik/nachfolge-fur-den-spd-vorsitz-schwesig-will-offenbar-heil-als-co-chef-16415552.html).",
+  "recorded": "2026-12-18 02:05 CET",
+  "by": "daily run"
+ },
+ "Q04": {
+  "outcome": 1,
+  "date": "2026-12-17",
+  "source": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+  "note": "The ECB raised the deposit facility rate by 25 basis points from 2.50 to 2.75 % on 17 Dec, effective 23 Dec; Cyprus Mail reports the same (https://cyprus-mail.com/2026/12/17/ecb-lifts-rates-as-persistent-energy-shock-fuels-inflation-concerns).",
+  "recorded": "2026-12-18 02:05 CET",
+  "by": "daily run"
+ },
+ "Q05": {
+  "outcome": 1,
+  "date": "2026-12-15",
+  "source": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
+  "note": "Trump and Xi held a private bilateral dinner of about two and a half hours at Trump National Doral in Miami on 15 Dec, after the G20 summit; Xinhua published its readout on 16 Dec and US officials commented on it. Doral lies in Miami-Dade County, so the Mar-a-Lago question from the last run does not arise.",
+  "recorded": "2026-12-18 02:05 CET",
+  "by": "daily run"
+ },
+ "Q07": {
+  "outcome": 1,
+  "date": "2026-12-15",
+  "source": "https://www.itv.com/news/2026-12-15/russia-and-ukraine-say-they-have-swapped-500-prisoners-of-war-from-each-side",
+  "note": "Moscow and Kyiv both confirmed that 500 prisoners of war from each side were exchanged in Belarus on 15 Dec as the first stage of a larger swap; Al Jazeera reports the same (https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war).",
+  "recorded": "2026-12-18 02:05 CET",
+  "by": "daily run"
+ },
+ "Q39": {
+  "outcome": 1,
+  "date": "2026-12-16",
+  "source": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html",
+  "note": "The Landtag adopted the AfD motion with the votes of AfD and BSW, calling on the government to terminate all seven broadcasting and media treaties as of 31 Dec 2029; Berliner Kurier reports the same (https://www.berliner-kurier.de/article/sachsen-anhalt-will-aus-mdr-ard-und-zdf-aussteigen-10702515).",
+  "recorded": "2026-12-18 02:05 CET",
+  "by": "daily run"
+ },
+ "Q42": {
+  "outcome": 1,
+  "date": "2026-12-15",
+  "source": "https://ran.joyn.de/sports/handball/em/handball-em-dhb-frauen-stuermen-mit-rekordsieg-vorzeitig-ins-em-halbfinale-231356",
+  "note": "Germany beat Croatia 38:20 in the main round on 15 Dec and so secured a top-two place and the semi-final early; ZDFheute reports the same (https://zdfheute.de/sport/handball/em-frauen-2026-kroatien-deutschland-halbfinal-einzug-tore-ergebnis-100.html).",
+  "recorded": "2026-12-18 02:05 CET",
+  "by": "daily run"
  }
 }

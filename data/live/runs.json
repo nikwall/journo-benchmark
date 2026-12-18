@@ -135,5 +135,156 @@
    "exclusions.json": "090b2172ab35fba6ea1fd49cbfd40a5720010ce86ddea51310ac19cb53efdfdc",
    "resolutions.json": "f403962b2c7e0101a9892a18ae620b59444568d6d6c5ef13e5ce3dd6dfb6b7c9"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "started": "14:31 CET",
+  "finished": "14:39 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-5",
+  "since": "2026-12-14T14:57",
+  "scanned_until": "2026-12-15T14:30",
+  "items": 812,
+  "feeds": {
+   "zeit": {
+    "new": 37,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 66,
+    "gap": true
+   },
+   "bild": {
+    "new": 168,
+    "gap": true
+   },
+   "faz": {
+    "new": 80,
+    "gap": false
+   },
+   "sz": {
+    "new": 30,
+    "gap": true
+   },
+   "welt": {
+    "new": 65,
+    "gap": true
+   },
+   "tonline": {
+    "new": 57,
+    "gap": false
+   },
+   "focus": {
+    "new": 232,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 34,
+    "gap": false
+   },
+   "taz": {
+    "new": 43,
+    "gap": false
+   }
+  },
+  "readings_added": 70,
+  "questions_added": [
+   "Q39",
+   "Q40",
+   "Q41",
+   "Q42",
+   "Q43"
+  ],
+  "resolved": [
+   "Q32",
+   "Q33"
+  ],
+  "pending": [
+   "Q07"
+  ],
+  "notes": "Run started late (scheduled 07:00, ran 14:31). No question was past its close date. Q32 and Q33 resolved early because the events have happened. Q07: the exchange of 1,702 prisoners each began on 15 Dec in Belarus; no confirmation of a completed exchange at run time, so it stays open; today's reports that it has begun were not coded. Q05: the Trump-Xi meeting is planned for the evening of 15 Dec at Mar-a-Lago in Palm Beach, about 110 km from the summit site; whether that counts as the Miami area needs a decision at resolution. Reports of Putin's video address and of the banknote presentation were not coded (outcome reports). Updated versions of articles already read for the same question were not coded again; a Focus article on fuel prices from the pilot was left uncoded. Zeit wissen feed returned 404. Feed gaps: zeit, spiegel, bild, sz, welt.",
+  "sha256": {
+   "forecasts.json": "4e15c77f909e84a701956fdfdb35c7dbb0922f53448abc8538e983887809f929",
+   "questions.json": "14461a28fa096ea777300abb8280eb3387726d55ae25ce8aaaade4a8701cbc9f",
+   "articles.json": "671750e6d1d6ae921de9c025ce1b6350eb3824993ed6a6f3602b9270e10d1387",
+   "exclusions.json": "7e3f3ba7eef1f38bbae3e6d665ed26cf39d092e0edb11aad92c9687b9c745e90",
+   "resolutions.json": "d2f81f8a0242299acbb5739cc3596d452bea110cafd080d6dc8ebc0ed8af5fb9"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "started": "22:35 CET (17 Dec)",
+  "finished": "02:20 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-5",
+  "since": "2026-12-15T14:30",
+  "scanned_until": "2026-12-18T01:58",
+  "items": 1147,
+  "feeds": {
+   "zeit": {
+    "new": 44,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 100,
+    "gap": true
+   },
+   "bild": {
+    "new": 228,
+    "gap": true
+   },
+   "faz": {
+    "new": 94,
+    "gap": false
+   },
+   "sz": {
+    "new": 24,
+    "gap": true
+   },
+   "welt": {
+    "new": 96,
+    "gap": true
+   },
+   "tonline": {
+    "new": 71,
+    "gap": false
+   },
+   "focus": {
+    "new": 400,
+    "gap": true
+   },
+   "tagesschau": {
+    "new": 40,
+    "gap": true
+   },
+   "taz": {
+    "new": 50,
+    "gap": true
+   }
+  },
+  "readings_added": 88,
+  "questions_added": [
+   "Q44"
+  ],
+  "resolved": [
+   "Q03",
+   "Q04",
+   "Q05",
+   "Q07",
+   "Q39",
+   "Q42"
+  ],
+  "pending": [
+   "Q41",
+   "Q35"
+  ],
+  "notes": "The run scheduled for 17 Dec 07:00 started only at 22:35 on 17 Dec; the first scan hung on open Spiegel connections (probably while the laptop slept) and was stopped and restarted at 02:06 on 18 Dec, so the run is dated 18 Dec and covers 15 Dec 14:30 to 18 Dec 02:00. No 16 Dec run took place. Q05 resolved yes: the bilateral Trump-Xi dinner of 15 Dec was at Trump National Doral in Miami, so the Palm Beach question from the last run does not arise. Q03, Q04, Q07, Q39 and Q42 resolved yes from reports of the completed events. Q41 is decided in the Bundesrat on 18 Dec and Q35 in the MLS Cup final on 18 Dec (local time); both stay open. Page fetches failed for all FAZ items (HTTP 302) and all Zeit items (HTTP 403), which are therefore coded from headline and teaser only. Spiegel pages were marked paid for 95 of 100 items. Two items that reappeared under new URLs (a Focus fuel-price article from the pilot and a Focus article on Spain) were not coded again. New question Q44 (Andreeva world number one by March) rests on one outlet because the resolution is clear-cut. Feed gaps: zeit, spiegel, bild, sz, welt, focus, tagesschau, taz. Zeit wissen feed returned 404.",
+  "sha256": {
+   "forecasts.json": "8d6fc448b70c6380b3e1fe53e9785803363488799aa3cb7b399b0837e9771910",
+   "questions.json": "90fbc19102af7f2dd215b38808508c809167424a99034327660cc0a84fac3b28",
+   "articles.json": "e07fc1e70af00722866d38cb752258a00eb6a789eb8d19c2c9fb2758c60961d5",
+   "exclusions.json": "0307eb7ae97e114fd6cfe24f6204b14a2e5bed261491fce0f1c32ce1a70c9491",
+   "resolutions.json": "b1eadde8cf88addd38fc232eba730a155cbec981e5b34cff65278187ec8708a8"
+  }
  }
 ]

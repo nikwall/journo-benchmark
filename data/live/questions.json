@@ -88,5 +88,94 @@
   "derivation": "'dürfte sich ... nicht ändern' on a German overall win is C-2.",
   "deciders": [],
   "occasion": "final event of the 2026/27 Four Hills Tournament, Bischofshofen, January 2027"
+ },
+ {
+  "id": "Q39",
+  "beat": "politics-de",
+  "title": "Sachsen-Anhalt's Landtag backs ending the broadcasting treaties",
+  "question": "Will the Landtag of Sachsen-Anhalt adopt the AfD motion on terminating the state broadcasting treaties by 31 Dec 2026?",
+  "criteria": "YES if the Landtag adopts the AfD motion calling for the termination of the broadcasting and media state treaties (amended or not) by 31 Dec 2026. The formal notice of termination is not required. NO otherwise.",
+  "closes": "2026-12-31",
+  "check": "Landtag of Sachsen-Anhalt, plenary record of 16 Dec; agency reports",
+  "match": "Focus, taz, tagesschau, Bild, Welt and FAZ report that the BSW will back the AfD motion in the vote on 16 Dec.",
+  "derivation": "Two parliamentary groups with 44 of 83 seats have declared their support before a scheduled vote (P+2); Bild states that the termination is coming (C+2).",
+  "deciders": [
+   "Landtag of Sachsen-Anhalt (AfD and BSW groups hold a majority)",
+   "AfD state government"
+  ],
+  "occasion": "Landtag session, 16 Dec 2026"
+ },
+ {
+  "id": "Q40",
+  "beat": "energy-climate",
+  "title": "EU states agree on a common line on car CO2 rules",
+  "question": "Will the EU member states agree on a Council negotiating position on the revised CO2 standards for new cars by 31 Dec 2026?",
+  "criteria": "YES if the Council (ministers or the ambassadors in Coreper) adopts a general approach or negotiating mandate on the revision of Regulation (EU) 2019/631 by 31 Dec 2026. NO otherwise.",
+  "closes": "2026-12-31",
+  "check": "Council of the EU press release; agency reports",
+  "match": "Welt, t-online, Bild and tagesschau report that the Irish presidency seeks a common position this week after a failed attempt. Kept separate from Q19 (final adoption).",
+  "derivation": "A dated plan facing a named obstacle is C+1; Welt says it is unclear whether a compromise succeeds (C0).",
+  "deciders": [
+   "EU member states (qualified majority in the Council)",
+   "Irish Council presidency"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q41",
+  "beat": "politics-de",
+  "title": "Bundesrat backs a working group on an AfD ban",
+  "question": "Will the Bundesrat vote on 18 Dec 2026 for a federal-state working group to examine a ban of the AfD?",
+  "criteria": "YES if the Bundesrat adopts on 18 Dec 2026 a resolution calling for or setting up a federal-state working group to examine proceedings against the AfD. NO if the motion fails, is referred to committees or is postponed.",
+  "closes": "2026-12-18",
+  "check": "Bundesrat plenary record of 18 Dec 2026",
+  "match": "Bild and taz report the plan of ten states to have the Bundesrat set up the group. Kept separate from Q10 (an application to the Constitutional Court).",
+  "derivation": "Ten states with a majority in the chamber back a motion for a scheduled session (P+2).",
+  "deciders": [
+   "Bundesrat (Länder governments)"
+  ],
+  "occasion": "Bundesrat plenary session, 18 Dec 2026"
+ },
+ {
+  "id": "Q42",
+  "beat": "sport",
+  "title": "Germany reaches the women's handball EURO semi-final",
+  "question": "Will Germany reach the semi-finals of the 2026 Women's European Handball Championship?",
+  "criteria": "YES if Germany finishes in the top two of its main round group and so qualifies for the semi-finals. NO otherwise.",
+  "closes": "2026-12-16",
+  "check": "EHF official results",
+  "match": "Bild and Focus report that Germany leads its main round group with two matches left.",
+  "derivation": "Both outlets present the semi-final as within reach (C+1).",
+  "deciders": [],
+  "occasion": "EHF EURO 2026 main round, last matches on 16 Dec 2026"
+ },
+ {
+  "id": "Q43",
+  "beat": "economy",
+  "title": "Bundestag passes the income tax reform this year",
+  "question": "Will the Bundestag pass the coalition's income tax reform by 31 Dec 2026?",
+  "criteria": "YES if the Bundestag adopts the income tax reform announced by the coalition in July 2026, or a part of it, in third reading by 31 Dec 2026. NO otherwise.",
+  "closes": "2026-12-31",
+  "check": "Bundestag plenary record",
+  "match": "Spiegel, Focus, Zeit and t-online report that the reform will not be passed this year as planned.",
+  "derivation": "All readings concern the opposite event, a delay beyond the year end, and are mirrored.",
+  "deciders": [
+   "Bundestag (CDU/CSU and SPD parliamentary groups)",
+   "Federal Government"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q44",
+  "beat": "sport",
+  "title": "Andreeva becomes world number one by March",
+  "question": "Will Mirra Andreeva be ranked number one in the WTA singles rankings in any ranking published by 31 Mar 2027?",
+  "criteria": "YES if Andreeva is number one in any official WTA singles ranking published between 18 Dec 2026 and 31 Mar 2027. NO otherwise.",
+  "closes": "2027-03-31",
+  "check": "WTA official rankings",
+  "match": "Focus reports that Andreeva trails Rybakina by 293 points after winning the WTA Finals and could take the top spot early in 2027.",
+  "derivation": "The outlet calls it possible in the first months of 2027 (C-1); a former player expects it in March.",
+  "deciders": [],
+  "occasion": null
  }
 ]
