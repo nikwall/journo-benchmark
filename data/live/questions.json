@@ -164,5 +164,18 @@
    "Federal Government"
   ],
   "occasion": null
+ },
+ {
+  "id": "Q44",
+  "beat": "sport",
+  "title": "Andreeva becomes world number one by March",
+  "question": "Will Mirra Andreeva be ranked number one in the WTA singles rankings in any ranking published by 31 Mar 2027?",
+  "criteria": "YES if Andreeva is number one in any official WTA singles ranking published between 18 Dec 2026 and 31 Mar 2027. NO otherwise.",
+  "closes": "2027-03-31",
+  "check": "WTA official rankings",
+  "match": "Focus reports that Andreeva trails Rybakina by 293 points after winning the WTA Finals and could take the top spot early in 2027.",
+  "derivation": "The outlet calls it possible in the first months of 2027 (C-1); a former player expects it in March.",
+  "deciders": [],
+  "occasion": null
  }
 ]

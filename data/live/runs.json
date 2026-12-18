@@ -210,5 +210,81 @@
    "exclusions.json": "7e3f3ba7eef1f38bbae3e6d665ed26cf39d092e0edb11aad92c9687b9c745e90",
    "resolutions.json": "d2f81f8a0242299acbb5739cc3596d452bea110cafd080d6dc8ebc0ed8af5fb9"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "started": "22:35 CET (17 Dec)",
+  "finished": "02:20 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-5",
+  "since": "2026-12-15T14:30",
+  "scanned_until": "2026-12-18T01:58",
+  "items": 1147,
+  "feeds": {
+   "zeit": {
+    "new": 44,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 100,
+    "gap": true
+   },
+   "bild": {
+    "new": 228,
+    "gap": true
+   },
+   "faz": {
+    "new": 94,
+    "gap": false
+   },
+   "sz": {
+    "new": 24,
+    "gap": true
+   },
+   "welt": {
+    "new": 96,
+    "gap": true
+   },
+   "tonline": {
+    "new": 71,
+    "gap": false
+   },
+   "focus": {
+    "new": 400,
+    "gap": true
+   },
+   "tagesschau": {
+    "new": 40,
+    "gap": true
+   },
+   "taz": {
+    "new": 50,
+    "gap": true
+   }
+  },
+  "readings_added": 88,
+  "questions_added": [
+   "Q44"
+  ],
+  "resolved": [
+   "Q03",
+   "Q04",
+   "Q05",
+   "Q07",
+   "Q39",
+   "Q42"
+  ],
+  "pending": [
+   "Q41",
+   "Q35"
+  ],
+  "notes": "The run scheduled for 17 Dec 07:00 started only at 22:35 on 17 Dec; the first scan hung on open Spiegel connections (probably while the laptop slept) and was stopped and restarted at 02:06 on 18 Dec, so the run is dated 18 Dec and covers 15 Dec 14:30 to 18 Dec 02:00. No 16 Dec run took place. Q05 resolved yes: the bilateral Trump-Xi dinner of 15 Dec was at Trump National Doral in Miami, so the Palm Beach question from the last run does not arise. Q03, Q04, Q07, Q39 and Q42 resolved yes from reports of the completed events. Q41 is decided in the Bundesrat on 18 Dec and Q35 in the MLS Cup final on 18 Dec (local time); both stay open. Page fetches failed for all FAZ items (HTTP 302) and all Zeit items (HTTP 403), which are therefore coded from headline and teaser only. Spiegel pages were marked paid for 95 of 100 items. Two items that reappeared under new URLs (a Focus fuel-price article from the pilot and a Focus article on Spain) were not coded again. New question Q44 (Andreeva world number one by March) rests on one outlet because the resolution is clear-cut. Feed gaps: zeit, spiegel, bild, sz, welt, focus, tagesschau, taz. Zeit wissen feed returned 404.",
+  "sha256": {
+   "forecasts.json": "8d6fc448b70c6380b3e1fe53e9785803363488799aa3cb7b399b0837e9771910",
+   "questions.json": "90fbc19102af7f2dd215b38808508c809167424a99034327660cc0a84fac3b28",
+   "articles.json": "e07fc1e70af00722866d38cb752258a00eb6a789eb8d19c2c9fb2758c60961d5",
+   "exclusions.json": "0307eb7ae97e114fd6cfe24f6204b14a2e5bed261491fce0f1c32ce1a70c9491",
+   "resolutions.json": "b1eadde8cf88addd38fc232eba730a155cbec981e5b34cff65278187ec8708a8"
+  }
  }
 ]

@@ -178,5 +178,59 @@
   "art": "49aafb2c-bda8",
   "q": "Q26",
   "reason": "other (the leaders' budget decision is moved to January; nothing on whether they will agree)"
+ },
+ {
+  "outlet": "faz",
+  "art": "201784780",
+  "q": "Q01",
+  "reason": "topic only (teaser is about Schwesig's stance on the coalition)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "schwesig-pocht-auf-erhalt",
+  "q": "Q01",
+  "reason": "topic only (rubric label; teaser on pensions)"
+ },
+ {
+  "outlet": "welt",
+  "art": "video6b241b27c07b4235d0164bcf",
+  "q": "Q41",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "welt",
+  "art": "video6b242fdbcc24995e991e6dad",
+  "q": "Q41",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b242bf2c07b4235d0164c76",
+  "q": "Q41",
+  "reason": "topic only (the vote is mentioned only in a link to another article)"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6239311",
+  "q": "Q41",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "focus",
+  "art": "dfb513d3-c412",
+  "q": "Q19",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "eu-gipfel-ukraine-136",
+  "q": "Q26",
+  "reason": "other (the budget was not on the summit agenda; nothing on agreement by mid-2027)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b23f9b013d9c2a4b2c3ffb4",
+  "q": "Q14",
+  "reason": "topic only (video page on the club's title talk)"
  }
 ]
