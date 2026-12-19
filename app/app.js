@@ -283,86 +283,61 @@ function agreementChart(qs) {
   return `<div class="agree"><div class="hd qlh">Question (closes soonest first)</div><div class="hd">${axisHead()}</div><div class="hd sp">Spread</div>${rows}</div>`;
 }
 
-/* ---------- lead: the story in one line and one graph ---------- */
+/* ---------- lead: what the project teaches, in one line and one figure ---------- */
 /* Always on the default readings, so the lead and the numbers under it stay put when a filter changes. */
 const V0 = { scale: 'standard', strict: false, coder: 'first' };
-const DAY = 864e5;
-const tms = t => Date.parse((t.length === 10 ? t + 'T00:00' : t.slice(0, 16)) + 'Z');
-const NOW = tms(JB.generated.replace(' ', 'T'));
 const median = xs => { const a = xs.slice().sort((x, y) => x - y), n = a.length; return n ? (n % 2 ? a[(n - 1) / 2] : (a[n / 2 - 1] + a[n / 2]) / 2) : null; };
-/* The consensus after every new reading: the same rule as standing(), through time. */
-function consensusPath(qid) {
-  const fs = (fByQ[qid] || []).filter(f => counts(f, V0)).sort(byDate), latest = {}, out = [];
-  fs.forEach((f, i) => {
-    latest[f.unit] = f;
-    if (fs[i + 1] && fs[i + 1].date === f.date) return;
-    const by = {};
-    Object.values(latest).forEach(x => (by[x.outlet] = by[x.outlet] || []).push(pAt(x, V0)));
-    const ps = Object.values(by).map(mean);
-    out.push({ t: tms(f.date), c: mean(ps), n: ps.length });
-  });
-  return out;
+const LEAD_MAX = 400;   // more lines than this would merge into a block; then the latest are drawn
+/* One entry per article with a forecast on a decided question. r: probability it gave to what happened
+   (above 0.5 = right side); c: how sure it sounded, whichever way it pointed. Several forecasts are averaged. */
+function leadArticles() {
+  const by = {};
+  F.forEach(f => { if (outcomeOf(f.q) != null && counts(f, V0)) (by[f.article] = by[f.article] || []).push(f); });
+  return Object.values(by).map(fs => {
+    const ps = fs.map(f => pAt(f, V0));
+    const r = mean(fs.map((f, i) => (outcomeOf(f.q) ? ps[i] : 1 - ps[i])));
+    const days = Math.min(...fs.map(f => Math.max(0, Math.round((Date.parse(Q[f.q].resolved_on || JB.generated.slice(0, 10)) - Date.parse(f.date.slice(0, 10))) / 864e5))));
+    return { f: fs[0], fs, r, c: mean(ps.map(p => Math.max(p, 1 - p))), side: Math.abs(r - 0.5) < 1e-9 ? 0 : r > 0.5 ? 1 : -1, days };
+  }).sort((x, y) => y.days - x.days || (x.f.date < y.f.date ? -1 : 1));
 }
-function story() {
-  const all = QS.map(q => ({ q, o: outcomeOf(q.id), path: consensusPath(q.id) })).filter(x => x.path.length);
-  all.forEach(x => { x.c = x.path[x.path.length - 1].c; x.hit = x.o == null ? null : x.o ? x.c : 1 - x.c; });
-  const res = all.filter(x => x.o != null), misses = res.filter(x => x.hit <= 0.5).length;
-  /* Biggest move: open questions, over the last 7 days, counted from the moment three outlets had weighed in. */
-  const from = NOW - 7 * DAY;
-  const move = all.filter(x => x.o == null).map(x => {
-    const three = x.path.find(p => p.n >= 3);
-    if (!three) return null;
-    const base = three.t > from ? three : x.path.filter(p => p.t <= from).pop();
-    return { x, d: x.c - base.c, t: three.t };
-  }).filter(m => m && Math.abs(m.d) >= 0.1).sort((a, b) => Math.abs(b.d) - Math.abs(a.d))[0] || null;
-  return { all, res, misses, avg: mean(res.map(x => x.hit)), move };
+function leadLine(L, right, sure) {
+  const late = L.filter(a => a.days <= 1), early = L.filter(a => a.days > 1), gap = right - sure;
+  const general = gap >= 0.03 ? 'So far, articles are right more often than they dare to say'
+    : gap <= -0.03 ? 'So far, articles sound surer than their record allows' : 'So far, articles are right about as often as they sound sure';
+  const d = late.length >= 10 && early.length >= 10 ? mean(late.map(a => a.c)) - mean(early.map(a => a.c)) : null;
+  return general + (d == null ? '.' : d >= 0.05 ? ', and they grow surer as the day comes closer.' : d <= -0.05 ? ', and they grow less sure as the day comes closer.' : ', and they hardly grow surer as the day comes closer.');
 }
-const COUNT = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
-function storyLine(st) {
-  const general = !st.res.length ? 'No question has resolved yet.'
-    : !st.misses ? `Every question resolved so far went the way the outlets leaned, at <b class="val">${pct(st.avg)}</b> on average.`
-    : `All but ${COUNT[st.misses] || st.misses} of the resolved questions went the way the outlets leaned; what happened had <b class="val">${pct(st.avg)}</b> on average.`;
-  const m = st.move;
-  return general + (m ? ` This week's biggest move: <a class="mover" href="#/q/${m.x.q.id}">${esc(m.x.q.title)}</a>, ${m.d > 0 ? 'up' : 'down'} to <b class="val">${pct(m.x.c)}</b>.` : '');
-}
-function storyChart(st) {
-  const t0 = Math.max(NOW - 28 * DAY, tms('2026-12-11')), t1 = NOW;   // only a handful of readings before 11 Dec
-  const X = t => Math.max(0, Math.min(1, (t - t0) / (t1 - t0))), Y = c => ((1 - c) * 1000).toFixed(0);
-  const px = t => (X(t) * 1000).toFixed(1), left = t => (X(t) * 100).toFixed(2) + '%';
-  const move = st.move && st.move.x, stack = {};
-  let maxUp = 0, maxDown = 0, dots = '';
-  const line = x => {
-    const end = x.o == null ? t1 : Math.min(t1, (x.q.resolved_on ? tms(x.q.resolved_on) : t1) + 0.75 * DAY);
-    if (end < t0) return '';
-    const pts = x.path.filter(p => p.t <= end), before = pts.filter(p => p.t <= t0).pop();
-    const seq = (before ? [{ t: t0, c: before.c }] : []).concat(pts.filter(p => p.t > t0));
-    if (!seq.length) return '';
-    /* the biggest move is drawn thick from the moment three outlets had weighed in; before that, thin */
-    const k0 = x === move ? Math.max(0, seq.findIndex(p => p.t >= st.move.t)) : 0;
-    const steps = (from, ps) => ps.reduce((a, p) => a + `H${px(p.t)}V${Y(p.c)}`, `M${px(from.t)} ${Y(from.c)}`);
-    const early = k0 ? `<path class="ln early" d="${steps(seq[0], seq.slice(1, k0 + 1))}"/>` : '';
-    let d = steps(seq[k0], seq.slice(k0 + 1));
-    d += `H${px(end)}` + (x.o == null ? '' : `V${x.o ? 0 : 1000}`);
-    const tip = `${x.q.title}\n` + (x.o == null ? `Outlets together: ${pct(x.c)}` : `Outlets together: ${pct(x.c)}, then resolved ${x.o ? 'YES' : 'NO'}${x.q.resolved_on ? ' on ' + fmtD(x.q.resolved_on, false) : ''}`);
-    if (x.o != null) {
-      const k = end + '|' + x.o, i = stack[k] = (stack[k] || 0) + 1;
-      if (x.o) maxUp = Math.max(maxUp, i); else maxDown = Math.max(maxDown, i);
-      dots += `<a class="dot${x.hit > 0.5 ? '' : ' miss'}" href="#/q/${x.q.id}" aria-label="${esc(tip.replace('\n', '. '))}" data-tip="${esc(tip)}" style="left:${left(end)};${x.o ? 'bottom' : 'top'}:calc(100% + ${(i - 1) * 11 - 5}px)"></a>`;
-    }
-    return `<a href="#/q/${x.q.id}" tabindex="-1" class="${x === move ? 'mv' : x.o == null ? 'op' : 'rs'}" data-tip="${esc(tip)}"><path class="hit" d="${d}"/>${early}<path class="ln" d="${d}"/></a>`;
-  };
-  const order = st.all.filter(x => x.o == null && x !== move).concat(st.res, move ? [move] : []);
-  const lines = order.map(line).join('');
-  const nDays = Math.floor((t1 - t0) / DAY), every = Math.ceil(nDays / 7);
-  let ticks = '';
-  for (let k = 0; k <= nDays; k += every) if (X(t0 + k * DAY) < 0.97) ticks += `<span style="left:${left(t0 + k * DAY)}">${fmtD(new Date(t0 + k * DAY).toISOString().slice(0, 10), false)}</span>`;
-  const grid = [0, 50, 100].map(p => `<i class="gy" style="top:${100 - p}%"><span>${p} %</span></i>`).join('');
-  const lab = move ? `<a class="endlab" href="#/q/${move.q.id}" style="top:${((1 - move.c) * 100).toFixed(1)}%"><b>${pct(move.c)}</b><span>${esc(move.q.title)}</span></a>` : '';
-  return `<figure class="lead-fig"><div class="lc" style="margin-top:${maxUp * 11 + 8}px;margin-bottom:${maxDown * 11 + 24}px">${grid}
-    <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" role="img" aria-label="Probability of YES implied by the outlets together, one line per question, ${fmtD(new Date(t0).toISOString().slice(0, 10), false)} to ${fmtD(JB.generated.slice(0, 10), false)}. Resolved questions end in a dot at the outcome.">${lines}</svg>${dots}${lab}
-    <div class="xt" style="top:calc(100% + ${maxDown * 11 + 6}px)" aria-hidden="true">${ticks}</div></div>
-    <div class="lc-key"><span><i class="k op"></i>Open question</span>${st.res.length ? `<span><i class="k rs"></i>Resolved: jumps to its outcome</span>` : ''}${move ? '<span data-tip="Open question whose implied probability changed most over the last 7 days, counted once three outlets had weighed in"><i class="k mv"></i>Biggest move this week</span>' : ''}</div>
-    <figcaption>Probability of YES that the outlets imply together. Early results lean to YES: an event that happens resolves at once, one that does not only at its deadline.</figcaption></figure>`;
+let leadSeen = false;   // the lines grow once per visit, not on every filter change
+function leadFigure() {
+  const L = leadArticles();
+  if (!L.length) return '';
+  const right = L.filter(a => a.side > 0).length / L.length, sure = mean(L.map(a => a.c));
+  const D = L.length > LEAD_MAX ? L.slice().sort((x, y) => (x.f.date < y.f.date ? 1 : -1)).slice(0, LEAD_MAX) : L;
+  const shown = L.filter(a => D.includes(a));
+  const PT = 2.7, top = 8 + 50 * PT, low = Math.max(22, ...shown.map(a => (0.5 - a.r) * 100)), H = top + low * PT + 8;
+  let slot = 0;
+  const pos = shown.map((a, i) => { if (i && shown[i - 1].days !== a.days) slot += 1.1; return slot++; }), total = slot;
+  const marks = shown.map((a, i) => {
+    const x = ((pos[i] + 0.5) / total * 100).toFixed(3) + '%', y = (top - (a.r - 0.5) * 100 * PT).toFixed(1);
+    const q = Q[a.f.q], when = a.days ? `${a.days} day${a.days > 1 ? 's' : ''} before` : 'on the day';
+    const tip = `${OUT[a.f.outlet].short}: ${A[a.f.article].title}\n${a.side ? pct(a.c) + ' sure, ' + (a.side > 0 ? 'right side' : 'wrong side') : 'Exactly 50 %'}, ${when}\n${q.title}: ${outcomeOf(q.id) ? 'YES' : 'NO'}`;
+    return `<a href="#/q/${q.id}" tabindex="-1" class="${a.side > 0 ? 'up' : a.side < 0 ? 'dn' : 'ev'}" data-tip="${esc(tip)}"><rect x="${(pos[i] / total * 100).toFixed(3)}%" y="0" width="${(100 / total).toFixed(3)}%" height="${H}"/><g style="--i:${(i / shown.length).toFixed(3)}">${a.side ? `<line class="stem" x1="${x}" x2="${x}" y1="${top}" y2="${y}"/>` : ''}<line class="tip-dot" x1="${x}" x2="${x}" y1="${y}" y2="${y}"/></g></a>`;
+  }).join('');
+  const grow = !leadSeen; leadSeen = true;
+  const R = QS.filter(q => outcomeOf(q.id) != null), yes = R.filter(q => outcomeOf(q.id)).length;
+  const cnt = k => L.filter(a => a.side === k).length;
+  return `<section class="lead" aria-label="What we learn so far">
+    <p class="big"><span><b>${pct(right)}</b> right.</span> <span><b>${pct(sure)}</b> sure.</span></p>
+    <p class="story">${leadLine(L, right, sure)}</p>
+    <figure class="field${grow ? ' grow' : ''}" style="--n:${total.toFixed(1)};--y0:${top}px">
+      <svg width="100%" height="${H}" role="img" aria-label="One line per article, ordered by days before the outcome. ${cnt(1)} of ${L.length} articles were on the right side of 50 %, ${cnt(0)} exactly at 50 %, ${cnt(-1)} on the wrong side. They sounded ${pct(sure)} sure on average.">
+        <defs><linearGradient id="gUp" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${top}" y2="8"><stop offset="0" class="g0"/><stop offset=".75" class="g1"/></linearGradient>
+        <linearGradient id="gDn" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${top}" y2="${H}"><stop offset="0" class="r0"/><stop offset=".6" class="r1"/></linearGradient></defs>
+        <line class="mid" x1="0" x2="100%" y1="${top}" y2="${top}"/>${marks}</svg>
+      <div class="fl" aria-hidden="true"><span style="top:${top - 34}px">right</span><span style="top:${top - 9}px">50 %</span><span style="top:${top + 16}px">wrong</span></div>
+      <div class="fx" aria-hidden="true"><span>${shown[0].days > 1 ? `${shown[0].days} days before` : ''}</span><span>the day itself</span></div>
+      <figcaption>Each line is one article on a decided question, ${shown.length < L.length ? `the latest ${shown.length} of ${L.length}` : L.length + ' so far'}; the longer, the surer it sounded. ${yes === R.length ? `All ${R.length} questions ended YES, which flatters articles that expect things to happen.` : `${yes} of ${R.length} questions ended YES.`}</figcaption>
+    </figure></section>`;
 }
 
 /* ---------- pages ---------- */
@@ -371,7 +346,6 @@ function pageHome() {
   const usedArts = new Set(F.map(f => f.article)).size;
   const shared = QS.filter(q => standing(q.id, V0).nOut > 1);
   const next = QS.filter(q => outcomeOf(q.id) == null && q.closes >= JB.generated.slice(0, 10)).map(q => q.closes).sort()[0];
-  const st = story();
   const beatOpts = `<option value="">All beats</option>` + Object.entries(BEATS).map(([k, v]) => `<option value="${k}" ${state.beat === k ? 'selected' : ''}>${esc(v)}</option>`).join('');
   const opened = q => (fByQ[q.id] || []).map(f => f.date).sort()[0];
   const newest = QS.slice().sort((a, b) => (opened(a) < opened(b) ? 1 : -1)).slice(0, 6);
@@ -387,7 +361,7 @@ function pageHome() {
   return `
   <h1>Who tells readers what lies ahead?</h1>
   <p class="lede">Open articles from ten German outlets imply <b class="val">${F.length}</b> checkable forecasts on <b class="val">${QS.length}</b> questions. <b class="val">${nResolved()}</b> resolved so far.</p>
-  <section class="lead card"><p class="story">${storyLine(st)}</p>${storyChart(st)}</section>
+  ${leadFigure()}
   <div class="tiles">
     <div class="tile"><div class="v">${JB.articles.length.toLocaleString('en')}</div><div class="l">Articles in the scan log</div></div>
     <div class="tile"><div class="v">${usedArts}</div><div class="l">Articles with a forecast</div></div>
