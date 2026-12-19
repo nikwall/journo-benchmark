@@ -286,5 +286,79 @@
    "exclusions.json": "0307eb7ae97e114fd6cfe24f6204b14a2e5bed261491fce0f1c32ce1a70c9491",
    "resolutions.json": "b1eadde8cf88addd38fc232eba730a155cbec981e5b34cff65278187ec8708a8"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "started": "07:07 CET",
+  "finished": "07:16 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-5",
+  "since": "2026-12-18T01:58",
+  "scanned_until": "2026-12-19T07:05",
+  "items": 853,
+  "feeds": {
+   "zeit": {
+    "new": 40,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 79,
+    "gap": true
+   },
+   "bild": {
+    "new": 175,
+    "gap": true
+   },
+   "faz": {
+    "new": 71,
+    "gap": false
+   },
+   "sz": {
+    "new": 21,
+    "gap": true
+   },
+   "welt": {
+    "new": 72,
+    "gap": true
+   },
+   "tonline": {
+    "new": 55,
+    "gap": false
+   },
+   "focus": {
+    "new": 256,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 39,
+    "gap": false
+   },
+   "taz": {
+    "new": 45,
+    "gap": false
+   }
+  },
+  "readings_added": 114,
+  "questions_added": [
+   "Q45",
+   "Q46",
+   "Q47",
+   "Q48",
+   "Q49"
+  ],
+  "resolved": [
+   "Q41",
+   "Q35",
+   "Q16"
+  ],
+  "pending": [],
+  "notes": "Run dated 19 Dec (started on schedule). Q41 and Q16 were decided in the Bundesrat on 18 Dec (official session report) and Q35 in the MLS Cup final; all three resolved yes. The Bundesrat also approved the fuel price cap and the end of the 12-noon rule; Q27 and Q36 stay open until the dates named in their criteria. Q43: the income tax reform was reported as postponed, but the year has not ended, so it stays open. Reports of the Bundesrat decisions and of the MLS final were not coded for Q41, Q16 and Q35 (outcome reports). A Bild article on the Bundesrat session first listed on 18 Dec gave a new reading only for Q48; Focus articles on Venezuelan oil, the AfD control committee, the combustion-engine ban and the Spanish submarine reappeared under new URLs or with changed titles and were not coded again. Q47 rests on one outlet because the resolution is clear-cut. Q48: the readings split between reports of the Bundesrat vote and reports that Dobrindt will not convene the group; the resolution does not bind the Federal Government, which the affected readings flag. Zeit and FAZ items were again coded from headline and teaser only, Spiegel items mostly paid. Zeit wissen feed returned 404. Feed gaps: zeit, spiegel, bild, sz, welt.",
+  "sha256": {
+   "forecasts.json": "e608c70deb0b7e44459a36a136f48bee8dd73ccd85c1929619f5ec632a3b4dad",
+   "questions.json": "1ce8d43b8fd61f0201d30351f90c5b4d4192af0038dc5f1ec7a1fad5f6e39c0d",
+   "articles.json": "6630fbe362287d08bf48be9d6b81cb1473a41dd3db25af0db22dacfcfe8bfb38",
+   "exclusions.json": "6aec1b79c97922d1e6bd50c44ca68e92181bf599b0a0149e0c2d0cc86cf48376",
+   "resolutions.json": "68f8538ea6325152081eebab0abf7a96a9e73d6e7b21a3638884b09fd1991ff1"
+  }
  }
 ]

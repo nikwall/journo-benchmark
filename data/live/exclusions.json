@@ -232,5 +232,59 @@
   "art": "6b23f9b013d9c2a4b2c3ffb4",
   "q": "Q14",
   "reason": "topic only (video page on the club's title talk)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "8cb3cc8d-9504",
+  "q": "Q45",
+  "reason": "other (says only that the Left party candidate's chances are very slim; no statement on Aigner)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b23f86e13d9c2a4b2c3ff44",
+  "q": "Q41",
+  "reason": "topic only (teaser on the coalition dispute)"
+ },
+ {
+  "outlet": "welt",
+  "art": "sagt-papier",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "dobrindt-afd-verbotsverfahren-104",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b256cd4cb273b7f220c5cc3",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "faz",
+  "art": "wirecard-prozess-bellenhaus-verteidiger",
+  "q": "Q11",
+  "reason": "topic only (closing arguments on the key witness's sentence; nothing on Braun's verdict)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "israel-proteste-eisenkot-100",
+  "q": "Q12",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6239654",
+  "q": "Q12",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b2514e46c464769a4e83e15",
+  "q": "Q15",
+  "reason": "topic only"
  }
 ]

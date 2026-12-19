@@ -177,5 +177,83 @@
   "derivation": "The outlet calls it possible in the first months of 2027 (C-1); a former player expects it in March.",
   "deciders": [],
   "occasion": null
+ },
+ {
+  "id": "Q45",
+  "beat": "politics-de",
+  "title": "Ilse Aigner elected Federal President",
+  "question": "Will Ilse Aigner be elected Federal President by the Federal Convention on 30 Jan 2027?",
+  "criteria": "YES if the Bundesversammlung elects Ilse Aigner on 30 Jan 2027, in any ballot. NO if another candidate is elected or the election does not take place by then.",
+  "closes": "2027-01-30",
+  "check": "Bundestag press release on the Bundesversammlung",
+  "match": "tagesschau, Spiegel, Focus, Zeit and taz report on the candidates; Union, SPD and Greens proposed Aigner jointly.",
+  "derivation": "tagesschau: her election is considered certain (C+3); taz and Focus put it less firmly.",
+  "deciders": [
+   "Bundesversammlung (delegates elect)",
+   "CDU, CSU, SPD and Greens (nominate)",
+   "Ilse Aigner (stands)"
+  ],
+  "occasion": "Bundesversammlung, 30 Jan 2027"
+ },
+ {
+  "id": "Q46",
+  "beat": "sport",
+  "title": "Germany wins the women's handball European title",
+  "question": "Will Germany win the final of the 2026 women's European Handball Championship against France?",
+  "criteria": "YES if Germany wins the final on 20 Dec 2026 (after extra time or penalties if needed). NO if France wins.",
+  "closes": "2026-12-20",
+  "check": "European Handball Federation (EHF) match report",
+  "match": "Nine of the ten outlets report that Germany reached the final; Spiegel and Bild write about the record against France.",
+  "derivation": "Spiegel: the record of recent matches clearly favours Germany (C+1, A2).",
+  "deciders": [],
+  "occasion": "Final of the 2026 women's European Handball Championship, 20 Dec 2026"
+ },
+ {
+  "id": "Q47",
+  "beat": "politics-de",
+  "title": "Elif Eralp elected Governing Mayor of Berlin",
+  "question": "Will Elif Eralp (Die Linke) be elected Governing Mayor of Berlin by 31 Mar 2027?",
+  "criteria": "YES if the Abgeordnetenhaus elects Eralp as Regierende Bürgermeisterin by 31 Mar 2027. NO otherwise.",
+  "closes": "2027-03-31",
+  "check": "Abgeordnetenhaus von Berlin",
+  "match": "t-online reports on the coalition talks of Linke, Greens and SPD; the membership votes follow in January. Single outlet; the resolution is clear-cut.",
+  "derivation": "t-online: the outcome of the SPD membership vote is considered open (C0).",
+  "deciders": [
+   "Abgeordnetenhaus von Berlin (elects)",
+   "Die Linke, Greens and SPD in Berlin (coalition agreement and membership votes)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q48",
+  "beat": "politics-de",
+  "title": "Federal-state working group on the AfD is set up",
+  "question": "Will the federal-state working group on legal steps against the AfD, requested by the Bundesrat, be set up by 31 Mar 2027?",
+  "criteria": "YES if by 31 Mar 2027 a working group of the Federal Government and states to examine legal steps against the AfD, including a ban, has been formally set up or has held its first meeting with the Federal Government taking part. A panel of judges alone does not count. NO otherwise.",
+  "closes": "2027-03-31",
+  "check": "Federal Ministry of the Interior; agency reports",
+  "match": "After the Bundesrat vote of 18 Dec several outlets report that Interior Minister Dobrindt does not want to convene the group.",
+  "derivation": "tagesschau, Welt and t-online: Dobrindt apparently will not convene it (C+2, mirrored); Bild earlier called it open whether the Federal Government joins (C0).",
+  "deciders": [
+   "Federal Government (Interior Minister Dobrindt would convene it)",
+   "state governments (Bundesrat)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q49",
+  "beat": "world",
+  "title": "UN starts 2027 under an acting Secretary-General",
+  "question": "Will the United Nations be led by an acting or interim Secretary-General on 2 Jan 2027?",
+  "criteria": "YES if on 2 Jan 2027 the office is held by a person appointed on an acting, interim or explicitly temporary basis. NO if a regularly appointed successor holds it, or if António Guterres stays on.",
+  "closes": "2027-01-02",
+  "check": "United Nations press releases; Security Council and General Assembly decisions",
+  "match": "Zeit, SZ and FAZ report that the Security Council cannot agree on a successor and is turning to an interim solution.",
+  "derivation": "FAZ: the Security Council apparently plans an interim head (C+1).",
+  "deciders": [
+   "UN Security Council (recommends)",
+   "UN General Assembly (appoints)"
+  ],
+  "occasion": "End of António Guterres' term, 31 Dec 2026"
  }
 ]

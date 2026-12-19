@@ -86,5 +86,29 @@
   "note": "Germany beat Croatia 38:20 in the main round on 15 Dec and so secured a top-two place and the semi-final early; ZDFheute reports the same (https://zdfheute.de/sport/handball/em-frauen-2026-kroatien-deutschland-halbfinal-einzug-tore-ergebnis-100.html).",
   "recorded": "2026-12-18 02:05 CET",
   "by": "daily run"
+ },
+ "Q41": {
+  "outcome": 1,
+  "date": "2026-12-18",
+  "source": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html",
+  "note": "The Bundesrat adopted the resolution calling for a federal-state working group on how to deal with the AfD, with twelve of sixteen states in favour; tagesschau reports the same (https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html).",
+  "recorded": "2026-12-19 07:16 CET",
+  "by": "daily run"
+ },
+ "Q35": {
+  "outcome": 1,
+  "date": "2026-12-18",
+  "source": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
+  "note": "Vancouver beat New England Revolution 1:0 in the MLS Cup final on 18 Dec (local time); Al Jazeera reports the same (https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer).",
+  "recorded": "2026-12-19 07:16 CET",
+  "by": "daily run"
+ },
+ "Q16": {
+  "outcome": 1,
+  "date": "2026-12-18",
+  "source": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html",
+  "note": "The Bundesrat let the Pflegeneuordnungsgesetz pass on 18 Dec; tagesschau reports that the reform cleared its last hurdle (https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html).",
+  "recorded": "2026-12-19 07:16 CET",
+  "by": "daily run"
  }
 }
