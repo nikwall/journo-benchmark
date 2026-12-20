@@ -110,5 +110,13 @@
   "note": "The Bundesrat let the Pflegeneuordnungsgesetz pass on 18 Dec; tagesschau reports that the reform cleared its last hurdle (https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html).",
   "recorded": "2026-12-19 07:16 CET",
   "by": "daily run"
+ },
+ "Q30": {
+  "outcome": 1,
+  "date": "2026-12-18",
+  "source": "https://www.mainfranken24.de/giebelstadt-bavaria-yacht-insolvent-gespraeche-mit-investor-kurzfristig-geplatzt-307793/",
+  "note": "Bavaria Yachtbau filed for insolvency on 18 Dec after investor talks collapsed, according to the company's press release; PressMare reports the same company statement (https://pressmare.it/de/kommunikation/press-mare/2026-12-18/bavaria-yachtbau-stellt-insolvenzantrag-94785).",
+  "recorded": "2026-12-20 15:05 CET",
+  "by": "resolve run"
  }
 }
