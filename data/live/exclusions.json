@@ -286,5 +286,209 @@
   "art": "article6b2514e46c464769a4e83e15",
   "q": "Q15",
   "reason": "topic only"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b254e922754",
+  "q": "Q01",
+  "reason": "topic only (poll on how voters see the duo)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b257a038046",
+  "q": "Q01",
+  "reason": "topic only (video on her standing in the party)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2646968046",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "taz",
+  "art": "6239967",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b27a3970cf3",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "taz",
+  "art": "6240129",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "afd-verbotsverfahren-debatte-100",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "focus",
+  "art": "90332a51",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b271674b95c",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "3d5e97e7",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "sz",
+  "art": "li.3599134",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b23ef3d551c",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b26af689bfc",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b26a48b9bfc",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2639358046",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "taz",
+  "art": "6236268",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "afd-verbot-hendrik-wuest",
+  "q": "Q10",
+  "reason": "other (about the working group only; coded for Q48)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2642e7b95c",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2546068046",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "sz",
+  "art": "li.3598856",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b278ebab95c",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b26b1c25b72",
+  "q": "Q10",
+  "reason": "other (experts on the chances of a ban in court; nothing on an application being filed)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "frauen-handball-em-bundesliga",
+  "q": "Q46",
+  "reason": "topic only (funding of the sport)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "israel-proteste-208",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "focus",
+  "art": "72d82481",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "focus",
+  "art": "d35d1179",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b278136b95c",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "taz",
+  "art": "6239983",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "bdf1847f",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "israel-eisenkot-ausschreitungen-100",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "sz",
+  "art": "li.3599074",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2783b30cf3",
+  "q": "Q14",
+  "reason": "topic only (the coach prepares the team for the title race)"
+ },
+ {
+  "outlet": "welt",
+  "art": "spd-stuerzt-auf-zehn",
+  "q": "Q47",
+  "reason": "topic only (poll on party support)"
+ },
+ {
+  "outlet": "focus",
+  "art": "f9b2a414",
+  "q": "Q19",
+  "reason": "demands or opinions of non-deciders"
  }
 ]

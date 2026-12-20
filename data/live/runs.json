@@ -360,5 +360,76 @@
    "exclusions.json": "6aec1b79c97922d1e6bd50c44ca68e92181bf599b0a0149e0c2d0cc86cf48376",
    "resolutions.json": "68f8538ea6325152081eebab0abf7a96a9e73d6e7b21a3638884b09fd1991ff1"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "started": "15:03 CET",
+  "finished": "15:11 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-5",
+  "since": "2026-12-19T07:05",
+  "scanned_until": "2026-12-20T15:31",
+  "items": 794,
+  "feeds": {
+   "zeit": {
+    "new": 36,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 70,
+    "gap": true
+   },
+   "bild": {
+    "new": 156,
+    "gap": true
+   },
+   "faz": {
+    "new": 80,
+    "gap": false
+   },
+   "sz": {
+    "new": 29,
+    "gap": true
+   },
+   "welt": {
+    "new": 84,
+    "gap": true
+   },
+   "tonline": {
+    "new": 54,
+    "gap": false
+   },
+   "focus": {
+    "new": 214,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 27,
+    "gap": false
+   },
+   "taz": {
+    "new": 44,
+    "gap": false
+   }
+  },
+  "readings_added": 91,
+  "questions_added": [
+   "Q50",
+   "Q51",
+   "Q52",
+   "Q53"
+  ],
+  "resolved": [],
+  "pending": [
+   "Q46"
+  ],
+  "notes": "Run scheduled for 07:00, started at 15:03. Q46 (women's handball final) is pending: the final starts at 18:00 on the day of the run. Q53 (darts) is also decided that evening. Q30 was resolved by the separate resolve run just before this run wrote its entries. Q43: the reform was reported as postponed again, but the year has not ended, so it stays open. Q50 is correlated with Q14 (same title). Q51 rests on reports of the failed Senate vote of 20 Dec. An SZ live blog on the AfD working group reappeared under a new URL of a pilot article and was not coded. Articles on the AfD working group were coded for Q48 and logged as excluded for Q10. The latest feed item is stamped 15:31, after the scan at 15:04, so items published between these times may be missed by the next run. Zeit, SZ and almost all FAZ items were coded from headline and teaser, Spiegel items mostly paid. Zeit wissen feed returned 404. Feed gaps: zeit, spiegel, bild, sz, welt.",
+  "sha256": {
+   "forecasts.json": "9694bc6f66814521c691f5568eea4b603cd035bf5faff1cd34561446a391169e",
+   "questions.json": "a0c4408911ee29f36a6b9b31abcbc1a02be1dbede48ecdd36d8be9f4eb966887",
+   "articles.json": "ab5c3b77ac814e6229faf42329e6e7c26dac8c3eab743955332069d406f32ec3",
+   "exclusions.json": "dee2c465419653232594f842cf362add812ee91578cd31dac39669788e50a89d",
+   "resolutions.json": "9423bf4d03321c31882885fe4dd8b471d5544d4b9f2379c7d86add1e108b1322"
+  }
  }
 ]

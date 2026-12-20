@@ -7339,5 +7339,1672 @@
   "evidence": "The power struggle could burden the club shortly before promotion to the Bundesliga.",
   "flag": "",
   "coded": "2026-12-19 07:16 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "86d9a870",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "alles sieht danach aus",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Everything points to Schwesig taking over the chair; the vote is due at the convention on 16 and 17 January.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "86d9a870",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll ... gewählt werden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Schwesig and Heil are to be elected at the convention on 16 and 17 January.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "spd-spitze-personal-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "werden nach ihrer Wahl",
+  "evidence": "The article says what Schwesig will do after the election, which takes it for granted.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "0eebcdc8",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "party bodies nominated Schwesig and Heil"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The party bodies have nominated Schwesig; the convention on 16 and 17 January elects the leadership.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "32daf741",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "both are the designated chairs"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Schwesig is part of the designated new party leadership.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "6b278a038046",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "die (bald) neue Führung",
+  "evidence": "The picture text speaks of the old and the soon-to-be new leadership; the election is set for 16 January.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "6240080",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Die SPD hat eine neue Spitze",
+  "evidence": "The text says the SPD has a new leadership in Schwesig and Heil.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "spd-spitze-personal-100",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "werden nach ihrer Wahl",
+  "evidence": "The article says what Heil will do after the election, which takes it for granted.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "0eebcdc8",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "party bodies nominated Schwesig and Heil"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The party bodies have nominated Heil; the convention on 16 and 17 January elects the leadership.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "32daf741",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "both are the designated chairs"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Heil is part of the designated new party leadership.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "6b278a038046",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "die (bald) neue Führung",
+  "evidence": "The picture text speaks of the old and the soon-to-be new leadership; the election is set for 16 January.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "6240080",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Die SPD hat eine neue Spitze",
+  "evidence": "The text says the SPD has a new leadership in Schwesig and Heil.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "6236254",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Schwesig is the designated chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Schwesig is called the designated federal chair.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "6239967",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Heil is the designated co-chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Heil is called the designated co-chair.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "6b26af689bfc",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "die künftige SPD-Chefin",
+  "evidence": "Commentary; Schwesig is called the future SPD chair.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "accg-201786003",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Neues Führungsduo",
+  "evidence": "The headline speaks of the new leading duo and the teaser is about Schwesig.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b2646968046",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "Twelve states voted for the commission; Dobrindt opposes it and the states cannot force him.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it. The article says the group will not come about without Dobrindt.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6239967",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "ist unklar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "How the conflict between the states and Dobrindt can be settled is unclear; the Federal Government will negotiate.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b27a3970cf3",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "reported",
+  "src": "body",
+  "cue": "will ... nicht einberufen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Dobrindt does not want to convene the commission because Sachsen-Anhalt would sit on it. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b26af689bfc",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "own",
+  "src": "body",
+  "cue": "will ... gar nicht erst einberufen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Commentary; Dobrindt does not want to convene the commission at all. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6240129",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "Twelve states voted for the group; Dobrindt objects and Wüst thinks the differences can be bridged.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "afd-verbotsverfahren-debatte-100",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "Twelve states voted for the group; Dobrindt objects, while two state premiers urge a compromise.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "90332a51",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "Twelve states voted for the group; Dobrindt objects and Özdemir asks both sides to compromise.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b271674b95c",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "Twelve states voted for the group; Dobrindt objects and the SPD demands that it be set up.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "3d5e97e7",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "Twelve states have moved ahead and the interior minister is slowing things down; Özdemir mediates.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "li.3599134",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "After the Bundesrat vote the SPD demands that the minister set up the group, but he has another idea.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b23ef3d551c",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "The Bundesrat called for the commission; Dobrindt resists and wants a panel of judges.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b2642e7b95c",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Bundesrat asked the Federal Government to form a group that reports by November 2027.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b26a48b9bfc",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [
+   "Dobrindt opposes the group"
+  ],
+  "presupposition": "",
+  "evidence": "The Bundesrat wants a ban examined, but Dobrindt is slowing it down.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b2639358046",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Bundesrat decided to have a possible ban examined.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6236268",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Essay; the Bundesrat decided on Friday to set up a commission to examine a ban application.",
+  "flag": "The resolution does not bind the Federal Government; the step test may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "afd-verbot-hendrik-wuest",
+  "rule": "P0",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "a state premier sees a chance of agreement"
+  ],
+  "steps_no": [
+   "dispute between the Federal Government and the states"
+  ],
+  "presupposition": "",
+  "evidence": "Wüst sees a chance of agreement between the Federal Government and the states in the dispute over the examination.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "899f3e75",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "vieles für ... spricht",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Much speaks for the historic triumph against France, with three points listed for France.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "6b27923e8046",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "werden wir Europameister",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The article says Germany will be European champion and explains why it can beat France.",
+  "flag": "The wording is that of a supporter; the cue rule may overstate it.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "6b27c90a0cf3",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "wird auch",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Former national coach Heiner Brand says a team this convincing will also win the title.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "ca86bc72",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Germany reached the final",
+   "Germany beat France in the main round",
+   "eight wins from eight matches"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Germany is unbeaten and has won its recent matches against France.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "6b2784518046",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Germany reached the final"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Germany is in the final and plays for the title and two qualifications.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "6b265e9d2754",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Germany reached the final",
+   "Germany beat France in the main round"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Germany plays the final tonight and already beat France in the main round.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "6b266d827609",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Germany reached the final"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Germany has breezed through the tournament and is in the final.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "6b23cc112f70",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Germany reached the final",
+   "Germany beat France in the main round"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Germany is in the final and already beat France in the main round.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "6b23058079c0",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Germany reached the final"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Germany is in the final and plays for gold.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q46",
+  "art": "gleich-drei-tueren",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Germany reached the final",
+   "eight wins from eight matches"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "After eight wins in eight matches Germany needs one more win for the title.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q20",
+  "art": "6236330",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "mögliche",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Abroad there is speculation about a possible US invasion of Cuba, with no date.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q20",
+  "art": "a5b93afc",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump is apparently toying with a strike on Cuba; the teaser calls a quick raid hardly possible.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q20",
+  "art": "20e3f7f8",
+  "rule": "P0",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The US military is apparently exploring plans for an operation; only preparation is reported.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q20",
+  "art": "id_101585538",
+  "rule": "C-2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "nicht unmittelbar bevor",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "According to a US newspaper an attack is not imminent; the course Washington takes is open.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q37",
+  "art": "6236329",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Putin and Trump announced a holiday ceasefire",
+   "Zelensky spoke of it"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A ceasefire over the holidays has been announced by Trump and Putin, and Zelensky spoke of it too; people near the front do not trust it.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "6236329",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Putin and Trump announced a holiday ceasefire",
+   "Zelensky spoke of it"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A ceasefire over the holidays has been announced by Trump and Putin, and Zelensky spoke of it too; people near the front do not trust it.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "978525b5",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll ... greifen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The price cap is to take effect for the first time on 6 January.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "978525b5",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll abgeschafft werden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The 12-noon rule is to be abolished at the turn of the year; prices can then rise at any time.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q43",
+  "art": "6b26487dddac",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "reform postponed"
+  ],
+  "presupposition": "",
+  "evidence": "The income tax reform has been postponed; the coalition could not agree in time for the turn of the year.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q43",
+  "art": "6b26c530c76e",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "coalition failed to agree on a vote in December"
+  ],
+  "presupposition": "",
+  "evidence": "Union and SPD could not agree to pass the reform this week, in time for the turn of the year.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q12",
+  "art": "accg-201792647",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "cabinet adopted the exemption rule its partner demanded"
+  ],
+  "steps_no": [
+   "entry of Raam reportedly delayed"
+  ],
+  "presupposition": "",
+  "evidence": "The cabinet adopted a rule that kept one ultra-Orthodox party in the coalition and may win over a second, while the entry of Raam is delayed.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b2695d18046",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund lost in Leipzig and gave the lead to Leverkusen.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "bundesliga-bayer-04-leverkusen-eintracht",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund had two players sent off in Leipzig and lost the top spot.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "502ed287",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund lost in Leipzig and the lead with it; it is one point behind.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "201723712",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund missed the chance to be top at Christmas.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "75662019",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund missed finishing the year on top after a defeat in Leipzig.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "li.3598957",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "The defeat in Leipzig knocked Dortmund off the top at the end of the year.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "921df5fa",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "After the 0:2 in Leipzig Dortmund gives up the lead.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b26dfad8046",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund lost the match and the lead in Leipzig.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "575024c4",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Leverkusen went top and Dortmund is now second after its defeat.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "id_101586024",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund lost in Leipzig and the top spot to Leverkusen.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b279667b95c",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund is no longer top after the defeat in Leipzig.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b27a7c7b95c",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund threw away the lead because old mistakes returned.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b26e00e8046",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Leverkusen is top, one point ahead of Dortmund after its defeat.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b26fee08046",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Leipzig beat the previous leader Dortmund.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6240028",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund lost the lead to Leverkusen on Saturday.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "li.3599089",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost the top spot"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund gives up the top spot.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b2546b68046",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund lost in Leipzig"
+  ],
+  "presupposition": "",
+  "evidence": "The headline reports the defeat of Dortmund and calls the title race wide open.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b27bc5db95c",
+  "rule": "C-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "gefährden die Titelchancen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Swings in form endanger the title chances; the squad is good enough only if many players exceed their level.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b27bb038046",
+  "rule": "C-2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "wachsen Zweifel",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Doubts about the title chances of Dortmund are growing after the defeat.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "6b26dc118046",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "vor Augen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hertha has a double-digit cushion over the play-off place and promotion in sight.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "6b26832789d0",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha leads the 2. Bundesliga"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Unbeaten Hertha leads with 15 points over the play-off place.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "6b2672f37609",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha leads the 2. Bundesliga"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "League leader Hertha won 4:1 at St. Pauli.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "6b26cb13b95c",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha leads the 2. Bundesliga"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hertha goes into the break as leader with 42 points and no defeat.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "6b278711b95c",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha leads the 2. Bundesliga"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hertha is called the unbeaten league leader.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "6236254",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "ist völlig offen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Whether the SPD members approve the coalition led by the Left is completely open; they vote in January.",
+  "flag": "The cue is on the SPD vote, a necessary step, not on the election itself.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "6240080",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "scheint frei",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The way to a coalition of the Left, Greens and SPD in Berlin seems clear.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "6236356",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "bald ... regiert",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Left is described as a party that will soon govern the capital.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q19",
+  "art": "18701765",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "France supports loosening the target"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "France, a member state, is helping to loosen the combustion-engine phase-out.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q50",
+  "art": "6239989",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "vor dem bitteren Ende",
+  "evidence": "Given the title monopoly of Bayern, others can enjoy titles such as winter champion before the bitter end.",
+  "flag": "The wording is ironic; the same article asks whether Leverkusen can stand up to Bayern.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q50",
+  "art": "6b26b03e8046",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "nicht ganz abschreiben",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Column; after a horror half-year the title rivals should not write Bayern off entirely.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q50",
+  "art": "kompanys-analyse",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "nicht ganz abschreiben",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Column; after a horror half-year the title rivals should not write Bayern off entirely.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q51",
+  "art": "6240056",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "blieb unklar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The bill missed the 60 votes; whether another attempt follows before the end of the year is unclear.",
+  "flag": "The cue is on another vote being held, a necessary step, not on passage.",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q51",
+  "art": "fisa-ueberwachung",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Republican leaders plan passage before 3 January"
+  ],
+  "steps_no": [
+   "bill failed to get a majority"
+  ],
+  "presupposition": "",
+  "evidence": "Republican leaders wanted to pass the bill before the Democrats take over, but it found no majority.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q51",
+  "art": "b8caac43",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "bill failed to get a majority"
+  ],
+  "presupposition": "",
+  "evidence": "The bill did not get a majority in the Senate.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q52",
+  "art": "011516cf",
+  "rule": "C-3",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "Kaum Chancen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "There is hardly any chance of snow at Christmas almost everywhere in Germany, citing the DWD.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q52",
+  "art": "d796981c",
+  "rule": "C-2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "So schlecht stehen die Chancen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The chances of snow at Christmas are poor; snow could fall in a few regions only.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q53",
+  "art": "4cecae0b",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "in der Favoritenrolle",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Bookmakers see Greaves as the favourite, although Clemens is ranked 30 places higher.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q53",
+  "art": "6b269bd98046",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "gilt als Favoritin",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Greaves is the favourite against Clemens.",
+  "flag": "",
+  "coded": "2026-12-20 15:11 CET"
  }
 ]

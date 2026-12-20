@@ -255,5 +255,60 @@
    "UN General Assembly (appoints)"
   ],
   "occasion": "End of António Guterres' term, 31 Dec 2026"
+ },
+ {
+  "id": "Q50",
+  "beat": "sport",
+  "title": "FC Bayern wins the Bundesliga",
+  "question": "Will FC Bayern München win the 2026/27 Bundesliga?",
+  "criteria": "YES if Bayern finishes first in the 2026/27 Bundesliga. NO otherwise.",
+  "closes": "2027-05-22",
+  "check": "DFL final table",
+  "match": "Bild, Welt and taz comment on the title chances of Bayern, two points behind Leverkusen at the winter break.",
+  "derivation": "taz: titles can be won before the bitter end, given the monopoly of Bayern (C+2, presupposed); Bild and Welt: rivals should not write Bayern off (C-1).",
+  "deciders": [],
+  "occasion": "end of the 2026/27 Bundesliga season, May 2027"
+ },
+ {
+  "id": "Q51",
+  "beat": "world",
+  "title": "US Senate passes the defence bill before 3 January",
+  "question": "Will the US Senate pass the National Defense Authorization Act for fiscal year 2027 before the new Congress convenes on 3 Jan 2027?",
+  "criteria": "YES if the Senate passes the NDAA for fiscal year 2027 in a final vote by 2 Jan 2027. NO otherwise.",
+  "closes": "2027-01-02",
+  "check": "Congress.gov; US Senate roll call votes",
+  "match": "taz, Zeit and Spiegel report that the bill missed the 60 votes it needed on 20 Dec; Republican leaders wanted to pass it before the change of majority.",
+  "derivation": "taz: it is unclear whether there will be another attempt before the year ends (C0); Zeit and Spiegel: no majority (P-1).",
+  "deciders": [
+   "US Senate (60 votes to end debate)",
+   "Republican Senate leadership (schedules votes)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q52",
+  "beat": "weather",
+  "title": "Snow cover at Christmas in a major German city",
+  "question": "Will there be snow on the ground in Berlin, Hamburg, Frankfurt or Munich on any day from 24 to 26 Dec 2026?",
+  "criteria": "YES if DWD data show a snow depth of at least 1 cm on 24, 25 or 26 Dec 2026 at one of the stations Berlin-Tempelhof, Hamburg-Fuhlsbüttel, Frankfurt/Main (airport) or München-Stadt. NO otherwise.",
+  "closes": "2026-12-26",
+  "check": "DWD climate data (daily snow depth)",
+  "match": "Focus and Spiegel report the DWD outlook for the Christmas days.",
+  "derivation": "Focus: hardly any chance of snow almost everywhere in Germany (C-3); Spiegel: poor chances, snow possible in few regions only (C-2).",
+  "deciders": [],
+  "occasion": null
+ },
+ {
+  "id": "Q53",
+  "beat": "sport",
+  "title": "Beau Greaves beats Gabriel Clemens at the darts World Championship",
+  "question": "Will Beau Greaves win her second-round match against Gabriel Clemens at the 2027 PDC World Darts Championship?",
+  "criteria": "YES if Greaves wins the match scheduled for 20 Dec 2026. NO if Clemens wins or the match is not played.",
+  "closes": "2026-12-20",
+  "check": "PDC match report",
+  "match": "Bild and Focus name Greaves as the favourite before the match.",
+  "derivation": "Both outlets report that the bookmakers see Greaves as the favourite (C+1).",
+  "deciders": [],
+  "occasion": "second round of the 2027 PDC World Darts Championship, 20 Dec 2026"
  }
 ]
