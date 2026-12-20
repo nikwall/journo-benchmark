@@ -22,6 +22,68 @@
     "Q35 (MLS Cup) rests on a result both finalists share; no outlet says anything about the final itself. New questions should need a statement on the outcome, not only a result on the way.",
     "Q36 (end of the noon rule) and Q27 (start of the price cap) concern the same law package. They can resolve differently, so they stay separate, but their outcomes are correlated."
    ]
+  },
+  {
+   "date": "2026-12-20 20:14 CET",
+   "runs": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "through": "L508",
+   "readings_checked": 435,
+   "questions_checked": [
+    "Q37",
+    "Q38",
+    "Q39",
+    "Q40",
+    "Q41",
+    "Q42",
+    "Q43",
+    "Q44",
+    "Q45",
+    "Q46",
+    "Q47",
+    "Q48",
+    "Q49",
+    "Q50",
+    "Q51",
+    "Q52",
+    "Q53"
+   ],
+   "resolutions_checked": [
+    "Q21",
+    "Q31",
+    "Q34",
+    "Q32",
+    "Q33",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q07",
+    "Q39",
+    "Q42",
+    "Q41",
+    "Q35",
+    "Q16",
+    "Q30"
+   ],
+   "by": "Claude, weekly review session; same model as the coder, separate session, not blind to outlet",
+   "open_points": [
+    "Codebook 1.1 does not rank a decider's declared opposition against other steps (for example a declared candidacy, or a resignation that opens the way to elections). Readings L014 (Q02), L033 (Q08) and L154 (Q02) depend on it and stay as coded.",
+    "Q36 (end of the noon rule) and Q27 (start of the price cap) concern the same law package. They can resolve differently, so they stay separate, but their outcomes are correlated.",
+    "The step test ranks a formal decision above opposition even when the decision only asks another body to act. On Q48 the Bundesrat vote therefore gives P+1 although the minister who would convene the group refuses, while articles that say he will not convene it are C+2 mirrored; the same news ends on opposite sides. Proposal: a non-binding request counts as a demand, not as a decision.",
+    "A1 speaks of a party's claim; it does not say whether a party's announcement of its own conduct is a claim or a step. Readings on Q06 and Q37 that code such an announcement as a step (for example L138, L141, L142, L267) carry no A1 and stay as coded. Proposal: state whether A1 applies when the event needs both sides.",
+    "Support from or demands by party wings are coded as steps (L099, L105 and L114 on Q02), although the question lists only the delegates, the party bodies and the candidate as deciders. Proposal: say whether party organisations that send delegates count as deciders.",
+    "Liveblogs keep the date of their first version: L140 and L142 (Q37) are dated 11 and 13 Dec but code headlines or teasers of 14 Dec. Proposal: record the date of the version that was coded.",
+    "US troop moves for an exercise are coded as a step towards an operation in Cuba in L293 (Q20), while L294 reports the same news as open. Proposal: say whether military preparation counts as preparation (neither) or as a step.",
+    "Readings that a vote can no longer come in time are coded P-1 in L469 but P-2 in L292 and L468 (Q43), depending on whether the article says postponed or not agreed. Both readings of the rule are possible.",
+    "Q21 was resolved from a police release on snowfall, not from the DWD station data its criteria name. The outcome is very likely right, but the source differs from the criteria.",
+    "Several questions share one event and are correlated: Q06 and Q37 (ceasefires), Q10 and Q48 (AfD), Q19 and Q40 (car CO2 rules), Q14 and Q50 (Bundesliga title, at most one can resolve yes).",
+    "Q38, Q44 and Q47 had readings from one or two outlets only, so they add little to the relative score so far."
+   ]
   }
  ],
  "corrections": [
@@ -126,6 +188,43 @@
    "date": "2026-12-13 14:23 CET",
    "adjust": [
     "A2"
+   ]
+  },
+  {
+   "id": "L174",
+   "q": "Q06",
+   "action": "withdraw",
+   "reason": "Second reading of the same article for the same question; L090 already codes it. The rule is one reading per article and question.",
+   "date": "2026-12-20 20:14 CET"
+  },
+  {
+   "id": "L091",
+   "q": "Q06",
+   "action": "recode",
+   "reason": "The only basis is the mediator's announcement of an agreement. Ukraine welcoming the prospect does not corroborate Russia's agreement (A1), as coded for other articles that rest on Trump's announcement (L167, L173).",
+   "date": "2026-12-20 20:14 CET",
+   "adjust": [
+    "A1"
+   ]
+  },
+  {
+   "id": "L136",
+   "q": "Q37",
+   "action": "recode",
+   "reason": "The only basis is the Russian defence ministry's own statement, which the text names as its source (A1). The same statement was coded with A1 in L140; the articles do not differ on this point.",
+   "date": "2026-12-20 20:14 CET",
+   "adjust": [
+    "A1"
+   ]
+  },
+  {
+   "id": "L143",
+   "q": "Q37",
+   "action": "recode",
+   "reason": "The only basis is the Russian defence ministry's own statement, which the text names as its source (A1). The same statement was coded with A1 in L140; the articles do not differ on this point.",
+   "date": "2026-12-20 20:14 CET",
+   "adjust": [
+    "A1"
    ]
   }
  ],
