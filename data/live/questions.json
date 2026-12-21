@@ -310,5 +310,31 @@
   "derivation": "Both outlets report that the bookmakers see Greaves as the favourite (C+1).",
   "deciders": [],
   "occasion": "second round of the 2027 PDC World Darts Championship, 20 Dec 2026"
+ },
+ {
+  "id": "Q54",
+  "beat": "sport",
+  "title": "Beau Greaves beats Jack Drayton at the darts World Championship",
+  "question": "Will Beau Greaves win her third-round match against Jack Drayton at the 2027 PDC World Darts Championship?",
+  "criteria": "YES if Greaves wins her third-round match against Drayton, scheduled after Christmas 2026. NO if Drayton wins or the match is not played by the end of the tournament.",
+  "closes": "2027-01-03",
+  "check": "PDC match report",
+  "match": "Welt and Bild name Greaves as the favourite in the match.",
+  "derivation": "Both outlets say Greaves is the favourite (C+1).",
+  "deciders": [],
+  "occasion": "third round of the 2027 PDC World Darts Championship, after Christmas 2026"
+ },
+ {
+  "id": "Q55",
+  "beat": "sport",
+  "title": "Martin Schindler beats Karel Sedlacek at the darts World Championship",
+  "question": "Will Martin Schindler win his match against Karel Sedlacek at the 2027 PDC World Darts Championship on 21 Dec 2026?",
+  "criteria": "YES if Schindler wins the match scheduled for the evening of 21 Dec 2026. NO if Sedlacek wins or the match is not played.",
+  "closes": "2026-12-21",
+  "check": "PDC match report",
+  "match": "Welt and Bild call Schindler the clear favourite.",
+  "derivation": "Both outlets say Schindler is the clear favourite (C+1).",
+  "deciders": [],
+  "occasion": "evening session of the 2027 PDC World Darts Championship, 21 Dec 2026"
  }
 ]

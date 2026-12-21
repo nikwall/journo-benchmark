@@ -118,5 +118,21 @@
   "note": "Bavaria Yachtbau filed for insolvency on 18 Dec after investor talks collapsed, according to the company's press release; PressMare reports the same company statement (https://pressmare.it/de/kommunikation/press-mare/2026-12-18/bavaria-yachtbau-stellt-insolvenzantrag-94785).",
   "recorded": "2026-12-20 15:05 CET",
   "by": "resolve run"
+ },
+ "Q46": {
+  "outcome": 0,
+  "date": "2026-12-20",
+  "source": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html",
+  "note": "France beat Germany 28:18 in the women's European Championship final in Katowice on 20 Dec, according to the ZDF match report; Sportschau and other outlets report the same score.",
+  "recorded": "2026-12-21 07:15 CET",
+  "by": "daily run"
+ },
+ "Q53": {
+  "outcome": 1,
+  "date": "2026-12-20",
+  "source": "https://www.sportschau.de/darts/neun-legs-in-serie-beau-greaves-schickt-gabriel-clemens-heim,sonntag-darts-wm-100.html",
+  "note": "Greaves beat Clemens 3:2 in sets in the second round on 20 Dec after trailing 0:2, according to Sportschau; Kicker reports the same result (https://www.kicker.de/dramatischer-einbruch-clemens-scheitert-bei-der-darts-wm-an-rekordfrau-greaves-1282987/artikel).",
+  "recorded": "2026-12-21 07:15 CET",
+  "by": "daily run"
  }
 }

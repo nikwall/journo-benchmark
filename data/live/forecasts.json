@@ -9006,5 +9006,391 @@
   "evidence": "Greaves is the favourite against Clemens.",
   "flag": "",
   "coded": "2026-12-20 15:11 CET"
+ },
+ {
+  "q": "Q54",
+  "art": "6b2844c88046f03a1d38f224",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "die Favoritin",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Greaves is called the favourite in her third-round match against Drayton.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q55",
+  "art": "6b2844c88046f03a1d38f224",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "klarer Favorit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Schindler is called the clear favourite against Sedlacek on Monday evening.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q54",
+  "art": "6b27c9670cf392f75acba5ac",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "die Favoritin",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Greaves is called the favourite in her third-round match against Drayton.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q55",
+  "art": "6b27c9670cf392f75acba5ac",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "klarer Favorit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Schindler is called the clear favourite against Sedlacek on Monday evening.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q43",
+  "art": "steuerreform-bundesregierung-100",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "coalition postponed the reform to next year"
+  ],
+  "presupposition": "",
+  "evidence": "The coalition had to postpone the income tax reform into next year after Union and SPD failed to agree.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q43",
+  "art": "e37cb21a-72c3-4c0a-9c45-f0a7eec859e1",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "reform postponed to 2027"
+  ],
+  "presupposition": "",
+  "evidence": "The income tax reform is postponed to 2027.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "e37cb21a-72c3-4c0a-9c45-f0a7eec859e1",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "SPD bodies nominated Schwesig for the election"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "SPD bodies nominated Schwesig for election as co-chair; she is called part of the designated leadership.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "e37cb21a-72c3-4c0a-9c45-f0a7eec859e1",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "SPD bodies nominated Heil for the election"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "SPD bodies nominated Heil for election as co-chair; he is called part of the designated leadership.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q20",
+  "art": "kuba-trump-invasion-li.3599265",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Plans to topple the Cuban government are said to be getting more concrete; only planning is reported.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "tanken-fliegen-fuehrerschein-2027-verkehr-e-scooter-li.3599345",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "sollen ... entlastet werden",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Among the changes for 2027, drivers are to get relief from a fuel price cap; no start date is given.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q52",
+  "art": "6b26593f27544939c2f0f5a6",
+  "rule": "C-3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "kaum noch in Sicht",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A white Christmas is hardly in sight for most people; rain rather than snow is expected in the lowlands.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q52",
+  "art": "6b1bede768370b80b0981c82",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "möglich",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Weather models expect a mild Christmas Eve, while snow stays possible in the south.",
+  "flag": "The teaser also reports mild model forecasts and an expert expects grey, wet weather in the lowlands, which leans further towards no than the cue.",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "6b27fb0088e7817d80a9f84d",
+  "rule": "C-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "nicht gut genug ... Favoriten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "After a weak rehearsal the best German is not good enough to count among the favourites, who are an Austrian and a Norwegian.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "6b27c3aab95cbfb855acd3f9",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha leads by 15 points over the non-promotion places"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "League leader Hertha keeps a 15-point lead over the first non-promotion place.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "6b280014b95cbfb855acd959",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha unbeaten with 42 points"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hertha is called unbeaten with 42 points ahead of the top match against Nürnberg.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b27e27b88e7817d80a9f64b",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund not at the top at Christmas"
+  ],
+  "presupposition": "",
+  "evidence": "Neither Bayern nor Dortmund is top of the table at Christmas; Leverkusen and Freiburg are.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q50",
+  "art": "6b27e27b88e7817d80a9f64b",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Bayern not at the top at Christmas"
+  ],
+  "presupposition": "",
+  "evidence": "Neither Bayern nor Dortmund is top of the table at Christmas; Freiburg moved past Bayern.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q50",
+  "art": "6b2803408046f03a1d38ed15",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Bayern fell behind Freiburg in the table"
+  ],
+  "presupposition": "",
+  "evidence": "Freiburg moved past Bayern again with a late win over Stuttgart.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "!6240027",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "ist unklar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "How things proceed is unclear: the states asked the government to set up the group, and Dobrindt showed no sign that he will.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "!6235474",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "will ... nicht einberufen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Dobrindt does not want to convene the working group on an AfD ban. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b286f2cb95cbfb855acdff5",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat majority demanded the working group"
+  ],
+  "steps_no": [
+   "Dobrindt sees risks and favours a judges' panel"
+  ],
+  "presupposition": "",
+  "evidence": "The Bundesrat demanded the working group, while Dobrindt sees risks and prefers a panel of judges.",
+  "flag": "The minister who would convene the group prefers another panel; the step test ranks the Bundesrat request above his objection.",
+  "coded": "2026-12-21 07:15 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "6b2807c9b95cbfb855acd9e3",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "own",
+  "src": "body",
+  "cue": "lehnt das ab",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Dobrindt rejects the federal-state commission the Bundesrat asked for; Hessen and the Chancellery back his alternative. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-21 07:15 CET"
  }
 ]

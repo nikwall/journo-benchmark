@@ -490,5 +490,83 @@
   "art": "f9b2a414",
   "q": "Q19",
   "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "zeit",
+  "art": "afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt",
+  "q": "Q48",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "zeit",
+  "art": "afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "zeit",
+  "art": "alternative-fuer-deutschland-verbot-argumente-inhalte",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6235474",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b253cf48046f03a1d38c5fc",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6240027",
+  "q": "Q10",
+  "reason": "other (examination of a ban only; nothing on an application being filed)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b286f2cb95cbfb855acdff5",
+  "q": "Q10",
+  "reason": "other (examination of a ban only; nothing on an application being filed)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2807c9b95cbfb855acd9e3",
+  "q": "Q10",
+  "reason": "other (examination of a ban only; nothing on an application being filed)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b27d0d00cf392f75acba627",
+  "q": "Q12",
+  "reason": "other (an expert expects attempts to topple the government, not their outcome)"
+ },
+ {
+  "outlet": "faz",
+  "art": "netanjahus-zuendelei-gefaehrdet-israel-201793370",
+  "q": "Q12",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6240016",
+  "q": "Q12",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "a-0488a841-b6bb-4190-97d1-77785bf558e1",
+  "q": "Q45",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "zeit",
+  "art": "das-wetter-an-den-vorweihnachtstagen-wird-mild",
+  "q": "Q52",
+  "reason": "other (mild weather before Christmas; nothing on snow from 24 to 26 Dec)"
  }
 ]
