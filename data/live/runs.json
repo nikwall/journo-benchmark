@@ -503,5 +503,76 @@
    "exclusions.json": "1d9abd180e20f9ef2bb56159ea89f3b0ad8a5f9b4b08dd00381a93a1fb5fe7a1",
    "resolutions.json": "4b6a68ef14040c8de06f5fa226ca4bf3c704e27533fa6eb0802dfb954955a809"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "started": "10:41 CET",
+  "finished": "17:41 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-21T07:07",
+  "scanned_until": "2026-12-22T10:38",
+  "items": 861,
+  "feeds": {
+   "zeit": {
+    "new": 40,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 66,
+    "gap": true
+   },
+   "bild": {
+    "new": 166,
+    "gap": true
+   },
+   "faz": {
+    "new": 79,
+    "gap": false
+   },
+   "sz": {
+    "new": 29,
+    "gap": true
+   },
+   "welt": {
+    "new": 91,
+    "gap": true
+   },
+   "tonline": {
+    "new": 61,
+    "gap": false
+   },
+   "focus": {
+    "new": 246,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 33,
+    "gap": false
+   },
+   "taz": {
+    "new": 50,
+    "gap": true
+   }
+  },
+  "readings_added": 82,
+  "questions_added": [
+   "Q56",
+   "Q57",
+   "Q58",
+   "Q59"
+  ],
+  "resolved": [
+   "Q55"
+  ],
+  "pending": [],
+  "notes": "The run scanned on 22 Dec at 10:38 and was finished on 23 Dec; items after 10:38 on 22 Dec are left to the next run. Q55 resolved YES (Schindler won 3:0). Q51: the Senate adjourned without passing the defence bill after a failed vote on 20 Dec, but the window runs to 2 Jan, so it stays open. Q48: direct quotes of Merz saying the group will not exist are coded P-3, reports of his or Dobrindt's refusal C+2 mirrored; three P+1 readings carry a flag. Q56 rests on the same text by one author published by both Welt and Bild. A question on the broadcasting treaties of Sachsen-Anhalt was not added, because reports later than the scanned articles already showed the outcome. Not coded because the fragment of an earlier reading would become ambiguous: a Focus column on the AfD ban, a Focus piece on Chinese carmakers and the SZ AfD live blog, all reappearing under changed URLs. Zeit, SZ and FAZ items were teasers only, Spiegel items paid with one exception. Zeit wissen feed returned 404. Feed gaps: zeit, spiegel, bild, sz, welt, taz.",
+  "sha256": {
+   "forecasts.json": "51127130afd9a7a75c79aa1118d0c643bcebb857f8377aa7106cb700ec2d706b",
+   "questions.json": "9764630f8a01962b3af0021b9f7c7964ffac8dda96120d30cbb1b45eebc49cb3",
+   "articles.json": "296548dabe21e7344f0eaaca47ed3c393283751af674f69e72b0247128b373b8",
+   "exclusions.json": "ad559bc6701c15bae28031fd9743c5a726cb24fee2c2c17d7c4a00bc101e1087",
+   "resolutions.json": "690813ebf83356d46d3e0d35bf0f075ff2e2dba694073a3fccc3e9642a269901"
+  }
  }
 ]

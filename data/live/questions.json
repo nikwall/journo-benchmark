@@ -336,5 +336,67 @@
   "derivation": "Both outlets say Schindler is the clear favourite (C+1).",
   "deciders": [],
   "occasion": "evening session of the 2027 PDC World Darts Championship, 21 Dec 2026"
+ },
+ {
+  "id": "Q56",
+  "beat": "sport",
+  "title": "Martin Schindler beats Krzysztof Ratajski at the darts World Championship",
+  "question": "Will Martin Schindler win his third-round match against Krzysztof Ratajski at the 2027 PDC World Darts Championship?",
+  "criteria": "YES if Schindler wins his third-round match against Ratajski, scheduled after Christmas 2026. NO if Ratajski wins or the match is not played by the end of the tournament.",
+  "closes": "2027-01-03",
+  "check": "PDC match report",
+  "match": "Welt and Bild name Schindler as the favourite in the match.",
+  "derivation": "Both outlets say Schindler is the favourite (C+1).",
+  "deciders": [],
+  "occasion": "third round of the 2027 PDC World Darts Championship, after Christmas 2026"
+ },
+ {
+  "id": "Q57",
+  "beat": "economy",
+  "title": "Warning strikes at Volkswagen in January",
+  "question": "Will IG Metall hold warning strikes at Volkswagen in Germany by 31 Jan 2027?",
+  "criteria": "YES if employees at one or more Volkswagen AG plants in Germany stop work in a warning strike called by IG Metall between 1 and 31 Jan 2027, as reported by IG Metall, Volkswagen or two major agencies. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "IG Metall press releases; agency reports",
+  "match": "Six outlets report that the union has cleared the way for warning strikes from January.",
+  "derivation": "The bargaining committee voted for warning strikes after the peace obligation ends on 31 Dec.",
+  "deciders": [
+   "IG Metall (bargaining committee and board)",
+   "Volkswagen (offer in the wage talks)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q58",
+  "beat": "economy",
+  "title": "Bettina Orlopp leaves as Commerzbank CEO by mid-2027",
+  "question": "Will Bettina Orlopp have left office as chief executive of Commerzbank by 30 Jun 2027?",
+  "criteria": "YES if Orlopp no longer holds the office of chair of the management board of Commerzbank on 30 Jun 2027. An agreed but not yet effective departure does not count. NO otherwise.",
+  "closes": "2027-06-30",
+  "check": "Commerzbank press releases",
+  "match": "Five outlets report that Orlopp and three other board members offered to end their contracts.",
+  "derivation": "The offer is binding; the new supervisory board has to countersign it, and Orlopp stays until a successor takes office.",
+  "deciders": [
+   "Commerzbank supervisory board (countersigns and appoints the successor)",
+   "UniCredit (majority shareholder)",
+   "Bettina Orlopp"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q59",
+  "beat": "sport",
+  "title": "Manuel Neuer extends his contract with FC Bayern",
+  "question": "Will Manuel Neuer and FC Bayern München agree on a contract as a player beyond 30 Jun 2027?",
+  "criteria": "YES if FC Bayern announces by 30 Jun 2027 that Neuer has a contract as a player for the 2027/28 season or a part of it. NO otherwise.",
+  "closes": "2027-06-30",
+  "check": "FC Bayern press releases",
+  "match": "Bild calls an extension unlikely; Focus says much points to the end of his career after the season.",
+  "derivation": "Both outlets lean towards no (C-2 and mirrored C+1).",
+  "deciders": [
+   "Manuel Neuer",
+   "FC Bayern München (board)"
+  ],
+  "occasion": "end of the 2026/27 season and of his contract, June 2027"
  }
 ]

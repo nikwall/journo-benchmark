@@ -568,5 +568,65 @@
   "art": "das-wetter-an-den-vorweihnachtstagen-wird-mild",
   "q": "Q52",
   "reason": "other (mild weather before Christmas; nothing on snow from 24 to 26 Dec)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "wirecard-prozess-oliver-bellenhaus",
+  "q": "Q11",
+  "reason": "topic only (pleas on the sentence of a co-defendant)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "usa-kuba-militaeruebungen",
+  "q": "Q20",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "faz",
+  "art": "faz-19444916",
+  "q": "Q20",
+  "reason": "topic only (exercises near Cuba)"
+ },
+ {
+  "outlet": "faz",
+  "art": "faz-200583539",
+  "q": "Q12",
+  "reason": "demands or opinions of non-deciders (Netanyahu calls for the fall of the government)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "a-d17cf047",
+  "q": "Q48",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "a-036aea50",
+  "q": "Q48",
+  "reason": "topic only (coalition divided over a ban)"
+ },
+ {
+  "outlet": "faz",
+  "art": "201796112",
+  "q": "Q48",
+  "reason": "demands or opinions of non-deciders (commentary)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2a22cbb3d7a2398e63f465",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b291bdd9418357c2b2fb27b",
+  "q": "Q15",
+  "reason": "topic only (Nürnberg and its winter transfers)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b29227cf553008fdbbe0244",
+  "q": "Q50",
+  "reason": "topic only (Hoeneß defends the coach)"
  }
 ]
