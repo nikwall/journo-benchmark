@@ -628,5 +628,95 @@
   "art": "6b29227cf553008fdbbe0244",
   "q": "Q50",
   "reason": "topic only (Hoeneß defends the coach)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "reiche-wirtschaftsministerin-bilanz-100",
+  "q": "Q27",
+  "reason": "topic only (the ministry drafts the price cap reluctantly)"
+ },
+ {
+  "outlet": "focus",
+  "art": "631bb964-c47b",
+  "q": "Q45",
+  "reason": "conditional only (reader comments on the case of her election)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2a4ee39418357c2b2fc906",
+  "q": "Q14",
+  "reason": "goal of a player, no statement on the outcome"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b297d76352a5c3ad50df964",
+  "q": "Q14",
+  "reason": "conditional only (title at risk without one player)"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6240387",
+  "q": "Q48",
+  "reason": "opinion of one premier who abstained"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6235428",
+  "q": "Q48",
+  "reason": "topic only (commentary on the dispute)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2ba3e7e9cfd9da2668eafd",
+  "q": "Q48",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2b970305caa4d61c095e54",
+  "q": "Q48",
+  "reason": "demands of a non-decider"
+ },
+ {
+  "outlet": "faz",
+  "art": "201799882",
+  "q": "Q10",
+  "reason": "topic only (podcast announcement)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2b7d37b3e1bcbc3e3e7c8a",
+  "q": "Q10",
+  "reason": "opinion of a non-decider"
+ },
+ {
+  "outlet": "focus",
+  "art": "ea2ad1c5-3823",
+  "q": "Q10",
+  "reason": "opinion of a non-decider"
+ },
+ {
+  "outlet": "focus",
+  "art": "30399a1f-6215",
+  "q": "Q25",
+  "reason": "topic only (worry of investors)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2ac68d5a25007e0a368245",
+  "q": "Q15",
+  "reason": "topic only (transfer target)"
+ },
+ {
+  "outlet": "focus",
+  "art": "1b53e023-36d8",
+  "q": "Q12",
+  "reason": "topic only (coalition split over Gaza)"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6240805",
+  "q": "Q61",
+  "reason": "claim by Netanyahu about a cancelled earlier attack"
  }
 ]

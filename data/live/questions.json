@@ -398,5 +398,68 @@
    "FC Bayern München (board)"
   ],
   "occasion": "end of the 2026/27 season and of his contract, June 2027"
+ },
+ {
+  "id": "Q60",
+  "beat": "world",
+  "title": "Dejan Šoškić elected prime minister of Serbia by February",
+  "question": "Will the Serbian parliament elect Dejan Šoškić as prime minister by 28 Feb 2027?",
+  "criteria": "YES if the National Assembly elects a government headed by Dejan Šoškić on or before 28 Feb 2027. NO otherwise.",
+  "closes": "2027-02-28",
+  "check": "National Assembly of Serbia; agency reports",
+  "match": "Five outlets report that the student list, which won the election in October, nominated Šoškić.",
+  "derivation": "The list holds 140 of 250 seats; the president still has to propose him and no date is set.",
+  "deciders": [
+   "National Assembly of Serbia (student list holds the majority)",
+   "President of Serbia (proposes the candidate)",
+   "Dejan Šoškić"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q61",
+  "beat": "world",
+  "title": "New US or Israeli strikes on Iran by the end of January",
+  "question": "Will the United States or Israel carry out military strikes on Iranian territory between 24 Dec 2026 and 31 Jan 2027?",
+  "criteria": "YES if US or Israeli forces strike targets on land inside Iran between 24 Dec 2026 and 31 Jan 2027, as confirmed by the US or Israeli government or by two major agencies. Action against ships, at sea or in other countries does not count. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "Agency reports; US Central Command and Israeli army statements",
+  "match": "Four outlets report that Trump sees no immediate plan for new strikes after his meeting with Eisenkot.",
+  "derivation": "The deciders say that no strikes are planned at present, but do not rule them out.",
+  "deciders": [
+   "US President",
+   "Israeli government"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q62",
+  "beat": "economy",
+  "title": "Hotel Adlon in Berlin sold by the end of 2027",
+  "question": "Will a signed agreement to sell the Hotel Adlon property in Berlin be announced by 31 Dec 2027?",
+  "criteria": "YES if the fund that owns the property, its management (Jagdfeld) or the buyer announces a signed purchase agreement by 31 Dec 2027. NO otherwise.",
+  "closes": "2027-12-31",
+  "check": "Company press releases; agency reports",
+  "match": "Five outlets report that the owners approved the sale.",
+  "derivation": "Almost 92 per cent voted for the sale at a minimum price of 300 million euros; the search for a buyer starts in the new year.",
+  "deciders": [
+   "Owners of the Fundus-Fonds 31",
+   "Jagdfeld (management)",
+   "a buyer"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q63",
+  "beat": "sport",
+  "title": "Niko Springer wins his third-round match at the darts World Championship",
+  "question": "Will Niko Springer win his third-round match at the 2027 PDC World Darts Championship?",
+  "criteria": "YES if Springer wins his third-round match, against Raymond Smith or Alan Soutar. NO if he loses or the match is not played by the end of the tournament.",
+  "closes": "2027-01-03",
+  "check": "PDC match report",
+  "match": "Welt and Bild carry the same text by one author, which gives Springer good chances.",
+  "derivation": "His opponent will be unseeded; both outlets lean towards yes (C+1).",
+  "deciders": [],
+  "occasion": "third round of the 2027 PDC World Darts Championship, after Christmas 2026"
  }
 ]

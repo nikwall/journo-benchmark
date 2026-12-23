@@ -574,5 +574,74 @@
    "exclusions.json": "ad559bc6701c15bae28031fd9743c5a726cb24fee2c2c17d7c4a00bc101e1087",
    "resolutions.json": "690813ebf83356d46d3e0d35bf0f075ff2e2dba694073a3fccc3e9642a269901"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "started": "17:43 CET",
+  "finished": "17:51 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-22T10:38",
+  "scanned_until": "2026-12-23T17:41",
+  "items": 917,
+  "feeds": {
+   "zeit": {
+    "new": 41,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 92,
+    "gap": true
+   },
+   "bild": {
+    "new": 172,
+    "gap": true
+   },
+   "faz": {
+    "new": 88,
+    "gap": false
+   },
+   "sz": {
+    "new": 28,
+    "gap": true
+   },
+   "welt": {
+    "new": 81,
+    "gap": true
+   },
+   "tonline": {
+    "new": 60,
+    "gap": false
+   },
+   "focus": {
+    "new": 266,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 40,
+    "gap": true
+   },
+   "taz": {
+    "new": 49,
+    "gap": false
+   }
+  },
+  "readings_added": 103,
+  "questions_added": [
+   "Q60",
+   "Q61",
+   "Q62",
+   "Q63"
+  ],
+  "resolved": [],
+  "pending": [],
+  "notes": "No question was past its close date and none could be resolved early. Q37: the ceasefire is due to start on 23 Dec at 22:01, after this run. Q49: the Security Council recommended Pollard on 21 Dec; a vote of the General Assembly was not confirmed. Q51: reports say the Senate has adjourned until the new Congress, but the window runs to 2 Jan, so it stays open. Q48: direct quotes of Merz saying the group will not exist are coded P-3, reports of the refusal C+2 mirrored, as in the run before. Q63 rests on the same text by one author published by both Welt and Bild. Q60: two articles from the same agency report are coded C-1 for a scheduled formal step and carry a flag. Not coded because it reappeared under a changed URL: a Focus piece on Chinese carmakers. Links to other articles inside a page were not coded. Zeit, SZ and nearly all FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. Feed gaps: zeit, spiegel, bild, sz, welt, tagesschau.",
+  "sha256": {
+   "forecasts.json": "5d6cb693272eceae32a198cdee596c0963def7eaf01b6d5cb1b6cb6964cf67c9",
+   "questions.json": "7d90ec8d233e1f093d4fc00a276ffe1e477cdae3bb74018f4cc198f9c1a22892",
+   "articles.json": "8c797dcdcc72e03f31a0cccfc02ff83e9e12e144eebbfcea7dc9ece0d93960ca",
+   "exclusions.json": "bd21894e1b284ba08d8e06b4333f09603f002fabf3f8955c44f2ca2ae0b09f01",
+   "resolutions.json": "690813ebf83356d46d3e0d35bf0f075ff2e2dba694073a3fccc3e9642a269901"
+  }
  }
 ]
