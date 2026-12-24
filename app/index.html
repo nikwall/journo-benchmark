@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Journo Benchmark (pilot)</title>
 <meta name="claude:search" content="A pilot benchmark of how well German news outlets and journalists inform readers about what lies ahead. Forecasts implied by articles are coded with a published codebook and will be scored with a log score as questions resolve. Pages for questions, outlets, journalists and beats, a scan log, the method and bias checks with a blind second coder. Similar to a forecasting leaderboard or a media track-record tracker.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap">
-<link rel="stylesheet" href="styles.css?v=36">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap">
+<link rel="stylesheet" href="styles.css?v=37">
 </head>
 <body>
-<header class="top">
-  <div class="wrap top-inner">
-    <a class="brand" href="#/">Journo<span>Benchmark</span></a>
-    <nav id="nav" aria-label="Sections">
+<script>document.body.classList.toggle('home', !location.hash.replace(/^#\/?/, ''))</script>
+<header class="mast"><div class="wrap"><div class="plate">
+  <div class="ear l"><b id="today"></b><span>Forecasts in ten German news outlets, scored once the outcome is known</span></div>
+  <div class="name"><a class="brand" href="#/">Journo Benchmark</a><h1 class="motto">Who tells readers what lies ahead?</h1></div>
+  <div class="ear r"><details class="note" id="note"><summary><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 7v4.4M8 4.4v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span id="noteSum">Pilot</span></summary><div id="pilot"></div></details></div></div>
+  <nav id="nav" aria-label="Sections">
       <a href="#/">Overview</a>
       <a href="#/questions">Questions</a>
       <a href="#/outlets">Outlets</a>
@@ -22,14 +24,11 @@
       <a href="#/scan">Scan log</a>
       <a href="#/method">Method</a>
       <a href="#/checks">Bias checks</a>
-    </nav>
-  </div>
-</header>
-<div class="wrap note-wrap"><details class="note" id="note"><summary><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 7v4.4M8 4.4v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span id="noteSum">Pilot</span></summary><div id="pilot"></div></details></div>
+    </nav></div></header>
 <main class="wrap" id="view"></main>
 <footer class="wrap foot">Pilot build: scans of 12 Dec 2026, daily updates since 13 Dec 2026. Forecasts are readings of article text under a published codebook, made by a language model; they are not statements by the outlets or journalists. Article titles link to the outlets' own pages; logos belong to the outlets and only identify them.</footer>
 <div id="tip" class="tip" role="tooltip" hidden></div>
-<script src="data.js?v=36"></script>
-<script src="app.js?v=36"></script>
+<script src="data.js?v=37"></script>
+<script src="app.js?v=37"></script>
 </body>
 </html>

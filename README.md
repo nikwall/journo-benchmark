@@ -88,7 +88,7 @@ CODEBOOK_1.1_DRAFT.md   draft rules from the blind second coding, case-by-case t
 
 The raw scan data (article text) was kept in a temporary folder and is not part of the project, because the outlets hold copyright to it. The project stores titles, links, bylines and the coder's own paraphrases. The logos are the outlets' own app icons, used only to identify them.
 
-The app loads Roboto from Google Fonts. Before a public launch in Germany, host the font files with the app: a German court has held that embedding Google Fonts from Google's servers passes visitors' IP addresses to Google without a legal basis (LG München I, 20 Jan 2022, 3 O 17493/20).
+The app loads Newsreader, its only font, from Google Fonts. Before a public launch in Germany, host the font files with the app: a German court has held that embedding Google Fonts from Google's servers passes visitors' IP addresses to Google without a legal basis (LG München I, 20 Jan 2022, 3 O 17493/20).
 
 ## Next steps
 

@@ -164,12 +164,12 @@ function scoreRows(kind, beat, v = V()) {
 const SPAD = 12, MK = 18;
 const xCss = p => `calc(${SPAD}px + ${(+p).toFixed(4)} * (100% - ${2 * SPAD}px))`;
 function strip(points, cons, { minW = 420 } = {}) {
-  const step = MK + 2, near = (MK + 1) / (minW - 2 * SPAD);
+  const step = MK + 2, near = q => (MK + 1 + (q.n > 1 ? 16 : 0)) / (minW - 2 * SPAD);
   const order = k => (k === 0 ? 0 : k % 2 ? -(k + 1) / 2 : k / 2);
   const placed = [];
   points.slice().sort((a, b) => a.p - b.p || (a.old ? -1 : 1)).forEach(pt => {
     let k = 0;
-    while (placed.some(q => q.lane === order(k) && Math.abs(q.p - pt.p) < near)) k++;
+    while (placed.some(q => q.lane === order(k) && Math.abs(q.p - pt.p) < near(q))) k++;
     placed.push({ ...pt, lane: order(k) });
   });
   const maxLane = Math.max(0, ...placed.map(q => Math.abs(q.lane)));
@@ -178,7 +178,7 @@ function strip(points, cons, { minW = 420 } = {}) {
   h += `<i class="bl" style="top:${mid}px"></i>`;
   if (cons != null) h += `<i class="cons" style="left:${xCss(cons)}" title="Consensus ${pct(cons)}"></i>`;
   placed.forEach(pt => {
-    h += `<span class="mk${pt.old ? ' old' : ''}" tabindex="0" data-tip="${esc(pt.tip)}" style="left:${xCss(pt.p)};top:${mid + pt.lane * step}px"><img src="${esc(OUT[pt.o].logo)}" alt="${esc(OUT[pt.o].short)}"></span>`;
+    h += `<span class="mk${pt.old ? ' old' : ''}" tabindex="0" data-tip="${esc(pt.tip)}" style="left:${xCss(pt.p)};top:${mid + pt.lane * step}px"><img src="${esc(OUT[pt.o].logo)}" alt="${esc(OUT[pt.o].short)}">${pt.n > 1 ? `<b>${pt.n}</b>` : ''}</span>`;
   });
   return `<div class="strip" role="img" aria-label="${esc(points.map(p => OUT[p.o].short + ' ' + pct(p.p)).join(', ') + (cons != null ? '; consensus ' + pct(cons) : ''))}" style="height:${H}px">${h}</div>`;
 }
@@ -187,7 +187,9 @@ const axisHead = () => `<div class="axhead" aria-hidden="true">${[0, 0.25, 0.5, 
 /* ---------- shared blocks ---------- */
 function pilotBanner() {
   const nl = QS.filter(q => isLocal(q.id)).length;
-  document.getElementById('noteSum').textContent = `Pilot, updated ${fmtD(JB.generated.slice(0, 10), false)}`;
+  document.getElementById('noteSum').textContent = 'Pilot edition';
+  const [y, m, d] = JB.generated.slice(0, 10).split('-').map(Number), D = new Date(y, m - 1, d);
+  document.getElementById('today').textContent = `${D.toLocaleDateString('en-GB', { weekday: 'long' })}, ${d} ${D.toLocaleDateString('en-GB', { month: 'long' })} ${y}`;
   document.getElementById('pilot').innerHTML =
     'A language model reads each probability from article text with a fixed <a href="#/method">codebook</a>. It is not a statement by the outlet or journalist. '
     + `With so few questions resolved, scores test the measurement; they are not evidence about outlets.${nl ? ` Outcomes set locally in this browser, not verified: ${nl}.` : ''}`;
@@ -224,22 +226,22 @@ function board(kind, beat, mode, limit) {
     const v = r[key], txt = key === 'rel' ? signed(v) : scoreTxt(v);
     const rk = okR(r) ? sharedRank(v, vals) : '—';
     return `<tr>${ranked ? `<td class="rank">${rk}</td>` : ''}<td>${name(r)}</td>
-      <td class="r num val">${v == null || okR(r) ? txt : `<span class="muted" data-tip="Not ranked: fewer than ${MIN_RES} resolved questions">${txt}</span>`}</td>
+      <td class="r num val">${v == null || okR(r) ? txt : `<span class="muted" data-tip="Not ranked: fewer than ${MIN_RES} decided questions">${txt}</span>`}</td>
       <td class="r num">${r.nRes}${key === 'rel' && r.nRes ? `<span class="muted small"> (${r.nRel})</span>` : ''}</td>
       <td class="r num">${r.open}</td></tr>`;
   }).join('');
   const note = !anyRes
-    ? `<p class="empty-note">No question in this view has resolved yet, so nobody is ranked. Listed by number of questions forecast. ${nextResolutions(beat)}</p>`
-    : !rows.some(okR) ? `<p class="empty-note">No ${kind} has ${MIN_RES} resolved questions yet, so nobody is ranked. Listed by number of questions forecast; scores so far in grey. ${nextResolutions(beat)}</p>`
-    : `<p class="empty-note">Ranked only with at least ${MIN_RES} resolved questions; the others follow in grey. Scores on few questions are noisy and not evidence of quality.</p>`;
-  return `<div class="tbl-wrap"><table><thead><tr>${ranked ? '<th></th>' : ''}<th>${kind === 'outlet' ? 'Outlet' : 'Journalist'}</th>
+    ? `<p class="empty-note">No question in this view is decided yet, so nobody is ranked. Listed by number of questions forecast. ${nextResolutions(beat)}</p>`
+    : !rows.some(okR) ? `<p class="empty-note">No ${kind} has ${MIN_RES} decided questions yet, so nobody is ranked. Listed by number of questions forecast; scores so far in grey. ${nextResolutions(beat)}</p>`
+    : `<p class="empty-note">Ranked only with at least ${MIN_RES} decided questions; the others follow in grey. Scores on few questions are noisy and not evidence of quality.</p>`;
+  return `<div class="tbl-wrap"><table><thead><tr>${ranked ? '<th></th>' : ''}<th class="who">${kind === 'outlet' ? 'Outlets' : 'Journalists'}</th>
     <th class="r" data-tip="${key === 'rel' ? 'Mean points relative to the consensus of all outlets on the same question; 0 = same as the consensus' : 'Mean log score: +100 confidently right, 0 at 50 %, about −900 confidently wrong'}">${key === 'rel' ? 'Relative' : 'Score'}</th>
-    <th class="r">Resolved</th><th class="r">Open</th></tr></thead><tbody>${body || '<tr><td colspan="${ranked ? 5 : 4}" class="muted">No forecasts in this beat.</td></tr>'}</tbody></table></div>${note}`;
+    <th class="r">Decided</th><th class="r">Open</th></tr></thead><tbody>${body || '<tr><td colspan="${ranked ? 5 : 4}" class="muted">No forecasts in this beat.</td></tr>'}</tbody></table></div>${note}`;
 }
 
 function nextResolutions(beat) {
   const qs = QS.filter(q => (!beat || q.beat === beat) && outcomeOf(q.id) == null).sort((a, b) => (a.closes < b.closes ? -1 : 1)).slice(0, 3);
-  return qs.length ? 'First to resolve: ' + qs.map(q => `<a href="#/q/${q.id}">${esc(q.title)}</a> (${fmtD(q.closes, false)})`).join('; ') + '.' : '';
+  return qs.length ? 'Next to be decided: ' + qs.map(q => `<a href="#/q/${q.id}">${esc(q.title)}</a> (${fmtD(q.closes, false)})`).join('; ') + '.' : '';
 }
 
 function updateEvents() {
@@ -263,16 +265,24 @@ function fcTip(f) {
   return `${OUT[f.outlet].short} · ${byline(f)}\n${a.title}\n${fmtD(f.date)} · ${sec ? 'second coder: ' : ''}${minus(sec ? f.second.rule : f.rule)} → ${pct(pAt(f))}${(sec ? f.second.weak : f.weak) ? ' · weak' : ''}${f.teaser ? ' · teaser' : ''}`;
 }
 
-function questionRow(q) {
-  const s = standing(q.id), o = outcomeOf(q.id);
-  return `<tr><td><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small">${esc(BEATS[q.beat])}</div></td>
-    <td class="logos">${OIDS.filter(x => x in s.outlets).map(x => logo(x)).join('')}</td>
-    <td class="r num val">${pct(s.consensus)}</td>
-    <td class="r num">${s.spread == null ? '<span class="muted">one outlet</span>' : Math.round(s.spread * 100) + ' pts'}</td>
-    <td class="r num">${fmtD(q.closes, false)}</td>
-    <td>${o == null ? '<span class="status-open">open</span>' : `<span class="status-res">${o ? 'YES' : 'NO'}</span>${isLocal(q.id) ? ' <span class="tag-local">local</span>' : ''}`}</td></tr>`;
+/* black: from the lowest to the highest outlet; blue: the consensus */
+function rangeBar(s) {
+  const v = Object.values(s.outlets);
+  if (!v.length) return '';
+  const lo = Math.min(...v), hi = Math.max(...v), one = v.length === 1;
+  const tip = one ? `One outlet: ${pct(lo)}` : hi - lo < 0.005 ? `All ${v.length} outlets: ${pct(lo)}` : `${v.length} outlets, from ${pct(lo)} to ${pct(hi)}; consensus ${pct(s.consensus)}`;
+  return `<span class="rg" role="img" aria-label="${tip}" data-tip="${tip}"><i style="left:${lo * 100}%;width:${(hi - lo) * 100}%"></i><b class="${one ? 'one' : ''}" style="left:${s.consensus * 100}%"></b></span>`;
 }
-const questionTable = qs => `<div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Outlets</th><th class="r">Consensus</th><th class="r">Spread</th><th class="r">Closes</th><th>Status</th></tr></thead><tbody>${qs.map(questionRow).join('') || '<tr><td colspan="6" class="muted">None.</td></tr>'}</tbody></table></div>`;
+function questionRow(q, withStatus) {
+  const s = standing(q.id), o = outcomeOf(q.id);
+  return `<tr><td class="qt"><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small">${esc(BEATS[q.beat])}</div></td>
+    <td class="logos wide">${OIDS.filter(x => x in s.outlets).map(x => logo(x)).join('')}</td>
+    <td class="wide rgc">${rangeBar(s)}</td>
+    <td class="r num val">${pct(s.consensus)}</td>
+    <td class="r num nowrap">${fmtD(q.closes, false)}</td>
+    ${withStatus ? `<td class="r">${o == null ? '<span class="status-open">open</span>' : `<span class="status-res">${o ? 'YES' : 'NO'}</span>${isLocal(q.id) ? ' <span class="tag-local">local</span>' : ''}`}</td>` : ''}</tr>`;
+}
+const questionTable = qs => { const st = qs.some(q => outcomeOf(q.id) != null); return `<div class="tbl-wrap"><table><thead><tr><th>Question</th><th class="wide">Outlets</th><th class="wide rgc"><span class="rgh"><span>0 %</span><span>100 %</span></span></th><th class="r">Consensus</th><th class="r">Closes</th>${st ? '<th class="r">Outcome</th>' : ''}</tr></thead><tbody>${qs.map(q => questionRow(q, st)).join('') || '<tr><td colspan="6" class="muted">None.</td></tr>'}</tbody></table></div>`; };
 
 function agreementChart(qs) {
   const rows = qs.map(q => {
@@ -280,7 +290,7 @@ function agreementChart(qs) {
     const pts = OIDS.filter(o => o in s.outlets).map(o => ({ p: s.outlets[o], o, tip: `${OUT[o].short}: ${pct(s.outlets[o])}\n${q.title}` }));
     return `<div class="ql"><a href="#/q/${q.id}">${esc(q.title)}</a></div><div>${strip(pts, s.consensus)}</div><div class="sp" data-tip="Spread: highest minus lowest outlet">${Math.round(s.spread * 100)} pts</div>`;
   }).join('');
-  return `<div class="agree"><div class="hd qlh">Question (closes soonest first)</div><div class="hd">${axisHead()}</div><div class="hd sp">Spread</div>${rows}</div>`;
+  return `<div class="agree"><div class="hd qlh">Question</div><div class="hd">${axisHead()}</div><div class="hd sp">Spread</div>${rows}</div>`;
 }
 
 /* ---------- lead: what the project teaches, in one line and one figure ---------- */
@@ -300,13 +310,26 @@ function leadArticles() {
     return { f: fs[0], fs, r, c: mean(ps.map(p => Math.max(p, 1 - p))), side: Math.abs(r - 0.5) < 1e-9 ? 0 : r > 0.5 ? 1 : -1, days };
   }).sort((x, y) => y.days - x.days || (x.f.date < y.f.date ? -1 : 1));
 }
+/* A gap counts only if it exceeds twice its standard error, clustered by question: articles on one question share
+   one outcome, so twenty misses on one final are one miss, not twenty. */
+function gapHolds(L, gap) {
+  const cl = {};
+  L.forEach(a => { cl[a.f.q] = (cl[a.f.q] || 0) + (a.side > 0 ? 1 : 0) - a.c - gap; });
+  const G = Object.keys(cl).length;
+  if (G < 10) return false;
+  const se = Math.sqrt(Object.values(cl).reduce((s, x) => s + x * x, 0) * G / (G - 1)) / L.length;
+  return Math.abs(gap) > 2 * se;
+}
 function leadLine(L, right, sure) {
-  const late = L.filter(a => a.days <= 1), early = L.filter(a => a.days > 1), gap = right - sure;
-  const general = gap >= 0.03 ? 'So far, articles are right more often than they dare to say'
-    : gap <= -0.03 ? 'So far, articles sound surer than their record allows' : 'So far, articles are right about as often as they sound sure';
+  const late = L.filter(a => a.days <= 1), early = L.filter(a => a.days > 1), gap = right - sure, holds = gapHolds(L, gap);
+  if (!holds && Math.abs(gap) >= 0.05) return 'So far, the gap between the two could still be chance.';
+  const general = holds ? (gap > 0 ? 'So far, articles are right more often than they dare to say' : 'So far, articles sound surer than their record allows')
+    : 'So far, articles are right about as often as they sound sure';
   const d = late.length >= 10 && early.length >= 10 ? mean(late.map(a => a.c)) - mean(early.map(a => a.c)) : null;
   return general + (d == null ? '.' : d >= 0.05 ? ', and they grow surer as the day comes closer.' : d <= -0.05 ? ', and they grow less sure as the day comes closer.' : ', and they hardly grow surer as the day comes closer.');
 }
+/* one hand-drawn stroke: slightly tilted and bent, always the same for the same place */
+const pen = (x, y0, h, i) => { const a = ((i * 37) % 9 - 4) / 3, b = ((i * 23) % 7 - 3) / 2.5; return `<svg x="${x}" y="${y0}" overflow="visible"><path class="pen" d="M${(-a).toFixed(1)} 1Q${b.toFixed(1)} ${(h * .55).toFixed(1)} ${a.toFixed(1)} ${(h + (i * 13) % 5 - 2).toFixed(1)}"/></svg>`; };
 let leadSeen = false;   // the lines grow once per visit, not on every filter change
 function leadFigure() {
   const L = leadArticles();
@@ -321,7 +344,7 @@ function leadFigure() {
     const x = ((pos[i] + 0.5) / total * 100).toFixed(3) + '%', y = (top - (a.r - 0.5) * 100 * PT).toFixed(1);
     const q = Q[a.f.q], when = a.days ? `${a.days} day${a.days > 1 ? 's' : ''} before` : 'on the day';
     const tip = `${OUT[a.f.outlet].short}: ${A[a.f.article].title}\n${a.side ? pct(a.c) + ' sure, ' + (a.side > 0 ? 'right side' : 'wrong side') : 'Exactly 50 %'}, ${when}\n${q.title}: ${outcomeOf(q.id) ? 'YES' : 'NO'}`;
-    return `<a href="#/q/${q.id}" tabindex="-1" class="${a.side > 0 ? 'up' : a.side < 0 ? 'dn' : 'ev'}" data-tip="${esc(tip)}"><rect x="${(pos[i] / total * 100).toFixed(3)}%" y="0" width="${(100 / total).toFixed(3)}%" height="${H}"/><g style="--i:${(i / shown.length).toFixed(3)}">${a.side ? `<line class="stem" x1="${x}" x2="${x}" y1="${top}" y2="${y}"/>` : ''}<line class="tip-dot" x1="${x}" x2="${x}" y1="${y}" y2="${y}"/></g></a>`;
+    return `<a href="#/q/${q.id}" tabindex="-1" class="${a.side > 0 ? 'up' : a.side < 0 ? 'dn' : 'ev'}" data-tip="${esc(tip)}"><rect x="${(pos[i] / total * 100).toFixed(3)}%" y="0" width="${(100 / total).toFixed(3)}%" height="${H}"/><g style="--i:${(i / shown.length).toFixed(3)}">${a.side < 0 ? pen(x, top, y - top, i) : `${a.side ? `<line class="stem" x1="${x}" x2="${x}" y1="${top}" y2="${y}"/>` : ''}<line class="tip-dot" x1="${x}" x2="${x}" y1="${y}" y2="${y}"/>`}</g></a>`;
   }).join('');
   const grow = !leadSeen; leadSeen = true;
   const R = QS.filter(q => outcomeOf(q.id) != null), yes = R.filter(q => outcomeOf(q.id)).length;
@@ -334,22 +357,22 @@ function leadFigure() {
         <defs><linearGradient id="gUp" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${top}" y2="8"><stop offset="0" class="g0"/><stop offset=".75" class="g1"/></linearGradient>
         <linearGradient id="gDn" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${top}" y2="${H}"><stop offset="0" class="r0"/><stop offset=".6" class="r1"/></linearGradient></defs>
         <line class="mid" x1="0" x2="100%" y1="${top}" y2="${top}"/>${marks}</svg>
-      <div class="fl" aria-hidden="true"><span style="top:${top - 34}px">right</span><span style="top:${top - 9}px">50 %</span><span style="top:${top + 16}px">wrong</span></div>
+      <div class="fl" aria-hidden="true"><span style="top:${top - 34}px">right</span><span style="top:${top - 9}px">50 %</span><span class="w" style="top:${top + 16}px">wrong</span></div>
       <div class="fx" aria-hidden="true"><span>${shown[0].days > 1 ? `${shown[0].days} days before` : ''}</span><span>the day itself</span></div>
-      <figcaption>Each line is one article on a decided question, ${shown.length < L.length ? `the latest ${shown.length} of ${L.length}` : L.length + ' so far'}; the longer, the surer it sounded. ${yes === R.length ? `All ${R.length} questions ended YES, which flatters articles that expect things to happen.` : `${yes} of ${R.length} questions ended YES.`}</figcaption>
+      <figcaption>Each line is one article on a decided question, ${shown.length < L.length ? `the latest ${shown.length} of ${L.length}` : L.length + ' so far'}; the longer, the surer it sounded. ${R.length - yes > 1 ? `${R.length - yes} questions ended NO.` : `${yes === R.length ? 'All decided questions' : 'All but one question'} ended YES, which flatters articles that expect things to happen.`}</figcaption>
     </figure></section>`;
 }
 
 /* ---------- pages ---------- */
 function pageHome() {
-  const multi = QS.filter(q => standing(q.id).nOut > 1).sort((a, b) => (a.closes < b.closes ? -1 : 1));
+  const multi = QS.filter(q => outcomeOf(q.id) == null && standing(q.id).nOut > 1).sort((a, b) => standing(b.id).spread - standing(a.id).spread || (a.closes < b.closes ? -1 : 1)).slice(0, 8);
   const usedArts = new Set(F.map(f => f.article)).size;
   const shared = QS.filter(q => standing(q.id, V0).nOut > 1);
   const next = QS.filter(q => outcomeOf(q.id) == null && q.closes >= JB.generated.slice(0, 10)).map(q => q.closes).sort()[0];
   const beatOpts = `<option value="">All beats</option>` + Object.entries(BEATS).map(([k, v]) => `<option value="${k}" ${state.beat === k ? 'selected' : ''}>${esc(v)}</option>`).join('');
   const opened = q => (fByQ[q.id] || []).map(f => f.date).sort()[0];
-  const newest = QS.slice().sort((a, b) => (opened(a) < opened(b) ? 1 : -1)).slice(0, 6);
-  const ev = updateEvents().slice(0, 7);
+  const newest = QS.slice().sort((a, b) => (opened(a) < opened(b) ? 1 : -1)).slice(0, 5);
+  const ev = updateEvents().slice(0, 5);
   const soon = QS.filter(q => outcomeOf(q.id) == null).sort((a, b) => (a.closes < b.closes ? -1 : 1)).slice(0, 6);
   const evTxt = e => {
     const q = Q[e.f.q], who = `${OUT[e.f.outlet].short} · ${byline(e.f)}`;
@@ -359,15 +382,14 @@ function pageHome() {
       : `<li><a href="#/q/${q.id}">${esc(q.title)}</a><div class="meta">${logo(e.f.outlet)} ${esc(who)} joined at <span class="trend">${pct(pAt(e.f))}</span> · ${fmtD(e.f.date)}</div></li>`;
   };
   return `
-  <h1>Who tells readers what lies ahead?</h1>
-  <p class="lede">Open articles from ten German outlets imply <b class="val">${F.length}</b> checkable forecasts on <b class="val">${QS.length}</b> questions. <b class="val">${nResolved()}</b> resolved so far.</p>
   ${leadFigure()}
   <div class="tiles">
-    <div class="tile"><div class="v">${JB.articles.length.toLocaleString('en')}</div><div class="l">Articles in the scan log</div></div>
-    <div class="tile"><div class="v">${usedArts}</div><div class="l">Articles with a forecast</div></div>
-    <div class="tile"><div class="v">${shared.length}</div><div class="l">Questions with 2+ outlets</div></div>
-    <div class="tile"><div class="v">${shared.length ? Math.round(median(shared.map(q => standing(q.id, V0).spread)) * 100) + ' pts' : '—'}</div><div class="l">Median gap between outlets</div></div>
-    <div class="tile"><div class="v">${next ? fmtD(next, false) : '—'}</div><div class="l">Next question closes</div></div>
+    <div class="tile"><div class="v">${JB.articles.length.toLocaleString('en')}</div><div class="l">articles read</div></div>
+    <div class="tile"><div class="v">${usedArts}</div><div class="l">with a forecast</div></div>
+    <div class="tile"><div class="v">${F.length}</div><div class="l">forecasts</div></div>
+    <div class="tile"><div class="v">${QS.length}</div><div class="l">questions</div></div>
+    <div class="tile"><div class="v">${nResolved()}</div><div class="l">decided so far</div></div>
+    <div class="tile"><div class="v">${shared.length ? Math.round(median(shared.map(q => standing(q.id, V0).spread)) * 100) + ' points' : '—'}</div><div class="l">median gap between outlets</div></div>
   </div>
 
   <section class="section">
@@ -380,8 +402,8 @@ function pageHome() {
     </div>
     <div class="robust-row">${robustCtl()}${variantNote()}</div>
     <div class="grid2">
-      <div class="card"><h3>Outlets</h3>${board('outlet', state.beat, state.mode, 10)}</div>
-      <div class="card"><h3>Journalists</h3>${board('journalist', state.beat, state.mode, 10)}</div>
+      <div class="card">${board('outlet', state.beat, state.mode, 10)}</div>
+      <div class="card">${board('journalist', state.beat, state.mode, 10)}</div>
     </div>
   </section>
 
@@ -389,13 +411,14 @@ function pageHome() {
     <div class="section-head"><h2>Current forecasts</h2><a href="#/questions">All questions →</a></div>
     <div class="grid3">
       <div class="card"><h3>New questions</h3><ul class="list">${newest.map(q => `<li><a href="#/q/${q.id}">${esc(q.title)}</a><div class="meta">consensus <span class="val">${pct(standing(q.id).consensus)}</span> · ${standing(q.id).nOut} outlet${standing(q.id).nOut === 1 ? '' : 's'} · since ${fmtD(opened(q))}</div></li>`).join('')}</ul></div>
-      <div class="card"><h3>Implicit updates</h3><p class="sub" style="margin:0">Same byline, new level; or another outlet joining a question.</p><ul class="list">${ev.map(evTxt).join('')}</ul></div>
-      <div class="card"><h3>Resolving soon</h3><ul class="list">${soon.map(q => `<li><a href="#/q/${q.id}">${esc(q.title)}</a><div class="meta">closes ${fmtD(q.closes, false)} · consensus <span class="val">${pct(standing(q.id).consensus)}</span></div></li>`).join('')}</ul></div>
+      <div class="card"><h3>Changes of mind</h3><p class="sub" style="margin:0">An author's forecast moved, or another outlet joined.</p><ul class="list">${ev.map(evTxt).join('')}</ul></div>
+      <div class="card"><h3>Next to be decided</h3><ul class="list">${soon.map(q => `<li><a href="#/q/${q.id}">${esc(q.title)}</a><div class="meta">closes ${fmtD(q.closes, false)} · consensus <span class="val">${pct(standing(q.id).consensus)}</span></div></li>`).join('')}</ul></div>
     </div>
   </section>
 
   <section class="section">
-    <div class="section-head"><div><h2>Do outlets imply the same?</h2><p class="sub" style="margin:0">Questions implied by two or more outlets. Each logo is one outlet's standing forecast; the magenta line is the consensus that sets 0 points for the relative score.</p></div></div>
+    <div class="section-head"><h2>Where outlets differ most</h2><a href="#/questions">All questions →</a></div>
+    <p class="sub">The eight open questions with the widest gap. Each logo is one outlet's current forecast; the blue line is their consensus.</p>
     ${legend(OIDS)}
     <div class="card" style="margin-top:10px">${agreementChart(multi)}</div>
   </section>`;
@@ -421,7 +444,7 @@ function pageQuestions() {
   return `<h1>Questions</h1>
   <p class="sub">Every question is implied by at least one open article; criteria are fixed in advance so that anyone can resolve it. Each question page shows how every probability was derived.</p>
   <div class="controls" style="margin-bottom:12px">
-    <label>Status <select id="fStatus">${opt('open', state.qStatus, 'Open')}${opt('resolved', state.qStatus, 'Resolved')}${opt('all', state.qStatus, 'All')}</select></label>
+    <label>Status <select id="fStatus">${opt('open', state.qStatus, 'Open')}${opt('resolved', state.qStatus, 'Decided')}${opt('all', state.qStatus, 'All')}</select></label>
     <label>Beat <select id="fBeat">${opt('', state.qBeat, 'All beats')}${Object.entries(BEATS).map(([k, v]) => opt(k, state.qBeat, v)).join('')}</select></label>
     <label>Outlet <select id="fOutlet">${opt('', state.qOutlet, 'All outlets')}${OIDS.map(o => opt(o, state.qOutlet, OUT[o].short)).join('')}</select></label>
     <span class="muted small">${qs.length} question${qs.length === 1 ? '' : 's'}</span> ${variantNote()}
@@ -454,6 +477,25 @@ function secondCell(f) {
     ${d !== 0 && c.statement ? `<div class="muted small" style="margin-top:4px">${esc(c.statement)}</div>` : ''}${c.flag ? `<div class="flag">⚑ ${esc(c.flag)}</div>` : ''}</td>`;
 }
 
+/* Articles of one outlet at the same probability share one logo with a count, so a busy outlet stays one line high. */
+function groupPoints(mine, o) {
+  const by = {}, isOld = f => mine.some(g => g.unit === f.unit && g.date > f.date);
+  mine.forEach(f => { const k = pAt(f).toFixed(3); (by[k] = by[k] || []).push(f); });
+  return Object.values(by).map(g => {
+    const p = pAt(g[0]), old = g.every(isOld), late = g.slice().sort(byDate).reverse();
+    return { p, o, old, n: g.length, tip: g.length === 1 ? fcTip(g[0]) + (old ? '\nSuperseded by a later reading of the same byline' : '')
+      : `${OUT[o].short}: ${g.length} articles at ${pct(p)}\n${late.slice(0, 4).map(f => `${fmtD(f.date, false)} · ${A[f.article].title}`).join('\n')}${g.length > 4 ? `\nand ${g.length - 4} more, listed below` : ''}` };
+  });
+}
+const aPct = p => (/^(8|11|18)/.test(Math.round(p * 100)) ? 'an ' : 'a ') + pct(p);
+const NUMW = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
+function questionLine(q, s, o) {
+  const v = Object.values(s.outlets), lo = Math.min(...v), hi = Math.max(...v);
+  const end = o == null ? '' : ` The answer was ${o ? 'yes' : 'no'}.`;
+  if (!v.length) return end.trim();
+  if (v.length === 1) return `Only ${esc(OUT[Object.keys(s.outlets)[0]].short)} implies a forecast: ${aPct(lo)} chance.${end}`;
+  return `${NUMW[v.length] || v.length} outlets imply ${aPct(s.consensus)} chance on average, ${hi - lo < 0.005 ? 'and all of them the same' : `from ${pct(lo)} to ${pct(hi)}`}.${end}`;
+}
 function pageQuestion(qid) {
   const q = Q[qid];
   if (!q) return `<h1>Not found</h1><p><a href="#/questions">All questions</a></p>`;
@@ -462,11 +504,8 @@ function pageQuestion(qid) {
   const fs = all.filter(f => counts(f));
   const rowsOutlet = OIDS.filter(x => x in s.outlets).map(x => {
     const mine = fs.filter(f => f.outlet === x);
-    const pts = mine.map(f => {
-      const old = mine.some(g => g.unit === f.unit && g.date > f.date);
-      return { p: pAt(f), o: x, old, tip: fcTip(f) + (old ? '\nSuperseded by a later reading of the same byline' : '') };
-    });
-    return `<div>${outletLink(x)}</div><div>${strip(pts, s.nOut > 1 ? s.consensus : null, { minW: 260 })}</div><div class="v val">${pct(s.outlets[x])}</div>`;
+    const pts = groupPoints(mine, x);
+    return `<div>${outletLink(x)}</div><div>${strip(pts, s.nOut > 1 ? s.consensus : null, { minW: innerWidth < 700 ? 170 : 400 })}</div><div class="v val">${pct(s.outlets[x])}</div>`;
   }).join('');
   const consRow = s.nOut > 1 ? `<div class="consrow">Consensus</div><div>${strip([], s.consensus, { minW: 260 })}</div><div class="v val consrow">${pct(s.consensus)}</div>` : '';
   const stakeRows = [
@@ -482,22 +521,24 @@ function pageQuestion(qid) {
   }).join('');
   const ex = JB.exclusions.filter(x => x.q && x.q.split(/,\s*/).includes(qid));
   const status = o == null ? `<span class="chip">open · closes ${fmtD(q.closes, false)}</span>`
-    : `<span class="chip"><b>Resolved ${o ? 'YES' : 'NO'}</b></span>${isLocal(qid) ? '<span class="tag-local">set locally in this browser, not verified</span>' : ''}`;
+    : `<span class="chip"><b>Ended ${o ? 'YES' : 'NO'}</b></span>${isLocal(qid) ? '<span class="tag-local">set locally in this browser, not verified</span>' : ''}`;
   return `
   <div class="qhead"><a href="#/b/${q.beat}" class="chip">${esc(BEATS[q.beat])}</a>${status}<span class="chip">${q.id}</span></div>
-  <h1>${esc(q.question)}</h1>
-  <div class="crit"><b>Resolves</b>: ${esc(q.criteria)} <span class="muted">Source of truth: ${esc(q.check)}.</span></div>
-  <div class="grid2 section" style="margin-top:16px">
+  <h1>${esc(q.question).replace(/[^ ]+-[^ ]+/g, w => `<span class="nowrap">${w}</span>`)}</h1>
+  <p class="lede">${questionLine(q, s, o)}</p>
+  <div class="grid2 qgrid section">
     <div class="card">
-      <div class="section-head"><h3>Implied probability of YES</h3>${s.nOut > 1 ? variantNote() : '<span class="muted small">one outlet, no relative score</span>'}</div>
+      <div class="section-head"><h2>What each outlet implies</h2>${s.nOut > 1 ? variantNote() : '<span class="muted small">one outlet, no relative score</span>'}</div>
       ${s.nOut ? `<div class="dotrows"><div class="hd">Outlet</div><div class="hd">${axisHead()}</div><div class="hd v">Standing</div>${rowsOutlet}${consRow}</div>` : '<p class="muted small">No reading counts under the strict setting.</p>'}
-      <p class="sub" style="margin-top:10px">Each logo is one article; faded logos are superseded by a later article of the same byline. An outlet's standing forecast is the mean of the latest reading per byline; the magenta line is the consensus. Hover a logo for the article.</p>
+      <p class="sub" style="margin-top:10px">A logo stands for one article, or for as many as the number beside it. Faded: replaced by a later article of the same author. An outlet's standing forecast is the mean of the latest reading per author. The blue line is the consensus.</p>
     </div>
-    <div class="card">
+    <div class="card side">
+      <h3>How it is decided</h3>
+      <p class="small">${esc(q.criteria)}</p><p class="small muted">Checked against: ${esc(q.check)}.</p>
       <h3>Same question across articles?</h3>
       <p class="small">${esc(q.match)}</p>
-      ${q.status === 'resolved' ? '' : `<h3 style="margin-top:14px">Resolve (local test)</h3>
-      <p class="sub">Sets the outcome only in this browser to try the scoring; it is labelled as unverified everywhere.</p>
+      ${q.status === 'resolved' ? '' : `<h3>Try an outcome</h3>
+      <p class="sub">Sets the outcome only in this browser, to see the scores it would give.</p>
       <div class="resolve"><button class="btn ${o === 1 && isLocal(qid) ? 'on' : ''}" data-res="1">YES</button><button class="btn ${o === 0 && isLocal(qid) ? 'on' : ''}" data-res="0">NO</button>${isLocal(qid) ? '<button class="btn" data-res="clear">Clear</button>' : ''}</div>`}
     </div>
   </div>
@@ -510,7 +551,7 @@ function pageQuestion(qid) {
   </section>
   <section class="section card">
     <div class="section-head"><h3>Points at stake</h3><span class="muted small">${o == null ? 'Scenario: what each would score under either outcome' : 'Realised scores in bold'}</span></div>
-    <div class="tbl-wrap"><table><thead><tr><th>Forecaster</th><th class="r">Standing</th><th class="r">If YES</th><th class="r">rel.</th><th class="r">If NO</th><th class="r">rel.</th></tr></thead><tbody>${stakeRows}</tbody></table></div>
+    <div class="tbl-wrap"><table class="stake"><thead><tr><th>Forecaster</th><th class="r">Standing</th><th class="r">If YES</th><th class="r">rel.</th><th class="r">If NO</th><th class="r">rel.</th></tr></thead><tbody>${stakeRows}</tbody></table></div>
     <p class="sub" style="margin-top:8px">Score = 100 × (1 + log₂ p of the outcome). Relative = 100 × (log₂ p − log₂ consensus) for the same outcome; the consensus itself scores 0.</p>
   </section>`;
 }
@@ -519,23 +560,24 @@ function bindQuestion(qid) {
 }
 
 function forecastTable(fs, { showOutlet = true, showByline = true } = {}) {
+  const st = fs.some(f => outcomeOf(f.q) != null);
   const rows = fs.slice().sort(byDate).reverse().map(f => {
     const q = Q[f.q], a = A[f.article], s = standing(f.q), o = outcomeOf(f.q);
     const sc = o == null || pAt(f) == null ? null : absScore(pAt(f), o);
     return `<tr class="${counts(f) ? '' : 'dropped'}"><td><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></div></td>
       ${showOutlet ? `<td>${outletLink(f.outlet)}</td>` : ''}${showByline ? `<td>${bylineLinks(f)}</td>` : ''}
       <td class="num nowrap">${fmtD(f.date)}</td><td>${ruleChip(f)}</td>
-      <td class="r num"><b class="val">${pct(pAt(f))}</b></td><td class="r num val">${s.nOut > 1 ? pct(s.consensus) : '<span class="muted">—</span>'}</td>
-      <td>${o == null ? '<span class="status-open">open</span>' : `<span class="status-res">${o ? 'YES' : 'NO'}</span> <span class="val num">${scoreTxt(sc)}</span>`}</td></tr>`;
+      <td class="r num"><b class="val">${pct(pAt(f))}</b></td><td class="r num">${s.nOut > 1 ? pct(s.consensus) : '<span class="muted">—</span>'}</td>
+      ${!st ? '' : `<td class="nowrap">${o == null ? '<span class="status-open">open</span>' : `<span class="status-res">${o ? 'YES' : 'NO'}</span> <span class="muted num">${scoreTxt(sc)} points</span>`}</td>`}</tr>`;
   }).join('');
-  return `<div class="tbl-wrap"><table><thead><tr><th>Question · article</th>${showOutlet ? '<th>Outlet</th>' : ''}${showByline ? '<th>Byline</th>' : ''}<th>Published</th><th>Rule</th><th class="r">P(YES)</th><th class="r">Consensus</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  return `<div class="tbl-wrap"><table class="flist"><thead><tr><th>Question · article</th>${showOutlet ? '<th>Outlet</th>' : ''}${showByline ? '<th>Byline</th>' : ''}<th>Published</th><th>Rule</th><th class="r">P(YES)</th><th class="r">Consensus</th>${st ? '<th>Outcome</th>' : ''}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
 function scoreSummary(row) {
   if (!row) return '';
   return `<div class="tiles">
     <div class="tile"><div class="v">${row.n}</div><div class="l">questions forecast</div></div>
-    <div class="tile"><div class="v">${row.nRes}</div><div class="l">resolved</div></div>
+    <div class="tile"><div class="v">${row.nRes}</div><div class="l">decided</div></div>
     <div class="tile"><div class="v">${scoreTxt(row.abs)}</div><div class="l">mean score</div></div>
     <div class="tile"><div class="v">${signed(row.rel)}</div><div class="l">mean relative score (${row.nRel} shared)</div></div></div>`;
 }
@@ -548,8 +590,8 @@ function pageOutlets() {
     return `<div class="card"><h3 class="ohead"><a href="#/o/${o}">${logo(o, 'big')}${esc(OUT[o].name)}</a></h3><p class="muted small" style="margin:0 0 8px">${esc(OUT[o].kind)} · ${esc(OUT[o].site)} · round ${OUT[o].round}</p>
       <div class="kv"><div>Forecasts</div><div class="num">${fs.length} on ${qn} questions</div><div>Journalists</div><div class="num">${js.length}</div><div>Pages read</div><div class="num">${st[o].fetched}${o === 'sz' ? ` (+ ${st.sz.rss_teasers} RSS teasers)` : ''}</div></div></div>`;
   }).join('');
-  return `<h1>Outlets</h1><p class="sub">Ten outlets, scanned on 12 Dec 2026 in two rounds. Round 1: DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2: WELT, then the four next most important news sites by a stated rule (see <a href="#/method">Method</a>): t-online and FOCUS online (largest reach), tagesschau.de (public broadcaster) and taz (to cover the left end of the spectrum). Each outlet's page lists its open and resolved forecasts.</p><div class="grid3">${cards}</div>
-  <section class="section card"><h3>All outlets</h3>${board('outlet', '', state.mode)}</section>`;
+  return `<h1>Outlets</h1><div class="one">${board('outlet', '', state.mode)}</div>
+  <section class="section"><h2>Who is read</h2><p class="sub">Ten outlets, scanned on 12 Dec 2026 in two rounds. Round 1: DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2: WELT, then the four next most important news sites by a stated rule (see <a href="#/method">Method</a>): t-online and FOCUS online (largest reach), tagesschau.de (public broadcaster) and taz (to cover the left end of the spectrum). Each outlet's page lists its forecasts on open and decided questions.</p><div class="grid3 cards">${cards}</div></section>`;
 }
 
 function pageOutlet(o) {
@@ -561,22 +603,22 @@ function pageOutlet(o) {
   return `<div class="qhead"><span class="chip">${esc(OUT[o].kind)}</span><a class="chip" href="https://www.${esc(OUT[o].site)}" target="_blank" rel="noopener">${esc(OUT[o].site)}</a></div>
   <h1 class="ohead">${logo(o, 'big')}${esc(OUT[o].name)}</h1>
   ${scoreSummary(row)}
-  <div class="grid2 section" style="margin-top:14px">
+  <div class="grid2 ogrid section">
     <div class="card"><h3>How it was scanned</h3><p class="small">${esc(OUT[o].access)}</p>
       <div class="kv"><div>Links found</div><div class="num">${st.links_found}</div><div>Pages read</div><div class="num">${st.fetched}</div>
       ${st.access_free != null ? `<div>Free / paywalled</div><div class="num">${st.access_free} / ${st.access_paid || 0}${st.access_unknown ? ` / ${st.access_unknown} not flagged` : ''}</div>` : ''}
       ${st.rss_teasers ? `<div>RSS teasers</div><div class="num">${st.rss_teasers}</div>` : ''}
       <div>Forecast articles</div><div class="num">${new Set(fs.map(f => f.article)).size}</div></div>
       <p class="sub" style="margin-top:8px"><a href="#/scan">Scan log →</a> · <a href="#/checks">Coding profile →</a></p></div>
-    <div class="card"><h3>Journalists with forecasts</h3><ul class="list">${js.map(j => { const n = F.filter(f => f.journalists.includes(j.id)).length; return `<li><a href="#/j/${j.id}">${esc(j.name)}</a> <span class="muted small">${n} forecast${n > 1 ? 's' : ''}</span></li>`; }).join('') || '<li class="muted">Desk and agency copy only.</li>'}</ul></div>
+    <div class="card"><h3>Journalists with forecasts</h3><ul class="list cols">${js.map(j => { const n = F.filter(f => f.journalists.includes(j.id)).length; return `<li><a href="#/j/${j.id}">${esc(j.name)}</a> <span class="muted small num" data-tip="${n} forecast${n > 1 ? 's' : ''}">${n}</span></li>`; }).join('') || '<li class="muted">Desk and agency copy only.</li>'}</ul></div>
   </div>
-  <section class="section card"><h3>Open forecasts (${openF.length})</h3>${forecastTable(openF, { showOutlet: false })}</section>
-  <section class="section card"><h3>Resolved forecasts (${resF.length})</h3>${resF.length ? forecastTable(resF, { showOutlet: false }) : '<p class="muted small">None yet.</p>'}</section>`;
+  <section class="section card"><h3>Forecasts on open questions (${openF.length})</h3>${forecastTable(openF, { showOutlet: false })}</section>
+  <section class="section card"><h3>Forecasts on decided questions (${resF.length})</h3>${resF.length ? forecastTable(resF, { showOutlet: false }) : '<p class="muted small">None yet.</p>'}</section>`;
 }
 
 function pageJournalists() {
   return `<h1>Journalists</h1><p class="sub">Named authors of forecast-bearing articles. Agency copy (dpa, AFP, Reuters …) and desk credits count for the outlet only.</p>
-  <div class="card">${board('journalist', '', state.mode)}</div>`;
+  <div class="one">${board('journalist', '', state.mode)}</div>`;
 }
 
 function pageJournalist(j) {
@@ -587,24 +629,24 @@ function pageJournalist(j) {
   const openF = fs.filter(f => outcomeOf(f.q) == null), resF = fs.filter(f => outcomeOf(f.q) != null);
   return `<div class="qhead">${p.outlets.map(o => `<span class="chip">${outletLink(o)}</span>`).join('')}</div>
   <h1>${esc(p.name)}</h1>${scoreSummary(row)}
-  <section class="section card"><h3>Open forecasts (${openF.length})</h3>${forecastTable(openF, { showByline: false })}</section>
-  <section class="section card"><h3>Resolved forecasts (${resF.length})</h3>${resF.length ? forecastTable(resF, { showByline: false }) : '<p class="muted small">None yet.</p>'}</section>`;
+  <section class="section card"><h3>Forecasts on open questions (${openF.length})</h3>${forecastTable(openF, { showByline: false })}</section>
+  <section class="section card"><h3>Forecasts on decided questions (${resF.length})</h3>${resF.length ? forecastTable(resF, { showByline: false }) : '<p class="muted small">None yet.</p>'}</section>`;
 }
 
 function pageBeats() {
   const cards = Object.entries(BEATS).map(([k, v]) => {
     const qs = QS.filter(q => q.beat === k), n = F.filter(f => Q[f.q].beat === k).length;
     const outs = OIDS.filter(o => qs.some(q => o in standing(q.id).outlets));
-    return `<div class="card"><h3><a href="#/b/${k}">${esc(v)}</a></h3><div class="kv"><div>Questions</div><div class="num">${qs.length}</div><div>Forecasts</div><div class="num">${n}</div><div>Outlets</div><div class="logos">${outs.map(o => logo(o)).join('')}</div></div></div>`;
+    return `<tr><td class="qt"><a href="#/b/${k}">${esc(v)}</a></td><td class="logos wide">${outs.map(o => logo(o)).join('')}</td><td class="r num">${qs.length}</td><td class="r num">${n}</td><td class="r num">${qs.filter(q => outcomeOf(q.id) != null).length}</td></tr>`;
   }).join('');
-  return `<h1>Beats</h1><p class="sub">Each question has one beat, assigned from its subject.</p><div class="grid3">${cards}</div>`;
+  return `<h1>Beats</h1><p class="sub">Each question has one beat, assigned from its subject.</p><div class="one"><table><thead><tr><th>Beat</th><th class="wide">Outlets</th><th class="r">Questions</th><th class="r">Forecasts</th><th class="r">Decided</th></tr></thead><tbody>${cards}</tbody></table></div>`;
 }
 
 function pageBeat(b) {
   if (!BEATS[b]) return '<h1>Not found</h1>';
   const qs = QS.filter(q => q.beat === b).sort((a, c) => (a.closes < c.closes ? -1 : 1));
   return `<div class="qhead"><a class="chip" href="#/beats">Beats</a></div><h1>${esc(BEATS[b])}</h1>
-  <div class="grid2 section" style="margin-top:12px"><div class="card"><h3>Outlets</h3>${board('outlet', b, state.mode)}</div><div class="card"><h3>Journalists</h3>${board('journalist', b, state.mode)}</div></div>
+  <div class="grid2 section"><div class="card">${board('outlet', b, state.mode)}</div><div class="card">${board('journalist', b, state.mode)}</div></div>
   <section class="section card"><h3>Questions</h3>${questionTable(qs)}</section>`;
 }
 
@@ -813,7 +855,7 @@ function secondSection() {
   const L = CB.levels, maxc = Math.max(...Object.values(S.confusion));
   const conf = `<table class="confusion"><thead><tr><th>First ↓ · Second →</th>${L.map(l => `<th class="r">${lvTxt(l)}</th>`).join('')}</tr></thead><tbody>${L.map(x => `<tr><th>${lvTxt(x)}</th>${L.map(y => {
     const c = S.confusion[`${x}|${y}`];
-    return `<td class="r num${x === y ? ' diag' : ''}" style="${c ? `background:rgba(19,91,73,${(0.1 + 0.6 * c / maxc).toFixed(2)});${c / maxc > 0.5 ? 'color:#fff;' : ''}` : ''}">${c || ''}</td>`;
+    return `<td class="r num${x === y ? ' diag' : ''}" style="${c ? `background:color-mix(in srgb, var(--ink) ${Math.round(8 + 62 * c / maxc)}%, transparent);${c / maxc > 0.5 ? 'color:#fff;' : ''}` : ''}">${c || ''}</td>`;
   }).join('')}</tr>`).join('')}</tbody></table>`;
   const grpTable = (title, g, label) => `<table><thead><tr><th>${title}</th><th class="r">n</th><th class="r">Same level</th><th class="r">Mean first − second</th></tr></thead><tbody>${Object.entries(g).map(([k, v]) => `<tr><td>${esc(label[k] || k)}</td><td class="r num">${v.n}</td><td class="r num">${Math.round(v.exact * 100)} %</td><td class="r num val">${sgn(v.mean)}</td></tr>`).join('')}</tbody></table>`;
   const FB = Object.fromEntries(F.map(f => [f.id, f]));
@@ -968,6 +1010,7 @@ function render() {
   const h = location.hash.replace(/^#\/?/, '');
   const [p, arg] = h.split('/');
   const route = p || '';
+  document.body.classList.toggle('home', !route);   // full nameplate on the front page only
   document.querySelectorAll('#nav a').forEach(a => {
     const t = a.getAttribute('href').replace(/^#\/?/, '');
     const map = { q: 'questions', o: 'outlets', j: 'journalists', b: 'beats' };
