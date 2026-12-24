@@ -718,5 +718,53 @@
   "art": "!6240805",
   "q": "Q61",
   "reason": "claim by Netanyahu about a cancelled earlier attack"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2c09fba9f8c18406ff9cc8",
+  "q": "Q06",
+  "reason": "other (an expert doubts that the ceasefires will be kept, not that they take effect)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "catherine-pollard-un-generalsekretaerin-guyana-antonio-guterres",
+  "q": "Q65",
+  "reason": "other (open who follows, nothing on whether or when)"
+ },
+ {
+  "outlet": "focus",
+  "art": "d52ebcb2-3d7b-4fdd-a2b4-fd00e8c3d86f",
+  "q": "Q66",
+  "reason": "other (China considers an export stop: preparation only, before the extension)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2a51679418357c2b2fc97c",
+  "q": "Q27",
+  "reason": "topic only (effect of the price cap cannot be predicted yet)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2a4e4e9418357c2b2fc8e4",
+  "q": "Q43",
+  "reason": "topic only (extra revenue from inflation)"
+ },
+ {
+  "outlet": "faz",
+  "art": "201801160",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "tonline",
+  "art": "id_101590416",
+  "q": "Q10",
+  "reason": "opinion of a non-decider"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2beeb6a11b8fcd318473c4",
+  "q": "Q24",
+  "reason": "other (corruption inquiries announced; nothing on impeachment)"
  }
 ]

@@ -461,5 +461,80 @@
   "derivation": "His opponent will be unseeded; both outlets lean towards yes (C+1).",
   "deciders": [],
   "occasion": "third round of the 2027 PDC World Darts Championship, after Christmas 2026"
+ },
+ {
+  "id": "Q64",
+  "beat": "world",
+  "title": "Orthodox Christmas ceasefire in Ukraine on 6–7 January",
+  "question": "Will a ceasefire between Russia and Ukraine covering the Orthodox Christmas holidays (6–7 Jan 2027) take effect?",
+  "criteria": "YES if by 8 Jan 2027 both the Russian and the Ukrainian government have declared a ceasefire in force that covers 6 or 7 Jan 2027, as reported by at least two of Reuters, AP, AFP and dpa. Violations do not change a YES. NO otherwise.",
+  "closes": "2027-01-08",
+  "check": "Agency reports; Russian Defence Ministry and Ukrainian government statements",
+  "match": "Five outlets report it as the third of the three agreed holiday ceasefires.",
+  "derivation": "Same form as Q37 (Christmas) and Q06 (New Year); the first ceasefire took effect on 23 Dec.",
+  "deciders": [
+   "Russian government",
+   "Ukrainian government",
+   "US government (mediator)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q65",
+  "beat": "world",
+  "title": "Regular UN Secretary-General appointed by the end of February",
+  "question": "Will the UN General Assembly appoint a regular successor to António Guterres by 28 Feb 2027?",
+  "criteria": "YES if the General Assembly appoints a Secretary-General who is not acting or interim on or before 28 Feb 2027. NO otherwise, also if the interim term of Catherine Pollard is extended.",
+  "closes": "2027-02-28",
+  "check": "United Nations press releases; Security Council and General Assembly decisions",
+  "match": "Four outlets report the failed search in the Security Council.",
+  "derivation": "The interim term of Pollard ends on 28 Feb; eleven straw polls in the Security Council have brought no result.",
+  "deciders": [
+   "UN Security Council (recommends)",
+   "UN General Assembly (appoints)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q66",
+  "beat": "economy",
+  "title": "US-China tariff truce holds until 10 July",
+  "question": "Will the tariff truce between the United States and China, extended in December 2026, stay in force until 10 Jul 2027?",
+  "criteria": "YES if neither government has formally ended or suspended the truce before 10 Jul 2027, per official statements or two major agencies. A further extension or a deal that replaces it counts as YES. NO otherwise.",
+  "closes": "2027-07-10",
+  "check": "US Treasury and USTR; Chinese Ministry of Commerce; agency reports",
+  "match": "Six outlets report the extension by six months.",
+  "derivation": "Both governments confirmed the extension to 10 July; the question is whether it lasts that long.",
+  "deciders": [
+   "US President and US government",
+   "Chinese government"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q67",
+  "beat": "sport",
+  "title": "Max Hopp wins his third-round match at the darts World Championship",
+  "question": "Will Max Hopp win his third-round match at the 2027 PDC World Darts Championship?",
+  "criteria": "YES if Hopp wins his third-round match. NO if he loses or the match is not played by the end of the tournament.",
+  "closes": "2027-01-03",
+  "check": "PDC match report",
+  "match": "Welt and Bild look ahead to a possible place in the last sixteen.",
+  "derivation": "He beat the number eleven seed in the second round; both outlets call the next step possible.",
+  "deciders": [],
+  "occasion": "third round of the 2027 PDC World Darts Championship, after Christmas 2026"
+ },
+ {
+  "id": "Q68",
+  "beat": "world",
+  "title": "Marine Le Pen elected President of France",
+  "question": "Will Marine Le Pen be elected President of France in April 2027?",
+  "criteria": "YES if Le Pen wins the presidential election, in the first round or the run-off, per the official result. NO otherwise, also if she does not stand.",
+  "closes": "2027-04-30",
+  "check": "French Interior Ministry; Conseil constitutionnel",
+  "match": "Tagesschau reports that she leads the polls four months before the vote; the resolution is clear-cut.",
+  "derivation": "The run-off was moved forward by a week into April.",
+  "deciders": [],
+  "occasion": "French presidential election, April 2027"
  }
 ]

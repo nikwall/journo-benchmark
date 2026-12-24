@@ -643,5 +643,77 @@
    "exclusions.json": "bd21894e1b284ba08d8e06b4333f09603f002fabf3f8955c44f2ca2ae0b09f01",
    "resolutions.json": "690813ebf83356d46d3e0d35bf0f075ff2e2dba694073a3fccc3e9642a269901"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "started": "07:07 CET",
+  "finished": "07:13 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-23T17:41",
+  "scanned_until": "2026-12-24T07:02",
+  "items": 338,
+  "feeds": {
+   "zeit": {
+    "new": 28,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 26,
+    "gap": false
+   },
+   "bild": {
+    "new": 72,
+    "gap": true
+   },
+   "faz": {
+    "new": 29,
+    "gap": false
+   },
+   "sz": {
+    "new": 13,
+    "gap": false
+   },
+   "welt": {
+    "new": 33,
+    "gap": true
+   },
+   "tonline": {
+    "new": 40,
+    "gap": false
+   },
+   "focus": {
+    "new": 73,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 9,
+    "gap": false
+   },
+   "taz": {
+    "new": 15,
+    "gap": false
+   }
+  },
+  "readings_added": 51,
+  "questions_added": [
+   "Q64",
+   "Q65",
+   "Q66",
+   "Q67",
+   "Q68"
+  ],
+  "resolved": [
+   "Q37"
+  ],
+  "pending": [],
+  "notes": "Q37 resolved YES before its close date: the ceasefire took effect on 23 Dec at 21:01 GMT. The Q37 readings added in this run come from articles published before that time, but were coded when the outcome was known. Q49: the General Assembly confirmed Pollard on 23 Dec; the question stays open until 2 Jan, the day it asks about. Q49 articles reporting that vote are coded P+3. Q68 rests on one outlet (poll lead, A2); its resolution is clear-cut. Q26: the reading for a missing budget proposal is coded P-2 and carries a flag. Not coded because they reappeared: a Focus piece on Chinese carmakers, a Focus reader column on the electricity tax, a Focus reader column on Gauck, a t-online piece on pensions, a Tagesschau market report, a Bild daily column, and live blogs of FAZ, SZ (US politics) and Zeit. A Focus report from Ukraine already in the log was coded for the new Q64 only. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. Feed gaps: zeit, bild, welt.",
+  "sha256": {
+   "forecasts.json": "374a879db694d95aaa0434f464c31333bb9dd576b80fe8ff6ae9f81945fde1b5",
+   "questions.json": "3ef1e0f81d220fb5acf0acafa2bd848980976ffcd3656ef4253f6a77633f73e6",
+   "articles.json": "d8f1c18848abb70f035cbb665acdd42bc8a5478c8e6af91416efcfbd6a6683fb",
+   "exclusions.json": "40726480f02f5109a8a1b8372f5f030706997e14f4a439a6c9ff90ef52b83f60",
+   "resolutions.json": "51dc0cd7ea3bcdb726dbe1be32bf9274b96b64bf923cc02d7f86ea09535e4b26"
+  }
  }
 ]

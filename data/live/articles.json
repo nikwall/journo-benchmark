@@ -7637,5 +7637,522 @@
   "access": "unknown",
   "source": "daily rss 2026-12-23",
   "id": "L20261223-093"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b2c121b2e12c8bd39aac1c9/ukraine-krieg-russland-attackiert-kiew-stundenlang-mindestens-17-tote-rotes-kreuz-gebaeude-in-flammen.html",
+  "title": "Russland attackiert Kiew stundenlang – mindestens 17 Tote, Rotes-Kreuz-Gebäude in Flammen",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-23T20:08",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-001"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Krieg-in-der-Ukraine/!6240875/",
+  "title": "Krieg in der Ukraine: Vorweihnachtliche „Grüße“ aus Moskau",
+  "authors": [
+   "Bernhard Clasen"
+  ],
+  "date": "2026-12-23T20:25",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-002"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+  "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-23T23:45",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-003"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521",
+  "title": "Krieg in der Ukraine: Weihnachtliche Waffenruhe in Kraft",
+  "authors": [
+   "Alle Entwicklungen im Liveblog"
+  ],
+  "date": "2026-12-24T00:59",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-004"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/fuer-48-stunden-sollen-die-waffen-schweigen-a-313ea32a-72e7-4496-b619-f3fbb07a3f5b#ref=rss",
+  "title": "Für 48 Stunden sollen die Waffen schweigen",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-24T04:36",
+  "access": "paid",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-005"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/nach-russischer-angriffswelle-jetzt-sollen-48-stunden-die-waffen-schweigen-6b2caf025a25007e0a369e4d",
+  "title": "Nach russischer Angriffswelle - Jetzt sollen 48 Stunden die Waffen schweigen",
+  "authors": [
+   "Luca-Marie Hoffmann"
+  ],
+  "date": "2026-12-24T07:02",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-006"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/video6b2c09fba9f8c18406ff9cc8/ukraine-krieg-es-ist-nicht-zu-erwarten-dass-man-sich-an-diese-dreimal-waffenstillstand-komplett-halten-wird.html",
+  "title": "„Es ist nicht zu erwarten, dass man sich an diese dreimal Waffenstillstand komplett halten wird“",
+  "authors": [],
+  "date": "2026-12-23T19:11",
+  "access": "unknown",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-007"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/sofort-vernichtet-heil-die-schwesig-hoffnungen-des-kanzlers_361b3e61-320d-4252-b274-f503a3791d69.html",
+  "title": "Sofort vernichtet Heil die Schwesig-Hoffnungen des Kanzlers",
+  "authors": [
+   "Ulrich Reitz"
+  ],
+  "date": "2026-12-23T18:03",
+  "access": "unknown",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-008"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/article6b2c144fa11b8fcd318475f7/bundespraesident-vielfalt-ist-keine-last-sie-ist-unsere-staerke-steinmeier-haelt-letzte-weihnachtsansprache.html",
+  "title": "„Vielfalt ist keine Last, sie ist unsere Stärke“ – Steinmeier hält letzte Weihnachtsansprache",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-24T00:01",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-009"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+  "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-24T00:01",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-010"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101590416/gauck-ueber-afd-faschismus-steht-nicht-vor-der-tuer-.html",
+  "title": "Gauck über AfD: \"Faschismus steht nicht vor der Tür\"",
+  "authors": [
+   "dpa"
+  ],
+  "date": "2026-12-23T21:32",
+  "access": "unknown",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-011"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101591194/horst-seehofer-rechnet-mit-friedrich-merz-ab-und-lobt-auch-noch-merkel.html",
+  "title": "Horst Seehofer rechnet mit Friedrich Merz ab und lobt auch noch Merkel",
+  "authors": [
+   "Mauritius Kloft",
+   "t-online"
+  ],
+  "date": "2026-12-24T06:35",
+  "access": "unknown",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-012"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/weihnachtsansprachen-im-vergleich-aigner-jetzt-schon-praesidialer-als-bundespraesident-steinmeier-6b2bd920756b1eb7ae8acef0",
+  "title": "Weihnachtsansprachen im Vergleich - Aigner redet schon präsidialer als Steinmeier",
+  "authors": [
+   "Wolfgang Ranft"
+  ],
+  "date": "2026-12-24T00:00",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-013"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/ausland/un-vollversammlung-bestaetigt-catherine-pollard-als-generalsekretaerin-201803525.html",
+  "title": "Vereinte NATIOnen: UN: Pollard als Übergangs-Generalsekretärin bestätigt",
+  "authors": [],
+  "date": "2026-12-23T22:04",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-014"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss",
+  "title": "Uno bestätigt Übergangs-Generalsekretärin Catherine Pollard im Amt",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-23T23:21",
+  "access": "paid",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-015"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/catherine-pollard-un-generalsekretaerin-guyana-antonio-guterres",
+  "title": "UN-Generalsekretärin: Catherine Pollard wird erste Frau an der Spitze der Vereinten Nationen",
+  "authors": [
+   "DIE ZEIT: Ausland - Vera Sprothen"
+  ],
+  "date": "2026-12-24T01:53",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-016"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
+  "title": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-24T05:05",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-017"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/un-ernennen-catherine-pollard-zur-chefin-fuer-zwei-monate-6b2c7b7b5a25007e0a369cf1",
+  "title": "Historische Premiere - Neue UN-Chefin! Aber nur für zwei Monate",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-24T05:15",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-018"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/usa-und-china-verlaengern-handelsfrieden-um-sechs-monate_2565eac0-9199-4419-a7e1-ed315eb6b90e.html",
+  "title": "USA und China verlängern Handelsfrieden um sechs Monate",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-23T22:43",
+  "access": "unknown",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-019"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680#ref=rss",
+  "title": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-23T23:49",
+  "access": "paid",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-020"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b2c5dee5a25007e0a369cc4/usa-und-china-deeskalation-im-handelsstreit-trump-verlaengert-pause-im-zollkonflikt-mit-china.html",
+  "title": "Deeskalation im Handelsstreit – Trump verlängert Pause im Zollkonflikt mit China",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-24T00:58",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-021"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101589998/usa-news-usa-und-china-verlaengern-handelspakt.html",
+  "title": "USA-News | USA und China verlängern Handelspakt",
+  "authors": [
+   "Niklas-Philipp Müller",
+   "Anna von Stefenelli",
+   "Mauritius Kloft"
+  ],
+  "date": "2026-12-24T02:55",
+  "access": "unknown",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-022"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert",
+  "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
+  "authors": [
+   "DIE ZEIT: Wirtschaft - Vera Sprothen"
+  ],
+  "date": "2026-12-24T05:05",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-023"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/news/2026-12/24/china-bestaetigt-verlaengerung-der-zollpause-mit-den-usa",
+  "title": "Außenhandel: China bestätigt Verlängerung der Zollpause mit den USA",
+  "authors": [
+   "DIE ZEIT: News -"
+  ],
+  "date": "2026-12-24T05:06",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-024"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/news/2026-12/23/trump-handelsstreit-pause-mit-china-sechs-monate-verlaengert",
+  "title": "Handelsstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
+  "authors": [
+   "DIE ZEIT: News -"
+  ],
+  "date": "2026-12-24T05:15",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-025"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+  "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-24T06:26",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-026"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/china-erwaegt-einen-exportstopp-fuer-seltene-erden-der-auch-deutsche-unternehmen-und-anleger-treffen-koennte_d52ebcb2-3d7b-4fdd-a2b4-fd00e8c3d86f.html",
+  "title": "China erwägt einen Exportstopp für Seltene Erden, der auch deutsche Unternehmen und Anleger treffen könnte",
+  "authors": [
+   "Silas Münker"
+  ],
+  "date": "2026-12-23T19:32",
+  "access": "unknown",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-027"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/darts/article6b2be5f6e9cfd9da2668f469/darts-wm-max-hopp-schlaegt-die-nummer-elf-der-welt-drei-deutsche-in-runde-drei.html",
+  "title": "Max Hopp schlägt die Nummer elf der Welt – drei Deutsche in Runde drei",
+  "authors": [
+   "Lutz Wöckener"
+  ],
+  "date": "2026-12-23T21:33",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-028"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/mehr-sport/darts-wm-max-hopp-schmeisst-favorit-wessel-nijman-sensationell-raus-6b2c14775a25007e0a369982",
+  "title": "Deutsche Sensation im Ally-Pally - Darts-Party! Hopp schmeißt Holland-Star raus",
+  "authors": [
+   "Henrik Hoelzmann",
+   "Lutz Wöckener"
+  ],
+  "date": "2026-12-23T22:14",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-029"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/darts/article6b2c3a29a11b8fcd3184778c/darts-premier-league-dieser-meilenstein-ist-mehr-wert-als-martin-schindlers-erster-major-titel.html",
+  "title": "Hut ab, Martin Schindler! Dieser Meilenstein ist noch mehr wert als der erste Major-Titel",
+  "authors": [
+   "Lutz Wöckener"
+  ],
+  "date": "2026-12-24T05:18",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-030"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/wirtschaft/article6b2c29355a25007e0a369aa3/tanken-die-spritpreise-werden-nach-silvester-kraeftig-steigen-sagt-oekonomin-schnitzer.html",
+  "title": "„Die Spritpreise werden nach Silvester kräftig steigen“",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-24T00:00",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-031"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/wirtschaft/2026-12/spritpreise-monika-schnitzer-tankrabatt-spritpreisdeckel",
+  "title": "Energiekrise: Chefin der Wirtschaftsweisen erwartet steigende Spritpreise",
+  "authors": [
+   "DIE ZEIT: Wirtschaft - Sophia Reddig"
+  ],
+  "date": "2026-12-24T00:48",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-032"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/wirtschaft/article6b2a51679418357c2b2fc97c/das-amt-muss-heute-mehr-standfestigkeit-aufbringen-kartellamtspraesident-warnt-vor-angriffen-auf-unabhaengigkeit-der-behoerde.html",
+  "title": "Kartellamtspräsident warnt vor Angriffen auf Unabhängigkeit der Behörde",
+  "authors": [
+   "Daniel Zwick"
+  ],
+  "date": "2026-12-24T01:08",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-033"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/finanzen/ratgeber/steuern-recht/einkommenssteuer/id_101542340/neue-reichensteuer-ab-2027-ab-diesem-gehalt-zahlen-sie.html",
+  "title": "Neue Reichensteuer ab 2027: Ab diesem Gehalt zahlen Sie",
+  "authors": [
+   "Amy Walker",
+   "t-online"
+  ],
+  "date": "2026-12-24T06:44",
+  "access": "unknown",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-034"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/kalte-progression-250-euro-mehr-steuern-pro-kopf-2027-6b2a4e4e9418357c2b2fc8e4",
+  "title": "Von jedem Steuerzahler - „Regierung erschleicht sich 250 Euro zusätzlich“",
+  "authors": [
+   "Oskar Luis Bender",
+   "Jan W. Schäfer"
+  ],
+  "date": "2026-12-23T21:04",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-035"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/plus6b2be217756b1eb7ae8acfa5/afd-verbot-parteiintern-war-er-noch-anderer-meinung-wie-merz-bei-der-bund-laender-arbeitsgruppe-umkippte.html",
+  "title": "Parteiintern war er noch anderer Meinung – Wie Merz bei der Bund-Länder-Arbeitsgruppe umkippte",
+  "authors": [
+   "Lars Petersen"
+  ],
+  "date": "2026-12-24T06:03",
+  "access": "paid",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-036"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/feuilleton/debatten/warum-es-der-falsche-zeitpunkt-fuer-eine-afd-verbot-ist-201801160.html",
+  "title": "AfD-Verbotsverfahren: Die deutsche Demokratie steht nicht am Abgrund",
+  "authors": [
+   "Wolfgang Merkel und Michael Zürn"
+  ],
+  "date": "2026-12-23T19:40",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-037"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/ausland/manfred-weber-warnt-weitere-eu-haushaltskuerzungen-waeren-gefaehrlich-accg-201803703.html",
+  "title": "EU-Haushalt: Weber: Von Merz geforderte Kürzungen wären gefährlich für EU",
+  "authors": [],
+  "date": "2026-12-24T03:33",
+  "access": "teaser",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-038"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b28f2b14c3d2fc72f796613/hinrundenprotokoll-fc-bayern-musialas-rueckfaelle-neuers-liebe-und-rummenigges-aerger-auf-sylt.html",
+  "title": "Musialas Rückfälle, Neuers neue Liebe und Rummenigges Ärger auf Sylt",
+  "authors": [
+   "Christian Falk",
+   "Julian Agardi"
+  ],
+  "date": "2026-12-23T18:59",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-039"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/fcn-neun-weihnachtswuensche-fuer-eine-bessere-rueckrunde-der-klose-elf-6b2ba939756b1eb7ae8ac97a",
+  "title": "„Liebes Nürnberger Christkind …“ - 9 Wünsche für den 9. Bundesliga-Aufstieg",
+  "authors": [
+   "Martin Funk"
+  ],
+  "date": "2026-12-24T05:00",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-040"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/news/wetter/wetter-an-heiligabend-das-christkind-kommt-mit-gummistiefeln-6b2bca6f5a25007e0a369384",
+  "title": "Weihnachtswetter 2026 - Das Christkind kommt mit Gummistiefeln",
+  "authors": [
+   "Jörn Ehlert"
+  ],
+  "date": "2026-12-24T05:53",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-041"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
+  "title": "Präsidentschaftswahl in Frankreich vorverlegt",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-23T18:11",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-042"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/angst-vor-demokraten-scheich-zieht-bei-trumps-krypto-deal-reissleine-6b2beeb6a11b8fcd318473c4",
+  "title": "Aus Angst vor den Demokraten? - Scheichs lassen Trump bei Krypto-Deal hängen",
+  "authors": [
+   "Herbert Bauernebel"
+  ],
+  "date": "2026-12-23T22:40",
+  "access": "free",
+  "source": "daily rss 2026-12-24",
+  "id": "L20261224-043"
  }
 ]
