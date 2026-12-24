@@ -148,7 +148,7 @@ Append one entry to `data/live/runs.json`:
    - call `publish_files` with that slug, `base_version` set to the version, and `shared_live` set to the `read` value unless it is `owner`; when it is `public`, also pass `artifact_title` with the title `get_artifact` returns;
    - publish these files: `index.html`, `app.js`, `data.js` and `styles.css`, each from `app/` under its own name.
 
-   The logos stay.
+   The logos and the fonts stay.
 
 ### 8 · Report
 
