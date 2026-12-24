@@ -1,4 +1,4 @@
-/* Journo Benchmark: one font (Newsreader), three base colours. Black is what the papers wrote, blue is what we mark.
+/* JournalMark: one font (Newsreader), three base colours. Black is what the papers wrote, blue is what we mark.
    First part: layout of the components. Second part, from 'newspaper look' on: how they are dressed; it has the last word. */
 /* Newsreader, served with the app (SIL Open Font License, fonts/OFL.txt); a browser loads only the parts it needs */
 @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/newsreader-latin.woff2) format("woff2");

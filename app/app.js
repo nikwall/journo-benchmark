@@ -1,5 +1,5 @@
 'use strict';
-/* Journo Benchmark (pilot): static single-page app over window.JB (data.js). */
+/* JournalMark (pilot): static single-page app over window.JB (data.js). */
 const JB = window.JB;
 const OUT = JB.outlets, BEATS = JB.beats, CB = JB.codebook;
 const OIDS = Object.keys(OUT).sort((a, b) => OUT[a].slot - OUT[b].slot);
@@ -232,7 +232,7 @@ function board(kind, beat, mode, limit) {
   }).join('');
   const note = !anyRes
     ? `<p class="empty-note">No question in this view is decided yet, so nobody is ranked. Listed by number of questions forecast. ${nextResolutions(beat)}</p>`
-    : !rows.some(okR) ? `<p class="empty-note">No ${kind} has ${MIN_RES} decided questions yet, so nobody is ranked. Listed by number of questions forecast; scores so far in grey. ${nextResolutions(beat)}</p>`
+    : !rows.some(okR) ? `<p class="empty-note">No ${kind} has ${MIN_RES} decided questions yet, so nobody is ranked. Listed by number of questions forecast; scores in grey. ${nextResolutions(beat)}</p>`
     : `<p class="empty-note">Ranked only with at least ${MIN_RES} decided questions; the others follow in grey. Scores on few questions are noisy and not evidence of quality.</p>`;
   return `<div class="tbl-wrap"><table><thead><tr>${ranked ? '<th></th>' : ''}<th class="who">${kind === 'outlet' ? 'Outlets' : 'Journalists'}</th>
     <th class="r" data-tip="${key === 'rel' ? 'Mean points relative to the consensus of all outlets on the same question; 0 = same as the consensus' : 'Mean log score: +100 confidently right, 0 at 50 %, about −900 confidently wrong'}">${key === 'rel' ? 'Relative' : 'Score'}</th>
@@ -322,9 +322,9 @@ function gapHolds(L, gap) {
 }
 function leadLine(L, right, sure) {
   const late = L.filter(a => a.days <= 1), early = L.filter(a => a.days > 1), gap = right - sure, holds = gapHolds(L, gap);
-  if (!holds && Math.abs(gap) >= 0.05) return 'So far, the gap between the two could still be chance.';
-  const general = holds ? (gap > 0 ? 'So far, articles are right more often than they dare to say' : 'So far, articles sound surer than their record allows')
-    : 'So far, articles are right about as often as they sound sure';
+  if (!holds && Math.abs(gap) >= 0.05) return 'The gap between the two could still be chance.';
+  const general = holds ? (gap > 0 ? 'Articles are right more often than they dare to say' : 'Articles sound surer than their record allows')
+    : 'Articles are right about as often as they sound sure';
   const d = late.length >= 10 && early.length >= 10 ? mean(late.map(a => a.c)) - mean(early.map(a => a.c)) : null;
   return general + (d == null ? '.' : d >= 0.05 ? ', and they grow surer as the day comes closer.' : d <= -0.05 ? ', and they grow less sure as the day comes closer.' : ', and they hardly grow surer as the day comes closer.');
 }
@@ -349,7 +349,7 @@ function leadFigure() {
   const grow = !leadSeen; leadSeen = true;
   const R = QS.filter(q => outcomeOf(q.id) != null), yes = R.filter(q => outcomeOf(q.id)).length;
   const cnt = k => L.filter(a => a.side === k).length;
-  return `<section class="lead" aria-label="What we learn so far">
+  return `<section class="lead" aria-label="What we learn">
     <p class="big"><span><b>${pct(right)}</b> right.</span> <span><b>${pct(sure)}</b> sure.</span></p>
     <p class="story">${leadLine(L, right, sure)}</p>
     <figure class="field${grow ? ' grow' : ''}" style="--n:${total.toFixed(1)};--y0:${top}px">
@@ -359,7 +359,7 @@ function leadFigure() {
         <line class="mid" x1="0" x2="100%" y1="${top}" y2="${top}"/>${marks}</svg>
       <div class="fl" aria-hidden="true"><span style="top:${top - 34}px">right</span><span style="top:${top - 9}px">50 %</span><span class="w" style="top:${top + 16}px">wrong</span></div>
       <div class="fx" aria-hidden="true"><span>${shown[0].days > 1 ? `${shown[0].days} days before` : ''}</span><span>the day itself</span></div>
-      <figcaption>Each line is one article on a decided question, ${shown.length < L.length ? `the latest ${shown.length} of ${L.length}` : L.length + ' so far'}; the longer, the surer it sounded. ${R.length - yes > 1 ? `${R.length - yes} questions ended NO.` : `${yes === R.length ? 'All decided questions' : 'All but one question'} ended YES, which flatters articles that expect things to happen.`}</figcaption>
+      <figcaption>Each line is one of ${shown.length < L.length ? `the latest ${shown.length}` : L.length} articles on decided questions; the longer, the surer it sounded. ${R.length - yes > 1 ? `${R.length - yes} questions ended NO.` : `${yes === R.length ? 'All decided questions' : 'All but one question'} ended YES, which flatters articles that expect things to happen.`}</figcaption>
     </figure></section>`;
 }
 
@@ -388,7 +388,7 @@ function pageHome() {
     <div class="tile"><div class="v">${usedArts}</div><div class="l">with a forecast</div></div>
     <div class="tile"><div class="v">${F.length}</div><div class="l">forecasts</div></div>
     <div class="tile"><div class="v">${QS.length}</div><div class="l">questions</div></div>
-    <div class="tile"><div class="v">${nResolved()}</div><div class="l">decided so far</div></div>
+    <div class="tile"><div class="v">${nResolved()}</div><div class="l">decided</div></div>
     <div class="tile"><div class="v">${shared.length ? Math.round(median(shared.map(q => standing(q.id, V0).spread)) * 100) + ' points' : '—'}</div><div class="l">median gap between outlets</div></div>
   </div>
 
@@ -809,7 +809,7 @@ function reviewSection() {
   const nq = sum('questions_checked'), nr = sum('resolutions_checked'), dq = (R.dropped_questions || []).length;
   return `<section class="section card">
     <div class="section-head"><h3>Review of the daily runs</h3><span class="muted small">${n === 1 ? 'One review' : `${n} reviews`}, last ${esc(last.date)}</span></div>
-    <p class="small">Once a week a separate session checks the daily runs' readings against the article text and the codebook, and their resolutions against the sources. Readings and resolutions are never edited: a correction is logged with its reason, and the original stays visible here. Only clear breaches of a written rule are corrected; judgement calls stay as coded and are listed as open points. So far ${sum('readings_checked')} readings, ${nq} new question${nq === 1 ? '' : 's'} and ${nr} resolution${nr === 1 ? '' : 's'} were checked: ${R.withdrawn.length} readings withdrawn, ${R.recoded.length} recoded${sRows ? `, ${R.resolutions_corrected.length} resolution${R.resolutions_corrected.length === 1 ? '' : 's'} corrected` : ''}${dq ? `, ${dq} question${dq === 1 ? '' : 's'} left the benchmark because no reading remained` : ''}. Last reviewer: ${esc(last.by)}.</p>
+    <p class="small">Once a week a separate session checks the daily runs' readings against the article text and the codebook, and their resolutions against the sources. Readings and resolutions are never edited: a correction is logged with its reason, and the original stays visible here. Only clear breaches of a written rule are corrected; judgement calls stay as coded and are listed as open points. In total, ${sum('readings_checked')} readings, ${nq} new question${nq === 1 ? '' : 's'} and ${nr} resolution${nr === 1 ? '' : 's'} were checked: ${R.withdrawn.length} readings withdrawn, ${R.recoded.length} recoded${sRows ? `, ${R.resolutions_corrected.length} resolution${R.resolutions_corrected.length === 1 ? '' : 's'} corrected` : ''}${dq ? `, ${dq} question${dq === 1 ? '' : 's'} left the benchmark because no reading remained` : ''}. Last reviewer: ${esc(last.by)}.</p>
     ${wRows ? `<h3 style="margin-top:12px">Withdrawn</h3><div class="tbl-wrap"><table><thead><tr><th>Question</th><th>As coded</th><th>Why withdrawn</th></tr></thead><tbody>${wRows}</tbody></table></div>` : ''}
     ${rRows ? `<h3 style="margin-top:16px">Recoded</h3><div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Now</th><th>Why</th></tr></thead><tbody>${rRows}</tbody></table></div>` : ''}
     ${sRows ? `<h3 style="margin-top:16px">Resolutions corrected</h3><div class="tbl-wrap"><table><thead><tr><th>Question</th><th>Outcome</th><th>Why</th></tr></thead><tbody>${sRows}</tbody></table></div>` : ''}

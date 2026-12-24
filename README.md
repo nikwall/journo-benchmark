@@ -1,4 +1,4 @@
-# Journo Benchmark (pilot)
+# JournalMark (pilot)
 
 **Message:** Open articles from ten German outlets imply checkable forecasts: 98 on 32 questions in the pilot of 12 Dec 2026, more with each daily update since. Each probability follows from a published rule. Until enough questions resolve, the app ranks nobody.
 
