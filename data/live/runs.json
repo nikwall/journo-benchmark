@@ -715,5 +715,77 @@
    "exclusions.json": "40726480f02f5109a8a1b8372f5f030706997e14f4a439a6c9ff90ef52b83f60",
    "resolutions.json": "51dc0cd7ea3bcdb726dbe1be32bf9274b96b64bf923cc02d7f86ea09535e4b26"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "started": "22:36 CET",
+  "finished": "22:47 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-24T07:02",
+  "scanned_until": "2026-12-26T22:32",
+  "items": 965,
+  "feeds": {
+   "zeit": {
+    "new": 36,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 67,
+    "gap": true
+   },
+   "bild": {
+    "new": 186,
+    "gap": true
+   },
+   "faz": {
+    "new": 88,
+    "gap": false
+   },
+   "sz": {
+    "new": 23,
+    "gap": false
+   },
+   "welt": {
+    "new": 84,
+    "gap": true
+   },
+   "tonline": {
+    "new": 66,
+    "gap": false
+   },
+   "focus": {
+    "new": 329,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 40,
+    "gap": true
+   },
+   "taz": {
+    "new": 46,
+    "gap": false
+   }
+  },
+  "readings_added": 83,
+  "questions_added": [
+   "Q69",
+   "Q70",
+   "Q71",
+   "Q72",
+   "Q73"
+  ],
+  "resolved": [],
+  "pending": [
+   "Q52"
+  ],
+  "notes": "There was no run on 25 Dec; this one covers 24 Dec 07:02 to 26 Dec 22:32. Q52: DWD data show a snow depth of 0 cm at all four stations on 24 and 25 Dec; the value for 26 Dec was not published yet, so the question is pending. Q20: a report that Trump plans no invasion before the end of the year is coded P-2 (timing). Q38 and Q70 rest partly on the same text by one author published by both Welt and Bild. Q72 rests on one outlet; its resolution is clear-cut. Q14: one reading rests on a text that describes the table of early December and carries a flag. Not coded because they reappeared: a Focus reader column on the electricity tax, a Focus reader column on Gauck, a Focus piece on Chinese carmakers, a Focus piece on rare earths, a Focus piece on bitcoin and gold, two Bild reports, and live blogs of FAZ (US politics), SZ (US politics, Ukraine) and t-online (US politics, Ukraine). Live blogs of Zeit and FAZ on the Middle East and of FAZ on Ukraine were not coded either. Zeit, SZ and nearly all FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404 and the Spiegel science feed timed out. Feed gaps: zeit, spiegel, bild, welt, tagesschau.",
+  "sha256": {
+   "forecasts.json": "91a7d2533e4d495f64bbb85f682cfdd9203759ed0b3f02838ebbfd3ae80ca775",
+   "questions.json": "8123a2593398d83824a4f624d530c8113e0cb09a4db918aeb26bd4a970ed608b",
+   "articles.json": "5c9e0de9c84e8db05641e50cc3ae052ccc31aac88f01caf25efba571b6c56c66",
+   "exclusions.json": "a8b3108a00028d767ac6f6c60e77804231cf990528c369b5c93b8f205a5c040a",
+   "resolutions.json": "51dc0cd7ea3bcdb726dbe1be32bf9274b96b64bf923cc02d7f86ea09535e4b26"
+  }
  }
 ]

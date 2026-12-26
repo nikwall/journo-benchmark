@@ -536,5 +536,76 @@
   "derivation": "The run-off was moved forward by a week into April.",
   "deciders": [],
   "occasion": "French presidential election, April 2027"
+ },
+ {
+  "id": "Q69",
+  "beat": "world",
+  "title": "US military operation against Cuba by the end of March",
+  "question": "Will the United States carry out a military operation on or against Cuban territory between 27 Dec 2026 and 31 Mar 2027?",
+  "criteria": "YES if US forces conduct strikes, a raid or an invasion on Cuban territory (excluding Guantánamo) between 27 Dec 2026 and 31 Mar 2027, as confirmed by the US government or two major agencies. NO otherwise.",
+  "closes": "2027-03-31",
+  "check": "Agency reports; US Department of Defense",
+  "match": "Eight articles of six outlets report the build-up; Focus sees signs of an operation, Tagesschau cites an expert who finds it unlikely.",
+  "derivation": "Q20 ends on 31 December; Trump says he will decide in the coming weeks.",
+  "deciders": [
+   "US President"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q70",
+  "beat": "sport",
+  "title": "Marius Lindvik wins the Four Hills Tournament",
+  "question": "Will Marius Lindvik win the overall 2026/27 Four Hills Tournament of the men?",
+  "criteria": "YES if Lindvik is the overall winner of the men's 2026/27 Four Hills Tournament (Vierschanzentournee), per the official FIS results. NO otherwise.",
+  "closes": "2027-01-07",
+  "check": "FIS official results / Vierschanzentournee",
+  "match": "Welt, Bild and Focus write about his chances before the start.",
+  "derivation": "The final event is held in Bischofshofen on 6 January.",
+  "deciders": [],
+  "occasion": "final event of the 2026/27 Four Hills Tournament, Bischofshofen, January 2027"
+ },
+ {
+  "id": "Q71",
+  "beat": "economy",
+  "title": "Trump signs the AI chip export bill by the end of January",
+  "question": "Will Donald Trump sign the bill that restricts exports of AI chips, passed by Congress on 21 Dec 2026, by 31 Jan 2027?",
+  "criteria": "YES if Trump signs the bill on chip export controls that Congress passed on 21 Dec 2026 on or before 31 Jan 2027. NO otherwise, also if it becomes law without his signature.",
+  "closes": "2027-01-31",
+  "check": "Congress.gov; White House",
+  "match": "Focus, Spiegel and Tagesschau report that he wants to sign it.",
+  "derivation": "Congress has passed the bill; the signature is the next step.",
+  "deciders": [
+   "US President"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q72",
+  "beat": "economy",
+  "title": "DAX ends 2027 higher than 2026",
+  "question": "Will the DAX close 2027 above its last closing level of 2026?",
+  "criteria": "YES if the closing level of the DAX (performance index) on the last trading day of 2027 is higher than on the last trading day of 2026, per Deutsche Börse. NO otherwise.",
+  "closes": "2027-12-31",
+  "check": "Deutsche Börse closing prices",
+  "match": "Bild reports a survey of 18 banks; the resolution is clear-cut.",
+  "derivation": "The survey asks for the level at the end of 2027.",
+  "deciders": [],
+  "occasion": "last trading day of 2027"
+ },
+ {
+  "id": "Q73",
+  "beat": "world",
+  "title": "US embassy in Baghdad attacked by the end of January",
+  "question": "Will the US embassy compound in Baghdad be attacked with rockets, drones or other weapons between 27 Dec 2026 and 31 Jan 2027?",
+  "criteria": "YES if between 27 Dec 2026 and 31 Jan 2027 rockets, drones, mortars or gunfire hit the US embassy compound in Baghdad or are intercepted on their way to it, as reported by the US or Iraqi government or by two major agencies. Protests do not count. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "Agency reports; US State Department; Iraqi government",
+  "match": "Tagesschau, Spiegel, Welt and Zeit report the threat by Kataib Hezbollah.",
+  "derivation": "The militia warned people on 26 December to stay away from the embassy.",
+  "deciders": [
+   "Kataib Hezbollah"
+  ],
+  "occasion": null
  }
 ]
