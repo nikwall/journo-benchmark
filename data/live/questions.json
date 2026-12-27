@@ -607,5 +607,63 @@
    "Kataib Hezbollah"
   ],
   "occasion": null
+ },
+ {
+  "id": "Q74",
+  "beat": "world",
+  "title": "Radomir Saičić elected President of Serbia",
+  "question": "Will Radomir Saičić win the Serbian presidential election that begins on 27 Dec 2026?",
+  "criteria": "YES if Saičić wins the presidential election, in the first round on 27 Dec 2026 or in a run-off, per the Serbian electoral commission (RIK) or two major agencies. NO otherwise.",
+  "closes": "2027-01-17",
+  "check": "Republic Electoral Commission of Serbia (RIK); agency reports",
+  "match": "Tagesschau, Zeit, Welt and Bild call him the favourite on election day.",
+  "derivation": "Serbia elects a successor to Aleksandar Vučić on 27 December.",
+  "deciders": [],
+  "occasion": "Serbian presidential election, 27 Dec 2026"
+ },
+ {
+  "id": "Q75",
+  "beat": "politics-de",
+  "title": "Bundestag passes the income tax reform by the end of February",
+  "question": "Will the Bundestag pass the coalition's income tax reform between 1 Jan and 28 Feb 2027?",
+  "criteria": "YES if the Bundestag passes the income tax reform law (Einkommensteuerreformgesetz) in third reading between 1 Jan and 28 Feb 2027. NO otherwise.",
+  "closes": "2027-02-28",
+  "check": "Bundestag plenary record",
+  "match": "Bild and Focus report when the vote is expected.",
+  "derivation": "The reform was to apply from 1 January but was not passed in time.",
+  "deciders": [
+   "Bundestag (CDU/CSU and SPD parliamentary groups)",
+   "Federal Government"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q76",
+  "beat": "politics-de",
+  "title": "Bundestag votes for an AfD examination in 2027",
+  "question": "Will the Bundestag adopt a motion by the end of 2027 to have a ban of the AfD examined or applied for?",
+  "criteria": "YES if the Bundestag adopts, by 31 Dec 2027, a motion (group motion or other) that calls for an examination of the constitutionality of the AfD or of a ban, or for an application for a ban at the Federal Constitutional Court. NO otherwise.",
+  "closes": "2027-12-31",
+  "check": "Bundestag plenary record",
+  "match": "Focus, Welt, taz, Zeit and FAZ report the plan of the Greens.",
+  "derivation": "The Greens announced on 27 December that they will start a group motion in the new year.",
+  "deciders": [
+   "Bundestag (majority of the votes cast)",
+   "the MPs who sign the group motion"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q77",
+  "beat": "sport",
+  "title": "Germany wins a medal at the Handball World Championship",
+  "question": "Will the German men's team win a medal at the World Championship in Germany from 13 to 31 January 2027?",
+  "criteria": "YES if Germany finishes first, second or third at the 2027 IHF Men's World Championship. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "IHF official results",
+  "match": "Focus reports the forecast of a former national coach.",
+  "derivation": "Heiner Brand sees good medal chances for the home tournament.",
+  "deciders": [],
+  "occasion": "2027 IHF Men's World Championship, 13 to 31 January 2027"
  }
 ]

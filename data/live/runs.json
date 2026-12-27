@@ -787,5 +787,74 @@
    "exclusions.json": "a8b3108a00028d767ac6f6c60e77804231cf990528c369b5c93b8f205a5c040a",
    "resolutions.json": "51dc0cd7ea3bcdb726dbe1be32bf9274b96b64bf923cc02d7f86ea09535e4b26"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "started": "13:46 CET",
+  "finished": "13:51 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-26T22:32",
+  "scanned_until": "2026-12-27T13:43",
+  "items": 435,
+  "feeds": {
+   "zeit": {
+    "new": 34,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 28,
+    "gap": false
+   },
+   "bild": {
+    "new": 75,
+    "gap": true
+   },
+   "faz": {
+    "new": 34,
+    "gap": false
+   },
+   "sz": {
+    "new": 22,
+    "gap": false
+   },
+   "welt": {
+    "new": 50,
+    "gap": true
+   },
+   "tonline": {
+    "new": 46,
+    "gap": false
+   },
+   "focus": {
+    "new": 122,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 10,
+    "gap": false
+   },
+   "taz": {
+    "new": 14,
+    "gap": false
+   }
+  },
+  "readings_added": 56,
+  "questions_added": [
+   "Q74",
+   "Q75",
+   "Q76",
+   "Q77"
+  ],
+  "resolved": [],
+  "pending": [],
+  "notes": "Q52 was resolved (NO) by the separate resolve run of the same day; this run checked the DWD data and found the same. Q74 was opened on election day, before any result was reported. Q77 rests on one outlet; its resolution is clear-cut. Q10, Q48 and Q76: Focus, Welt and taz rest on the same dpa report. Q50: the reading rests on the headline of a column with bold theses and carries a flag. Not coded because they reappeared: a Focus piece on a VAT increase, a Focus reader column on the electricity tax, a Focus reader column on Gauck, a Tagesschau report on the protests in Israel, an SZ teaser on Aigner, a Bild report on Israel, and live blogs of SZ and FAZ (US politics), FAZ (Middle East) and Zeit and t-online (Ukraine). Darts: no results of the third-round matches were found, so Q54, Q56, Q63 and Q67 stay open. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. Feed gaps: zeit, bild, welt.",
+  "sha256": {
+   "forecasts.json": "00c45b712870f45c0b649f017a77c447bc1073e25b56d2c1762017d5a57092b5",
+   "questions.json": "af7f32f068522300325c265333f56a2187d6c2b65b0a3cc7bedea58e0be896ee",
+   "articles.json": "21166b8afbce5eb3b8737c9e18bd9e4b5434ef9501a766f7236c5c4336a5e2ac",
+   "exclusions.json": "f972211c8e01891faee1086006d00702854b942dec840201b5aec5d4f0bbee1b",
+   "resolutions.json": "f3dd88684ffed1ceb3bf9cde898991c14185fa2688da3804faa58253e839e415"
+  }
  }
 ]

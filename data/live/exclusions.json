@@ -898,5 +898,83 @@
   "art": "e6b2105e7f68742fe093efd8",
   "q": "Q61",
   "reason": "topic only (war expected to go on in its present form)"
+ },
+ {
+  "outlet": "sz",
+  "art": "regime-change",
+  "q": "Q20",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "zeit",
+  "art": "usa-kuba-beziehung-konflikte-geschichte-zeitstrahl",
+  "q": "Q20",
+  "reason": "topic only (history of the relationship)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "afd-verbot-fraktionsuebergreifendes-gruppenverfahren-bundestag",
+  "q": "Q10",
+  "reason": "other (examination of a ban only; nothing on an application being filed)"
+ },
+ {
+  "outlet": "welt",
+  "art": "plus6b2ba458a11b8fcd31846c78",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders (column on the effects of a ban)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2fef7aa11b8fcd31849bff",
+  "q": "Q43",
+  "reason": "topic only (teaser says that relief comes later)"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b3040a65a25007e0a36c6df",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b30adb0a11b8fcd3184a2c8",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "faz",
+  "art": "netanjahu-anhaenger-fordern-sturz-der-regierung-201807228",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "welt",
+  "art": "video6b30aa775a25007e0a36c8e0",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "benjamin-netanjahu-protest-aufruf-regierung-gadi-eisenkot",
+  "q": "Q12",
+  "reason": "other (only asks whether the government can hold)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41",
+  "q": "Q12",
+  "reason": "topic only (protests)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "china-haelt-ergebnisse-zu-us-handelshemmnissen",
+  "q": "Q66",
+  "reason": "topic only (headline on withheld findings, no teaser)"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6241040",
+  "q": "Q06",
+  "reason": "topic only (attacks after the Christmas ceasefire; nothing on the ceasefire over New Year)"
  }
 ]

@@ -8959,5 +8959,506 @@
   "access": "free",
   "source": "daily rss 2026-12-26",
   "id": "L20261226-069"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss",
+  "title": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-26T23:03",
+  "access": "paid",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-001"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b3040a65a25007e0a36c6df/israel-schwere-ausschreitungen-in-tel-aviv-netanjahu-ruft-zum-sturz-der-regierung-auf.html",
+  "title": "Schwere Ausschreitungen in Tel Aviv – Netanjahu ruft zum Sturz der Regierung auf",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-26T23:51",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-002"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/steuer-wirrwarr-46-millionen-lohnabrechnungen-muessen-neu-gemacht-werden-6b30094a5a25007e0a36c3f6",
+  "title": "Steuer-Wirrwarr im neuen Jahr - Millionen Lohnabrechnungen müssen neu gemacht werden",
+  "authors": [
+   "Oskar Luis Bender",
+   "Gonne Garling"
+  ],
+  "date": "2026-12-27T00:01",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-003"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe",
+  "title": "Kuba: US-Militär verlegt mehrere Tankflugzeuge nach Florida",
+  "authors": [
+   "DIE ZEIT: Ausland - Simon Sales Prado"
+  ],
+  "date": "2026-12-27T01:10",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-004"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+  "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+  "authors": [
+   "Oliver Soos"
+  ],
+  "date": "2026-12-27T05:03",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-005"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/kuba-schliesst-kapitulation-vor-usa-aus-6b30743aa11b8fcd3184a13c",
+  "title": "Staatsführung schließt „Kapitulation“ aus - Kuba-Präsident macht Kampfansage an Trump",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-27T05:06",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-006"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/politik/militaer-drohungen-kriegsschiffe-rhetorik-demokraten-krieg-havanna-kongress-li.3601479",
+  "title": "USA: Demokraten warnen Trump vor Angriff auf Kuba",
+  "authors": [
+   "Von Charlotte Walser, Washington"
+  ],
+  "date": "2026-12-27T06:15",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-007"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-fraktionsuebergreifendes-gruppenverfahren-bundestag-bundesrat-parteienfinanzierung-gxe",
+  "title": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+  "authors": [
+   "DIE ZEIT: Deutschland - Mathis Gann"
+  ],
+  "date": "2026-12-27T06:25",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-008"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor_97a732a3-4a83-463b-bcdc-377199d69f81.html",
+  "title": "Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-27T07:09",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-009"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/praesidentschaftswahl-serbien-radomir-saicic-studentenbewegung-aleksandar-vucic",
+  "title": "Serbien: Serbien wählt neuen Staatspräsidenten",
+  "authors": [
+   "DIE ZEIT: Ausland - Simon Sales Prado"
+  ],
+  "date": "2026-12-27T07:15",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-010"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/us-luftwaffe-verlegt-tankflugzeuge-nach-florida_279c5610-5aed-47de-a31d-e8c3a859d9db.html",
+  "title": "US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-27T07:16",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-011"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss",
+  "title": "USA erwägen offenbar Angriff auf Kubas Drohnenflotte",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-27T07:18",
+  "access": "paid",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-012"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/video6b30aa775a25007e0a36c8e0/israel-schwere-ausschreitungen-in-tel-aviv-netanjahu-ruft-zum-sturz-der-regierung-auf.html",
+  "title": "Schwere Ausschreitungen in Tel Aviv – Netanjahu ruft zum Sturz der Regierung auf",
+  "authors": [],
+  "date": "2026-12-27T07:18",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-013"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/video6b30ac765a25007e0a36c8f7/flugdaten-in-unmittelbare-naehe-zu-kuba-us-armee-verlegt-fast-20-tankflugzeuge-nach-florida.html",
+  "title": "In unmittelbare Nähe zu Kuba – US-Armee verlegt fast 20 Tankflugzeuge nach Florida",
+  "authors": [],
+  "date": "2026-12-27T07:22",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-014"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/harald-martenstein/plus6b2ba458a11b8fcd31846c78/afd-verbot-dann-wird-es-in-deutschland-nur-noch-eine-politische-richtung-geben.html",
+  "title": "Dann wird es in Deutschland nur noch eine politische Richtung geben",
+  "authors": [
+   "Harald Martenstein"
+  ],
+  "date": "2026-12-27T07:30",
+  "access": "paid",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-015"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/video6b30bbe023612128b74065c3/radomir-saicic-serbien-waehlt-neuen-praesidenten-chemieprofessor-gilt-als-favorit.html",
+  "title": "Serbien wählt neuen Präsidenten – Chemieprofessor gilt als Favorit",
+  "authors": [],
+  "date": "2026-12-27T08:28",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-016"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/israel-schwere-ausschreitungen-bei-protesten-gegen-regierung-6b30adb0a11b8fcd3184a2c8",
+  "title": "Netanjahu will Proteste bis zum Sturz - Tausende bei Demos gegen neue Israel-Regierung",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-27T08:44",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-017"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/2026-12/us-angriff-kuba-drohnenflotte-guantanamo-bay-gxe",
+  "title": "US-Angriff auf Kuba: USA könnten laut Berichten Drohnenflotte Kubas angreifen",
+  "authors": [
+   "DIE ZEIT: Politik - Bernard Darko"
+  ],
+  "date": "2026-12-27T08:45",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-018"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-gruene-wollen-im-bundestag-ueber-afd-pruefung-entscheiden-faz-110093143.html",
+  "title": "Deutschland Liveblog: Grüne wollen im Bundestag über AfD-Prüfung entscheiden",
+  "authors": [],
+  "date": "2026-12-27T08:50",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-019"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/radomir-saicic-praesident-wahl-serbien-studenten-liste",
+  "title": "Präsidentschaftswahl in Serbien: Vom Chemieprofessor zum Präsidenten des nationalen Wandels?",
+  "authors": [
+   "DIE ZEIT: Ausland - Mathis Gann"
+  ],
+  "date": "2026-12-27T09:03",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-020"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Lage-in-Kuba/!6240973/",
+  "title": "Lage in Kuba: Regierung schließt Kapitulation vor den USA aus",
+  "authors": [],
+  "date": "2026-12-27T09:04",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-021"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/schwesig-und-merz-muessen-jetzt-die-koalition-retten-geht-das-gut-6b2fe13763317b0431e5b103",
+  "title": "Sprengen ihre Konflikte Schwarz-Rot? - Schwesig und Merz müssen die Koalition retten",
+  "authors": [
+   "Angelika Hellemann"
+  ],
+  "date": "2026-12-27T09:05",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-022"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/sport/handball/wir-haben-talentierteste-handball-generation-seit-50-jahren-sagt-heiner-brand_b38f3a0d-d72b-4538-bf22-eedbe0033d7f.html",
+  "title": "„Wir haben talentierteste Handball-Generation seit 50 Jahren“, sagt Heiner Brand",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-27T09:09",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-023"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/article6b30bd8d23612128b74065f2/bund-laender-arbeitsgruppe-jetzt-ist-der-zeitpunkt-gekommen-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor.html",
+  "title": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-27T09:10",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-024"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-beziehung-konflikte-geschichte-zeitstrahl",
+  "title": "USA und Kuba: Die kurze Geschichte einer schwierigen Beziehung",
+  "authors": [
+   "DIE ZEIT: Ausland - Mathis Gann"
+  ],
+  "date": "2026-12-27T09:20",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-025"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Regierungsbildung-in-Berlin/!6240984/",
+  "title": "Regierungsbildung in Berlin: Verhandlungen gehen in die Schlussphase",
+  "authors": [],
+  "date": "2026-12-27T09:33",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-026"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/news/46-millionen-lohnabrechnungen-muessen-neu-erstellt-werden_418934e7-462a-43d6-b599-5c38e8f30175.html",
+  "title": "„46 Millionen Lohnabrechnungen müssen neu erstellt werden“",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-27T09:41",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-027"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+  "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-27T10:38",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-028"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/hertha-bsc-brekalo-dieser-hertha-erfolg-ist-fuer-mich-das-groesste-6b2aa2b15d22e006c25df4e5",
+  "title": "Brekalos Liebeserklärung - „Dieser Hertha-Erfolg ist für mich das Größte!“",
+  "authors": [
+   "Roberto  Lamprecht"
+  ],
+  "date": "2026-12-27T10:56",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-029"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/video/netanjahu-anhaenger-fordern-sturz-der-regierung-201807228.html",
+  "title": "ISRAEL: Netanjahu-Anhänger fordern Sturz der Regierung",
+  "authors": [],
+  "date": "2026-12-27T10:58",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-030"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/trumps-gefaehrliches-datum-kuba-zittert-vor-dem-3-januar-6b30d375a11b8fcd3184a4c6",
+  "title": "Trumps gefährliches Datum - Kuba zittert vor dem 3. Januar",
+  "authors": [
+   "Luca-Marie Hoffmann"
+  ],
+  "date": "2026-12-27T11:15",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-031"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/nettolohn-2027-warum-millionen-im-januar-weniger-geld-haben-6b2fef7aa11b8fcd31849bff",
+  "title": "Welche Kosten jetzt steigen - Der große Netto-Schock im Januar",
+  "authors": [
+   "Oskar Luis Bender"
+  ],
+  "date": "2026-12-27T11:26",
+  "access": "paid",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-032"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/wirtschaft/article6b30e4d2a11b8fcd3184a604/elektromobilitaet-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein.html",
+  "title": "Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-27T11:40",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-033"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/AfD-Verbotsverfahren-im-Bundestag/!6241019/",
+  "title": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor",
+  "authors": [],
+  "date": "2026-12-27T11:47",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-034"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/sport/wintersport/skispringen/id_101593650/ex-bundestrainer-werner-schuster-kritisiert-deutsche-skispringer.html",
+  "title": "Ex-Bundestrainer Werner Schuster kritisiert deutsche Skispringer",
+  "authors": [
+   "sid"
+  ],
+  "date": "2026-12-27T12:07",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-035"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/bundesliga-wer-statt-dem-fc-bayern-meister-wird-lage-der-liga-6b2e3c825a25007e0a36aed1",
+  "title": "DIE LAGE DER LIGA - Wer statt Bayern Meister wird",
+  "authors": [
+   "Walter M. Straten"
+  ],
+  "date": "2026-12-27T12:08",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-036"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/darts/article6b30cbacdac3044da89878a3/alan-soutar-weihnachten-auf-der-wache-und-blindenhund-ausbilder-der-besondere-gegner-des-deutschen.html",
+  "title": "Weihnachten auf der Wache und Blindenhund-Ausbilder – der besondere Gegner des Deutschen",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-27T12:14",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-037"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/news/2026-12/27/china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck",
+  "title": "Handelskonflikt: China hält Ergebnisse zu US-Handelshemmnissen vorerst zurück",
+  "authors": [
+   "DIE ZEIT: News -"
+  ],
+  "date": "2026-12-27T12:16",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-038"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Russische-Angriffe-auf-die-Ukraine/!6241040/",
+  "title": "Russische Angriffe auf die Ukraine: Die Sirenen heulen wieder über Kyjiw",
+  "authors": [
+   "Julia Surkowa"
+  ],
+  "date": "2026-12-27T12:23",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-039"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/meinung/usa-kuba-trump-regime-change-kommentar-li.3601395",
+  "title": "USA: Trump will den Regime Change auf Kuba erzwingen",
+  "authors": [
+   "Kommentar von Reymer Klüver"
+  ],
+  "date": "2026-12-27T12:30",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-040"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/2026-12/benjamin-netanjahu-protest-aufruf-regierung-gadi-eisenkot",
+  "title": "Israel: Wird Gadi Eisenkots neue Regierung standhalten können?",
+  "authors": [
+   "DIE ZEIT: Politik - Steffi Hentschke"
+  ],
+  "date": "2026-12-27T12:34",
+  "access": "teaser",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-041"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/serbien-wahl-toedliche-explosion-belastet-naehe-zu-moskau-6b30de8a5a25007e0a36cc4c",
+  "title": "Neuer Serbien-Präsident - Putin schaut genau auf diese Wahl",
+  "authors": [
+   "Stefan Schlagenhaufer"
+  ],
+  "date": "2026-12-27T12:45",
+  "access": "free",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-042"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/sport/wintersport/25-jahre-deutsche-qual-bei-vierschanzentournee-und-weiter-kein-ende-in-sicht_8c54d4fc-ab4a-4b1b-a0df-2100b0652307.html",
+  "title": "25 Jahre deutsche Qual bei Vierschanzentournee – und weiter kein Ende in Sicht",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-27T13:21",
+  "access": "unknown",
+  "source": "daily rss 2026-12-27",
+  "id": "L20261227-043"
  }
 ]
