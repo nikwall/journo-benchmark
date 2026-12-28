@@ -558,3 +558,5 @@ body:not(.home) .by-arq img { height: 28px; } body:not(.home) .by-arq span { dis
 .earrow { display: flex; align-items: baseline; gap: 16px; } .linkbtn { background: none; border: 0; padding: 4px 0; font: inherit; font-size: 14px; color: var(--text-primary); cursor: pointer; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; } .linkbtn:hover { color: var(--green); }
 td.num, td.val { white-space: nowrap; }
 @media (max-width: 640px) { .chip:not(.rule):not(.lite) { white-space: normal; } }
+/* long words in question headlines break on phones */
+@media (max-width: 640px) { h1 { overflow-wrap: anywhere; hyphens: auto; } h1 .nowrap { white-space: normal; } }
