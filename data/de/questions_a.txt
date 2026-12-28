@@ -1,0 +1,160 @@
+#Q01
+T Schwesig wird im Januar SPD-Co-Vorsitzende
+Q Wird Manuela Schwesig auf dem Parteitag im Januar 2027 zur Co-Vorsitzenden der SPD gewählt?
+C JA, wenn Schwesig auf einem SPD-Bundesparteitag bis zum 31. Januar 2027 zur Co-Vorsitzenden gewählt wird. NEIN, wenn sie nicht gewählt wird oder der Parteitag bis dahin nicht stattfindet.
+#Q02
+T Heil wird im Januar SPD-Co-Vorsitzender
+Q Wird Hubertus Heil auf dem Parteitag im Januar 2027 zum Co-Vorsitzenden der SPD gewählt?
+C JA, wenn Heil auf einem SPD-Bundesparteitag bis zum 31. Januar 2027 zum Co-Vorsitzenden gewählt wird; sonst NEIN.
+#Q03
+T SPD nominiert bis 17. Dezember jemanden an Schwesigs Seite
+Q Nominieren die Führungsgremien der SPD bis Ende des 17. Dezember 2026 jemanden für den Co-Vorsitz neben Schwesig?
+C JA, wenn Präsidium oder Parteivorstand der SPD bis zum 17. Dezember 2026, 23:59 Uhr, förmlich jemanden für den Co-Vorsitz nominieren (oder Schwesig mit Rückhalt der Gremien öffentlich jemanden benennt).
+#Q04
+T EZB erhöht den Einlagenzins am 17. Dezember
+Q Erhöht die EZB auf ihrer Sitzung am 17. Dezember 2026 den Einlagenzins?
+C JA, wenn der EZB-Rat am 17. Dezember 2026 eine Erhöhung des Einlagenzinses bekannt gibt.
+#Q05
+T Trump und Xi treffen sich in Miami
+Q Treffen sich Donald Trump und Xi Jinping zwischen dem 14. und 16. Dezember 2026 persönlich in Miami?
+C JA, wenn ein persönliches Treffen oder Essen von Trump und Xi im Raum Miami zwischen dem 14. und 16. Dezember 2026 bestätigt ist.
+#Q06
+T Feiertags-Waffenruhe in der Ukraine gilt ab 31. Dezember
+Q Tritt die angekündigte Feiertags-Waffenruhe zwischen Russland und der Ukraine am 31. Dezember 2026 in Kraft?
+C JA, wenn bis zum 1. Januar 2027 sowohl die russische als auch die ukrainische Regierung eine Waffenruhe für in Kraft erklärt haben, die den 31. Dezember 2026 umfasst, laut mindestens zwei der Agenturen Reuters, AP, AFP und dpa. Verstöße ändern ein JA nicht.
+#Q07
+T Gefangenenaustausch zwischen Russland und der Ukraine bis Jahresende
+Q Tauschen Russland und die Ukraine zwischen dem 12. und 31. Dezember 2026 Kriegsgefangene aus?
+C JA, wenn beide Seiten oder ein Vermittler einen zwischen dem 12. und 31. Dezember 2026 vollzogenen Austausch von Kriegsgefangenen bestätigen.
+#Q08
+T Belgien wählt vorzeitig ein neues Parlament
+Q Gibt es in Belgien bis zum 30. September 2027 vorgezogene Wahlen zur föderalen Kammer?
+C JA, wenn bis zum 30. September 2027 eine Wahl zur föderalen Kammer stattfindet.
+#Q09
+T Sachsen-Anhalt verzichtet auf seinen Anteil am Sondervermögen
+Q Verzichtet die Regierung Sachsen-Anhalts bis zum 30. Juni 2027 förmlich auf ihren Anteil (rund 2,6 Mrd. €) am Sondervermögen Infrastruktur des Bundes?
+C JA, wenn Landesregierung oder Landtag die Mittel bis zum 30. Juni 2027 förmlich ablehnen oder erklären, sie nicht abzurufen.
+#Q10
+T Antrag auf AfD-Verbot vor 2028
+Q Stellen Bundestag, Bundesrat oder Bundesregierung vor dem 1. Januar 2028 beim Bundesverfassungsgericht einen Antrag auf Verbot der AfD?
+C JA, wenn eines der drei Verfassungsorgane vor dem 1. Januar 2028 einen Antrag nach Art. 21 Abs. 4 GG gegen die AfD (Bundespartei) stellt.
+#Q11
+T Markus Braun in erster Instanz verurteilt
+Q Wird der frühere Wirecard-Chef Markus Braun bis zum 31. März 2027 in erster Instanz in mindestens einem Punkt verurteilt?
+C JA, wenn das Landgericht München I Braun bis zum 31. März 2027 in mindestens einem Punkt verurteilt. NEIN bei Freispruch in allen Punkten oder wenn bis dahin kein Urteil fällt.
+#Q12
+T Eisenkot am 30. Juni noch israelischer Ministerpräsident
+Q Ist Gadi Eisenkot am 30. Juni 2027 noch israelischer Ministerpräsident?
+C JA, wenn Eisenkot am 30. Juni 2027 Ministerpräsident ist (auch geschäftsführend).
+#Q13
+T PP führt bis Ende Januar die Regierung in Spanien
+Q Gewinnt bis zum 31. Januar 2027 eine vom Partido Popular geführte Regierung die Investiturabstimmung im spanischen Kongress?
+C JA, wenn ein Kandidat des PP bis zum 31. Januar 2027 eine Investiturabstimmung im Congreso de los Diputados gewinnt.
+#Q14
+T Borussia Dortmund wird Deutscher Meister
+Q Gewinnt Borussia Dortmund die Bundesliga 2026/27?
+C JA, wenn Dortmund die Bundesliga 2026/27 als Erster abschließt.
+#Q15
+T Hertha BSC steigt auf
+Q Steigt Hertha BSC zur Saison 2027/28 in die Bundesliga auf?
+C JA, wenn Hertha direkt oder über die Relegation aufsteigt.
+#Q16
+T Bundesrat lässt die Pflegereform passieren
+Q Billigt der Bundesrat das Pflegeneuordnungsgesetz bis zum 28. Februar 2027, ohne den Vermittlungsausschuss anzurufen?
+C JA, wenn der Bundesrat bis zum 28. Februar 2027 zustimmt (oder das Gesetz passieren lässt), ohne den Vermittlungsausschuss anzurufen.
+#Q17
+T Pflegestrukturkommission legt bis Ende Januar vor
+Q Legt die Pflegestrukturkommission ihr Konzept bis zum 31. Januar 2027 vor?
+C JA, wenn Konzept oder Bericht der Kommission bis zum 31. Januar 2027 veröffentlicht oder förmlich übergeben wird.
+#Q18
+T Sachsen-Anhalt wächst 2027 langsamer als Deutschland
+Q Wächst die Wirtschaft Sachsen-Anhalts 2027 preisbereinigt langsamer als die deutsche?
+C Maßgeblich ist die erste Schätzung für 2027 des Arbeitskreises VGR der Länder: JA, wenn das reale BIP Sachsen-Anhalts schwächer wächst als das deutsche.
+#Q19
+T EU schwächt das CO2-Ziel 2035 für Autos ab
+Q Beschließt die EU bis zum 31. Dezember 2027 förmlich einen Rechtsakt, der das Ziel von 100 % weniger CO2 bei Neuwagen ab 2035 abschwächt?
+C JA, wenn bis zum 31. Dezember 2027 eine Änderung der Verordnung (EU) 2019/631 im Amtsblatt steht, die auch nach 2035 Neuwagen mit CO2-Ausstoß erlaubt.
+#Q20
+T US-Militäreinsatz gegen Kuba vor Neujahr
+Q Führen die USA vor dem 1. Januar 2027 einen Militäreinsatz auf oder gegen kubanisches Gebiet durch?
+C JA, wenn US-Streitkräfte vor dem 1. Januar 2027 auf kubanischem Gebiet (ohne Guantánamo) Angriffe, einen Kommandoeinsatz oder eine Invasion durchführen, bestätigt durch die US-Regierung oder zwei große Agenturen.
+#Q21
+T Schnee im Nordosten am dritten Advent
+Q Schneit es am Sonntag, dem 13. Dezember 2026, in Berlin, Brandenburg oder Mecklenburg-Vorpommern?
+C JA, wenn der DWD am 13. Dezember 2026 an einer Station in Berlin, Brandenburg oder Mecklenburg-Vorpommern Schneefall meldet.
+#Q22
+T Windpark Hohe Wurzel erhält seine Genehmigung
+Q Hat der Windpark Hohe Wurzel im Taunus bis zum 31. Dezember 2027 eine rechtskräftige Genehmigung?
+C JA, wenn die Genehmigung bis zum 31. Dezember 2027 bestandskräftig und nicht mehr anfechtbar ist.
+#Q23
+T Bosch/BSH gibt den Verkauf des Werks Bretten bekannt
+Q Geben Bosch oder BSH bis zum 31. März 2027 den Verkauf des Werks Bretten an einen Käufer bekannt?
+C JA, wenn BSH oder Bosch bis zum 31. März 2027 einen unterzeichneten Vertrag über den Verkauf des Werks Bretten bekannt geben.
+#Q24
+T US-Repräsentantenhaus beschließt vor 2028 ein Impeachment gegen Trump
+Q Beschließt das US-Repräsentantenhaus vor dem 1. Januar 2028 ein Amtsenthebungsverfahren gegen Donald Trump?
+C JA, wenn das Repräsentantenhaus vor dem 1. Januar 2028 mindestens einen Anklagepunkt gegen Trump annimmt.
+#Q25
+T Bitcoin-Schlüssel durch Quanten- oder Kryptoangriff geknackt
+Q Wird bis zum 31. Dezember 2027 ein Bitcoin-Diebstahl über einen geknackten privaten ECDSA-Schlüssel (Quanten- oder kryptoanalytischer Angriff) bestätigt?
+C JA, wenn anerkannte Sicherheitsforscher bis zum 31. Dezember 2027 bestätigen, dass bei einem Bitcoin-Diebstahl ein errechneter und nicht ein durchgesickerter oder gestohlener Schlüssel benutzt wurde.
+#Q26
+T EU einigt sich bis Mitte 2027 auf den Haushalt 2028–2034
+Q Einigen sich die Staats- und Regierungschefs der EU bis zum 30. Juni 2027 politisch auf den Mehrjährigen Finanzrahmen 2028–2034?
+C JA, wenn ein Europäischer Rat bis zum 30. Juni 2027 mit einer politischen Einigung auf den Finanzrahmen 2028–2034 endet.
+#Q27
+T Spritpreisdeckel gilt ab 6. Januar
+Q Gelten bis zum 6. Januar 2027 an deutschen Tankstellen die ersten täglichen Höchstpreise des neuen Spritpreisdeckels?
+C JA, wenn Höchstpreise nach dem Deckel spätestens am 6. Januar 2027 gelten. NEIN, wenn er später startet oder das Gesetz im Bundesrat scheitert.
+#Q28
+T Metsola im Januar als EP-Präsidentin wiedergewählt
+Q Wird Roberta Metsola im Januar 2027 für eine dritte Amtszeit zur Präsidentin des Europäischen Parlaments gewählt?
+C JA, wenn sie die Wahl im Plenum bis zum 31. Januar 2027 gewinnt. Sonst NEIN.
+#Q29
+T OpenAI geht im ersten Halbjahr 2027 an die Börse
+Q Werden Aktien von OpenAI bis zum 30. Juni 2027 an einer Börse gehandelt?
+C JA, wenn OpenAI (oder die Dachgesellschaft) an die Börse geht und der Handel bis zum 30. Juni 2027 beginnt.
+#Q30
+T Bavaria Yachtbau meldet Insolvenz an
+Q Meldet die Bavaria Yachtbau GmbH bis zum 31. März 2027 Insolvenz an?
+C JA, wenn bis zum 31. März 2027 ein Insolvenzantrag gestellt ist (Bekanntmachung des Gerichts oder Mitteilung des Unternehmens).
+#Q31
+T Urbig fehlt Bayern in Hoffenheim
+Q Bleibt Torwart Jonas Urbig am 13. Dezember 2026 beim Spiel des FC Bayern bei der TSG Hoffenheim ohne Einsatz?
+C JA, wenn Urbig in dem Spiel nicht zum Einsatz kommt. NEIN, wenn er spielt.
+#Q32
+T EZB stellt nächste Woche die neuen Banknoten vor
+Q Stellt die EZB zwischen dem 13. und 19. Dezember 2026 die Entwürfe der neuen Euro-Banknoten öffentlich vor?
+C JA, wenn die EZB die neuen Entwürfe in dieser Woche veröffentlicht oder vorstellt.
+#Q33
+T Putin schaltet sich per Video zum G20-Gipfel in Miami
+Q Nimmt Wladimir Putin per Video am G20-Gipfel in Miami (14.–16. Dezember 2026) teil?
+C JA, wenn Putin sich zu mindestens einer Sitzung des Gipfels per Video zuschaltet, bestätigt durch den Kreml, die US-Gastgeber oder Agenturen. NEIN, wenn er nicht teilnimmt oder persönlich kommt.
+#Q34
+T Israel setzt eine staatliche Untersuchung zum 7. Oktober ein
+Q Beschließt die israelische Regierung bis zum 31. Januar 2027 eine staatliche Untersuchungskommission zum 7. Oktober 2023?
+C JA, wenn das israelische Kabinett bis zum 31. Januar 2027 die Einsetzung einer staatlichen Untersuchungskommission zum 7. Oktober 2023 beschließt.
+#Q35
+T Vancouver Whitecaps gewinnen den MLS Cup
+Q Gewinnen die Vancouver Whitecaps das Finale des MLS Cup 2026?
+C JA, wenn Vancouver das Finale 2026 gewinnt (auch nach Verlängerung oder Elfmeterschießen). NEIN, wenn der Gegner gewinnt.
+#Q36
+T 12-Uhr-Regel für Spritpreise endet zum 1. Januar
+Q Endet die Regel, nach der Tankstellen die Preise nur einmal täglich um 12 Uhr erhöhen dürfen (Kraftstoffpreisanpassungsgesetz), spätestens am 1. Januar 2027?
+C JA, wenn die Aufhebung der 12-Uhr-Regel spätestens am 1. Januar 2027 in Kraft tritt. NEIN, wenn sie am 2. Januar 2027 noch gilt.
+#Q37
+T Weihnachts-Waffenruhe in der Ukraine am 24. und 25. Dezember
+Q Tritt eine Waffenruhe zwischen Russland und der Ukraine über die westlichen Weihnachtstage (24.–25. Dezember 2026) in Kraft?
+C JA, wenn bis zum 26. Dezember 2026 sowohl die russische als auch die ukrainische Regierung eine Waffenruhe für in Kraft erklärt haben, die den 24. oder 25. Dezember 2026 umfasst, laut mindestens zwei der Agenturen Reuters, AP, AFP und dpa. Verstöße ändern ein JA nicht. Sonst NEIN.
+#Q38
+T Ein Deutscher gewinnt die Vierschanzentournee
+Q Gewinnt ein deutscher Skispringer die Gesamtwertung der Vierschanzentournee 2026/27?
+C JA, wenn der Gesamtsieger der Vierschanzentournee 2026/27 laut FIS-Ergebnis für Deutschland startet. Sonst NEIN.
+#Q39
+T Landtag von Sachsen-Anhalt stimmt für das Ende der Rundfunkverträge
+Q Nimmt der Landtag von Sachsen-Anhalt bis zum 31. Dezember 2026 den AfD-Antrag zur Kündigung der Rundfunkstaatsverträge an?
+C JA, wenn der Landtag bis zum 31. Dezember 2026 den AfD-Antrag annimmt, die Rundfunk- und Medienstaatsverträge zu kündigen (auch in geänderter Fassung). Die förmliche Kündigung ist nicht nötig. Sonst NEIN.
+#Q40
+T EU-Staaten einigen sich auf eine Linie zu den CO2-Regeln für Autos
+Q Einigen sich die EU-Staaten bis zum 31. Dezember 2026 auf eine Verhandlungsposition des Rates zu den neuen CO2-Vorgaben für Neuwagen?
+C JA, wenn der Rat (Minister oder Botschafter im AStV) bis zum 31. Dezember 2026 eine allgemeine Ausrichtung oder ein Verhandlungsmandat zur Änderung der Verordnung (EU) 2019/631 beschließt. Sonst NEIN.

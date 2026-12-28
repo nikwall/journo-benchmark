@@ -1,4 +1,5 @@
-/* JournalMark: one font (Newsreader), three base colours. Black is what the papers wrote, blue is what we mark.
+/* JournalMark: one font (Newsreader), the three arq colours. Anthracite is what the papers wrote, green is our own voice,
+   crimson is what we mark.
    First part: layout of the components. Second part, from 'newspaper look' on: how they are dressed; it has the last word. */
 /* Newsreader, served with the app (SIL Open Font License, fonts/OFL.txt); a browser loads only the parts it needs */
 @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/newsreader-latin.woff2) format("woff2");
@@ -16,41 +17,43 @@
 
 :root {
   color-scheme: light;
-  --paper: #f1f1ee;        /* newsprint grey */
-  --ink: #171717;          /* what the papers wrote */
-  --pencil: #2349c4;       /* what we mark: wrong articles, the consensus */
+  --paper: #f1f5f0;        /* arq tint, the newsprint of this paper */
+  --ink: #2f3639;          /* arq anthracite: what the papers wrote */
+  --green: #135b49;        /* arq green: our own voice, name, headings, links */
+  --pencil: #bb2649;       /* arq crimson: what we mark, wrong articles and the consensus */
 
   --bg: var(--paper);
   --surface-1: var(--paper);
-  --surface-2: #e8e7e2;
+  --surface-2: #e4ebe2;
   --text-primary: var(--ink);
-  --text-secondary: #53524e;
-  --text-muted: #65645f;
-  --rule: #bfbeb8;
-  --grid: #d9d8d2;
-  --grey-2: #8b8a85;
+  --text-secondary: #4b5552;
+  --text-muted: #5f6966;
+  --rule: #bccabb;
+  --grid: #d7e1d2;
+  --grey-2: #87918d;
   --link: var(--ink);
   --num: var(--ink);
-  --head: var(--ink);
+  --head: var(--green);
   --on-accent: var(--paper);
-  --note-bg: #e8e7e2;
-  --note-ink: #53524e;
+  --note-bg: #e4ebe2;
+  --note-ink: #4b5552;
   --radius: 0px;
   --font: "Newsreader", "Times New Roman", serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --paper: #191918;
-    --ink: #ebeae5;
-    --pencil: #93aaff;
-    --surface-2: #262624;
-    --text-secondary: #b4b3ad;
-    --text-muted: #989791;
-    --rule: #4c4b47;
-    --grid: #343330;
-    --note-bg: #262624;
-    --note-ink: #b4b3ad;
+    --paper: #14201b;
+    --ink: #e6ebe4;
+    --green: #9dc09f;
+    --pencil: #ee7f98;
+    --surface-2: #1e2c26;
+    --text-secondary: #b7c2b8;
+    --text-muted: #9aa69d;
+    --rule: #43534b;
+    --grid: #2b3a33;
+    --note-bg: #1e2c26;
+    --note-ink: #b7c2b8;
   }
 }
 * { box-sizing: border-box; }
@@ -537,3 +540,21 @@ p.small { font-size: 15.5px; line-height: 1.45; }
 .confusion td.diag { outline: 1.5px solid var(--text-primary); outline-offset: -1.5px; }
 @media (max-width: 900px) { .tbl-wrap td.small.muted:last-child { min-width: 300px; } }
 @media (max-width: 700px) { .diffrows .hd { font-size: 12.5px; } }
+
+/* ==================== arq edition: the newspaper in arq's colours ==================== */
+.mast .brand, .mast .brand:hover, h1, h2, h3, th.who, .section.card > h3:first-child, .section.card > .section-head > h3 { color: var(--green); }
+.mast nav { border-top-color: var(--green); border-bottom-color: var(--green); }
+.mast nav a.on { color: var(--green); } .mast nav a:hover, a:hover { color: var(--green); }
+.section, .section.card { border-top-color: var(--green); } .prose > h2.section::before { border-top-color: var(--green); } .foot::before { border-top-color: var(--green); }
+.big { color: var(--green); }
+.tiles { border-color: var(--green); } .seg button.on { color: var(--green); border-bottom-color: var(--green); }
+.icon-btn:hover, .icon-btn[aria-expanded=true], .icon-btn.on, .vnote { color: var(--green); } :focus-visible { outline-color: var(--green); }
+.ear.r { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; text-align: right; }
+.by-arq { display: flex; align-items: center; gap: 10px; color: var(--text-secondary); font-size: 14px; } .by-arq:hover { text-decoration: none; }
+.by-arq img { height: 34px; width: auto; display: block; } .by-arq .neg { display: none; }
+@media (prefers-color-scheme: dark) { .by-arq img { display: none; } .by-arq .neg { display: block; } }
+body:not(.home) .by-arq img { height: 28px; } body:not(.home) .by-arq span { display: none; }
+@media (max-width: 700px) { .by-arq span { display: none; } .by-arq img { height: 28px; } }
+.earrow { display: flex; align-items: baseline; gap: 16px; } .linkbtn { background: none; border: 0; padding: 4px 0; font: inherit; font-size: 14px; color: var(--text-primary); cursor: pointer; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; } .linkbtn:hover { color: var(--green); }
+td.num, td.val { white-space: nowrap; }
+@media (max-width: 640px) { .chip:not(.rule):not(.lite) { white-space: normal; } }
