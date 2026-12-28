@@ -34,8 +34,10 @@ function applyLang() {
   document.documentElement.lang = LANG;
   document.querySelectorAll('[data-t]').forEach(el => { el.textContent = $t(el.dataset.t); });
   const b = document.getElementById('lang');
-  b.textContent = LANG === 'de' ? 'English' : 'Deutsch';
+  b.innerHTML = LANG === 'de' ? '<span class="wide">English</span><span class="nar" aria-hidden="true">EN</span>' : '<span class="wide">Deutsch</span><span class="nar" aria-hidden="true">DE</span>';
+  b.setAttribute('aria-label', LANG === 'de' ? 'English' : 'Deutsch');
   b.lang = LANG === 'de' ? 'en' : 'de';
+  document.getElementById('nav').setAttribute('aria-label', $t('Sections'));
 }
 applyLang();
 document.getElementById('lang').onclick = () => {
@@ -206,7 +208,7 @@ function scoreRows(kind, beat, v = V()) {
    Marks that would overlap stack upwards and downwards in lanes; overlap is judged for an assumed
    strip width (minW), so on wider screens stacking is conservative. */
 const SPAD = 12, MK = 18;
-const xCss = p => `${$t`calc(${SPAD}px + ${(+p).toFixed(4)} * (100% - ${2 * SPAD}px))`}`;
+const xCss = p => `${`calc(${SPAD}px + ${(+p).toFixed(4)} * (100% - ${2 * SPAD}px))`}`;
 function strip(points, cons, { minW = 420 } = {}) {
   const step = MK + 2, near = q => (MK + 1 + (q.n > 1 ? 16 : 0)) / (minW - 2 * SPAD);
   const order = k => (k === 0 ? 0 : k % 2 ? -(k + 1) / 2 : k / 2);
@@ -320,14 +322,14 @@ function rangeBar(s) {
 }
 function questionRow(q, withStatus) {
   const s = standing(q.id), o = outcomeOf(q.id);
-  return `<tr><td class="qt"><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small">${esc(BEATS[q.beat])}</div></td>
+  return `<tr><td class="qt"><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small">${esc(BEATS[q.beat])}<span class="nar"> · ${$t`closes ${fmtD(q.closes, false)}`}</span></div></td>
     <td class="logos wide">${OIDS.filter(x => x in s.outlets).map(x => logo(x)).join('')}</td>
     <td class="wide rgc">${rangeBar(s)}</td>
     <td class="r num val">${pct(s.consensus)}</td>
-    <td class="r num nowrap">${fmtD(q.closes, false)}</td>
+    <td class="r num nowrap wide">${fmtD(q.closes, false)}</td>
     ${withStatus ? `<td class="r">${o == null ? $t('<span class="status-open">open</span>') : `<span class="status-res">${o ? $t('YES') : $t('NO')}</span>${isLocal(q.id) ? $t(' <span class="tag-local">local</span>') : ''}`}</td>` : ''}</tr>`;
 }
-const questionTable = qs => { const st = qs.some(q => outcomeOf(q.id) != null); return `<div class="tbl-wrap"><table><thead><tr><th>${$t`Question`}</th><th class="wide">${$t`Outlets`}</th><th class="wide rgc"><span class="rgh"><span>0 %</span><span>100 %</span></span></th><th class="r">${$t`Consensus`}</th><th class="r">${$t`Closes`}</th>${st ? $t('<th class="r">Outcome</th>') : ''}</tr></thead><tbody>${qs.map(q => questionRow(q, st)).join('') || $t('<tr><td colspan="6" class="muted">None.</td></tr>')}</tbody></table></div>`; };
+const questionTable = qs => { const st = qs.some(q => outcomeOf(q.id) != null); return `<div class="tbl-wrap"><table><thead><tr><th>${$t`Question`}</th><th class="wide">${$t`Outlets`}</th><th class="wide rgc"><span class="rgh"><span>0 %</span><span>100 %</span></span></th><th class="r">${$t`Consensus`}</th><th class="r wide">${$t`Closes`}</th>${st ? $t('<th class="r">Outcome</th>') : ''}</tr></thead><tbody>${qs.map(q => questionRow(q, st)).join('') || $t('<tr><td colspan="6" class="muted">None.</td></tr>')}</tbody></table></div>`; };
 
 function agreementChart(qs) {
   const rows = qs.map(q => {
@@ -504,20 +506,20 @@ function bindQuestions() {
 function readingsTable(fs) {
   return `<div class="tbl-wrap"><table class="readings"><thead><tr><th>${$t`Outlet · byline`}</th><th>${$t`Article · the statement coded (our paraphrase)`}</th><th>${$t`Rule · cue`}</th><th>${$t`Level`}</th><th class="r">${$t`P(YES)`}</th>${SECOND ? $t('<th data-tip="An independent coder who saw the article with outlet and bylines masked">Second coder, blind</th>') : ''}</tr></thead><tbody>${fs.map(f => {
     const a = A[f.article], dropped = !counts(f), F1 = { ...V(), coder: 'first' };
-    return `<tr class="${dropped ? 'dropped' : ''}"><td>${outletLink(f.outlet)}<div class="small">${bylineLinks(f)}</div><div class="muted small nowrap">${fmtD(f.date)}</div></td>
-      <td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a> ${accessChip(a, true)}<div class="evidence">${esc(f.evidence)}</div>${f.flag ? `<div class="flag">⚑ ${esc(f.flag)}</div>` : ''}</td>
-      <td>${ruleChip(f)}${f.cue ? `<div class="cueword">„${esc(f.cue)}“</div>` : ''}<div class="chips">${flagChips(f)}</div></td>
-      <td>${ladder(f.level)}</td>
-      <td class="r num"><b class="val">${pct(pAt(f, F1))}</b>${f.p_free != null ? `<div class="muted small nowrap" data-tip="${$t`Round 1 used free estimates; the codebook replaced them`}">${$t`round 1: ${f.p_free} %`}</div>` : ''}${dropped ? `<div class="muted small">${$t`left out (${f.second && state.coder === 'second' && f.second.level == null ? $t('second coder: no statement') : $t('strict')})`}</div>` : ''}</td>${SECOND ? secondCell(f) : ''}</tr>`;
+    return `<tr class="${dropped ? 'dropped' : ''}"><td class="c-main">${outletLink(f.outlet)}<div class="small">${bylineLinks(f)}</div><div class="muted small nowrap">${fmtD(f.date)}</div></td>
+      <td class="c-full"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a> ${accessChip(a, true)}<div class="evidence">${esc(f.evidence)}</div>${f.flag ? `<div class="flag">⚑ ${esc(f.flag)}</div>` : ''}</td>
+      <td class="c-rule">${ruleChip(f)}${f.cue ? `<div class="cueword">„${esc(f.cue)}“</div>` : ''}<div class="chips">${flagChips(f)}</div></td>
+      <td class="c-lvl">${ladder(f.level)}</td>
+      <td class="r num c-num"><b class="val">${pct(pAt(f, F1))}</b>${f.p_free != null ? `<div class="muted small nowrap" data-tip="${$t`Round 1 used free estimates; the codebook replaced them`}">${$t`round 1: ${f.p_free} %`}</div>` : ''}${dropped ? `<div class="muted small">${$t`left out (${f.second && state.coder === 'second' && f.second.level == null ? $t('second coder: no statement') : $t('strict')})`}</div>` : ''}</td>${SECOND ? secondCell(f) : ''}</tr>`;
   }).join('')}</tbody></table></div>`;
 }
 
 function secondCell(f) {
   const c = f.second;
-  if (!c) return '<td class="muted">—</td>';
+  if (!c) return '<td class="muted c-2nd none">—</td>';
   const v2 = { ...V(), coder: 'second' }, d = c.level == null ? null : f.level - c.level;
   const off = c.level == null || Math.abs(d) >= 2;
-  return `<td class="second${off ? ' off' : ''}">${codeChip(c.rule)}${c.level != null ? ` ${ladder(c.level)} <b class="val num nowrap">${pct(pAt(f, v2))}</b>` : ''}
+  return `<td class="second c-2nd${off ? ' off' : ''}"><span class="nar muted small">${$t`Second coder, blind:`} </span>${codeChip(c.rule)}${c.level != null ? ` ${ladder(c.level)} <b class="val num nowrap">${pct(pAt(f, v2))}</b>` : ''}
     ${c.adjust.length ? `<div class="chips">${c.adjust.map(x => `<span class="chip lite">${x}</span>`).join(' ')}</div>` : ''}
     ${d !== 0 && c.statement ? `<div class="muted small" style="margin-top:4px">${esc(c.statement)}</div>` : ''}${c.flag ? `<div class="flag">⚑ ${esc(c.flag)}</div>` : ''}</td>`;
 }
@@ -590,8 +592,8 @@ function pageQuestion(qid) {
   <section class="section card">
     <div class="section-head"><h3>${$t`How the probabilities were derived`}</h3>${$t`<a href="#/method" class="small">Codebook →</a>`}</div>
     ${LANG === 'de' && q.derivation && !GERMAN.has(q.derivation) ? '<p class="sub">Unsere Notizen zu den Artikeln gibt es bisher nur auf Englisch.</p>' : ''}<p class="derivation">${esc(q.derivation)}</p>
-    ${readingsTable(all)}
-    <p class="sub" style="margin-top:8px">${$t`The level is computed from the rule and the adjustments by the build script; the probability follows from the level on the fixed scale. Hover a chip for its definition.`}</p>
+    ${readingsTable(all.slice().reverse())}
+    <p class="sub" style="margin-top:8px">${$t`The level is computed from the rule and the adjustments by the build script; the probability follows from the level on the fixed scale. Point at a label or tap it for its definition.`}</p>
     ${ex.length ? `<h3 style="margin-top:14px">${$t`Articles considered and not coded`}</h3><ul class="list">${ex.map(x => `<li>${outletLink(x.outlet)} <a href="${esc(A[x.article].url)}" target="_blank" rel="noopener">${esc(A[x.article].title)}</a><div class="meta">${esc(x.reason)}</div></li>`).join('')}</ul>` : ''}
   </section>
   <section class="section card">
@@ -609,11 +611,11 @@ function forecastTable(fs, { showOutlet = true, showByline = true } = {}) {
   const rows = fs.slice().sort(byDate).reverse().map(f => {
     const q = Q[f.q], a = A[f.article], s = standing(f.q), o = outcomeOf(f.q);
     const sc = o == null || pAt(f) == null ? null : absScore(pAt(f), o);
-    return `<tr class="${counts(f) ? '' : 'dropped'}"><td><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></div></td>
-      ${showOutlet ? `<td>${outletLink(f.outlet)}</td>` : ''}${showByline ? `<td>${bylineLinks(f)}</td>` : ''}
-      <td class="num nowrap">${fmtD(f.date)}</td><td>${ruleChip(f)}</td>
-      <td class="r num"><b class="val">${pct(pAt(f))}</b></td><td class="r num">${s.nOut > 1 ? pct(s.consensus) : '<span class="muted">—</span>'}</td>
-      ${!st ? '' : `<td class="nowrap">${o == null ? $t('<span class="status-open">open</span>') : `<span class="status-res">${$t`${o ? $t('YES') : $t('NO')}</span> <span class="muted num">${scoreTxt(sc)} points</span>`}`}</td>`}</tr>`;
+    return `<tr class="${counts(f) ? '' : 'dropped'}"><td class="c-main"><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></div></td>
+      ${showOutlet ? `<td class="c-meta">${outletLink(f.outlet)}</td>` : ''}${showByline ? `<td class="c-meta">${bylineLinks(f)}</td>` : ''}
+      <td class="num nowrap c-meta">${fmtD(f.date)}</td><td class="c-meta">${ruleChip(f)}</td>
+      <td class="r num c-num"><b class="val">${pct(pAt(f))}</b></td><td class="r num c-meta"><span class="nar">${$t`Consensus`} </span>${s.nOut > 1 ? pct(s.consensus) : '<span class="muted">—</span>'}</td>
+      ${!st ? '' : `<td class="nowrap c-meta">${o == null ? $t('<span class="status-open">open</span>') : `<span class="status-res">${$t`${o ? $t('YES') : $t('NO')}</span> <span class="muted num">${scoreTxt(sc)} points</span>`}`}</td>`}</tr>`;
   }).join('');
   return `<div class="tbl-wrap"><table class="flist"><thead><tr><th>${$t`Question · article`}</th>${showOutlet ? $t('<th>Outlet</th>') : ''}${showByline ? $t('<th>Byline</th>') : ''}<th>${$t`Published`}</th><th>${$t`Rule`}</th><th class="r">${$t`P(YES)`}</th><th class="r">${$t`Consensus`}</th>${st ? $t('<th>Outcome</th>') : ''}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
@@ -701,23 +703,23 @@ function pageScan() {
   const sumRows = OIDS.map(o => {
     const L = inLog(o), fa = new Set(F.filter(f => f.outlet === o).map(f => f.article)).size;
     const c = k => L.filter(a => a.access === k).length;
-    return `<tr><td>${outletLink(o)}</td><td class="r num">${OUT[o].round}</td><td class="r num">${st[o].links_found}</td><td class="r num">${st[o].fetched}</td><td class="r num">${L.length}</td><td class="r num">${c($t('free'))}</td><td class="r num">${c('paid')}</td><td class="r num">${c('teaser')}</td><td class="r num">${c('unknown')}</td><td class="r num val">${fa}</td><td class="small muted">${esc(OUT[o].access)}</td></tr>`;
+    return `<tr><td>${outletLink(o)}</td><td class="r num wide">${OUT[o].round}</td><td class="r num">${st[o].links_found}</td><td class="r num">${st[o].fetched}</td><td class="r num wide">${L.length}</td><td class="r num wide">${c('free')}</td><td class="r num wide">${c('paid')}</td><td class="r num wide">${c('teaser')}</td><td class="r num wide">${c('unknown')}</td><td class="r num val">${fa}</td><td class="small muted wide">${esc(OUT[o].access)}</td></tr>`;
   }).join('');
   const t = state.scanText.trim().toLowerCase();
   const arts = JB.articles.filter(a => (!state.scanOutlet || a.outlet === state.scanOutlet) && (!state.scanAccess || a.access === state.scanAccess) && (!state.scanOnly || a.forecasts) && (!t || (a.title + ' ' + a.authors.join(' ')).toLowerCase().includes(t)))
     .sort((a, b) => (a.date < b.date ? 1 : -1));
   const opt = (v, cur, label) => `<option value="${v}" ${cur === v ? 'selected' : ''}>${esc(label)}</option>`;
-  const rows = arts.slice(0, 600).map(a => `<tr><td class="num nowrap">${fmtD(a.date)}</td><td>${logo(a.outlet)}</td><td>${accessChip(a)}</td><td class="small">${esc(a.authors.join(', '))}</td><td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></td><td class="r num">${a.forecasts ? `<b class="val">${a.forecasts}</b>` : ''}</td></tr>`).join('');
+  const rows = arts.slice(0, 600).map(a => `<tr><td class="num nowrap c-meta">${fmtD(a.date)}</td><td class="c-meta">${logo(a.outlet)}<span class="nar"> ${esc(OUT[a.outlet].short)}</span></td><td class="c-meta">${accessChip(a)}</td><td class="small c-meta${a.forecasts ? '' : ' last'}">${esc(a.authors.join(', '))}</td><td class="c-full"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></td><td class="r num c-meta last">${a.forecasts ? `<b class="val">${a.forecasts}</b><span class="nar"> ${a.forecasts === 1 ? $t('forecast') : $t('forecasts')}</span>` : ''}</td></tr>`).join('');
   return `<h1>${$t`Scan log`}</h1>
   <p class="sub">${$t`What was read on 12 Dec 2026: round 1 at about 20:40 CET, round 2 at about 21:30 CET. Only openly visible text is used: the full text of free articles, and headline plus teaser of paywalled or blocked ones. The log lists metadata only; times are Berlin time.${liveNote()} Daily runs add to this log only the articles they read for coding.`}</p>
-  <div class="card tbl-wrap"><table><thead><tr><th>${$t`Outlet`}</th><th class="r">${$t`Round`}</th><th class="r">${$t`Links`}</th><th class="r">${$t`Read`}</th><th class="r">${$t`In log 9–12 Dec`}</th><th class="r">${$t`Free`}</th><th class="r">${$t`Paywalled`}</th><th class="r">${$t`Teaser only`}</th><th class="r">${$t`Not flagged`}</th><th class="r">${$t`Forecast articles`}</th><th>${$t`Access`}</th></tr></thead><tbody>${sumRows}</tbody></table></div>
+  <div class="card tbl-wrap"><table><thead><tr><th>${$t`Outlet`}</th><th class="r wide">${$t`Round`}</th><th class="r">${$t`Links`}</th><th class="r">${$t`Read`}</th><th class="r wide">${$t`In log 9–12 Dec`}</th><th class="r wide">${$t`Free`}</th><th class="r wide">${$t`Paywalled`}</th><th class="r wide">${$t`Teaser only`}</th><th class="r wide">${$t`Not flagged`}</th><th class="r">${$t`Forecast articles`}</th><th class="wide">${$t`Access`}</th></tr></thead><tbody>${sumRows}</tbody></table></div>
   <section class="section">
     <div class="controls" style="margin-bottom:10px">
       <label>${$t`Outlet`} <select id="sOutlet">${opt('', state.scanOutlet, $t('All'))}${OIDS.map(o => opt(o, state.scanOutlet, OUT[o].short)).join('')}</select></label>
       <label>${$t`Access`} <select id="sAccess">${opt('', state.scanAccess, $t('All'))}${opt('free', state.scanAccess, $t('Free'))}${opt('paid', state.scanAccess, $t('Paywalled'))}${opt('teaser', state.scanAccess, $t('Teaser only'))}${opt('unknown', state.scanAccess, $t('Not flagged'))}</select></label>
       <label><input type="checkbox" id="sOnly" ${state.scanOnly ? 'checked' : ''}> ${$t`forecast articles only`}</label>
       <input type="search" id="sText" placeholder="${$t`Search title or author`}" value="${esc(state.scanText)}">
-      ${$t`<span class="muted small">${arts.length} articles${arts.length > 600 ? $t(', first 600 shown') : ''}</span>`}
+      ${$t`<span class="muted small">${big(arts.length)} articles${arts.length > 600 ? $t(', first 600 shown') : ''}</span>`}
     </div>
     <div class="card tbl-wrap"><table class="scanlist"><thead><tr><th>${$t`Published`}</th><th></th><th>${$t`Access`}</th><th>${$t`Byline`}</th><th>${$t`Title`}</th><th class="r">${$t`Forecasts`}</th></tr></thead><tbody>${rows}</tbody></table></div>
   </section>`;
@@ -900,7 +902,7 @@ function secondSection() {
   const L = CB.levels, maxc = Math.max(...Object.values(S.confusion));
   const conf = `<table class="confusion"><thead><tr><th>${$t`First ↓ · Second →`}</th>${L.map(l => `<th class="r">${lvTxt(l)}</th>`).join('')}</tr></thead><tbody>${L.map(x => `<tr><th>${lvTxt(x)}</th>${L.map(y => {
     const c = S.confusion[`${x}|${y}`];
-    return `<td class="r num${x === y ? ' diag' : ''}" style="${c ? `${$t`background:color-mix(in srgb, var(--ink) ${Math.round(8 + 62 * c / maxc)}%, transparent);${c / maxc > 0.5 ? 'color:#fff;' : ''}`}` : ''}">${c || ''}</td>`;
+    return `<td class="r num${x === y ? ' diag' : ''}" style="${c ? `${`background:color-mix(in srgb, var(--ink) ${Math.round(8 + 62 * c / maxc)}%, transparent);${c / maxc > 0.5 ? 'color:#fff;' : ''}`}` : ''}">${c || ''}</td>`;
   }).join('')}</tr>`).join('')}</tbody></table>`;
   const grpTable = (title, g, label) => `<table><thead><tr><th>${title}</th><th class="r">n</th><th class="r">${$t`Same level`}</th><th class="r">${$t`Mean first − second`}</th></tr></thead><tbody>${Object.entries(g).map(([k, v]) => `<tr><td>${esc(label[k] || k)}</td><td class="r num">${v.n}</td><td class="r num">${Math.round(v.exact * 100)} %</td><td class="r num val">${sgn(v.mean)}</td></tr>`).join('')}</tbody></table>`;
   const FB = Object.fromEntries(F.map(f => [f.id, f]));
@@ -937,7 +939,7 @@ function secondSection() {
         <div style="height:12px"></div>${grpTable($t('First coder\'s rule class'), S.by_class, { cue: $t('Cue word (C)'), pattern: $t('Fact pattern (P)') })}</div>
     </div>
     ${dis.length ? `<h3 style="margin-top:16px">${$t`Largest disagreements: two levels or more, or no statement found (${dis.length})`}</h3>
-    <div class="tbl-wrap"><table class="readings"><thead><tr><th>${$t`Question · outlet`}</th><th>${$t`First coder`}</th><th>${$t`Second coder, blind`}</th></tr></thead><tbody>${disRows}</tbody></table></div>` : ''}
+    <div class="tbl-wrap"><table class="pairs"><thead><tr><th>${$t`Question · outlet`}</th><th>${$t`First coder`}</th><th>${$t`Second coder, blind`}</th></tr></thead><tbody>${disRows}</tbody></table></div>` : ''}
   </section>`;
 }
 
@@ -1058,7 +1060,7 @@ function render() {
   document.body.classList.toggle('home', !route);   // full nameplate on the front page only
   document.querySelectorAll('#nav a').forEach(a => {
     const t = a.getAttribute('href').replace(/^#\/?/, '');
-    const map = { q: $t('questions'), o: 'outlets', j: 'journalists', b: 'beats' };
+    const map = { q: 'questions', o: 'outlets', j: 'journalists', b: 'beats' };
     const on = t === (map[route] || route);
     a.classList.toggle('on', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -1081,20 +1083,79 @@ function render() {
   }
   view.innerHTML = html;
   bind();
+  foldLists(); fitTables();
   view.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.classList.contains('on')));
   const back = fk && view.querySelector(fk);
   if (back) back.focus({ preventScroll: true });
 }
-/* the side note closes on Escape and on a click elsewhere */
-const note = document.getElementById('note');
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && note.open) { note.open = false; note.querySelector('summary').focus(); } });
-document.addEventListener('click', e => { if (note.open && !note.contains(e.target)) note.open = false; });
-let lastRoute = '';
+/* ---------- phones ---------- */
+/* Long lists start short; the rows carry a class that only the phone layout hides. */
+function foldLists() {
+  view.querySelectorAll('.tbl-wrap > table, .list.cols').forEach(el => {
+    const items = [...(el.tBodies ? el.tBodies[0].rows : el.children)], n = el.matches('.readings, .flist, .pairs') ? 8 : el.matches('.cols') ? 10 : 30;
+    if (items.length <= n + 3) return;
+    items.slice(n).forEach(x => x.classList.add('more'));
+    const b = document.createElement('button');
+    b.className = 'btn showall';
+    b.textContent = $t`Show all ${items.length}`;
+    b.onclick = () => { items.forEach(x => x.classList.remove('more')); b.remove(); };
+    (el.closest('.tbl-wrap') || el).after(b);
+  });
+}
+/* A table too wide for the phone turns into entries, each value beside the name of its column. */
+function columnNames(t) {
+  const grid = [];
+  [...t.tHead.rows].forEach((tr, y) => {
+    let x = 0;
+    [...tr.cells].forEach(c => {
+      while (grid[y] && grid[y][x] != null) x++;
+      for (let i = 0; i < c.rowSpan; i++) for (let k = 0; k < c.colSpan; k++) (grid[y + i] = grid[y + i] || [])[x + k] = i ? '' : c.textContent.trim();
+      x += c.colSpan;
+    });
+  });
+  return (grid[0] || []).map((_, x) => grid.map(r => r[x]).filter(Boolean).join(' · '));
+}
+function fitTables() {
+  view.querySelectorAll('.tbl-wrap > table').forEach(t => {
+    if (!t.tHead || t.matches('.readings, .flist, .scanlist')) return;
+    t.classList.remove('stack');
+    if (window.innerWidth > 700 || t.scrollWidth <= t.parentNode.clientWidth + 1) return;
+    if (!t.dataset.named) {
+      const names = columnNames(t);
+      [...t.tBodies].forEach(b => [...b.rows].forEach(r => [...r.cells].forEach((c, i) => { c.dataset.h = names[i] || ''; c.classList.toggle('long', !c.matches('.r, .num') && c.textContent.trim().length > 24); })));
+      t.dataset.named = '1';
+    }
+    t.classList.add('stack');
+  });
+}
+let lastWidth = window.innerWidth;
+window.addEventListener('resize', () => { if (window.innerWidth !== lastWidth) { lastWidth = window.innerWidth; fitTables(); } });
+
+/* ---------- menu and side note: both close on Escape, on a choice and on a tap elsewhere ---------- */
+const note = document.getElementById('note'), menu = document.getElementById('menu'), menuBtn = document.getElementById('menuBtn');
+const openMenu = on => { menu.hidden = !on; menuBtn.setAttribute('aria-expanded', String(on)); if (on) note.open = false; };
+menuBtn.onclick = () => openMenu(menu.hidden);
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  if (!menu.hidden) { openMenu(false); menuBtn.focus(); }
+  if (note.open) { note.open = false; note.querySelector('summary').focus(); }
+});
+document.addEventListener('click', e => {
+  if (note.open && !note.contains(e.target)) note.open = false;
+  if (!menu.hidden && !menuBtn.contains(e.target) && (!menu.contains(e.target) || e.target.closest('a'))) openMenu(false);
+});
+
+/* ---------- moving between pages: a link starts at the top, the back button returns to the same place ---------- */
+const places = {};
+let here = location.hash, viaLink = false;
+if (window.history && window.history.scrollRestoration) window.history.scrollRestoration = 'manual';
+window.addEventListener('scroll', () => { if (location.hash === here) places[here] = window.scrollY; }, { passive: true });
+document.addEventListener('click', e => { if (e.target.closest && e.target.closest('a[href^="#"]')) viaLink = true; }, true);
 window.addEventListener('hashchange', () => {
   render();
-  const r = location.hash.split('/')[1] || '';
-  if (r !== lastRoute) window.scrollTo(0, 0);
-  lastRoute = r;
+  here = location.hash;
+  window.scrollTo(0, viaLink ? 0 : places[here] || 0);
+  viaLink = false;
 });
 
 /* ---------- tooltip ---------- */
@@ -1115,5 +1176,12 @@ document.addEventListener('focusin', e => {
   if (el) { const b = el.getBoundingClientRect(); showTip(el, b.left + b.width / 2, b.bottom); }
 });
 document.addEventListener('focusout', () => { tip.hidden = true; });
+/* fingers have no hover: a tap on an explained label shows its text, the next tap or scrolling hides it */
+document.addEventListener('pointerup', e => {
+  if (e.pointerType !== 'touch') return;
+  const el = e.target.closest && !e.target.closest('a, button, select, input, summary') && e.target.closest('[data-tip]');
+  if (el) showTip(el, e.clientX, e.clientY); else tip.hidden = true;
+});
+window.addEventListener('scroll', () => { tip.hidden = true; }, { passive: true });
 
 render();

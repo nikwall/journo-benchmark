@@ -4,17 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JournalMark</title>
-<meta name="claude:search" content="A pilot benchmark of how well German news outlets and journalists inform readers about what lies ahead. Forecasts implied by articles are coded with a published codebook and will be scored with a log score as questions resolve. Pages for questions, outlets, journalists and beats, a scan log, the method and bias checks with a blind second coder. Similar to a forecasting leaderboard or a media track-record tracker.">
+<meta name="description" content="JournalMark liest aus Artikeln von zehn deutschen Medien, wie wahrscheinlich ein Ereignis klingt, und bewertet die Prognosen, sobald der Ausgang feststeht. Pilotausgabe.">
+<meta property="og:title" content="JournalMark">
+<meta property="og:description" content="Wer sagt den Lesern, was kommt? Prognosen in zehn deutschen Medien, bewertet, sobald der Ausgang feststeht.">
+<meta name="theme-color" content="#f1f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14201b" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=48">
+<link rel="stylesheet" href="styles.css?v=49">
 </head>
 <body>
 <script>document.body.classList.toggle('home', !location.hash.replace(/^#\/?/, ''))</script>
-<header class="mast"><div class="wrap"><div class="plate">
-  <div class="ear l"><b id="today"></b><span data-t="Forecasts in ten German news outlets, scored once the outcome is known">Prognosen in zehn deutschen Medien, bewertet, sobald der Ausgang feststeht</span></div>
-  <div class="name"><a class="brand" href="#/">JournalMark</a><h1 class="motto" data-t="Who tells readers what lies ahead?">Wer sagt den Lesern, was kommt?</h1></div>
-  <div class="ear r"><a class="by-arq" href="https://www.arqdecisions.com/"><span data-t="A project by">Ein Projekt von</span><img src="arq/arq_logo.png" alt="arq decisions"><img class="neg" src="arq/arq_logo_negativ.png" alt=""></a><div class="earrow"><details class="note" id="note"><summary><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 7v4.4M8 4.4v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span id="noteSum">Pilot</span></summary><div id="pilot"></div></details><button id="lang" class="linkbtn" lang="en">English</button></div></div></div>
-  <nav id="nav" aria-label="Bereiche">
+<header class="bar"><div class="wrap">
+  <div class="menuwrap"><button id="menuBtn" class="barbtn" aria-expanded="false" aria-controls="menu"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M1 2h20M1 8h20M1 14h20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span data-t="Menu">Menü</span></button>
+    <div id="menu" class="menu" hidden><nav id="nav">
       <a href="#/" data-t="Overview">Überblick</a>
       <a href="#/questions" data-t="Questions">Fragen</a>
       <a href="#/outlets" data-t="Outlets">Medien</a>
@@ -24,13 +26,20 @@
       <a href="#/scan" data-t="Scan log">Leseprotokoll</a>
       <a href="#/method" data-t="Method">Methode</a>
       <a href="#/checks" data-t="Bias checks">Prüfungen</a>
-    </nav></div></header>
+    </nav></div></div>
+  <a class="brand" href="#/">JournalMark</a>
+  <div class="barend"><a class="by-arq" href="https://www.arqdecisions.com/"><span data-t="A project by">Ein Projekt von</span><img src="arq/arq_logo.png" alt="arq decisions" width="68" height="34"><img class="neg" src="arq/arq_logo_negativ.png" alt="" width="68" height="34"></a><button id="lang" class="barbtn" lang="en">English</button></div>
+</div></header>
+<div class="wrap dateline">
+  <h1 class="motto" data-t="Who tells readers what lies ahead?">Wer sagt den Lesern, was kommt?</h1>
+  <div class="dl"><span id="today"></span><span class="wide" data-t="Forecasts in ten German news outlets, scored once the outcome is known">Prognosen in zehn deutschen Medien, bewertet, sobald der Ausgang feststeht</span><details class="note" id="note"><summary><span id="noteSum">Pilotausgabe</span></summary><div id="pilot"></div></details></div>
+</div>
 <main class="wrap" id="view"></main>
-<footer class="wrap foot" data-t="Pilot build: scans of 12 Dec 2026, daily updates since 13 Dec 2026. Forecasts are readings of article text under a published codebook, made by a language model; they are not statements by the outlets or journalists. Article titles link to the outlets' own pages; logos belong to the outlets and only identify them.">Pilotausgabe: erste Lesung am 12. Dezember 2026, seit dem 13. Dezember täglich ergänzt. Ein Sprachmodell liest die Prognosen nach einem veröffentlichten Codebuch aus den Artikeln heraus; es sind keine Aussagen der Medien oder Journalisten. Die Artikeltitel führen zu den Seiten der Medien; die Logos gehören den Medien und dienen nur der Zuordnung.</footer>
+<footer class="wrap foot"><p data-t="Pilot build: scans of 12 Dec 2026, daily updates since 13 Dec 2026. Forecasts are readings of article text under a published codebook, made by a language model; they are not statements by the outlets or journalists. Article titles link to the outlets' own pages; logos belong to the outlets and only identify them.">Pilotausgabe: erste Lesung am 12. Dezember 2026, seit dem 13. Dezember täglich ergänzt. Ein Sprachmodell liest die Prognosen nach einem veröffentlichten Codebuch aus den Artikeln heraus; es sind keine Aussagen der Medien oder Journalisten. Die Artikeltitel führen zu den Seiten der Medien; die Logos gehören den Medien und dienen nur der Zuordnung.</p><a class="by-arq" href="https://www.arqdecisions.com/"><span data-t="A project by">Ein Projekt von</span><img src="arq/arq_logo.png" alt="arq decisions" width="68" height="34"><img class="neg" src="arq/arq_logo_negativ.png" alt="" width="68" height="34"></a></footer>
 <div id="tip" class="tip" role="tooltip" hidden></div>
-<script src="data.js?v=48"></script>
-<script src="de.js?v=48"></script>
-<script src="data_de.js?v=48"></script>
-<script src="app.js?v=48"></script>
+<script src="data.js?v=49"></script>
+<script src="de.js?v=49"></script>
+<script src="data_de.js?v=49"></script>
+<script src="app.js?v=49"></script>
 </body>
 </html>

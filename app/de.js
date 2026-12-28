@@ -13,6 +13,7 @@ window.JB_DE = {
   "Pilot build: scans of 12 Dec 2026, daily updates since 13 Dec 2026. Forecasts are readings of article text under a published codebook, made by a language model; they are not statements by the outlets or journalists. Article titles link to the outlets' own pages; logos belong to the outlets and only identify them.":
     'Pilotausgabe: erste Lesung am 12. Dezember 2026, seit dem 13. Dezember täglich ergänzt. Ein Sprachmodell liest die Prognosen nach einem veröffentlichten Codebuch aus den Artikeln heraus; es sind keine Aussagen der Medien oder Journalisten. Die Artikeltitel führen zu den Seiten der Medien; die Logos gehören den Medien und dienen nur der Zuordnung.',
   'Pilot edition': 'Pilotausgabe',
+  'Menu': 'Menü', 'closes {0}': 'Frist {0}', 'forecast': 'Prognose', 'Sections': 'Bereiche', 'Show all {0}': 'Alle {0} zeigen', 'Second coder, blind:': 'Zweitcodierer, blind:',
   'A language model reads each probability from article text with a fixed <a href="#/method">codebook</a>. It is not a statement by the outlet or journalist. ':
     'Ein Sprachmodell liest jede Wahrscheinlichkeit nach einem festen <a href="#/method">Codebuch</a> aus dem Artikeltext. Sie ist keine Aussage des Mediums oder der Journalisten. ',
   'With so few questions resolved, scores test the measurement; they are not evidence about outlets.{0}': 'Bei so wenigen entschiedenen Fragen prüfen die Punkte das Messverfahren. Über die Qualität der Medien sagen sie nichts.{0}',
@@ -121,8 +122,8 @@ window.JB_DE = {
   'Try an outcome': 'Einen Ausgang ausprobieren', 'Sets the outcome only in this browser, to see the scores it would give.': 'Setzt den Ausgang nur in diesem Browser und zeigt, welche Punkte er brächte.',
   '<button class="btn" data-res="clear">Clear</button>': '<button class="btn" data-res="clear">Zurücksetzen</button>',
   'How the probabilities were derived': 'Wie die Wahrscheinlichkeiten entstanden', '<a href="#/method" class="small">Codebook →</a>': '<a href="#/method" class="small">Codebuch →</a>',
-  'The level is computed from the rule and the adjustments by the build script; the probability follows from the level on the fixed scale. Hover a chip for its definition.':
-    'Die Stufe wird aus Regel und Abzügen berechnet, die Wahrscheinlichkeit folgt aus der Stufe auf der festen Skala. Wer mit der Maus auf eine Angabe zeigt, sieht ihre Erklärung.',
+  'The level is computed from the rule and the adjustments by the build script; the probability follows from the level on the fixed scale. Point at a label or tap it for its definition.':
+    'Die Stufe wird aus Regel und Abzügen berechnet, die Wahrscheinlichkeit folgt aus der Stufe auf der festen Skala. Wer auf eine Angabe zeigt oder tippt, sieht ihre Erklärung.',
   'Articles considered and not coded': 'Geprüfte, aber nicht eingestufte Artikel', 'Points at stake': 'Was auf dem Spiel steht', 'Scenario: what each would score under either outcome': 'Was jeder bei JA und bei NEIN bekäme', 'Realised scores in bold': 'Erreichte Punkte fett',
   'Forecaster': 'Wer', 'If YES': 'Bei JA', 'If NO': 'Bei NEIN', 'rel.': 'rel.',
   'Score = 100 × (1 + log₂ p of the outcome). Relative = 100 × (log₂ p − log₂ consensus) for the same outcome; the consensus itself scores 0.': 'Punkte = 100 × (1 + log₂ p des Ausgangs). Relativ = 100 × (log₂ p − log₂ Konsens) für denselben Ausgang; der Konsens selbst erhält 0.',
