@@ -976,5 +976,53 @@
   "art": "!6241040",
   "q": "Q06",
   "reason": "topic only (attacks after the Christmas ceasefire; nothing on the ceasefire over New Year)"
+ },
+ {
+  "outlet": "welt",
+  "art": "plus6b311671af4ae44d7fd0011f",
+  "q": "Q69",
+  "reason": "threat without direction (Trump toys with an attack; the text is about the economic interests)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b31a5585a25007e0a36d9db",
+  "q": "Q69",
+  "reason": "other (published after the strike had begun, although the text still describes a threat)"
+ },
+ {
+  "outlet": "welt",
+  "art": "video6b322256a11b8fcd3184b916",
+  "q": "Q78",
+  "reason": "demands or opinions of non-deciders (an expert warns of further strikes)"
+ },
+ {
+  "outlet": "focus",
+  "art": "07e555f0-4165-438f-a9a2-1d18bd88c6f2",
+  "q": "Q78",
+  "reason": "demands or opinions of non-deciders (German politicians on the strike)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "afd-die-gruenen-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556",
+  "q": "Q10",
+  "reason": "topic only (a vote on an examination, nothing on an application)"
+ },
+ {
+  "outlet": "focus",
+  "art": "7922dcc3-94db-4720-8217-e14f7e2feadc",
+  "q": "Q11",
+  "reason": "topic only (date of the verdict, nothing on its content)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "eisenkot-herzog-sicherheitsrat-100",
+  "q": "Q12",
+  "reason": "topic only (protests and riots)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b32168da11b8fcd3184b77d",
+  "q": "Q77",
+  "reason": "topic only (fitness of one player)"
  }
 ]

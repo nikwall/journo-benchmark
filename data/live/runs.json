@@ -856,5 +856,79 @@
    "exclusions.json": "f972211c8e01891faee1086006d00702854b942dec840201b5aec5d4f0bbee1b",
    "resolutions.json": "f3dd88684ffed1ceb3bf9cde898991c14185fa2688da3804faa58253e839e415"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "started": "15:08 CET",
+  "finished": "15:15 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-27T13:43",
+  "scanned_until": "2026-12-28T15:06",
+  "items": 759,
+  "feeds": {
+   "zeit": {
+    "new": 26,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 63,
+    "gap": true
+   },
+   "bild": {
+    "new": 157,
+    "gap": true
+   },
+   "faz": {
+    "new": 73,
+    "gap": false
+   },
+   "sz": {
+    "new": 28,
+    "gap": true
+   },
+   "welt": {
+    "new": 79,
+    "gap": true
+   },
+   "tonline": {
+    "new": 52,
+    "gap": false
+   },
+   "focus": {
+    "new": 211,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 32,
+    "gap": false
+   },
+   "taz": {
+    "new": 38,
+    "gap": false
+   }
+  },
+  "readings_added": 65,
+  "questions_added": [
+   "Q78",
+   "Q79"
+  ],
+  "resolved": [
+   "Q20",
+   "Q54",
+   "Q56",
+   "Q63",
+   "Q69",
+   "Q74"
+  ],
+  "pending": [],
+  "notes": "Q20 and Q69: the US strike on Havana was reported from the early morning of 28 Dec; only articles published on 27 Dec are coded for them. Q71: Trump said that he will not sign; the question stays open until the bill has become law without his signature. Q14 and Q50 rest partly on the headline of one column with bold theses and carry a flag; the author published a similar column in Bild on 27 Dec. Q51: one reading rests on an implication and carries a flag. Q71: one reading rests on a text written before Trump changed his mind and carries a flag. Q63 closed on the day of the run. Not coded because they reappeared under the same URL: a Focus piece on the Four Hills Tournament, a Bild report on payslips, a Bild report on the Serbian election and a Focus live ticker on darts; under a changed URL: a Focus piece on a VAT increase (coded only for the new question Q79), a Focus reader column on Gauck and a t-online guide to pensions. Live blogs of taz, Bild and Tagesschau on Cuba and of FAZ on the Middle East were not coded either. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. Feed gaps: zeit, spiegel, bild, sz, welt.",
+  "sha256": {
+   "forecasts.json": "914240db5b238d99b6aafaaf711ff92b0e6de6ca7c62797836ff81cd2ae904f3",
+   "questions.json": "789b2b5ad5cc585c164f110625a6838c491efe44dc2dfc06ecd3ba6197e0e399",
+   "articles.json": "84f4049106fc6f634df8f9791cbeb617d3628f8fe9a53ea757e5a761bdd88123",
+   "exclusions.json": "5c8388a7fbc3b226640cfcf1903e083606cb45c94bb1e63f2a4e6b4c1836f5d7",
+   "resolutions.json": "f64f0c05710407fd7c98e4a78c064d959aae616782900be2796a35710e7225c3"
+  }
  }
 ]

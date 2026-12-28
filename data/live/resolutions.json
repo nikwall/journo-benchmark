@@ -158,5 +158,53 @@
   "note": "DWD daily data show a snow depth of 0 cm on 24, 25 and 26 Dec at all four stations: Berlin-Tempelhof (00433), Hamburg-Fuhlsbüttel (01975), Frankfurt/Main airport (01420) and München-Stadt (03379).",
   "recorded": "2026-12-27 13:47 CET",
   "by": "resolve run"
+ },
+ "Q20": {
+  "outcome": 1,
+  "date": "2026-12-28",
+  "source": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+  "note": "US forces struck a naval shipyard in Havana early on 28 Dec; President Trump announced it and Defence Secretary Hegseth confirmed it, as reported by AP and Reuters (also https://www.cbsnews.com/news/cuba-us-military-strikes/).",
+  "recorded": "2026-12-28 15:15 CET",
+  "by": "daily run"
+ },
+ "Q69": {
+  "outcome": 1,
+  "date": "2026-12-28",
+  "source": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+  "note": "US forces struck a naval shipyard in Havana early on 28 Dec; President Trump announced it and Defence Secretary Hegseth confirmed it, as reported by AP and Reuters (also https://www.cbsnews.com/news/cuba-us-military-strikes/).",
+  "recorded": "2026-12-28 15:15 CET",
+  "by": "daily run"
+ },
+ "Q54": {
+  "outcome": 1,
+  "date": "2026-12-27",
+  "source": "https://www.bild.de/sport/mehr-sport/darts-wm-beau-greaves-schreibt-geschichte-erste-frau-im-wm-achtelfinale-6b3147dd5a25007e0a36d50a",
+  "note": "Greaves beat Drayton 4:2 in sets in the third round, according to Bild; Welt reports the same (https://www.welt.de/sport/darts/article6b318ec4a11b8fcd3184b166/darts-wm-historischer-sieg-greaves-stellt-sherrocks-erfolge-endgueltig-in-den-schatten.html).",
+  "recorded": "2026-12-28 15:15 CET",
+  "by": "daily run"
+ },
+ "Q56": {
+  "outcome": 1,
+  "date": "2026-12-27",
+  "source": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html",
+  "note": "Schindler beat Ratajski 4:2 in sets in the third round, according to Sportschau; Focus reports the same (https://www.focus.de/sport/schindler-ist-erster-deutscher-das-steckt-hinter-dem-phaenomen-neun-darter_41e918ec-349e-412b-97e0-f1e82854ee73.html).",
+  "recorded": "2026-12-28 15:15 CET",
+  "by": "daily run"
+ },
+ "Q63": {
+  "outcome": 0,
+  "date": "2026-12-28",
+  "source": "https://www.focus.de/sport/darts-wm-springer-verpasst-achtelfinale-schotte-soutar-zu-stark_5563eab7-0a09-4229-abef-f8013ef61f47.html",
+  "note": "Springer lost 1:4 in sets to Alan Soutar in the third round, according to Focus; Zeit also reports his exit (https://www.zeit.de/news/2026-12/28/soutar-zu-stark-niko-springer-scheidet-bei-darts-wm-aus).",
+  "recorded": "2026-12-28 15:15 CET",
+  "by": "daily run"
+ },
+ "Q74": {
+  "outcome": 1,
+  "date": "2026-12-27",
+  "source": "https://abcnews.com/International/wireStory/early-official-tally-confirms-student-candidate-saicic-won-139205685",
+  "note": "Saičić won about 85 per cent in the first round on 27 Dec, according to the near-complete tally of the electoral commission (RIK) reported by AP; Tagesschau reports his win too.",
+  "recorded": "2026-12-28 15:15 CET",
+  "by": "daily run"
  }
 }

@@ -665,5 +665,36 @@
   "derivation": "Heiner Brand sees good medal chances for the home tournament.",
   "deciders": [],
   "occasion": "2027 IHF Men's World Championship, 13 to 31 January 2027"
+ },
+ {
+  "id": "Q78",
+  "beat": "world",
+  "title": "Further US strikes on Cuba by the end of January",
+  "question": "Will US forces attack targets in Cuba again between 29 Dec 2026 and 31 Jan 2027?",
+  "criteria": "YES if US forces conduct a further strike, raid or invasion on Cuban territory (excluding Guantánamo) between 29 Dec 2026 and 31 Jan 2027, as confirmed by the US government or two major agencies. The strike on Havana of 28 Dec 2026 does not count, nor does action at sea. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "Agency reports; US Department of Defense",
+  "match": "Tagesschau, Focus and Welt report expectations, denials and threats of further attacks.",
+  "derivation": "The US attacked a naval shipyard in Havana on 28 December.",
+  "deciders": [
+   "US President"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q79",
+  "beat": "politics-de",
+  "title": "Bundestag raises the value added tax in 2027",
+  "question": "Will the Bundestag pass an increase of the standard VAT rate by the end of 2027?",
+  "criteria": "YES if the Bundestag passes a law in third reading between 28 Dec 2026 and 31 Dec 2027 that raises the standard rate of value added tax above 19 per cent. The date on which the higher rate applies does not matter. NO otherwise.",
+  "closes": "2027-12-31",
+  "check": "Bundestag plenary record",
+  "match": "Focus and Bild report that the Chancellor does not rule it out.",
+  "derivation": "Chancellor Merz left open in a podcast whether the tax will rise in 2027.",
+  "deciders": [
+   "Bundestag (CDU/CSU and SPD parliamentary groups)",
+   "Federal Government"
+  ],
+  "occasion": null
  }
 ]
