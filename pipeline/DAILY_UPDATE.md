@@ -129,7 +129,7 @@ Append one entry to `data/live/runs.json`:
 
 1. Run `python -I pipeline/build_app_data.py`. It must end without errors; fix the entries it names.
 2. Raise the number in `?v=` in `app/index.html` by one (all occurrences).
-3. Check the app with `node -e "new Function(require('fs').readFileSync('app/app.js','utf8'))"`.
+3. Check the app with `node pipeline/check_pages.js`. It draws every page and must report 0 failed; do not publish otherwise.
 
 ### 7 · Publish
 

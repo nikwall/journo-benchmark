@@ -84,6 +84,77 @@
     "Several questions share one event and are correlated: Q06 and Q37 (ceasefires), Q10 and Q48 (AfD), Q19 and Q40 (car CO2 rules), Q14 and Q50 (Bundesliga title, at most one can resolve yes).",
     "Q38, Q44 and Q47 had readings from one or two outlets only, so they add little to the relative score so far."
    ]
+  },
+  {
+   "date": "2026-12-28 16:17 CET",
+   "runs": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "through": "L970",
+   "readings_checked": 462,
+   "questions_checked": [
+    "Q54",
+    "Q55",
+    "Q56",
+    "Q57",
+    "Q58",
+    "Q59",
+    "Q60",
+    "Q61",
+    "Q62",
+    "Q63",
+    "Q64",
+    "Q65",
+    "Q66",
+    "Q67",
+    "Q68",
+    "Q69",
+    "Q70",
+    "Q71",
+    "Q72",
+    "Q73",
+    "Q74",
+    "Q75",
+    "Q76",
+    "Q77",
+    "Q78",
+    "Q79"
+   ],
+   "resolutions_checked": [
+    "Q46",
+    "Q53",
+    "Q55",
+    "Q37",
+    "Q52",
+    "Q20",
+    "Q69",
+    "Q54",
+    "Q56",
+    "Q63",
+    "Q74"
+   ],
+   "by": "Claude, weekly review session; same model as the coder, separate session, not blind to outlet",
+   "open_points": [
+    "Codebook 1.1 does not rank a decider's declared opposition against other steps (for example a declared candidacy, or a resignation that opens the way to elections). Readings L014 (Q02), L033 (Q08) and L154 (Q02) depend on it and stay as coded.",
+    "The step test ranks a formal decision above opposition even when the decision only asks another body to act. On Q48 the Bundesrat vote therefore still gives P+1 in L529, L557 and L681, while most articles on the same dispute are C+2 mirrored. Proposal: a non-binding request counts as a demand, not as a decision.",
+    "The codebook does not say whether a decider's low opinion of a plan is a cue or only a step towards no. The same wording about the interior minister is a step in L560 (P0) and a cue in L871, L874 and L877 (C+2 mirrored) on Q48. All four stay as coded; the rule should name one reading.",
+    "A1 speaks of a party's claim; it does not say whether a party's announcement of its own conduct is a claim or a step. Readings on Q06 and Q37 that code such an announcement as a step (for example L138, L141, L142, L267) carry no A1 and stay as coded; L911 (Q06) raises the same question. Proposal: state whether A1 applies when the event needs both sides.",
+    "Support from or demands by party wings are coded as steps (L099, L105 and L114 on Q02), although the question lists only the delegates, the party bodies and the candidate as deciders. Proposal: say whether party organisations that send delegates count as deciders.",
+    "Liveblogs keep the date of their first version: L140 and L142 (Q37) are dated 11 and 13 Dec but code headlines or teasers of 14 Dec. Proposal: record the date of the version that was coded.",
+    "Readings that a vote can no longer come in time are coded P-1 in L469, L594 and L645 but P-2 in L292, L468 and most later readings (Q43), depending on whether the article says postponed or not agreed. Both readings of the rule are possible.",
+    "Q69 (US operation against Cuba by the end of March) was opened while Q20 (the same before New Year) was still open. One strike on 28 Dec resolved both, and 23 of the articles are coded for both, so one event is scored twice. Proposal: a follow-up question starts only after the earlier one has closed.",
+    "Military preparation without a decision is coded P0 throughout Q20 and Q69, but L293 (Q20) counts troop moves for an exercise as a step. Q78 can raise the same question. Proposal: say that military preparation counts as preparation.",
+    "Columns with deliberately bold headlines are coded at the level of the headline (L903, L927 and L928 on Q14 and Q50, all C+2 mirrored), although the texts call these theses bold. Proposal: say whether such a headline counts as a statement.",
+    "Several outlets often run the same text, from an agency or from a sister title (for example L509 and L511, L597 and L598, L714 and L715 from Welt and Bild; L871, L873 to L877 from an agency). Each counts as a separate reading, so outlets look more alike than their own judgements are. Proposal: mark shared texts.",
+    "Several questions share one event and are correlated: Q06 and Q64 (ceasefires), Q10, Q48 and Q76 (AfD), Q19 and Q40 (car CO2 rules), Q14 and Q50 (Bundesliga title, at most one can resolve yes), Q27 and Q36 (fuel price law), Q43 and Q75 (income tax reform), Q49 and Q65 (UN), Q38 and Q70 (Four Hills Tournament, at most one can resolve yes), Q01 and Q02 (SPD convention).",
+    "Q44, Q68, Q72 and Q77 have readings from one or two outlets only, so they add little to the relative score."
+   ]
   }
  ],
  "corrections": [
@@ -223,6 +294,36 @@
    "action": "recode",
    "reason": "The only basis is the Russian defence ministry's own statement, which the text names as its source (A1). The same statement was coded with A1 in L140; the articles do not differ on this point.",
    "date": "2026-12-20 20:14 CET",
+   "adjust": [
+    "A1"
+   ]
+  },
+  {
+   "id": "L558",
+   "q": "Q48",
+   "action": "recode",
+   "reason": "The article says that the interior minister does not want to convene the group. That is a cue on the event itself, and the step test applies only without one (procedure step 4). The same wording is coded C+2 mirrored in L528 and L552.",
+   "date": "2026-12-28 16:17 CET",
+   "rule": "C+2",
+   "about": "complement",
+   "cue": "will ... nicht einberufen"
+  },
+  {
+   "id": "L559",
+   "q": "Q48",
+   "action": "recode",
+   "reason": "The article says that the interior minister, who would convene the group, is against setting it up. That is a cue on the event itself, and the step test applies only without one (procedure step 4). The same wording is coded C+2 mirrored in L550 and L916.",
+   "date": "2026-12-28 16:17 CET",
+   "rule": "C+2",
+   "about": "complement",
+   "cue": "ist gegen"
+  },
+  {
+   "id": "L727",
+   "q": "Q64",
+   "action": "recode",
+   "reason": "The only basis is the Russian defence ministry's own statement, which the text names as its source (A1). The same paragraph of the same article is coded with A1 for the other two ceasefires in L616 and L622.",
+   "date": "2026-12-28 16:17 CET",
    "adjust": [
     "A1"
    ]

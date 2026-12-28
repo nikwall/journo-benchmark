@@ -34,7 +34,7 @@ window.JB_DE = {
   "Based on one party's claim as quoted by the outlet": 'Beruht auf der Aussage einer Seite, die das Medium zitiert',
   "The outlet reports a decider's plan or an expert expectation without distance": 'Das Medium gibt den Plan eines Entscheiders oder die Erwartung von Fachleuten ohne Abstand wieder',
   '<span class="chip lite" data-tip="The statement is about the opposite event, so its level is mirrored">mirrored</span>': '<span class="chip lite" data-tip="Die Aussage betrifft das Gegenteil; ihre Stufe ist deshalb gespiegelt">gespiegelt</span>',
-  'single source': 'eine Quelle', 'weak': 'schwach',
+  'single source': 'eine Quelle', 'no date': 'ohne Datum', 'weak': 'schwach',
   '<span class="chip lite" data-tip="Only the headline and teaser were open (paywall or blocked page); same rules apply">teaser</span>': '<span class="chip lite" data-tip="Nur Überschrift und Teaser waren offen (Bezahlschranke oder gesperrte Seite); es gelten dieselben Regeln">Teaser</span>',
   '<span class="chip lite" data-tip="The headline was the most specific statement in the article">headline</span>': '<span class="chip lite" data-tip="Die Überschrift war die genaueste Aussage im Artikel">Überschrift</span>',
   'Level {0} of −3…+3 → {1} % on the standard scale ({2})': 'Stufe {0} von −3 bis +3 → {1} % auf der Standardskala ({2})', 'level {0}': 'Stufe {0}',

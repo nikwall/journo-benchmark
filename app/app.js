@@ -117,11 +117,13 @@ function codeChip(code) {
   const r = RULE[code];
   return `<span class="chip rule ${r.class}" data-tip="${esc(`${minus(r.code)} ${r.label} (${r.class === 'cue' ? $t('cue word') : $t('fact pattern')}): ${r.text}`)}">${minus(r.code)} ${esc(r.label)}</span>`;
 }
+/* an adjustment as defined in the codebook version the reading was coded with */
+const adjOf = (f, a) => (f.codebook !== CB.version && LIVE && LIVE.codebook && LIVE.codebook.adjustments.find(x => x.code === a)) || ADJ[a] || { label: a, text: '' };
 function flagChips(f) {
   const c = [];
   if (f.voice !== 'own') c.push(`<span class="chip lite" data-tip="${f.voice === 'quoted' ? $t('Based on one party\'s claim as quoted by the outlet') : $t('The outlet reports a decider\'s plan or an expert expectation without distance')}">${$t(f.voice)}</span>`);
   if (f.about === 'complement') c.push($t('<span class="chip lite" data-tip="The statement is about the opposite event, so its level is mirrored">mirrored</span>'));
-  f.adjust.forEach(a => c.push(`<span class="chip lite" data-tip="${esc(ADJ[a].label + ': ' + ADJ[a].text)}">${a} ${a === 'A1' ? $t('single source') : $t('weak')}</span>`));
+  f.adjust.forEach(a => { const d = adjOf(f, a); c.push(`<span class="chip lite" data-tip="${esc(d.label + ': ' + d.text)}">${a} ${a === 'A1' ? $t('single source') : a === 'A3' ? $t('no date') : $t('weak')}</span>`); });
   if (f.teaser) c.push($t('<span class="chip lite" data-tip="Only the headline and teaser were open (paywall or blocked page); same rules apply">teaser</span>'));
   if (f.src === 'headline') c.push($t('<span class="chip lite" data-tip="The headline was the most specific statement in the article">headline</span>'));
   return c.join(' ');
@@ -997,7 +999,6 @@ function pageChecks() {
   return `<h1>${$t`Is the measure biased?`}</h1>
   <p class="lede">${$t`Bias would show up as differences between outlets in how their readings were made, or as rankings that depend on arbitrary choices. This page shows both, computed from the coded data.`}</p>
   ${SECOND ? $t('<p class="sub">A second coder, blind to outlet and byline, recoded every reading from the article text. The first section compares the two codings.</p>') : $t('<p class="sub">What it cannot show yet: whether a second coder, blind to the outlet, would assign the same levels.</p>')}
-  ${LANG === 'de' ? '<p class="sub">Die Begründungen der Zweitlesung und der wöchentlichen Prüfung gibt es nur auf Englisch, so wie sie notiert wurden.</p>' : ''}
   ${SECOND ? secondSection() : ''}
   ${T11 ? test11Section() : ''}
   ${LIVE && LIVE.review && LIVE.review.reviews.length ? reviewSection() : ''}
