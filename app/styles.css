@@ -522,6 +522,19 @@ td.num, td.val { white-space: nowrap; }
 }
 @media (min-width: 701px) and (max-width: 900px) { .home .barend .by-arq span { display: none; } }
 
+/* ==================== calibration and hit rate over time ==================== */
+.plotbox h2 { margin: 0 0 6px; } .key { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 0 16px; font-size: 15px; color: var(--text-secondary); } .key b { font-weight: 600; color: var(--text-primary); }
+.key span { white-space: nowrap; } .key i { display: inline-block; vertical-align: middle; margin-right: 8px; width: 22px; height: 0; } .k-hit { border-top: 3px solid var(--green); } .k-conf { border-top: 1.5px solid var(--text-primary); } .k-eq { border-top: 2px dotted var(--text-primary); }
+.key .k-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--green); }
+.plot { position: relative; margin: 0 8px 0 52px; } .plot svg { display: block; overflow: visible; } .plot .fit { overflow: visible; }
+.plot .grid { stroke: var(--grid); } .plot path { fill: none; vector-effect: non-scaling-stroke; } .plot .equal { stroke: var(--text-primary); stroke-width: 1.6px; stroke-dasharray: 1.5 5; stroke-linecap: round; }
+.plot .hit { stroke: var(--green); stroke-width: 3px; stroke-linejoin: round; } .plot .conf { stroke: var(--text-primary); stroke-width: 1.4px; } .plot .band { fill: var(--green); fill-opacity: .13; }
+.plot .dot, .plot .pt { fill: var(--green); stroke: var(--paper); stroke-width: 1.5px; } .plot .room { stroke: var(--green); stroke-opacity: .45; stroke-width: 2px; }
+.plot text { font: 600 16px var(--font); fill: var(--text-primary); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; } .plot rect { fill: transparent; }
+.py span { position: absolute; right: calc(100% + 10px); transform: translateY(-50%); font-size: 14px; white-space: nowrap; color: var(--text-secondary); }
+.px { display: flex; justify-content: space-between; margin-top: 8px; font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.cap { margin: 12px 0 0; font-size: 14px; line-height: 1.45; color: var(--text-secondary); } .cap a { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+
 /* ==================== phones ==================== */
 .nar { display: none; }
 .showall { display: none; }
@@ -574,7 +587,7 @@ td.num, td.val { white-space: nowrap; }
   .kv { grid-template-columns: 150px 1fr; }
   .prose > h2.section { padding-top: 12px; margin-top: 30px; }
 }
-@media (max-width: 360px) { td, th { padding-left: 3px; padding-right: 3px; } th { font-size: 12px; } .rank { width: 18px; } .brand, .brand:hover { font-size: 24px; } #menuBtn span { font-size: 15px; } }
+@media (max-width: 360px) { .plot text { font-size: 13px; } td, th { padding-left: 3px; padding-right: 3px; } .ranks tr > :last-child:not([colspan]) { display: none; } .qlist .qt { overflow-wrap: anywhere; hyphens: auto; } th { font-size: 12px; } .rank { width: 18px; } .brand, .brand:hover { font-size: 24px; } #menuBtn span { font-size: 15px; } }
 /* fingers: explanations open on a tap, and a stray tap on the figure opens nothing */
 @media (pointer: coarse) {
   .chip[data-tip], th[data-tip], .chip.rule[data-tip] { text-decoration: underline dotted var(--grey-2); text-underline-offset: 3px; }

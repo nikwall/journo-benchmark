@@ -281,7 +281,7 @@ function board(kind, beat, mode, limit) {
     ? `<p class="empty-note">${$t`No question in this view is decided yet, so nobody is ranked. Listed by number of questions forecast. ${nextResolutions(beat)}`}</p>`
     : !rows.some(okR) ? `<p class="empty-note">${$t`No ${kind} has ${MIN_RES} decided questions yet, so nobody is ranked. Listed by number of questions forecast; scores in grey. ${nextResolutions(beat)}`}</p>`
     : `<p class="empty-note">${$t`Ranked only with at least ${MIN_RES} decided questions; the others follow in grey. Scores on few questions are noisy and not evidence of quality.`}</p>`;
-  return `<div class="tbl-wrap"><table><thead><tr>${ranked ? '<th></th>' : ''}<th class="who">${kind === 'outlet' ? $t('Outlets') : $t('Journalists')}</th>
+  return `<div class="tbl-wrap"><table class="ranks"><thead><tr>${ranked ? '<th></th>' : ''}<th class="who">${kind === 'outlet' ? $t('Outlets') : $t('Journalists')}</th>
     <th class="r" data-tip="${key === 'rel' ? $t('Mean points relative to the consensus of all outlets on the same question; 0 = same as the consensus') : $t('Mean log score: +100 confidently right, 0 at 50 %, about −900 confidently wrong')}">${key === 'rel' ? $t('Relative') : $t('Score')}</th>
     <th class="r">${$t`Decided`}</th><th class="r">${$t`Open`}</th></tr></thead><tbody>${body || $t('<tr><td colspan="5" class="muted">No forecasts in this beat.</td></tr>')}</tbody></table></div>${note}`;
 }
@@ -329,7 +329,7 @@ function questionRow(q, withStatus) {
     <td class="r num nowrap wide">${fmtD(q.closes, false)}</td>
     ${withStatus ? `<td class="r">${o == null ? $t('<span class="status-open">open</span>') : `<span class="status-res">${o ? $t('YES') : $t('NO')}</span>${isLocal(q.id) ? $t(' <span class="tag-local">local</span>') : ''}`}</td>` : ''}</tr>`;
 }
-const questionTable = qs => { const st = qs.some(q => outcomeOf(q.id) != null); return `<div class="tbl-wrap"><table><thead><tr><th>${$t`Question`}</th><th class="wide">${$t`Outlets`}</th><th class="wide rgc"><span class="rgh"><span>0 %</span><span>100 %</span></span></th><th class="r">${$t`Consensus`}</th><th class="r wide">${$t`Closes`}</th>${st ? $t('<th class="r">Outcome</th>') : ''}</tr></thead><tbody>${qs.map(q => questionRow(q, st)).join('') || $t('<tr><td colspan="6" class="muted">None.</td></tr>')}</tbody></table></div>`; };
+const questionTable = qs => { const st = qs.some(q => outcomeOf(q.id) != null); return `<div class="tbl-wrap"><table class="qlist"><thead><tr><th>${$t`Question`}</th><th class="wide">${$t`Outlets`}</th><th class="wide rgc"><span class="rgh"><span>0 %</span><span>100 %</span></span></th><th class="r">${$t`Consensus`}</th><th class="r wide">${$t`Closes`}</th>${st ? $t('<th class="r">Outcome</th>') : ''}</tr></thead><tbody>${qs.map(q => questionRow(q, st)).join('') || $t('<tr><td colspan="6" class="muted">None.</td></tr>')}</tbody></table></div>`; };
 
 function agreementChart(qs) {
   const rows = qs.map(q => {
@@ -368,12 +368,9 @@ function gapHolds(L, gap) {
   return Math.abs(gap) > 2 * se;
 }
 function leadLine(L, right, sure) {
-  const late = L.filter(a => a.days <= 1), early = L.filter(a => a.days > 1), gap = right - sure, holds = gapHolds(L, gap);
-  if (!holds && Math.abs(gap) >= 0.05) return $t('The gap between the two could still be chance.');
-  const general = holds ? (gap > 0 ? $t('Articles are right more often than they dare to say') : $t('Articles sound surer than their record allows'))
-    : $t('Articles are right about as often as they sound sure');
-  const d = late.length >= 10 && early.length >= 10 ? mean(late.map(a => a.c)) - mean(early.map(a => a.c)) : null;
-  return general + (d == null ? '.' : d >= 0.05 ? $t(', and they grow surer as the day comes closer.') : d <= -0.05 ? $t(', and they grow less sure as the day comes closer.') : $t(', and they hardly grow surer as the day comes closer.'));
+  const gap = right - sure;
+  if (gapHolds(L, gap)) return gap > 0 ? $t('The hit rate is above the confidence.') : $t('The hit rate is below the confidence.');
+  return Math.abs(gap) >= 0.05 ? $t('The gap between the two could still be chance.') : $t('The hit rate roughly matches the confidence.');
 }
 /* one hand-drawn stroke: slightly tilted and bent, always the same for the same place */
 const pen = (x, y0, h, i) => { const a = ((i * 37) % 9 - 4) / 3, b = ((i * 23) % 7 - 3) / 2.5; return `<svg x="${x}" y="${y0}" overflow="visible"><path class="pen" d="M${(-a).toFixed(1)} 1Q${b.toFixed(1)} ${(h * .55).toFixed(1)} ${a.toFixed(1)} ${(h + (i * 13) % 5 - 2).toFixed(1)}"/></svg>`; };
@@ -410,6 +407,74 @@ function leadFigure() {
     </figure></section>`;
 }
 
+/* ---------- the same articles twice more: by confidence (calibration) and by the day their questions were decided ---------- */
+/* 95 % interval for a share (Wilson). n is the number of questions, not of articles: articles on one question share its outcome. */
+function wilson(p, n) {
+  const z2 = 1.96 ** 2, m = (p + z2 / (2 * n)) / (1 + z2 / n), h = 1.96 * Math.sqrt(p * (1 - p) / n + z2 / (4 * n * n)) / (1 + z2 / n);
+  return [Math.max(0, m - h), Math.min(1, m + h)];
+}
+const hits = as => as.filter(a => a.side > 0).length / as.length;
+const questionsIn = as => new Set(as.map(a => a.f.q)).size;
+/* articles that sounded about equally sure; those at exactly 50 % take no side and are left out */
+function calibration(L) {
+  return [[0.5, 0.775], [0.775, 0.9], [0.9, 1.01]].map(([lo, hi]) => L.filter(a => a.side && a.c >= lo && a.c < hi)).filter(as => questionsIn(as) >= 3)
+    .map(as => { const y = hits(as), g = questionsIn(as); return { n: as.length, g, right: as.filter(a => a.side > 0).length, x: mean(as.map(a => a.c)), y, ci: wilson(y, g) }; });
+}
+/* the two headline numbers as they stood after each day on which questions were decided, from the fifth question on */
+function hitHistory(L) {
+  const day = a => a.fs.map(f => Q[f.q].resolved_on || JB.generated.slice(0, 10)).sort().pop();
+  return [...new Set(L.map(day))].sort().map(d => {
+    const as = L.filter(a => day(a) <= d), y = hits(as), g = questionsIn(as), own = {};
+    L.filter(a => day(a) === d).forEach(a => { own[a.f.q] = (own[a.f.q] || 0) + 1; });
+    return { d, n: as.length, g, y, c: mean(as.map(a => a.c)), ci: wilson(y, g), top: Object.keys(own).sort((x, z) => own[z] - own[x])[0] };
+  }).filter(p => p.g >= MIN_RES);
+}
+const PLOT_H = 210;
+let plotLow = 0;   // foot of both charts: the next lower quarter below everything they show
+const plotY = v => ((1 - v) / (1 - plotLow) * PLOT_H).toFixed(1), plotTicks = () => [1, 0.75, 0.5, 0.25, 0].filter(v => v >= plotLow);
+const plotGrid = () => plotTicks().map(v => `<line class="grid" x1="0" x2="100%" y1="${plotY(v)}" y2="${plotY(v)}"/>`).join('');
+const plotScale = () => `<div class="py" aria-hidden="true">${plotTicks().map(v => `<span style="top:${plotY(v)}px">${pct(v)}</span>`).join('')}</div>`;
+const stretched = inner => `<svg class="fit" viewBox="0 0 100 ${PLOT_H}" preserveAspectRatio="none" width="100%" height="${PLOT_H}">${inner}</svg>`;
+function calibrationFigure(L, B) {
+  const even = L.filter(a => !a.side).length;
+  if (!B.length) return '';
+  const px = v => ((v - 0.5) * 200).toFixed(2);
+  const marks = B.map(b => {
+    const tip = `${$t`${pct(b.x)} sure on average: ${b.right} of ${b.n} articles right (${pct(b.y)})`}\n${$t`${b.g} questions leave room from ${pct(b.ci[0])} to ${pct(b.ci[1])}`}`, r = 3 + Math.sqrt(b.n) * 0.75;
+    return `<line class="room" x1="${px(b.x)}%" x2="${px(b.x)}%" y1="${plotY(b.ci[1])}" y2="${plotY(b.ci[0])}"/><circle class="dot" cx="${px(b.x)}%" cy="${plotY(b.y)}" r="${r.toFixed(1)}"/>
+      <text x="${px(b.x)}%" y="${plotY(b.y)}" dx="${b.x > 0.75 ? -(r + 5) : r + 5}" dy="5" text-anchor="${b.x > 0.75 ? 'end' : 'start'}">${Math.round(b.y * 100)}</text><rect x="${px(b.x)}%" y="0" width="44" height="${PLOT_H}" transform="translate(-22)" data-tip="${esc(tip)}"/>`;
+  }).join('');
+  return `<div class="plotbox"><h2>${$t`Calibration`}</h2>
+    <p class="key"><span><i class="k-dot"></i>${$t`Hit rate`}</span><span><i class="k-eq"></i>${$t`a perfect match`}</span></p>
+    <div class="plot">${plotScale()}<svg width="100%" height="${PLOT_H}" role="img" aria-label="${$t`Hit rate by confidence:`} ${B.map(b => `${pct(b.x)} → ${pct(b.y)}`).join(', ')}">${plotGrid()}${stretched(`<path class="equal" d="M0 ${plotY(0.5)}L100 0"/>`)}${marks}</svg>
+      <div class="px" aria-hidden="true"><span>50 %</span><span>${$t`Confidence`}</span><span>100 %</span></div></div>
+    <p class="cap">${$t`Each dot stands for articles that sounded about equally sure; the larger, the more articles. The strokes show how much room so few questions leave (95 %).`}${even ? ` ${$t`${even} articles at exactly 50 % take no side and are left out.`}` : ''}</p></div>`;
+}
+function historyFigure(P) {
+  if (P.length < 3) return '';
+  const t = d => Date.parse(d), a = t(P[0].d), w = t(P[P.length - 1].d) - a, px = p => ((t(p.d) - a) / w * 100).toFixed(2), last = P[P.length - 1];
+  const path = f => P.map((p, i) => `${i ? 'L' : 'M'}${px(p)} ${plotY(f(p))}`).join('');
+  const area = path(p => p.ci[1]) + P.slice().reverse().map(p => `L${px(p)} ${plotY(p.ci[0])}`).join('') + 'Z';
+  const marks = P.map((p, i) => {
+    const l = i ? (+px(P[i - 1]) + +px(p)) / 2 : 0, r = i < P.length - 1 ? (+px(p) + +px(P[i + 1])) / 2 : 100;
+    const tip = `${fmtD(p.d, false)}: ${$t`${pct(p.y)} right, ${pct(p.c)} sure`}\n${$t`${p.n} articles on ${p.g} questions; room from ${pct(p.ci[0])} to ${pct(p.ci[1])}`}`;
+    return `<circle class="pt" cx="${px(p)}%" cy="${plotY(p.y)}" r="${p === last ? 4.5 : 2.6}"/><rect x="${l.toFixed(2)}%" y="0" width="${(r - l).toFixed(2)}%" height="${PLOT_H}" data-tip="${esc(tip)}"/>`;
+  }).join('');
+  const falls = P.map((p, i) => ({ p, by: i ? P[i - 1].y - p.y : 0 })).filter(x => x.by >= 0.1).sort((x, y) => y.by - x.by).slice(0, 2).sort((x, y) => (x.p.d < y.p.d ? -1 : 1));
+  const named = falls.map(({ p }) => `<a href="#/q/${p.top}">${esc(Q[p.top].title)}</a> (${fmtD(p.d, false)})`).join('; ');
+  return `<div class="plotbox"><h2>${$t`Hit rate over time`}</h2>
+    <p class="key"><span><i class="k-hit"></i>${$t`Hit rate`} <b>${pct(last.y)}</b></span><span><i class="k-conf"></i>${$t`Confidence`} <b>${pct(last.c)}</b></span></p>
+    <div class="plot">${plotScale()}<svg width="100%" height="${PLOT_H}" role="img" aria-label="${$t`Hit rate after each day with decided questions:`} ${P.map(p => `${fmtD(p.d, false)} ${pct(p.y)}`).join(', ')}">${plotGrid()}${stretched(`<path class="band" d="${area}"/><path class="conf" d="${path(p => p.c)}"/><path class="hit" d="${path(p => p.y)}"/>`)}${marks}</svg>
+      <div class="px" aria-hidden="true"><span>${fmtD(P[0].d, false)}</span><span>${fmtD(last.d, false)}</span></div></div>
+    <p class="cap">${$t`All articles on the questions decided up to that day. The shading shows how much room so few questions leave (95 %).`}${named ? ` ${$t`Single questions pulled the rate down: ${named}.`}` : ''}</p></div>`;
+}
+function proofFigures() {
+  const L = leadArticles(), B = calibration(L), P = hitHistory(L);
+  plotLow = Math.min(0.5, Math.floor(Math.min(1, ...B.concat(P).map(x => x.ci[0])) * 4) / 4);
+  const two = [calibrationFigure(L, B), historyFigure(P)].filter(Boolean);
+  return two.length ? `<section class="section proof"><div class="grid2">${two.join('')}</div></section>` : '';
+}
+
 /* ---------- pages ---------- */
 function pageHome() {
   const multi = QS.filter(q => outcomeOf(q.id) == null && standing(q.id).nOut > 1).sort((a, b) => standing(b.id).spread - standing(a.id).spread || (a.closes < b.closes ? -1 : 1)).slice(0, 8);
@@ -438,6 +503,7 @@ function pageHome() {
     <div class="tile"><div class="v">${nResolved()}</div><div class="l">${$t`decided`}</div></div>
     <div class="tile"><div class="v">${shared.length ? Math.round(median(shared.map(q => standing(q.id, V0).spread)) * 100) + $t(' points') : '—'}</div><div class="l">${$t`median gap between outlets`}</div></div>
   </div>
+  ${proofFigures()}
 
   <section class="section">
     <div class="section-head"><h2>${$t`Top 10`}</h2>
@@ -1117,7 +1183,7 @@ function columnNames(t) {
 }
 function fitTables() {
   view.querySelectorAll('.tbl-wrap > table').forEach(t => {
-    if (!t.tHead || t.matches('.readings, .flist, .scanlist')) return;
+    if (!t.tHead || t.matches('.readings, .flist, .scanlist, .ranks, .qlist')) return;
     t.classList.remove('stack');
     if (window.innerWidth > 700 || t.scrollWidth <= t.parentNode.clientWidth + 1) return;
     if (!t.dataset.named) {
