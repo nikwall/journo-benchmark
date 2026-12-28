@@ -537,3 +537,6 @@ p.small { font-size: 15.5px; line-height: 1.45; }
 .confusion td.diag { outline: 1.5px solid var(--text-primary); outline-offset: -1.5px; }
 @media (max-width: 900px) { .tbl-wrap td.small.muted:last-child { min-width: 300px; } }
 @media (max-width: 700px) { .diffrows .hd { font-size: 12.5px; } }
+
+/* long words in question headlines break on phones */
+@media (max-width: 640px) { h1 { overflow-wrap: anywhere; hyphens: auto; } h1 .nowrap { white-space: normal; } }
