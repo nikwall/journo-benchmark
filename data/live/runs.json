@@ -643,5 +643,292 @@
    "exclusions.json": "bd21894e1b284ba08d8e06b4333f09603f002fabf3f8955c44f2ca2ae0b09f01",
    "resolutions.json": "690813ebf83356d46d3e0d35bf0f075ff2e2dba694073a3fccc3e9642a269901"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "started": "07:07 CET",
+  "finished": "07:13 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-23T17:41",
+  "scanned_until": "2026-12-24T07:02",
+  "items": 338,
+  "feeds": {
+   "zeit": {
+    "new": 28,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 26,
+    "gap": false
+   },
+   "bild": {
+    "new": 72,
+    "gap": true
+   },
+   "faz": {
+    "new": 29,
+    "gap": false
+   },
+   "sz": {
+    "new": 13,
+    "gap": false
+   },
+   "welt": {
+    "new": 33,
+    "gap": true
+   },
+   "tonline": {
+    "new": 40,
+    "gap": false
+   },
+   "focus": {
+    "new": 73,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 9,
+    "gap": false
+   },
+   "taz": {
+    "new": 15,
+    "gap": false
+   }
+  },
+  "readings_added": 51,
+  "questions_added": [
+   "Q64",
+   "Q65",
+   "Q66",
+   "Q67",
+   "Q68"
+  ],
+  "resolved": [
+   "Q37"
+  ],
+  "pending": [],
+  "notes": "Q37 resolved YES before its close date: the ceasefire took effect on 23 Dec at 21:01 GMT. The Q37 readings added in this run come from articles published before that time, but were coded when the outcome was known. Q49: the General Assembly confirmed Pollard on 23 Dec; the question stays open until 2 Jan, the day it asks about. Q49 articles reporting that vote are coded P+3. Q68 rests on one outlet (poll lead, A2); its resolution is clear-cut. Q26: the reading for a missing budget proposal is coded P-2 and carries a flag. Not coded because they reappeared: a Focus piece on Chinese carmakers, a Focus reader column on the electricity tax, a Focus reader column on Gauck, a t-online piece on pensions, a Tagesschau market report, a Bild daily column, and live blogs of FAZ, SZ (US politics) and Zeit. A Focus report from Ukraine already in the log was coded for the new Q64 only. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. Feed gaps: zeit, bild, welt.",
+  "sha256": {
+   "forecasts.json": "374a879db694d95aaa0434f464c31333bb9dd576b80fe8ff6ae9f81945fde1b5",
+   "questions.json": "3ef1e0f81d220fb5acf0acafa2bd848980976ffcd3656ef4253f6a77633f73e6",
+   "articles.json": "d8f1c18848abb70f035cbb665acdd42bc8a5478c8e6af91416efcfbd6a6683fb",
+   "exclusions.json": "40726480f02f5109a8a1b8372f5f030706997e14f4a439a6c9ff90ef52b83f60",
+   "resolutions.json": "51dc0cd7ea3bcdb726dbe1be32bf9274b96b64bf923cc02d7f86ea09535e4b26"
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "started": "22:36 CET",
+  "finished": "22:47 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-24T07:02",
+  "scanned_until": "2026-12-26T22:32",
+  "items": 965,
+  "feeds": {
+   "zeit": {
+    "new": 36,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 67,
+    "gap": true
+   },
+   "bild": {
+    "new": 186,
+    "gap": true
+   },
+   "faz": {
+    "new": 88,
+    "gap": false
+   },
+   "sz": {
+    "new": 23,
+    "gap": false
+   },
+   "welt": {
+    "new": 84,
+    "gap": true
+   },
+   "tonline": {
+    "new": 66,
+    "gap": false
+   },
+   "focus": {
+    "new": 329,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 40,
+    "gap": true
+   },
+   "taz": {
+    "new": 46,
+    "gap": false
+   }
+  },
+  "readings_added": 83,
+  "questions_added": [
+   "Q69",
+   "Q70",
+   "Q71",
+   "Q72",
+   "Q73"
+  ],
+  "resolved": [],
+  "pending": [
+   "Q52"
+  ],
+  "notes": "There was no run on 25 Dec; this one covers 24 Dec 07:02 to 26 Dec 22:32. Q52: DWD data show a snow depth of 0 cm at all four stations on 24 and 25 Dec; the value for 26 Dec was not published yet, so the question is pending. Q20: a report that Trump plans no invasion before the end of the year is coded P-2 (timing). Q38 and Q70 rest partly on the same text by one author published by both Welt and Bild. Q72 rests on one outlet; its resolution is clear-cut. Q14: one reading rests on a text that describes the table of early December and carries a flag. Not coded because they reappeared: a Focus reader column on the electricity tax, a Focus reader column on Gauck, a Focus piece on Chinese carmakers, a Focus piece on rare earths, a Focus piece on bitcoin and gold, two Bild reports, and live blogs of FAZ (US politics), SZ (US politics, Ukraine) and t-online (US politics, Ukraine). Live blogs of Zeit and FAZ on the Middle East and of FAZ on Ukraine were not coded either. Zeit, SZ and nearly all FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404 and the Spiegel science feed timed out. Feed gaps: zeit, spiegel, bild, welt, tagesschau.",
+  "sha256": {
+   "forecasts.json": "91a7d2533e4d495f64bbb85f682cfdd9203759ed0b3f02838ebbfd3ae80ca775",
+   "questions.json": "8123a2593398d83824a4f624d530c8113e0cb09a4db918aeb26bd4a970ed608b",
+   "articles.json": "5c9e0de9c84e8db05641e50cc3ae052ccc31aac88f01caf25efba571b6c56c66",
+   "exclusions.json": "a8b3108a00028d767ac6f6c60e77804231cf990528c369b5c93b8f205a5c040a",
+   "resolutions.json": "51dc0cd7ea3bcdb726dbe1be32bf9274b96b64bf923cc02d7f86ea09535e4b26"
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "started": "13:46 CET",
+  "finished": "13:51 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-26T22:32",
+  "scanned_until": "2026-12-27T13:43",
+  "items": 435,
+  "feeds": {
+   "zeit": {
+    "new": 34,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 28,
+    "gap": false
+   },
+   "bild": {
+    "new": 75,
+    "gap": true
+   },
+   "faz": {
+    "new": 34,
+    "gap": false
+   },
+   "sz": {
+    "new": 22,
+    "gap": false
+   },
+   "welt": {
+    "new": 50,
+    "gap": true
+   },
+   "tonline": {
+    "new": 46,
+    "gap": false
+   },
+   "focus": {
+    "new": 122,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 10,
+    "gap": false
+   },
+   "taz": {
+    "new": 14,
+    "gap": false
+   }
+  },
+  "readings_added": 56,
+  "questions_added": [
+   "Q74",
+   "Q75",
+   "Q76",
+   "Q77"
+  ],
+  "resolved": [],
+  "pending": [],
+  "notes": "Q52 was resolved (NO) by the separate resolve run of the same day; this run checked the DWD data and found the same. Q74 was opened on election day, before any result was reported. Q77 rests on one outlet; its resolution is clear-cut. Q10, Q48 and Q76: Focus, Welt and taz rest on the same dpa report. Q50: the reading rests on the headline of a column with bold theses and carries a flag. Not coded because they reappeared: a Focus piece on a VAT increase, a Focus reader column on the electricity tax, a Focus reader column on Gauck, a Tagesschau report on the protests in Israel, an SZ teaser on Aigner, a Bild report on Israel, and live blogs of SZ and FAZ (US politics), FAZ (Middle East) and Zeit and t-online (Ukraine). Darts: no results of the third-round matches were found, so Q54, Q56, Q63 and Q67 stay open. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. Feed gaps: zeit, bild, welt.",
+  "sha256": {
+   "forecasts.json": "00c45b712870f45c0b649f017a77c447bc1073e25b56d2c1762017d5a57092b5",
+   "questions.json": "af7f32f068522300325c265333f56a2187d6c2b65b0a3cc7bedea58e0be896ee",
+   "articles.json": "21166b8afbce5eb3b8737c9e18bd9e4b5434ef9501a766f7236c5c4336a5e2ac",
+   "exclusions.json": "f972211c8e01891faee1086006d00702854b942dec840201b5aec5d4f0bbee1b",
+   "resolutions.json": "f3dd88684ffed1ceb3bf9cde898991c14185fa2688da3804faa58253e839e415"
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "started": "15:08 CET",
+  "finished": "15:15 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-27T13:43",
+  "scanned_until": "2026-12-28T15:06",
+  "items": 759,
+  "feeds": {
+   "zeit": {
+    "new": 26,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 63,
+    "gap": true
+   },
+   "bild": {
+    "new": 157,
+    "gap": true
+   },
+   "faz": {
+    "new": 73,
+    "gap": false
+   },
+   "sz": {
+    "new": 28,
+    "gap": true
+   },
+   "welt": {
+    "new": 79,
+    "gap": true
+   },
+   "tonline": {
+    "new": 52,
+    "gap": false
+   },
+   "focus": {
+    "new": 211,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 32,
+    "gap": false
+   },
+   "taz": {
+    "new": 38,
+    "gap": false
+   }
+  },
+  "readings_added": 65,
+  "questions_added": [
+   "Q78",
+   "Q79"
+  ],
+  "resolved": [
+   "Q20",
+   "Q54",
+   "Q56",
+   "Q63",
+   "Q69",
+   "Q74"
+  ],
+  "pending": [],
+  "notes": "Q20 and Q69: the US strike on Havana was reported from the early morning of 28 Dec; only articles published on 27 Dec are coded for them. Q71: Trump said that he will not sign; the question stays open until the bill has become law without his signature. Q14 and Q50 rest partly on the headline of one column with bold theses and carry a flag; the author published a similar column in Bild on 27 Dec. Q51: one reading rests on an implication and carries a flag. Q71: one reading rests on a text written before Trump changed his mind and carries a flag. Q63 closed on the day of the run. Not coded because they reappeared under the same URL: a Focus piece on the Four Hills Tournament, a Bild report on payslips, a Bild report on the Serbian election and a Focus live ticker on darts; under a changed URL: a Focus piece on a VAT increase (coded only for the new question Q79), a Focus reader column on Gauck and a t-online guide to pensions. Live blogs of taz, Bild and Tagesschau on Cuba and of FAZ on the Middle East were not coded either. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. Feed gaps: zeit, spiegel, bild, sz, welt.",
+  "sha256": {
+   "forecasts.json": "914240db5b238d99b6aafaaf711ff92b0e6de6ca7c62797836ff81cd2ae904f3",
+   "questions.json": "789b2b5ad5cc585c164f110625a6838c491efe44dc2dfc06ecd3ba6197e0e399",
+   "articles.json": "84f4049106fc6f634df8f9791cbeb617d3628f8fe9a53ea757e5a761bdd88123",
+   "exclusions.json": "5c8388a7fbc3b226640cfcf1903e083606cb45c94bb1e63f2a4e6b4c1836f5d7",
+   "resolutions.json": "f64f0c05710407fd7c98e4a78c064d959aae616782900be2796a35710e7225c3"
+  }
  }
 ]

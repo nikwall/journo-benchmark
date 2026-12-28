@@ -718,5 +718,311 @@
   "art": "!6240805",
   "q": "Q61",
   "reason": "claim by Netanyahu about a cancelled earlier attack"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2c09fba9f8c18406ff9cc8",
+  "q": "Q06",
+  "reason": "other (an expert doubts that the ceasefires will be kept, not that they take effect)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "catherine-pollard-un-generalsekretaerin-guyana-antonio-guterres",
+  "q": "Q65",
+  "reason": "other (open who follows, nothing on whether or when)"
+ },
+ {
+  "outlet": "focus",
+  "art": "d52ebcb2-3d7b-4fdd-a2b4-fd00e8c3d86f",
+  "q": "Q66",
+  "reason": "other (China considers an export stop: preparation only, before the extension)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2a51679418357c2b2fc97c",
+  "q": "Q27",
+  "reason": "topic only (effect of the price cap cannot be predicted yet)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2a4e4e9418357c2b2fc8e4",
+  "q": "Q43",
+  "reason": "topic only (extra revenue from inflation)"
+ },
+ {
+  "outlet": "faz",
+  "art": "201801160",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "tonline",
+  "art": "id_101590416",
+  "q": "Q10",
+  "reason": "opinion of a non-decider"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2beeb6a11b8fcd318473c4",
+  "q": "Q24",
+  "reason": "other (corruption inquiries announced; nothing on impeachment)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "c6206d16-99d7-4de9-9936-f830d27f3fda",
+  "q": "Q20",
+  "reason": "topic only (ship sighted)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe",
+  "q": "Q20",
+  "reason": "topic only (ship sighted)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2f95805a25007e0a36bcbf",
+  "q": "Q20",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2a438f66f4895ef19b86a2",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders (warnings about the effects of a ban)"
+ },
+ {
+  "outlet": "faz",
+  "art": "demokratien-in-der-krise-kann-sich-der-westen-selbst-heilen-accg-201799823",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2f75a430583801d92d4c44",
+  "q": "Q48",
+  "reason": "topic only (strain on the coalition)"
+ },
+ {
+  "outlet": "sz",
+  "art": "ilse-aigner-weihnachtsansprache-bundespraesidentin-csu-2026-li.3600607",
+  "q": "Q45",
+  "reason": "topic only (Christmas address)"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6240967",
+  "q": "Q12",
+  "reason": "topic only (protests)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "israel-proteste-regierung-108",
+  "q": "Q12",
+  "reason": "topic only (protests)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "israel-proteste-210",
+  "q": "Q12",
+  "reason": "topic only (protests)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b301bf65a25007e0a36c528",
+  "q": "Q12",
+  "reason": "topic only (protests)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2ac9665a25007e0a36827d",
+  "q": "Q15",
+  "reason": "other (conditional: what happens if Hertha is promoted)"
+ },
+ {
+  "outlet": "focus",
+  "art": "59f2f7a4-6ba6-499d-a8a2-f5dd44a28a60",
+  "q": "Q47",
+  "reason": "topic only (readers on the budget)"
+ },
+ {
+  "outlet": "welt",
+  "art": "e6b2f75cc301e9a26fc0351a",
+  "q": "Q47",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "9034d6a6-accf-49aa-af7b-98b1abd3ae95",
+  "q": "Q63",
+  "reason": "topic only (reached the third round)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "9034d6a6-accf-49aa-af7b-98b1abd3ae95",
+  "q": "Q67",
+  "reason": "topic only (reached the third round)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b2ce10edd3738c3fa8d1850",
+  "q": "Q67",
+  "reason": "topic only (reached the third round)"
+ },
+ {
+  "outlet": "focus",
+  "art": "c7599a66-6603-4161-a0e1-a1c7603f3b3b",
+  "q": "Q63",
+  "reason": "topic only (date of the match)"
+ },
+ {
+  "outlet": "focus",
+  "art": "c7599a66-6603-4161-a0e1-a1c7603f3b3b",
+  "q": "Q67",
+  "reason": "single performance"
+ },
+ {
+  "outlet": "faz",
+  "art": "darts-wm-2027-in-london-so-geht-es-nach-weihnachten-weiter-accg-201806105",
+  "q": "Q54",
+  "reason": "other (a first is possible; the teaser does not say which)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2e5ca35a25007e0a36b0c4",
+  "q": "Q61",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "welt",
+  "art": "e6b2105e7f68742fe093efd8",
+  "q": "Q61",
+  "reason": "topic only (war expected to go on in its present form)"
+ },
+ {
+  "outlet": "sz",
+  "art": "regime-change",
+  "q": "Q20",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "zeit",
+  "art": "usa-kuba-beziehung-konflikte-geschichte-zeitstrahl",
+  "q": "Q20",
+  "reason": "topic only (history of the relationship)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "afd-verbot-fraktionsuebergreifendes-gruppenverfahren-bundestag",
+  "q": "Q10",
+  "reason": "other (examination of a ban only; nothing on an application being filed)"
+ },
+ {
+  "outlet": "welt",
+  "art": "plus6b2ba458a11b8fcd31846c78",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders (column on the effects of a ban)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b2fef7aa11b8fcd31849bff",
+  "q": "Q43",
+  "reason": "topic only (teaser says that relief comes later)"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b3040a65a25007e0a36c6df",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b30adb0a11b8fcd3184a2c8",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "faz",
+  "art": "netanjahu-anhaenger-fordern-sturz-der-regierung-201807228",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "welt",
+  "art": "video6b30aa775a25007e0a36c8e0",
+  "q": "Q12",
+  "reason": "threat without direction (the opposition leader calls for protests until the government falls; no step in the Knesset)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "benjamin-netanjahu-protest-aufruf-regierung-gadi-eisenkot",
+  "q": "Q12",
+  "reason": "other (only asks whether the government can hold)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41",
+  "q": "Q12",
+  "reason": "topic only (protests)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "china-haelt-ergebnisse-zu-us-handelshemmnissen",
+  "q": "Q66",
+  "reason": "topic only (headline on withheld findings, no teaser)"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6241040",
+  "q": "Q06",
+  "reason": "topic only (attacks after the Christmas ceasefire; nothing on the ceasefire over New Year)"
+ },
+ {
+  "outlet": "welt",
+  "art": "plus6b311671af4ae44d7fd0011f",
+  "q": "Q69",
+  "reason": "threat without direction (Trump toys with an attack; the text is about the economic interests)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b31a5585a25007e0a36d9db",
+  "q": "Q69",
+  "reason": "other (published after the strike had begun, although the text still describes a threat)"
+ },
+ {
+  "outlet": "welt",
+  "art": "video6b322256a11b8fcd3184b916",
+  "q": "Q78",
+  "reason": "demands or opinions of non-deciders (an expert warns of further strikes)"
+ },
+ {
+  "outlet": "focus",
+  "art": "07e555f0-4165-438f-a9a2-1d18bd88c6f2",
+  "q": "Q78",
+  "reason": "demands or opinions of non-deciders (German politicians on the strike)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "afd-die-gruenen-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556",
+  "q": "Q10",
+  "reason": "topic only (a vote on an examination, nothing on an application)"
+ },
+ {
+  "outlet": "focus",
+  "art": "7922dcc3-94db-4720-8217-e14f7e2feadc",
+  "q": "Q11",
+  "reason": "topic only (date of the verdict, nothing on its content)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "eisenkot-herzog-sicherheitsrat-100",
+  "q": "Q12",
+  "reason": "topic only (protests and riots)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b32168da11b8fcd3184b77d",
+  "q": "Q77",
+  "reason": "topic only (fitness of one player)"
  }
 ]

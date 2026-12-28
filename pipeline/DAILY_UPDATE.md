@@ -1,6 +1,6 @@
 # Daily update: procedure
 
-The scheduled task "Journo Benchmark: daily update" follows this file step by step. A run does four things:
+The scheduled task "JournalMark: daily update" follows this file step by step. A run does four things:
 - records outcomes;
 - reads the outlets' new articles;
 - codes new readings under codebook 1.1;

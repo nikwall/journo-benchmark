@@ -1,5 +1,5 @@
 'use strict';
-/* JournalMark (pilot): static single-page app over window.JB (data.js). */
+/* JournalMark: static single-page app over window.JB (data.js). */
 const JB = window.JB;
 const OUT = JB.outlets, BEATS = JB.beats, CB = JB.codebook;
 const OIDS = Object.keys(OUT).sort((a, b) => OUT[a].slot - OUT[b].slot);
@@ -386,7 +386,7 @@ function pageHome() {
   <div class="tiles">
     <div class="tile"><div class="v">${JB.articles.length.toLocaleString('en')}</div><div class="l">articles read</div></div>
     <div class="tile"><div class="v">${usedArts}</div><div class="l">with a forecast</div></div>
-    <div class="tile"><div class="v">${F.length}</div><div class="l">forecasts</div></div>
+    <div class="tile"><div class="v">${(F.length).toLocaleString('en-US')}</div><div class="l">forecasts</div></div>
     <div class="tile"><div class="v">${QS.length}</div><div class="l">questions</div></div>
     <div class="tile"><div class="v">${nResolved()}</div><div class="l">decided</div></div>
     <div class="tile"><div class="v">${shared.length ? Math.round(median(shared.map(q => standing(q.id, V0).spread)) * 100) + ' points' : '—'}</div><div class="l">median gap between outlets</div></div>
