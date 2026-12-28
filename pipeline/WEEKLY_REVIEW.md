@@ -4,7 +4,7 @@ The daily runs code readings, open questions and record outcomes without anyone 
 
 In a cloud run, the raw text of earlier runs is not kept: `review_checks.py text` then fetches the page again and says so (the page may have changed since it was coded), and `flags` says for how many readings the copied-text check had no text.
 
-Project: this repository (remote `origin` = github.com/nikwall/journo-benchmark, public). Public app: https://nikwall.github.io/journo-benchmark/. App artifact slug: `72356878-4221-4c7d-8763-5691f7d69a76`.
+Project: this repository (remote `origin` = github.com/nikwall/journo-benchmark, public). Public app: https://nikwall.github.io/journo-benchmark/.
 
 ## Rules
 
@@ -88,11 +88,12 @@ Append to `data/live/corrections.json`:
 
 Follow `DAILY_UPDATE.md` steps 6 and 7:
 - build;
+- write the German versions of the correction reasons and the open points (`build_de.py --todo` lists them, `--add` takes them over);
 - raise `?v=`;
-- check the syntax;
+- check every page with `node pipeline/check_pages.js`;
 - commit as `Weekly review <date>: <n> readings checked, <w> withdrawn, <r> recoded, <s> resolutions corrected`, followed by the `Co-Authored-By` line;
 - push;
-- republish the artifact (only where the artifact tools exist).
+- look at the public app.
 
 Finish with five lines at most:
 - what was checked;

@@ -6,7 +6,12 @@ data/de/statements.json  English statement coded in an article, note or access t
 data/de/stand.json       fingerprint of the English text each question translation was made from
 
 A translation whose English original has changed since is left out (the app then shows the English text) and listed here.
-Run after build_app_data.py:  python pipeline/build_de.py            (--accept after revising a translation)
+Run after build_app_data.py. Exit code 1 if a text the app shows has no German version.
+
+  python -I -X utf8 pipeline/build_de.py                  build and report
+  python -I -X utf8 pipeline/build_de.py --todo FILE      also write the missing texts to FILE as {"English": ""}
+  python -I -X utf8 pipeline/build_de.py --add FILE       take the filled-in FILE over, then build
+  python -I -X utf8 pipeline/build_de.py --accept         after revising a translation whose original has changed
 """
 import hashlib, json, re, sys
 from pathlib import Path
@@ -30,7 +35,34 @@ def strings(o):
         yield o
 
 
+def shown(data):
+    """The English sentences the app shows from the data; names, dates and cue words stay as they are."""
+    for q in data["questions"]:
+        yield from (q["title"], q["question"], q["criteria"], q.get("match"), q.get("derivation"))
+    for f in data["forecasts"]:
+        yield from (f["evidence"], f.get("flag"), (f.get("corrected") or {}).get("reason"))
+        yield from ((f.get("second") or {}).get(k) for k in ("statement", "flag"))
+    yield from (x["reason"] for x in data["exclusions"])
+    review = data["live"].get("review") or {}
+    for w in review.get("withdrawn") or []:
+        yield from (w.get("q_title"), w.get("evidence"), w.get("reason"))
+    for r in (review.get("reviews") or [])[-1:]:
+        yield from r.get("open_points") or []
+
+
+def option(name):
+    return Path(sys.argv[sys.argv.index(name) + 1]) if name in sys.argv else None
+
+
 def main():
+    if option("--add"):
+        file = ROOT / "data/de/statements.json"
+        have, new = json.loads(file.read_text(encoding="utf-8")), json.loads(option("--add").read_text(encoding="utf-8"))
+        new = {en: de.strip() for en, de in new.items() if de.strip()}
+        have.update(new)
+        file.write_text("{\n" + ",\n".join(f"{json.dumps(a, ensure_ascii=False)}: {json.dumps(b, ensure_ascii=False)}" for a, b in have.items()) + "\n}\n",
+                        encoding="utf-8", newline="\n")
+        print(f"{len(new)} German versions added")
     src = (ROOT / "app/data.js").read_text(encoding="utf-8")
     data = json.loads(src[src.index("=") + 1:].strip().rstrip(";"))
     questions = {q["id"]: q for q in data["questions"]}
@@ -53,7 +85,6 @@ def main():
                 unknown.append(f"{f.name}: {line[:60]}")
     present = set(strings(data))
     statements = json.loads((ROOT / "data/de/statements.json").read_text(encoding="utf-8"))
-    evidence = {f["evidence"] for f in data["forecasts"] if f["evidence"]}
     out.update((en, de) for en, de in statements.items() if en in present)
     for line in (ROOT / "data/de/texts.txt").read_text(encoding="utf-8").splitlines():
         if line.strip():
@@ -65,11 +96,14 @@ def main():
     lack = [f"{q['id']}.{k}" for q in data["questions"] for k, f in FIELD.items() if q[f] not in out]
     print(f"{len(out)} German texts written")
     print("Questions without a German version:", ", ".join(lack) or "none")
-    print("Statements without a German version:", len(evidence - set(statements)))
+    todo = [t for t in dict.fromkeys(shown(data)) if t and " " in t and t not in out]
+    print("Texts without a German version:", len(todo))
+    if option("--todo"):
+        option("--todo").write_text(json.dumps({t: "" for t in todo}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print("Out of date, shown in English:", ", ".join(stale) or "none")
     if unknown:
         print("Not found in the data:", *unknown, sep="\n  ")
-    return 1 if lack or stale else 0
+    return 1 if lack or stale or todo else 0
 
 
 if __name__ == "__main__":

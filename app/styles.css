@@ -555,7 +555,7 @@ td.num, td.val { white-space: nowrap; }
   .readings td, .flist td, .scanlist td { display: block; border: 0; padding: 0; min-width: 0; max-width: none; width: auto; }
   .readings td:nth-child(2), .scanlist td:nth-child(5) { min-width: 0; }
   .c-main { flex: 1 1 calc(100% - 76px); max-width: calc(100% - 76px) !important; padding-right: 14px !important; }
-  .c-num { flex: 0 0 76px; text-align: right; } .c-num .val { font-size: 21px; }
+  .c-num { flex: 0 0 76px; text-align: right; } .c-num .nowrap { white-space: normal; font-size: 14px; line-height: 1.3; } .c-num .val { font-size: 21px; }
   .c-full { flex: 1 1 100%; } .c-main + .c-num ~ td, .c-meta { font-size: 15px; }
   .readings .c-main { order: 1; } .readings .c-num { order: 2; } .readings .c-full { order: 3; } .readings .c-rule { order: 4; flex: 1 1 calc(100% - 90px); } .readings .c-lvl { order: 5; align-self: flex-start; padding-top: 5px; } .readings .c-2nd { order: 6; }
   .readings .c-main > div { display: inline; font-size: 15px; } .readings .c-main > div::before { content: " · "; color: var(--text-muted); }
@@ -566,14 +566,15 @@ td.num, td.val { white-space: nowrap; }
   .flist .c-meta, .scanlist .c-meta { margin: 3px 14px 0 0; padding: 0; color: var(--text-secondary); } .scanlist .c-meta:empty { display: none; }
   .scanlist .c-full { order: 1; font-size: 17px; line-height: 1.3; } .scanlist .c-meta { order: 2; }
   .stack tr { display: grid; grid-template-columns: 1fr 1fr; column-gap: 26px; padding: 11px 0; border-bottom: 1px solid var(--rule); } .stack td, .stack td.r + td:not(.r) { display: flex; justify-content: space-between; gap: 18px; border: 0; padding: 2px 0; min-width: 0 !important; text-align: right; white-space: normal; }
+  .stack.single tr { grid-template-columns: 1fr; }
   .stack td::before { content: attr(data-h); color: var(--text-muted); font-size: 15px; text-align: left; flex: 0 1 auto; } .stack td:empty { display: none; }
   .stack td:first-child, .stack td.long { display: block; text-align: left; grid-column: 1 / -1; } .stack td:first-child + td.long::before { content: none; } .stack td:first-child { font-size: 17px; font-weight: 500; padding-bottom: 4px; } .stack td:first-child::before { content: none; } .stack td.long::before { display: block; font-size: 14px; margin-top: 4px; }
-  .dotrows.diffrows { grid-template-columns: 88px minmax(80px, 1fr) 46px 46px 20px; column-gap: 6px; } .diffrows .hd { font-size: 12px; line-height: 1.15; }
+  .dotrows.diffrows { grid-template-columns: 102px minmax(72px, 1fr) 44px 44px 18px; column-gap: 5px; } .diffrows .hd { font-size: 12px; line-height: 1.15; }
   .rank { width: 24px; } td, th { padding-top: 9px; padding-bottom: 9px; } th { padding-top: 4px; padding-bottom: 5px; }
   .kv { grid-template-columns: 150px 1fr; }
   .prose > h2.section { padding-top: 12px; margin-top: 30px; }
 }
-@media (max-width: 360px) { .brand, .brand:hover { font-size: 24px; } #menuBtn span { font-size: 15px; } }
+@media (max-width: 360px) { td, th { padding-left: 3px; padding-right: 3px; } th { font-size: 12px; } .rank { width: 18px; } .brand, .brand:hover { font-size: 24px; } #menuBtn span { font-size: 15px; } }
 /* fingers: explanations open on a tap, and a stray tap on the figure opens nothing */
 @media (pointer: coarse) {
   .chip[data-tip], th[data-tip], .chip.rule[data-tip] { text-decoration: underline dotted var(--grey-2); text-underline-offset: 3px; }

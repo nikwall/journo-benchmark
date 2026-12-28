@@ -65,7 +65,8 @@ The build records the SHA-256 hashes of `codebook.json`, `questions.json`, `fore
 ## Folder
 
 ```
-app/        index.html, app.js, styles.css, data.js (generated), logos/ (the outlets' own app icons), fonts/ (Newsreader)
+app/        index.html, app.js, styles.css, de.js (German interface), data.js + data_de.js (generated),
+            logos/ (the outlets' own app icons), fonts/ (Newsreader), arq/ (logo)
 data/       codebook.json       rules, scales and sources (1.0, frozen)
             codebook_1.1_draft.json   draft 1.1, not in force
             questions.json      questions with resolution criteria, matching and derivation notes
@@ -74,6 +75,8 @@ data/       codebook.json       rules, scales and sources (1.0, frozen)
             second_coder.json   blind second coding: codes per reading, first-pass codes where re-coded, agreement statistics
             second_coder_instructions.md   what the blind coder received besides the article packets
             outlets.json, beats.json, articles.json + scan_stats.json (scan log: metadata only)
+            live/               what the daily runs add: articles, readings, questions, outcomes, corrections
+            de/                 German versions of questions, statements and labels
 pipeline/   fetch_articles.py   fetch article pages and extract JSON-LD + paragraphs (HTTP outlets)
             digest.py           list the forward-looking sentences per article (for reading)
             find.py             search the collected metadata across outlets
@@ -82,6 +85,8 @@ pipeline/   fetch_articles.py   fetch article pages and extract JSON-LD + paragr
             blind_compare.py    second coding vs first: Krippendorff's α, outlet tilt tests -> data/second_coder.json
             build_app_data.py   data/*.json -> app/data.js; computes levels, checks every reading
                                 and exclusion joins one article, writes the freeze record
+            build_de.py         data/de/ -> app/data_de.js; lists every text that has no German version yet
+            check_pages.js      draws every page in German and English without a browser; both must show the same numbers
 METHOD.md   codebook, matching, scores, bias checks and limits
 CODEBOOK_1.1_DRAFT.md   draft rules from the blind second coding, case-by-case third look, adoption test (not in force)
 ```

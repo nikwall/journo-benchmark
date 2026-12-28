@@ -1123,6 +1123,7 @@ function fitTables() {
     if (!t.dataset.named) {
       const names = columnNames(t);
       [...t.tBodies].forEach(b => [...b.rows].forEach(r => [...r.cells].forEach((c, i) => { c.dataset.h = names[i] || ''; c.classList.toggle('long', !c.matches('.r, .num') && c.textContent.trim().length > 24); })));
+      t.classList.toggle('single', names.slice(1).some(n => n.length > 16));
       t.dataset.named = '1';
     }
     t.classList.add('stack');
@@ -1152,6 +1153,7 @@ if (window.history && window.history.scrollRestoration) window.history.scrollRes
 window.addEventListener('scroll', () => { if (location.hash === here) places[here] = window.scrollY; }, { passive: true });
 document.addEventListener('click', e => { if (e.target.closest && e.target.closest('a[href^="#"]')) viaLink = true; }, true);
 window.addEventListener('hashchange', () => {
+  openMenu(false);
   render();
   here = location.hash;
   window.scrollTo(0, viaLink ? 0 : places[here] || 0);
