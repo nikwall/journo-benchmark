@@ -75,11 +75,13 @@ function codeChip(code) {
   const r = RULE[code];
   return `<span class="chip rule ${r.class}" data-tip="${esc(`${minus(r.code)} ${r.label} (${r.class === 'cue' ? 'cue word' : 'fact pattern'}): ${r.text}`)}">${minus(r.code)} ${esc(r.label)}</span>`;
 }
+/* an adjustment as defined in the codebook version the reading was coded with */
+const adjOf = (f, a) => (f.codebook !== CB.version && LIVE && LIVE.codebook && LIVE.codebook.adjustments.find(x => x.code === a)) || ADJ[a] || { label: a, text: '' };
 function flagChips(f) {
   const c = [];
   if (f.voice !== 'own') c.push(`<span class="chip lite" data-tip="${f.voice === 'quoted' ? 'Based on one party\'s claim as quoted by the outlet' : 'The outlet reports a decider\'s plan or an expert expectation without distance'}">${f.voice}</span>`);
   if (f.about === 'complement') c.push('<span class="chip lite" data-tip="The statement is about the opposite event, so its level is mirrored">mirrored</span>');
-  f.adjust.forEach(a => c.push(`<span class="chip lite" data-tip="${esc(ADJ[a].label + ': ' + ADJ[a].text)}">${a} ${a === 'A1' ? 'single source' : 'weak'}</span>`));
+  f.adjust.forEach(a => { const d = adjOf(f, a); c.push(`<span class="chip lite" data-tip="${esc(d.label + ': ' + d.text)}">${a} ${{ A1: 'single source', A3: 'no date' }[a] || 'weak'}</span>`); });
   if (f.teaser) c.push('<span class="chip lite" data-tip="Only the headline and teaser were open (paywall or blocked page); same rules apply">teaser</span>');
   if (f.src === 'headline') c.push('<span class="chip lite" data-tip="The headline was the most specific statement in the article">headline</span>');
   return c.join(' ');
