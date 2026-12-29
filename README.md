@@ -1,6 +1,6 @@
 # JournalMark
 
-**Message:** Open articles from ten German outlets imply checkable forecasts: 98 on 32 questions in the pilot of 12 Dec 2026, more with each daily update since. Each probability follows from a published rule. Until enough questions resolve, the app ranks nobody.
+**Message:** Open articles from twelve German outlets imply checkable forecasts: 98 on 32 questions in the pilot of 12 Dec 2026 (ten outlets), more with each daily update since. Each probability follows from a published rule. Until enough questions resolve, the app ranks nobody.
 
 **App:** https://nikwall.github.io/journo-benchmark/ (updated daily by `pipeline/DAILY_UPDATE.md`; outcomes also by a resolve run, `pipeline/RESOLVE.md`, weekly and by hand; each week a separate session reviews the runs by `pipeline/WEEKLY_REVIEW.md` and logs corrections in `data/live/corrections.json`).
 
@@ -21,7 +21,7 @@ The idea: scan every openly published article of a set of outlets, derive the fo
 | tagesschau.de | 2 | 47 | 11 | 10 | full text over HTTP |
 | taz | 2 | 64 | 6 | 6 | full text over HTTP |
 
-Round 1 ran at about 20:40 CET, round 2 at about 21:30 CET.
+Round 1 ran at about 20:40 CET, round 2 at about 21:30 CET. ZDFheute and Berliner Zeitung joined on 29 Dec 2026 and count from that day (rule in `METHOD.md`).
 
 - 21 of the 32 questions are implied by two or more outlets. On those, outlets' standing forecasts differ by a median of 15 percentage points. The widest gap is 55 points (Q03, whether the SPD names a co-chair candidate by 17 Dec).
 - The first questions close on 13 Dec (snow in the north-east; Urbig missing Bayern's game) and 16–17 Dec (Trump–Xi meeting, ECB rate hike, SPD co-chair nomination).
@@ -75,7 +75,8 @@ data/       codebook.json       rules, scales and sources (1.0, frozen)
             second_coder.json   blind second coding: codes per reading, first-pass codes where re-coded, agreement statistics
             second_coder_instructions.md   what the blind coder received besides the article packets
             outlets.json, beats.json, articles.json + scan_stats.json (scan log: metadata only)
-            live/               what the daily runs add: articles, readings, questions, outcomes, corrections
+            live/               what the daily runs add: articles, readings, questions, outcomes, corrections;
+                                outlets.json: outlets added after the pilot
             de/                 German versions of questions, statements and labels
 pipeline/   fetch_articles.py   fetch article pages and extract JSON-LD + paragraphs (HTTP outlets)
             digest.py           list the forward-looking sentences per article (for reading)

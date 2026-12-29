@@ -8,6 +8,8 @@ import hashlib, json, re, sys, unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+sys.stdout.reconfigure(encoding='utf-8')
+
 root = Path(__file__).resolve().parent.parent
 D = root / 'data'
 articles = json.load(open(D / 'articles.json', encoding='utf-8'))
@@ -25,6 +27,7 @@ STD = codebook['scales']['standard']['p']
 L = D / 'live'
 def jl(name, default):
     return json.load(open(L / name, encoding='utf-8')) if (L / name).exists() else default
+outlets = {**outlets, **jl('outlets.json', {})}   # outlets added after the pilot, each with the day it counts from
 CB11 = json.load(open(D / 'codebook_1.1.json', encoding='utf-8')) if (D / 'codebook_1.1.json').exists() else None
 live_articles, live_questions = jl('articles.json', []), jl('questions.json', [])
 live_forecasts, live_exclusions = jl('forecasts.json', []), jl('exclusions.json', [])
@@ -71,8 +74,8 @@ def level_of(f):
     return lv
 
 AGENCY = re.compile(r'^(dpa|afp|reuters|ap|epd|kna|sid|dpa/sid|dpa-afx|bloomberg)$|pressedienst|nachrichten-agentur', re.I)
-DESKRX = re.compile(r'^(ard|zdf|ndr|wdr|swr|br|mdr|hr|rbb)\b|studio|redaktion|tagesschau|t-online|spot on news|teleschau', re.I)
-DESK = {'der spiegel', 'spiegel', 'bild', 'süddeutsche zeitung', 'sz', 'f.a.z.', 'faz', 'zeit online', 'die zeit',
+DESKRX = re.compile(r'^(ard|zdf|zdfheute|ndr|wdr|swr|br|mdr|hr|rbb)\b|studio|redaktion|tagesschau|t-online|spot on news|teleschau', re.I)
+DESK = {'der spiegel', 'spiegel', 'bild', 'süddeutsche zeitung', 'sz', 'f.a.z.', 'faz', 'zeit online', 'die zeit', 'berliner zeitung',
         'alle entwicklungen im liveblog', ''}
 PLACES = {'new york', 'berlin', 'brüssel', 'münchen', 'frankfurt', 'washington', 'madrid', 'paris', 'london',
           'erlangen', 'rom', 'jerusalem', 'tel aviv', 'moskau', 'kiew', 'peking', 'wien', 'garmisch-partenkirchen'}

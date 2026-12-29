@@ -601,7 +601,7 @@ function groupPoints(mine, o) {
   });
 }
 const aPct = p => (LANG === 'de' ? '' : /^(8|11|18)/.test(Math.round(p * 100)) ? $t('an ') : 'a ') + pct(p);
-const NUMW = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
+const NUMW = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
 function questionLine(q, s, o) {
   const v = Object.values(s.outlets), lo = Math.min(...v), hi = Math.max(...v);
   const end = o == null ? '' : ` ${$t`The answer was ${o ? $t('yes') : $t('no')}.`}`;
@@ -700,16 +700,16 @@ function pageOutlets() {
   const cards = OIDS.map(o => {
     const fs = F.filter(f => f.outlet === o), qn = new Set(fs.map(f => f.q)).size;
     const js = JB.journalists.filter(j => j.outlets.includes(o));
-    return `<div class="card"><h3 class="ohead"><a href="#/o/${o}">${logo(o, 'big')}${esc(OUT[o].name)}</a></h3><p class="muted small" style="margin:0 0 8px">${$t`${esc(OUT[o].kind)} · ${esc(OUT[o].site)} · round ${OUT[o].round}`}</p>
-      <div class="kv"><div>${$t`Forecasts`}</div><div class="num">${$t`${fs.length} on ${qn} questions`}</div><div>${$t`Journalists`}</div><div class="num">${js.length}</div><div>${$t`Pages read`}</div><div class="num">${st[o].fetched}${o === 'sz' ? ` ${$t`(+ ${st.sz.rss_teasers} RSS teasers)`}` : ''}</div></div></div>`;
+    return `<div class="card"><h3 class="ohead"><a href="#/o/${o}">${logo(o, 'big')}${esc(OUT[o].name)}</a></h3><p class="muted small" style="margin:0 0 8px">${OUT[o].since ? $t`${esc(OUT[o].kind)} · ${esc(OUT[o].site)} · since ${fmtD(OUT[o].since)}` : $t`${esc(OUT[o].kind)} · ${esc(OUT[o].site)} · round ${OUT[o].round}`}</p>
+      <div class="kv"><div>${$t`Forecasts`}</div><div class="num">${$t`${fs.length} on ${qn} questions`}</div><div>${$t`Journalists`}</div><div class="num">${js.length}</div>${st[o] ? `<div>${$t`Pages read`}</div><div class="num">${st[o].fetched}${o === 'sz' ? ` ${$t`(+ ${st.sz.rss_teasers} RSS teasers)`}` : ''}</div>` : ''}</div></div>`;
   }).join('');
   return `<h1>${$t`Outlets`}</h1><div class="one">${board('outlet', '', state.mode)}</div>
-  <section class="section"><h2>${$t`Who is read`}</h2><p class="sub">${$t`Ten outlets, scanned on 12 Dec 2026 in two rounds. Round 1: DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2: WELT, then the four next most important news sites by a stated rule (see <a href="#/method">Method</a>): t-online and FOCUS online (largest reach), tagesschau.de (public broadcaster) and taz (to cover the left end of the spectrum). Each outlet's page lists its forecasts on open and decided questions.`}</p><div class="grid3 cards">${cards}</div></section>`;
+  <section class="section"><h2>${$t`Who is read`}</h2><p class="sub">${$t`Twelve outlets. Ten were first read on 12 Dec 2026 in two rounds. Round 1: DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2: WELT, then the four next most important news sites by a stated rule (see <a href="#/method">Method</a>): t-online and FOCUS online (largest reach), tagesschau.de (public broadcaster) and taz (to cover the left end of the spectrum). ZDFheute and Berliner Zeitung followed on 29 Dec 2026 and count from that day. Each outlet's page lists its forecasts on open and decided questions.`}</p><div class="grid3 cards">${cards}</div></section>`;
 }
 
 function pageOutlet(o) {
   if (!OUT[o]) return $t('<h1>Not found</h1>');
-  const fs = F.filter(f => f.outlet === o), st = JB.scan_stats[o];
+  const fs = F.filter(f => f.outlet === o), st = JB.scan_stats[o] || {};   // outlets added after the pilot have no pilot scan
   const row = scoreRows('outlet', '').find(r => r.id === o);
   const js = JB.journalists.filter(j => j.outlets.includes(o));
   const openF = fs.filter(f => outcomeOf(f.q) == null), resF = fs.filter(f => outcomeOf(f.q) != null);
@@ -718,7 +718,7 @@ function pageOutlet(o) {
   ${scoreSummary(row)}
   <div class="grid2 ogrid section">
     <div class="card"><h3>${$t`How it was scanned`}</h3><p class="small">${esc(OUT[o].access)}</p>
-      <div class="kv"><div>${$t`Links found`}</div><div class="num">${st.links_found}</div><div>${$t`Pages read`}</div><div class="num">${st.fetched}</div>
+      <div class="kv">${st.fetched != null ? `<div>${$t`Links found`}</div><div class="num">${st.links_found}</div><div>${$t`Pages read`}</div><div class="num">${st.fetched}</div>` : ''}
       ${st.access_free != null ? `<div>${$t`Free / paywalled`}</div><div class="num">${st.access_free} / ${st.access_paid || 0}${st.access_unknown ? ` ${$t`/ ${st.access_unknown} not flagged`}` : ''}</div>` : ''}
       ${st.rss_teasers ? `<div>${$t`RSS teasers`}</div><div class="num">${st.rss_teasers}</div>` : ''}
       <div>${$t`Forecast articles`}</div><div class="num">${new Set(fs.map(f => f.article)).size}</div></div>
@@ -766,7 +766,7 @@ function pageBeat(b) {
 function pageScan() {
   const st = JB.scan_stats;
   const inLog = o => JB.articles.filter(a => a.outlet === o);
-  const sumRows = OIDS.map(o => {
+  const sumRows = OIDS.filter(o => st[o]).map(o => {
     const L = inLog(o), fa = new Set(F.filter(f => f.outlet === o).map(f => f.article)).size;
     const c = k => L.filter(a => a.access === k).length;
     return `<tr><td>${outletLink(o)}</td><td class="r num wide">${OUT[o].round}</td><td class="r num">${st[o].links_found}</td><td class="r num">${st[o].fetched}</td><td class="r num wide">${L.length}</td><td class="r num wide">${c('free')}</td><td class="r num wide">${c('paid')}</td><td class="r num wide">${c('teaser')}</td><td class="r num wide">${c('unknown')}</td><td class="r num val">${fa}</td><td class="small muted wide">${esc(OUT[o].access)}</td></tr>`;
@@ -777,7 +777,7 @@ function pageScan() {
   const opt = (v, cur, label) => `<option value="${v}" ${cur === v ? 'selected' : ''}>${esc(label)}</option>`;
   const rows = arts.slice(0, 600).map(a => `<tr><td class="num nowrap c-meta">${fmtD(a.date)}</td><td class="c-meta">${logo(a.outlet)}<span class="nar"> ${esc(OUT[a.outlet].short)}</span></td><td class="c-meta">${accessChip(a)}</td><td class="small c-meta${a.forecasts ? '' : ' last'}">${esc(a.authors.join(', '))}</td><td class="c-full"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></td><td class="r num c-meta last">${a.forecasts ? `<b class="val">${a.forecasts}</b><span class="nar"> ${a.forecasts === 1 ? $t('forecast') : $t('forecasts')}</span>` : ''}</td></tr>`).join('');
   return `<h1>${$t`Scan log`}</h1>
-  <p class="sub">${$t`What was read on 12 Dec 2026: round 1 at about 20:40 CET, round 2 at about 21:30 CET. Only openly visible text is used: the full text of free articles, and headline plus teaser of paywalled or blocked ones. The log lists metadata only; times are Berlin time.${liveNote()} Daily runs add to this log only the articles they read for coding.`}</p>
+  <p class="sub">${$t`What was read on 12 Dec 2026: round 1 at about 20:40 CET, round 2 at about 21:30 CET. Only openly visible text is used: the full text of free articles, and headline plus teaser of paywalled or blocked ones. The log lists metadata only; times are Berlin time.${liveNote()} Daily runs add to this log only the articles they read for coding. The table shows the ten outlets of that day; ZDFheute and Berliner Zeitung joined on 29 Dec 2026.`}</p>
   <div class="card tbl-wrap"><table><thead><tr><th>${$t`Outlet`}</th><th class="r wide">${$t`Round`}</th><th class="r">${$t`Links`}</th><th class="r">${$t`Read`}</th><th class="r wide">${$t`In log 9–12 Dec`}</th><th class="r wide">${$t`Free`}</th><th class="r wide">${$t`Paywalled`}</th><th class="r wide">${$t`Teaser only`}</th><th class="r wide">${$t`Not flagged`}</th><th class="r">${$t`Forecast articles`}</th><th class="wide">${$t`Access`}</th></tr></thead><tbody>${sumRows}</tbody></table></div>
   <section class="section">
     <div class="controls" style="margin-bottom:10px">
@@ -813,7 +813,7 @@ function pageMethod() {
   <h1>${$t`Method`}</h1>
   <p class="lede">${$t`Every probability on this site is the output of a fixed rule applied to one statement in one article. The rules are the same for every outlet and are published below, so a single reading can be wrong, but not in a way that favours one outlet over another.`}</p>
   <h2 class="section">${$t`1 · Scan`}</h2>
-  <p>${$t`On 12 Dec 2026 the homepages of ten outlets were read and their linked article pages fetched where the site allowed it. Round 1 (about 20:40 CET): DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2 (about 21:30 CET): WELT, as requested, plus four outlets chosen by a stated rule: the two largest German news sites by reach (t-online, FOCUS online), the public broadcaster's news site (tagesschau.de), and taz, so that the left end of the spectrum is covered. n-tv.de was the runner-up. Only openly visible text is used. SZ article pages were blocked by a bot check, which was not bypassed; SZ enters through its RSS teasers and open agency pages. The <a href="#/scan">scan log</a> lists every article.`}</p>
+  <p>${$t`On 12 Dec 2026 the homepages of ten outlets were read and their linked article pages fetched where the site allowed it. Round 1 (about 20:40 CET): DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2 (about 21:30 CET): WELT, as requested, plus four outlets chosen by a stated rule: the two largest German news sites by reach (t-online, FOCUS online), the public broadcaster's news site (tagesschau.de), and taz, so that the left end of the spectrum is covered. n-tv.de was the runner-up. Only openly visible text is used. SZ article pages were blocked by a bot check, which was not bypassed; SZ enters through its RSS teasers and open agency pages. ZDFheute and Berliner Zeitung were added on 29 Dec 2026: of 18 further outlets checked, only these two had article pages open to read, no ban on AI readers and enough articles a day in a feed that reaches back at least one day. They count from that day; older articles are not read back in. The <a href="#/scan">scan log</a> lists every article.`}</p>
 
   <h2 class="section">${$t`2 · From an article to a probability`}</h2>
   <ol>${CB.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
@@ -842,7 +842,7 @@ function pageMethod() {
   <p>${$t`p̄ is the consensus: the mean of the outlets' standing forecasts on that question, one vote per outlet, so five articles averaging 25 % make 25 % worth 0 points. It exists only where at least two outlets forecast the question. An outlet's standing forecast is the mean, over its bylines, of each byline's latest reading; a journalist's is their latest reading.`}</p>
 
   <h2 class="section">${$t`6 · Attribution`}</h2>
-  <p>${$t`Named authors are credited as journalists, every co-author in full. Agency credits (dpa, AFP, Reuters, epd, KNA, SID) and desk credits (“DER SPIEGEL”, “WELT”, “tagesschau.de”, “FOCUS-online-Redaktion”, ARD studios) count for the outlet only.`}</p>
+  <p>${$t`Named authors are credited as journalists, every co-author in full. Agency credits (dpa, AFP, Reuters, epd, KNA, SID) and desk credits (“DER SPIEGEL”, “WELT”, “tagesschau.de”, “ZDFheute”, “FOCUS-online-Redaktion”, ARD studios) count for the outlet only.`}</p>
 
   <h2 class="section">${$t`7 · Safeguards against bias, and what is still missing`}</h2>
   <ul>

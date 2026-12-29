@@ -1,4 +1,4 @@
-"""Daily scan: read the ten outlets' RSS feeds, fetch new article pages, and search them.
+"""Daily scan: read the twelve outlets' RSS feeds, fetch new article pages, and search them.
 
 usage:
   python -I pipeline/daily_scan.py scan <raw_root> [--since 2026-12-12T22:00]
@@ -36,7 +36,24 @@ FEEDS = {
     'focus': ['https://www.focus.de/rss'],
     'tagesschau': ['https://www.tagesschau.de/xml/rss2/'],
     'taz': ['https://taz.de/!p4608;rss/'],
+    'zdf': ['https://www.zdfheute.de/rss/zdf/nachrichten'],
+    'berliner': ['https://www.berliner-zeitung.de/feed.xml'],
 }
+# outlets added after the pilot count from the day they were added; older items are not read back in
+START = {'zdf': '2026-12-29T00:00', 'berliner': '2026-12-29T00:00'}
+# items that are not articles (videos, programme pages) or that the site keeps from automated readers (ZDF: two Bundesliga sections)
+ONLY = {'zdf': re.compile(r'https://www\.zdfheute\.de/(?!sport/fussball-(?:2-)?bundesliga)(?!.*\bvideo/)[a-z]')}
+# sentences of the page around the article: cookie notes, buttons, subscription offers
+FURNITURE = {
+    'zdf': re.compile(r'^(Um dir eine optimale Website|Für die Darstellung von ZDFheute Infografiken|Erst wenn Sie hier klicken)'
+                      r'|bevorzugt bei Google anzeigen|stets auf dem Laufenden bleiben\?'),
+    'berliner': re.compile(r'^(Mit dem Lesezeichen können Sie|Haben Sie noch keinen Account|Mit B\+ lesen Sie|svg\]|Diese App wird nicht mehr|'
+                           r'Die Artikel-URL wurde|Die Zusammenfassung lässt sich|Was möchten Sie uns sagen|\d+ Applaus|Dieser Inhalt stammt von)|Artikel teilen mit:'
+                           r'|[^.!?…:“”"»)]$'),   # no closing mark: the headline of another article, or an advert
+}
+ZDF_HEAD = re.compile(r'^Merkliste Suche.*?\d\d\.\d\d\.\d{4} \| \d\d:\d\d(?: \| ?)?')   # the menu runs into the opening lines
+PAUSE = {'berliner': 1.5}  # seconds between two pages: the site answers faster requests with 429
+NOWALL = {'zdf'}          # no paywall and no flag for it in the page data
 NOFETCH = {'sz'}          # bot check on article pages: teaser only, never bypassed
 CET = timezone(timedelta(hours=1))
 
@@ -88,6 +105,36 @@ def last_run_end():
     return runs[-1]['scanned_until'] if runs else '2026-12-12T22:00'
 
 
+def tidy(outlet, paras):
+    if outlet == 'zdf':
+        paras = [p for p in (ZDF_HEAD.sub('', p) for p in paras) if len(p) >= 50 and not p.startswith('Merkliste Suche')]
+    skip = FURNITURE.get(outlet)
+    return [p for p in paras if not (skip and skip.search(p))]
+
+
+def pages(todo):
+    """Fetch all pages: six at a time, but one after the other with a pause where the site asks for it."""
+    def slowly(o):
+        out = []
+        for it in (i for i in todo if i['outlet'] == o):
+            r = fa.one(it['url'])
+            if '429' in r.get('error', ''):
+                time.sleep(20)
+                r = fa.one(it['url'])
+            out.append((it, r))
+            if '429' in r.get('error', ''):
+                break                 # still too fast for the site: the rest keep headline and teaser
+            time.sleep(PAUSE[o])
+        done = {id(i) for i, _ in out}
+        return out + [(i, {'error': 'not fetched: 429 before'}) for i in todo if i['outlet'] == o and id(i) not in done]
+    fast = [i for i in todo if i['outlet'] not in PAUSE]
+    with cf.ThreadPoolExecutor(max_workers=6 + len(PAUSE)) as ex:
+        slow = [ex.submit(slowly, o) for o in PAUSE]
+        yield from zip(fast, ex.map(lambda i: fa.one(i['url']), fast))
+        for s in slow:
+            yield from s.result()
+
+
 def scan(raw_root, since):
     items, stats = {}, {}
     for o, urls in FEEDS.items():
@@ -101,7 +148,9 @@ def scan(raw_root, since):
                     oldest[u] = min(ds)
                 for it in its:
                     st['feed_items'] += 1
-                    if it['url'] and it['date'] and it['date'] > since and it['url'] not in items:
+                    if o in ONLY and not ONLY[o].match(it['url']):
+                        continue
+                    if it['url'] and it['date'] and it['date'] > max(since, START.get(o, '')) and it['url'] not in items:
                         items[it['url']] = it
             except Exception as e:
                 st['feed_errors'] += 1
@@ -110,18 +159,17 @@ def scan(raw_root, since):
         # items published in between are missed unless a section feed holds them
         st['general_feed_from'] = oldest.get(urls[0])
         st['deepest_feed_from'] = min(oldest.values()) if oldest else None
-        st['gap'] = st['general_feed_from'] is None or st['general_feed_from'] > since
+        st['gap'] = st['general_feed_from'] is None or st['general_feed_from'] > max(since, START.get(o, ''))
     todo = [it for it in items.values() if it['outlet'] not in NOFETCH]
-    with cf.ThreadPoolExecutor(max_workers=6) as ex:
-        for it, r in zip(todo, ex.map(lambda it: fa.one(it['url']), todo)):
-            if 'error' in r:
-                it['fetch_error'] = r['error'][:120]
-                continue
-            it['authors'] = r['authors'] or it['authors']
-            it['paras'] = r['paras']
-            it['free'] = r['free']
-            if r.get('spiegel_plus'):
-                it['free'] = False
+    for it, r in pages(todo):
+        if 'error' in r:
+            it['fetch_error'] = r['error'][:120]
+            continue
+        it['authors'] = r['authors'] or it['authors']
+        it['paras'] = tidy(it['outlet'], r['paras'])
+        it['free'] = True if r['free'] is None and it['outlet'] in NOWALL else r['free']
+        if r.get('spiegel_plus'):
+            it['free'] = False
     for it in items.values():
         o = it['outlet']; stats[o]['new'] += 1
         it['access'] = ('teaser' if o in NOFETCH or 'fetch_error' in it else
