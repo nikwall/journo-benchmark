@@ -46,6 +46,7 @@ The app has these pages:
 - **Question page:** resolution criteria; each outlet's implied probability; the matching judgement; "How the probabilities were derived", with the derivation note, every reading, and the articles considered but not coded; and the points each forecaster stands to gain under either outcome.
 - **Scan log:** every article read, with its access status.
 - **Method:** the codebook, rendered from `data/codebook.json`.
+- **Period:** the ratings count articles since 13 Dec 2026 by default, the span in which the outlets were read the same way; another period can be chosen (rule in `METHOD.md`). A click on the points in a ranking lists the questions behind them.
 - **Bias checks:** each outlet's coding profile; codebook versus the round-1 free estimates; consensus under three scales, with and without the noisiest readings; whether rankings hold across those six variants; the coding freeze; the selection log.
 
 On a question page, "Resolve (local test)" sets an outcome in your browser only, so you can try the scoring. These outcomes are labelled as unverified throughout.

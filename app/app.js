@@ -93,20 +93,45 @@ const outletLink = o => `<a href="#/o/${o}" class="nowrap olink">${logo(o)}${esc
 const legend = os => `<div class="legend">${os.map(o => `<span>${logo(o)}${esc(OUT[o].short)}</span>`).join('')}<span><svg width="14" height="16" aria-hidden="true"><line x1="7" y1="1" x2="7" y2="15" class="cons"/></svg>${$t`Consensus (mean of outlets)`}</span></div>`;
 
 /* ---------- codebook: readings -> probabilities ---------- */
-const state = { beat: '', mode: 'abs', scale: 'standard', strict: false, coder: 'first', qStatus: 'open', qBeat: '', qOutlet: '', scanOutlet: '', scanAccess: '', scanOnly: false, scanText: '' };
+const state = { beat: '', mode: 'abs', period: '', from: '', to: '', scale: 'standard', strict: false, coder: 'first', qStatus: 'open', qBeat: '', qOutlet: '', scanOutlet: '', scanAccess: '', scanOnly: false, scanText: '' };
 /* A variant v = scale × strict × coder. The second coder is blind to outlet and byline; 'NONE' (no statement found) has no level. */
 const SECOND = JB.second;
 const T11 = JB.test11;
 const LIVE = JB.live;
 const liveNote = () => LIVE && LIVE.runs.length ? ` ${$t`Since 13 Dec 2026 a daily run reads the outlets' RSS feeds, codes new readings under codebook 1.1 and records outcomes (${LIVE.runs.length} run${LIVE.runs.length > 1 ? 's' : ''}, last ${esc(LIVE.runs[LIVE.runs.length - 1].finished || LIVE.runs[LIVE.runs.length - 1].date)}; ${LIVE.n_readings} new reading${LIVE.n_readings === 1 ? '' : 's'}${LIVE.n_withdrawn ? `${$t`, ${LIVE.n_withdrawn} more withdrawn on review`}` : ''}).`}` : '';
-const V = () => ({ scale: state.scale, strict: state.strict, coder: state.coder });
-const vKey = v => v.scale + (v.strict ? '|strict' : '') + '|' + (v.coder || 'first');
+
+/* ---------- period: which articles are rated ---------- */
+const TODAY = JB.generated.slice(0, 10), dayOf = f => f.date.slice(0, 10);
+const DAY1 = F.map(dayOf).sort()[0];
+const daysAgo = n => new Date(Date.parse(TODAY) - n * 864e5).toISOString().slice(0, 10);
+/* Days from which the reading and the set of outlets stayed the same: the first daily run, then each day outlets joined. */
+const STAGES = [...new Set([LIVE && LIVE.runs.length ? LIVE.runs[0].date : DAY1, ...OIDS.map(o => OUT[o].since).filter(Boolean)])].sort();
+const MIN_STAGE = 20;   // decided questions a stage needs before it becomes the default
+const STD_FROM = STAGES.slice().reverse().find(d => QS.filter(q => q.outcome != null && (fByQ[q.id] || []).some(f => dayOf(f) >= d)).length >= MIN_STAGE) || STAGES[0];
+function period() {
+  const k = state.period || STD_FROM;
+  if (k === 'all') return { from: DAY1, to: TODAY };
+  if (k === '7') return { from: daysAgo(6), to: TODAY };
+  if (k !== 'own') return { from: k, to: TODAY };
+  const a = state.from || STD_FROM, b = state.to || TODAY;
+  return a <= b ? { from: a, to: b } : { from: b, to: a };
+}
+const periodTxt = () => { const p = period(); return p.to === TODAY ? $t`since ${fmtD(p.from, false)}` : p.from === p.to ? $t`on ${fmtD(p.from, false)}` : $t`${fmtD(p.from, false)} to ${fmtD(p.to, false)}`; };
+/* The period governs what is rated: articles on decided questions, and with 'hard' every article. Forecasts on open questions
+   are shown from all articles. The second coder read only the pilot's articles, so no period applies to that coding. */
+const V = () => ({ scale: state.scale, strict: state.strict, coder: state.coder, ...(state.coder === 'second' ? {} : period()) });
+const hard = (v = V()) => ({ ...v, hard: true });
+const inPeriod = (f, v) => !v.from || (!v.hard && outcomeOf(f.q) == null) || (dayOf(f) >= v.from && dayOf(f) <= v.to);
+/* a decided question without an article in the period is still shown, from all its articles, but not rated */
+const unrated = qid => { const v = V(); return !!v.from && outcomeOf(qid) != null && !(fByQ[qid] || []).some(f => inPeriod(f, v)); };
+const VQ = qid => (unrated(qid) ? { ...V(), from: '' } : V());
+const vKey = v => [v.scale, v.strict ? 'strict' : '', v.coder || 'first', v.from || '', v.from ? v.to : '', v.hard ? 'hard' : ''].join('|');
 const lvOf = (f, v = V()) => (v.coder === 'second' ? (f.second ? f.second.level : null) : f.level);
 const pAt = (f, v = V()) => { const l = lvOf(f, v); return l == null ? null : SCALES[v.scale].p[l + 3] / 100; };
 const isStrictOut = (f, v = V()) => (v.coder === 'second'
   ? f.teaser || !f.second || f.second.weak || f.second.rule === 'C-1'
   : f.teaser || f.weak || f.rule === 'C-1');
-const counts = (f, v = V()) => lvOf(f, v) != null && (!v.strict || !isStrictOut(f, v));
+const counts = (f, v = V()) => lvOf(f, v) != null && inPeriod(f, v) && (!v.strict || !isStrictOut(f, v));
 const variantNote = () => variantOn()
   ? `${$t`<span class="vnote">Shown with ${state.coder === 'second' ? $t('the blind second coder\'s readings, ') : ''}the ${SCALES[state.scale].label.toLowerCase()} scale${state.strict ? $t(', strict readings only') : ''}</span>`}` : '';
 
@@ -185,22 +210,36 @@ function standing(qid, v = V()) {
   return r;
 }
 
-function scoreRows(kind, beat, v = V()) {
-  const ids = kind === 'outlet' ? OIDS : JB.journalists.map(j => j.id);
+const standings = (beat, v) => QS.filter(q => !beat || q.beat === beat).map(q => ({ q, s: standing(q.id, v), o: outcomeOf(q.id) }));
+const chanceOf = (kind, id, s) => s[kind === 'outlet' ? 'outlets' : 'journalists'][id];
+/* One entry per decided question: p and c are the chances that the forecaster and the consensus gave to what happened. */
+function pointsOf(kind, id, beat, all = standings(beat, hard())) {
+  return all.filter(x => x.o != null && chanceOf(kind, id, x.s) != null).map(({ q, s, o }) => {
+    const p = chanceOf(kind, id, s);
+    return { q, o, p: o ? p : 1 - p, c: o ? s.consensus : 1 - s.consensus, abs: absScore(p, o), rel: s.nOut >= 2 ? relScore(p, s.consensus, o) : null };
+  });
+}
+/* How a forecaster sounds: one value per article, then the mean over the articles, on open and decided questions.
+   sure: distance from 50 %, whichever way it points; vague: the statement leaves the outcome open. */
+const LEAVES_OPEN = ['C0', 'C-1', 'P0'];
+const fOf = { outlet: {}, journalist: {} };
+F.forEach(f => { (fOf.outlet[f.outlet] = fOf.outlet[f.outlet] || []).push(f); f.journalists.forEach(j => (fOf.journalist[j] = fOf.journalist[j] || []).push(f)); });
+function tone(kind, id, beat, v) {
+  const w = { ...v, strict: false }, by = {};
+  (fOf[kind][id] || []).forEach(f => { if ((!beat || Q[f.q].beat === beat) && counts(f, w)) (by[f.article] = by[f.article] || []).push(f); });
+  const arts = Object.values(by), avg = g => mean(arts.map(fs => mean(fs.map(g))));
+  return { arts: arts.length, sure: avg(f => { const p = pAt(f, w); return Math.max(p, 1 - p); }), vague: avg(f => +LEAVES_OPEN.includes((w.coder === 'second' ? f.second : f).rule)) };
+}
+const joinedLate = (o, v) => !!v.from && (OUT[o].since || '') > v.from;   // not read during the whole period
+function scoreRows(kind, beat, v = hard(), only = null) {
+  const ids = only ? [only] : kind === 'outlet' ? OIDS : JB.journalists.map(j => j.id), all = standings(beat, v);
   return ids.map(id => {
-    const qs = QS.filter(q => !beat || q.beat === beat).filter(q => {
-      const s = standing(q.id, v);
-      return kind === 'outlet' ? id in s.outlets : id in s.journalists;
-    });
-    const pOf = q => (kind === 'outlet' ? standing(q.id, v).outlets[id] : standing(q.id, v).journalists[id]);
-    const res = qs.filter(q => outcomeOf(q.id) != null);
-    const relQ = res.filter(q => standing(q.id, v).nOut >= 2);
-    return {
-      id, n: qs.length, nRes: res.length, nRel: relQ.length, open: qs.length - res.length,
-      abs: mean(res.map(q => absScore(pOf(q), outcomeOf(q.id)))),
-      rel: mean(relQ.map(q => relScore(pOf(q), standing(q.id, v).consensus, outcomeOf(q.id))))
-    };
-  }).filter(r => r.n > 0);
+    const n = all.filter(x => chanceOf(kind, id, x.s) != null).length;
+    if (!n) return null;
+    const pts = pointsOf(kind, id, beat, all), rel = pts.filter(x => x.rel != null);
+    return { id, n, nRes: pts.length, nRel: rel.length, open: n - pts.length, abs: mean(pts.map(x => x.abs)), rel: mean(rel.map(x => x.rel)),
+      late: kind === 'outlet' ? joinedLate(id, v) : J[id].outlets.every(o => joinedLate(o, v)), ...tone(kind, id, beat, v) };
+  }).filter(Boolean);
 }
 
 /* ---------- dot strips with logo marks ---------- */
@@ -246,6 +285,33 @@ const variantOn = () => state.scale !== 'standard' || state.strict || state.code
 const filterBtn = () => `<button class="icon-btn${variantOn() ? ' on' : ''}" data-filters aria-expanded="${!!state.robustOpen}" aria-controls="moreFilters" aria-label="${$t`More filters`}" data-tip="${$t`More filters: coder, scale, strict readings`}"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 2.5h12.4L9.6 8.3v4.4l-3.2 1.6V8.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></button>`;
 const robustCtl = () => `<div class="controls robust" id="moreFilters"${state.robustOpen ? '' : ' hidden'}>${SECOND ? `<span class="ctl">${$t`<span class="muted small">Coder</span>`}<div class="seg" role="group" aria-label="${$t`Coder`}"><button data-coder="first" class="${state.coder === 'first' ? 'on' : ''}" data-tip="${$t`The readings shown everywhere by default`}">${$t`First`}</button><button data-coder="second" class="${state.coder === 'second' ? 'on' : ''}" data-tip="${$t`An independent coder who saw the articles with outlet and bylines masked; see Bias checks`}">${$t`Second, blind`}</button></div></span>` : ''}<span class="ctl">${$t`<span class="muted small">Scale</span>`}<div class="seg" role="group" aria-label="${$t`Probability scale`}">${Object.entries(SCALES).map(([k, s]) => `<button data-scale="${k}" class="${state.scale === k ? 'on' : ''}" data-tip="${esc(s.p.join(' / ') + $t(' % for levels −3 … +3. ') + s.note)}">${esc(s.label)}</button>`).join('')}</div></span>
   <label data-tip="${$t`Leave out teaser readings, weak readings (A2) and 'könnte' readings (C−1), the three noisiest kinds`}"><input type="checkbox" data-strict ${state.strict ? 'checked' : ''}> ${$t`strict readings only`}</label></div>`;
+function periodCtl() {
+  const cur = state.period || STD_FROM, opt = (v, label) => `<option value="${v}" ${cur === v ? 'selected' : ''}>${label}</option>`;
+  const last = STAGES[STAGES.length - 1], off = state.coder === 'second';
+  const day = (id, label, v) => `<label>${label} <input type="date" id="${id}" value="${v}" min="${DAY1}" max="${TODAY}"></label>`;
+  return `<label>${$t`Period`} <select id="perSel"${off ? ' disabled' : ''}>${STAGES.map(d => opt(d, `${$t`since ${fmtD(d, false)}`}${d === STD_FROM ? $t(' (default)') : ''}${d === last && STAGES.length > 1 ? $t`, all ${OIDS.length} outlets` : ''}`)).join('')}${opt('7', $t('the last 7 days'))}${opt('all', $t`since ${fmtD(DAY1, false)}, with the pilot`)}${opt('own', $t('choose dates'))}</select></label>${cur === 'own' && !off ? day('perFrom', $t('from'), period().from) + day('perTo', $t('to'), period().to) : ''}`;
+}
+/* one listener for every page that offers a period or a list of points */
+let dateWait = 0;
+view.addEventListener('change', e => {
+  const t = e.target;
+  if (t.id === 'perSel') { state.period = t.value === STD_FROM ? '' : t.value; render(); }
+  if (t.id === 'perFrom' || t.id === 'perTo') {
+    if (!t.value || t.value < DAY1 || t.value > TODAY) return;
+    state[t.id === 'perFrom' ? 'from' : 'to'] = t.value;
+    clearTimeout(dateWait); dateWait = setTimeout(render, 900);   // a date is typed in three parts
+  }
+});
+view.addEventListener('click', e => {
+  const b = e.target.closest && e.target.closest('[data-why]');
+  if (!b) return;
+  const tr = b.closest('tr'), open = b.getAttribute('aria-expanded') === 'true';
+  b.setAttribute('aria-expanded', String(!open));
+  if (open) { tr.nextElementSibling.remove(); return; }
+  const [kind, id, beat, key] = b.dataset.why.split('|'), row = document.createElement('tr');
+  row.className = 'whyrow'; row.innerHTML = `<td colspan="${tr.cells.length}">${pointsList(kind, id, beat, key)}</td>`;
+  tr.after(row);
+});
 function bindRobust() {
   view.querySelectorAll('[data-filters]').forEach(b => (b.onclick = () => { state.robustOpen = !state.robustOpen; render(); }));
   view.querySelectorAll('[data-scale]').forEach(b => (b.onclick = () => { state.scale = b.dataset.scale; render(); }));
@@ -256,8 +322,8 @@ function bindRobust() {
 function board(kind, beat, mode, limit) {
   const rows = scoreRows(kind, beat);
   const anyRes = rows.some(r => r.nRes > 0);
-  const key = mode === 'rel' ? 'rel' : 'abs';
-  const okR = r => r[key] != null && r.nRes >= MIN_RES;   // ranked only with enough resolved questions
+  const key = mode === 'rel' ? 'rel' : 'abs', nOf = r => (key === 'rel' ? r.nRel : r.nRes);
+  const okR = r => r[key] != null && nOf(r) >= MIN_RES && !r.late;   // ranked only with enough decided questions and if read throughout the period
   rows.sort((a, b) => {
     const ar = okR(a), br = okR(b);
     if (ar !== br) return ar ? -1 : 1;
@@ -273,17 +339,36 @@ function board(kind, beat, mode, limit) {
     const v = r[key], txt = key === 'rel' ? signed(v) : scoreTxt(v);
     const rk = okR(r) ? sharedRank(v, vals) : '—';
     return `<tr>${ranked ? `<td class="rank">${rk}</td>` : ''}<td>${name(r)}</td>
-      <td class="r num val">${v == null || okR(r) ? txt : `<span class="muted" data-tip="${$t`Not ranked: fewer than ${MIN_RES} decided questions`}">${txt}</span>`}</td>
-      <td class="r num">${r.nRes}${key === 'rel' && r.nRes ? `<span class="muted small"> (${r.nRel})</span>` : ''}</td>
-      <td class="r num">${r.open}</td></tr>`;
+      <td class="r num val">${v == null ? '<span class="muted">—</span>' : `<button class="why${okR(r) ? '' : ' muted'}" data-why="${kind}|${r.id}|${beat}|${key}" aria-expanded="false" aria-label="${$t`${txt} points, show how they came about`}">${txt}</button>`}</td>
+      <td class="r num nowrap">${nOf(r)} / ${r.open}</td>
+      <td class="r num nowrap tone${r.arts < MIN_RES ? ' muted' : ''}">${pct(r.sure)}</td>
+      <td class="r num nowrap tone${r.arts < MIN_RES ? ' muted' : ''}">${pct(r.vague)}</td></tr>`;
   }).join('');
+  const late = kind === 'outlet' ? rows.filter(r => r.late) : [];
   const note = !anyRes
     ? `<p class="empty-note">${$t`No question in this view is decided yet, so nobody is ranked. Listed by number of questions forecast. ${nextResolutions(beat)}`}</p>`
     : !rows.some(okR) ? `<p class="empty-note">${$t`No ${kind} has ${MIN_RES} decided questions yet, so nobody is ranked. Listed by number of questions forecast; scores in grey. ${nextResolutions(beat)}`}</p>`
-    : `<p class="empty-note">${$t`Ranked only with at least ${MIN_RES} decided questions; the others follow in grey. Scores on few questions are noisy and not evidence of quality.`}</p>`;
+    : late.length ? `<p class="empty-note">${$t`${late.map(r => esc(OUT[r.id].short)).join(', ')}: read only for part of the period, so not ranked.`}</p>` : '';
   return `<div class="tbl-wrap"><table class="ranks"><thead><tr>${ranked ? '<th></th>' : ''}<th class="who">${kind === 'outlet' ? $t('Outlets') : $t('Journalists')}</th>
     <th class="r" data-tip="${key === 'rel' ? $t('Mean points relative to the consensus of all outlets on the same question; 0 = same as the consensus') : $t('Mean log score: +100 confidently right, 0 at 50 %, about −900 confidently wrong')}">${key === 'rel' ? $t('Relative') : $t('Score')}</th>
-    <th class="r">${$t`Decided`}</th><th class="r">${$t`Open`}</th></tr></thead><tbody>${body || $t('<tr><td colspan="5" class="muted">No forecasts in this beat.</td></tr>')}</tbody></table></div>${note}`;
+    <th class="r" data-tip="${$t('Questions with a forecast in the period: decided / still open')}">${$t`<span class="wide">Decided / open</span><span class="nar">dec. / open</span>`}</th>
+    <th class="r" data-tip="${$t('How sure the articles sound on average, whichever way they point: 50 % = leaves it open, 100 % = certain')}">${$t`Confidence`}</th>
+    <th class="r" data-tip="${$t('Share of statements that leave the outcome open: “open”, “could”, or facts without a tendency')}">${$t`Vague`}</th></tr></thead><tbody>${body || $t('<tr><td colspan="6" class="muted">No forecasts in this view.</td></tr>')}</tbody></table></div>${note}`;
+}
+const rankNote = () => `<p class="empty-note">${$t`A click on the points shows how they came about. A rank needs at least ${MIN_RES} decided questions; on so few, points swing widely and are no evidence of quality. Confidence and vagueness also depend on which questions someone writes about.`}${state.coder === 'second' ? ` ${$t`The second coder read only the pilot's articles, so the period does not apply here.`}` : ''}</p>`;
+
+/* how the points came about: every decided question with the chance given to what happened */
+function pointsList(kind, id, beat, key) {
+  const rel = key === 'rel', L = pointsOf(kind, id, beat).filter(x => x[key] != null).sort((a, b) => b[key] - a[key]);
+  if (!L.length) return '';
+  const vals = L.map(x => x[key]), lo = Math.min(0, ...vals), hi = Math.max(0, ...vals), at = x => (x - lo) / (hi - lo || 1) * 100;
+  const show = rel ? signed : scoreTxt;
+  const rows = L.map(x => {
+    const y = x[key], a = Math.min(at(0), at(y)), w = Math.abs(at(y) - at(0));
+    return `<tr><td class="pq"><a href="#/q/${x.q.id}">${esc(x.q.title)}</a></td><td class="po">${x.o ? $t('yes') : $t('no')}</td><td class="r num pc"><span class="nar">${$t`Chance given`} </span>${pct(x.p)}</td>${rel ? `<td class="r num pc"><span class="nar">${$t`Consensus`} </span>${pct(x.c)}</td>` : ''}<td class="pb" aria-hidden="true"><i style="left:${at(0).toFixed(1)}%"></i><b class="${y < 0 ? 'dn' : 'up'}" style="left:${a.toFixed(1)}%;width:${w.toFixed(1)}%"></b></td><td class="r num pv">${show(y)}</td></tr>`;
+  }).join('');
+  return `<table class="pts${rel ? ' rel' : ''}"><thead><tr><th>${$t`Question`}</th><th>${$t`Outcome`}</th><th class="r">${$t`Chance given`}</th>${rel ? `<th class="r">${$t`Consensus`}</th>` : ''}<th class="pb"></th><th class="r">${$t`Points`}</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="ptsum">${L.length === 1 ? $t`One question: <b>${show(vals[0])}</b> points.` : $t`Mean of the ${L.length} questions: <b>${show(mean(vals))}</b> points.`} ${rel ? $t('0 = as good as the consensus of all outlets, plus = closer to the outcome.') : $t('100 = certain and right, 0 = 50 %, minus = on the wrong side; the surer the mistake, the more it costs.')} ${kind === 'outlet' ? $t('An outlet\'s chance is the mean of each author\'s latest article.') : $t('What counts is the latest article.')}</p>`;
 }
 
 function nextResolutions(beat) {
@@ -294,7 +379,7 @@ function nextResolutions(beat) {
 function updateEvents() {
   const ev = [];
   QS.forEach(q => {
-    const fs = (fByQ[q.id] || []).filter(f => counts(f)).sort(byDate);
+    const fs = (fByQ[q.id] || []).filter(f => counts(f, { ...V(), from: '' })).sort(byDate);
     const last = {}, seenOut = new Set();
     fs.forEach(f => {
       const prev = last[f.unit];
@@ -321,7 +406,7 @@ function rangeBar(s) {
   return `<span class="rg" role="img" aria-label="${tip}" data-tip="${tip}"><i style="left:${lo * 100}%;width:${(hi - lo) * 100}%"></i><b class="${one ? 'one' : ''}" style="left:${s.consensus * 100}%"></b></span>`;
 }
 function questionRow(q, withStatus) {
-  const s = standing(q.id), o = outcomeOf(q.id);
+  const s = standing(q.id, VQ(q.id)), o = outcomeOf(q.id);
   return `<tr><td class="qt"><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small">${esc(BEATS[q.beat])}<span class="nar"> · ${$t`closes ${fmtD(q.closes, false)}`}</span></div></td>
     <td class="logos wide">${OIDS.filter(x => x in s.outlets).map(x => logo(x)).join('')}</td>
     <td class="wide rgc">${rangeBar(s)}</td>
@@ -341,17 +426,17 @@ function agreementChart(qs) {
 }
 
 /* ---------- lead: what the project teaches, in one line and one figure ---------- */
-/* Always on the default readings, so the lead and the numbers under it stay put when a filter changes. */
-const V0 = { scale: 'standard', strict: false, coder: 'first' };
+/* Always on the default readings: only the period changes the lead and the numbers under it. */
+const V0 = () => ({ scale: 'standard', strict: false, coder: 'first', hard: true, ...period() });
 const median = xs => { const a = xs.slice().sort((x, y) => x - y), n = a.length; return n ? (n % 2 ? a[(n - 1) / 2] : (a[n / 2 - 1] + a[n / 2]) / 2) : null; };
 const LEAD_MAX = 400;   // more lines than this would merge into a block; then the latest are drawn
 /* One entry per article with a forecast on a decided question. r: probability it gave to what happened
    (above 0.5 = right side); c: how sure it sounded, whichever way it pointed. Several forecasts are averaged. */
 function leadArticles() {
-  const by = {};
-  F.forEach(f => { if (outcomeOf(f.q) != null && counts(f, V0)) (by[f.article] = by[f.article] || []).push(f); });
+  const by = {}, v0 = V0();
+  F.forEach(f => { if (outcomeOf(f.q) != null && counts(f, v0)) (by[f.article] = by[f.article] || []).push(f); });
   return Object.values(by).map(fs => {
-    const ps = fs.map(f => pAt(f, V0));
+    const ps = fs.map(f => pAt(f, v0));
     const r = mean(fs.map((f, i) => (outcomeOf(f.q) ? ps[i] : 1 - ps[i])));
     const days = Math.min(...fs.map(f => Math.max(0, Math.round((Date.parse(Q[f.q].resolved_on || JB.generated.slice(0, 10)) - Date.parse(f.date.slice(0, 10))) / 864e5))));
     return { f: fs[0], fs, r, c: mean(ps.map(p => Math.max(p, 1 - p))), side: Math.abs(r - 0.5) < 1e-9 ? 0 : r > 0.5 ? 1 : -1, days };
@@ -370,14 +455,14 @@ function gapHolds(L, gap) {
 function leadLine(L, right, sure) {
   const gap = right - sure;
   if (gapHolds(L, gap)) return gap > 0 ? $t('The hit rate is above the confidence.') : $t('The hit rate is below the confidence.');
-  return Math.abs(gap) >= 0.05 ? $t('The gap between the two could still be chance.') : $t('The hit rate roughly matches the confidence.');
+  return Math.abs(gap) >= 0.1 ? $t('The gap between the two could still be chance.') : $t('The hit rate roughly matches the confidence.');
 }
 /* one hand-drawn stroke: slightly tilted and bent, always the same for the same place */
 const pen = (x, y0, h, i) => { const a = ((i * 37) % 9 - 4) / 3, b = ((i * 23) % 7 - 3) / 2.5; return `<svg x="${x}" y="${y0}" overflow="visible"><path class="pen" d="M${(-a).toFixed(1)} 1Q${b.toFixed(1)} ${(h * .55).toFixed(1)} ${a.toFixed(1)} ${(h + (i * 13) % 5 - 2).toFixed(1)}"/></svg>`; };
 let leadSeen = false;   // the lines grow once per visit, not on every filter change
 function leadFigure() {
   const L = leadArticles();
-  if (!L.length) return '';
+  if (!L.length) return `<section class="lead"><p class="story">${$t`No question with an article from this period is decided yet.`}</p></section>`;
   const right = L.filter(a => a.side > 0).length / L.length, sure = mean(L.map(a => a.c));
   const D = L.length > LEAD_MAX ? L.slice().sort((x, y) => (x.f.date < y.f.date ? 1 : -1)).slice(0, LEAD_MAX) : L;
   const shown = L.filter(a => D.includes(a));
@@ -391,7 +476,7 @@ function leadFigure() {
     return `<a href="#/q/${q.id}" tabindex="-1" class="${a.side > 0 ? 'up' : a.side < 0 ? 'dn' : 'ev'}" data-tip="${esc(tip)}"><rect x="${(pos[i] / total * 100).toFixed(3)}%" y="0" width="${(100 / total).toFixed(3)}%" height="${H}"/><g style="--i:${(i / shown.length).toFixed(3)}">${a.side < 0 ? pen(x, top, y - top, i) : `${a.side ? `<line class="stem" x1="${x}" x2="${x}" y1="${top}" y2="${y}"/>` : ''}<line class="tip-dot" x1="${x}" x2="${x}" y1="${y}" y2="${y}"/>`}</g></a>`;
   }).join('');
   const grow = !leadSeen; leadSeen = true;
-  const R = QS.filter(q => outcomeOf(q.id) != null), yes = R.filter(q => outcomeOf(q.id)).length;
+  const R = [...new Set(L.flatMap(a => a.fs.map(f => f.q)))].map(id => Q[id]), yes = R.filter(q => outcomeOf(q.id)).length;
   const cnt = k => L.filter(a => a.side === k).length;
   return `<section class="lead" aria-label="${$t`What we learn`}">
     <p class="big">${$t`<span><b>${pct(right)}</b> right.</span> <span><b>${pct(sure)}</b> sure.</span>`}</p>
@@ -403,7 +488,7 @@ function leadFigure() {
         <line class="mid" x1="0" x2="100%" y1="${top}" y2="${top}"/>${marks}</svg>
       <div class="fl" aria-hidden="true">${$t`<span style="top:${top - 34}px">right</span><span style="top:${top - 9}px">50 %</span>`}<span class="w" style="top:${top + 16}px">${$t`wrong`}</span></div>
       <div class="fx" aria-hidden="true">${$t`<span>${shown[0].days > 1 ? `${$t`${shown[0].days} days before`}` : ''}</span><span>the day itself</span>`}</div>
-      <figcaption>${$t`Each line is one of ${shown.length < L.length ? `${$t`the latest ${shown.length}`}` : L.length} articles on decided questions; the longer, the surer it sounded. ${R.length - yes > 1 ? `${$t`${R.length - yes} questions ended NO.`}` : `${$t`${yes === R.length ? $t('All decided questions') : $t('All but one question')} ended YES, which flatters articles that expect things to happen.`}`}`}</figcaption>
+      <figcaption>${$t`Each line is one of ${shown.length < L.length ? `${$t`the latest ${shown.length}`}` : L.length} articles on decided questions, published ${periodTxt()}; the longer, the surer it sounded. ${R.length - yes > 1 ? `${$t`${R.length - yes} questions ended NO.`}` : `${$t`${yes === R.length ? $t('All decided questions') : $t('All but one question')} ended YES, which flatters articles that expect things to happen.`}`}`}</figcaption>
     </figure></section>`;
 }
 
@@ -414,7 +499,7 @@ function wilson(p, n) {
   return [Math.max(0, m - h), Math.min(1, m + h)];
 }
 const hits = as => as.filter(a => a.side > 0).length / as.length;
-const questionsIn = as => new Set(as.map(a => a.f.q)).size;
+const questionsIn = as => new Set(as.flatMap(a => a.fs.map(f => f.q))).size;
 /* articles that sounded about equally sure; those at exactly 50 % take no side and are left out */
 function calibration(L) {
   return [[0.5, 0.775], [0.775, 0.9], [0.9, 1.01]].map(([lo, hi]) => L.filter(a => a.side && a.c >= lo && a.c < hi)).filter(as => questionsIn(as) >= 3)
@@ -478,8 +563,9 @@ function proofFigures() {
 /* ---------- pages ---------- */
 function pageHome() {
   const multi = QS.filter(q => outcomeOf(q.id) == null && standing(q.id).nOut > 1).sort((a, b) => standing(b.id).spread - standing(a.id).spread || (a.closes < b.closes ? -1 : 1)).slice(0, 8);
-  const usedArts = new Set(F.map(f => f.article)).size;
-  const shared = QS.filter(q => standing(q.id, V0).nOut > 1);
+  const v0 = V0(), inF = F.filter(f => inPeriod(f, v0)), inQ = [...new Set(inF.map(f => f.q))];
+  const read = JB.articles.filter(a => a.date.slice(0, 10) >= v0.from && a.date.slice(0, 10) <= v0.to).length, usedArts = new Set(inF.map(f => f.article)).size;
+  const shared = QS.filter(q => standing(q.id, v0).nOut > 1);
   const next = QS.filter(q => outcomeOf(q.id) == null && q.closes >= JB.generated.slice(0, 10)).map(q => q.closes).sort()[0];
   const beatOpts = `<option value="">${$t`All beats`}</option>` + Object.entries(BEATS).map(([k, v]) => `<option value="${k}" ${state.beat === k ? 'selected' : ''}>${esc(v)}</option>`).join('');
   const opened = q => (fByQ[q.id] || []).map(f => f.date).sort()[0];
@@ -496,18 +582,19 @@ function pageHome() {
   return `
   ${leadFigure()}
   <div class="tiles">
-    <div class="tile"><div class="v">${big(JB.articles.length)}</div><div class="l">${$t`articles read`}</div></div>
+    <div class="tile"><div class="v">${big(read)}</div><div class="l">${$t`articles read`}</div></div>
     <div class="tile"><div class="v">${usedArts}</div><div class="l">${$t`with a forecast`}</div></div>
-    <div class="tile"><div class="v">${big(F.length)}</div><div class="l">${$t`forecasts`}</div></div>
-    <div class="tile"><div class="v">${QS.length}</div><div class="l">${$t`questions`}</div></div>
-    <div class="tile"><div class="v">${nResolved()}</div><div class="l">${$t`decided`}</div></div>
-    <div class="tile"><div class="v">${shared.length ? Math.round(median(shared.map(q => standing(q.id, V0).spread)) * 100) + $t(' points') : '—'}</div><div class="l">${$t`median gap between outlets`}</div></div>
+    <div class="tile"><div class="v">${big(inF.length)}</div><div class="l">${$t`forecasts`}</div></div>
+    <div class="tile"><div class="v">${inQ.length}</div><div class="l">${$t`questions`}</div></div>
+    <div class="tile"><div class="v">${inQ.filter(id => outcomeOf(id) != null).length}</div><div class="l">${$t`decided`}</div></div>
+    <div class="tile"><div class="v">${shared.length ? Math.round(median(shared.map(q => standing(q.id, v0).spread)) * 100) + $t(' points') : '—'}</div><div class="l">${$t`median gap between outlets`}</div></div>
   </div>
   ${proofFigures()}
 
   <section class="section">
     <div class="section-head"><h2>${$t`Top 10`}</h2>
       <div class="controls">
+        ${periodCtl()}
         <label>${$t`Beat`} <select id="beatSel">${beatOpts}</select></label>
         <div class="seg" role="group" aria-label="${$t`Score type`}"><button data-mode="abs" class="${state.mode === 'abs' ? 'on' : ''}">${$t`Absolute`}</button><button data-mode="rel" class="${state.mode === 'rel' ? 'on' : ''}">${$t`Relative to consensus`}</button></div>
         ${filterBtn()}
@@ -518,6 +605,7 @@ function pageHome() {
       <div class="card">${board('outlet', state.beat, state.mode, 10)}</div>
       <div class="card">${board('journalist', state.beat, state.mode, 10)}</div>
     </div>
+    ${rankNote()}
   </section>
 
   <section class="section">
@@ -551,7 +639,7 @@ function pageQuestions() {
     if (state.qStatus === 'open' && o != null) return false;
     if (state.qStatus === 'resolved' && o == null) return false;
     if (state.qBeat && q.beat !== state.qBeat) return false;
-    if (state.qOutlet && !(state.qOutlet in standing(q.id).outlets)) return false;
+    if (state.qOutlet && !(state.qOutlet in standing(q.id, VQ(q.id)).outlets)) return false;
     return true;
   }).sort((a, b) => (a.closes < b.closes ? -1 : 1));
   return `<h1>${$t`Questions`}</h1>
@@ -569,14 +657,14 @@ function bindQuestions() {
   on('fStatus', 'qStatus'); on('fBeat', 'qBeat'); on('fOutlet', 'qOutlet');
 }
 
-function readingsTable(fs) {
+function readingsTable(fs, v = V()) {
   return `<div class="tbl-wrap"><table class="readings"><thead><tr><th>${$t`Outlet · byline`}</th><th>${$t`Article · the statement coded (our paraphrase)`}</th><th>${$t`Rule · cue`}</th><th>${$t`Level`}</th><th class="r">${$t`P(YES)`}</th>${SECOND ? $t('<th data-tip="An independent coder who saw the article with outlet and bylines masked">Second coder, blind</th>') : ''}</tr></thead><tbody>${fs.map(f => {
-    const a = A[f.article], dropped = !counts(f), F1 = { ...V(), coder: 'first' };
+    const a = A[f.article], dropped = !counts(f, v), F1 = { ...V(), coder: 'first' };
     return `<tr class="${dropped ? 'dropped' : ''}"><td class="c-main">${outletLink(f.outlet)}<div class="small">${bylineLinks(f)}</div><div class="muted small nowrap">${fmtD(f.date)}</div></td>
       <td class="c-full"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a> ${accessChip(a, true)}<div class="evidence">${esc(f.evidence)}</div>${f.flag ? `<div class="flag">⚑ ${esc(f.flag)}</div>` : ''}</td>
       <td class="c-rule">${ruleChip(f)}${f.cue ? `<div class="cueword">„${esc(f.cue)}“</div>` : ''}<div class="chips">${flagChips(f)}</div></td>
       <td class="c-lvl">${ladder(f.level)}</td>
-      <td class="r num c-num"><b class="val">${pct(pAt(f, F1))}</b>${f.p_free != null ? `<div class="muted small nowrap" data-tip="${$t`Round 1 used free estimates; the codebook replaced them`}">${$t`round 1: ${f.p_free} %`}</div>` : ''}${dropped ? `<div class="muted small">${$t`left out (${f.second && state.coder === 'second' && f.second.level == null ? $t('second coder: no statement') : $t('strict')})`}</div>` : ''}</td>${SECOND ? secondCell(f) : ''}</tr>`;
+      <td class="r num c-num"><b class="val">${pct(pAt(f, F1))}</b>${f.p_free != null ? `<div class="muted small nowrap" data-tip="${$t`Round 1 used free estimates; the codebook replaced them`}">${$t`round 1: ${f.p_free} %`}</div>` : ''}${dropped ? `<div class="muted small">${!inPeriod(f, v) ? $t('outside the period') : $t`left out (${f.second && state.coder === 'second' && f.second.level == null ? $t('second coder: no statement') : $t('strict')})`}</div>` : ''}</td>${SECOND ? secondCell(f) : ''}</tr>`;
   }).join('')}</tbody></table></div>`;
 }
 
@@ -612,9 +700,11 @@ function questionLine(q, s, o) {
 function pageQuestion(qid) {
   const q = Q[qid];
   if (!q) return `<h1>${$t`Not found`}</h1><p>${$t`<a href="#/questions">All questions</a>`}</p>`;
-  const s = standing(qid), o = outcomeOf(qid);
+  const v = VQ(qid), s = standing(qid, v), o = outcomeOf(qid);
   const all = (fByQ[qid] || []).slice().sort(byDate);
-  const fs = all.filter(f => counts(f));
+  const fs = all.filter(f => counts(f, v));
+  const late = unrated(qid) ? $t`All articles on this question appeared outside the period (${periodTxt()}). It is shown, but does not count towards the points of any outlet or journalist.`
+    : all.some(f => !inPeriod(f, v)) ? $t`Only articles ${periodTxt()} count here. Earlier or later ones are shown in grey in the list below.` : '';
   const rowsOutlet = OIDS.filter(x => x in s.outlets).map(x => {
     const mine = fs.filter(f => f.outlet === x);
     const pts = groupPoints(mine, x);
@@ -643,7 +733,7 @@ function pageQuestion(qid) {
     <div class="card">
       <div class="section-head"><h2>${$t`What each outlet implies`}</h2>${s.nOut > 1 ? variantNote() : $t('<span class="muted small">one outlet, no relative score</span>')}</div>
       ${s.nOut ? `<div class="dotrows"><div class="hd">${$t`Outlet`}</div><div class="hd">${axisHead()}</div><div class="hd v">${$t`Standing`}</div>${rowsOutlet}${consRow}</div>` : $t('<p class="muted small">No reading counts under the strict setting.</p>')}
-      <p class="sub" style="margin-top:10px">${$t`A logo stands for one article, or for as many as the number beside it. Faded: replaced by a later article of the same author. An outlet's standing forecast is the mean of the latest reading per author. The red line is the consensus.`}</p>
+      <p class="sub" style="margin-top:10px">${$t`A logo stands for one article, or for as many as the number beside it. Faded: replaced by a later article of the same author. An outlet's standing forecast is the mean of the latest reading per author. The red line is the consensus.`}</p>${late ? `<p class="sub">${late}</p>` : ''}
     </div>
     <div class="card side">
       <h3>${$t`How it is decided`}</h3>
@@ -658,7 +748,7 @@ function pageQuestion(qid) {
   <section class="section card">
     <div class="section-head"><h3>${$t`How the probabilities were derived`}</h3>${$t`<a href="#/method" class="small">Codebook →</a>`}</div>
     ${LANG === 'de' && q.derivation && !GERMAN.has(q.derivation) ? '<p class="sub">Unsere Notizen zu den Artikeln gibt es bisher nur auf Englisch.</p>' : ''}<p class="derivation">${esc(q.derivation)}</p>
-    ${readingsTable(all.slice().reverse())}
+    ${readingsTable(all.slice().reverse(), v)}
     <p class="sub" style="margin-top:8px">${$t`The level is computed from the rule and the adjustments by the build script; the probability follows from the level on the fixed scale. Point at a label or tap it for its definition.`}</p>
     ${ex.length ? `<h3 style="margin-top:14px">${$t`Articles considered and not coded`}</h3><ul class="list">${ex.map(x => `<li>${outletLink(x.outlet)} <a href="${esc(A[x.article].url)}" target="_blank" rel="noopener">${esc(A[x.article].title)}</a><div class="meta">${esc(x.reason)}</div></li>`).join('')}</ul>` : ''}
   </section>
@@ -675,25 +765,28 @@ function bindQuestion(qid) {
 function forecastTable(fs, { showOutlet = true, showByline = true } = {}) {
   const st = fs.some(f => outcomeOf(f.q) != null);
   const rows = fs.slice().sort(byDate).reverse().map(f => {
-    const q = Q[f.q], a = A[f.article], s = standing(f.q), o = outcomeOf(f.q);
+    const q = Q[f.q], a = A[f.article], s = standing(f.q, VQ(f.q)), o = outcomeOf(f.q), out = !inPeriod(f, V());
     const sc = o == null || pAt(f) == null ? null : absScore(pAt(f), o);
     return `<tr class="${counts(f) ? '' : 'dropped'}"><td class="c-main"><a href="#/q/${q.id}">${esc(q.title)}</a><div class="muted small"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></div></td>
       ${showOutlet ? `<td class="c-meta">${outletLink(f.outlet)}</td>` : ''}${showByline ? `<td class="c-meta">${bylineLinks(f)}</td>` : ''}
       <td class="num nowrap c-meta">${fmtD(f.date)}</td><td class="c-meta">${ruleChip(f)}</td>
       <td class="r num c-num"><b class="val">${pct(pAt(f))}</b></td><td class="r num c-meta"><span class="nar">${$t`Consensus`} </span>${s.nOut > 1 ? pct(s.consensus) : '<span class="muted">—</span>'}</td>
-      ${!st ? '' : `<td class="nowrap c-meta">${o == null ? $t('<span class="status-open">open</span>') : `<span class="status-res">${$t`${o ? $t('YES') : $t('NO')}</span> <span class="muted num">${scoreTxt(sc)} points</span>`}`}</td>`}</tr>`;
+      ${!st ? '' : `<td class="nowrap c-meta">${o == null ? $t('<span class="status-open">open</span>') : `<span class="status-res">${$t`${o ? $t('YES') : $t('NO')}</span> <span class="muted num">${out ? $t('outside the period') : $t`${scoreTxt(sc)} points`}</span>`}`}</td>`}</tr>`;
   }).join('');
   return `<div class="tbl-wrap"><table class="flist"><thead><tr><th>${$t`Question · article`}</th>${showOutlet ? $t('<th>Outlet</th>') : ''}${showByline ? $t('<th>Byline</th>') : ''}<th>${$t`Published`}</th><th>${$t`Rule`}</th><th class="r">${$t`P(YES)`}</th><th class="r">${$t`Consensus`}</th>${st ? $t('<th>Outcome</th>') : ''}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
 function scoreSummary(row) {
-  if (!row) return '';
+  if (!row) return `<p class="lede">${$t`No forecast in this period yet.`}</p>`;
   return `<div class="tiles">
-    <div class="tile"><div class="v">${row.n}</div><div class="l">${$t`questions forecast`}</div></div>
-    <div class="tile"><div class="v">${row.nRes}</div><div class="l">${$t`decided`}</div></div>
+    <div class="tile"><div class="v">${row.nRes} / ${row.open}</div><div class="l">${$t`questions decided / open`}</div></div>
     <div class="tile"><div class="v">${scoreTxt(row.abs)}</div><div class="l">${$t`mean score`}</div></div>
-    <div class="tile"><div class="v">${signed(row.rel)}</div><div class="l">${$t`mean relative score (${row.nRel} shared)`}</div></div></div>`;
+    <div class="tile"><div class="v">${signed(row.rel)}</div><div class="l">${$t`mean relative score (${row.nRel} shared)`}</div></div>
+    <div class="tile"><div class="v">${pct(row.sure)}</div><div class="l">${$t`Confidence`}</div></div>
+    <div class="tile"><div class="v">${pct(row.vague)}</div><div class="l">${$t`vague statements`}</div></div></div>`;
 }
+const pointsSection = (kind, id) => { const h = pointsList(kind, id, '', 'abs'); return h ? `<section class="section card"><h3>${$t`How the points came about`}</h3>${h}</section>` : ''; };
+const periodRow = () => `<div class="controls period">${periodCtl()}</div>`;
 
 function pageOutlets() {
   const st = JB.scan_stats;
@@ -703,19 +796,21 @@ function pageOutlets() {
     return `<div class="card"><h3 class="ohead"><a href="#/o/${o}">${logo(o, 'big')}${esc(OUT[o].name)}</a></h3><p class="muted small" style="margin:0 0 8px">${OUT[o].since ? $t`${esc(OUT[o].kind)} · ${esc(OUT[o].site)} · since ${fmtD(OUT[o].since)}` : $t`${esc(OUT[o].kind)} · ${esc(OUT[o].site)} · round ${OUT[o].round}`}</p>
       <div class="kv"><div>${$t`Forecasts`}</div><div class="num">${$t`${fs.length} on ${qn} questions`}</div><div>${$t`Journalists`}</div><div class="num">${js.length}</div>${st[o] ? `<div>${$t`Pages read`}</div><div class="num">${st[o].fetched}${o === 'sz' ? ` ${$t`(+ ${st.sz.rss_teasers} RSS teasers)`}` : ''}</div>` : ''}</div></div>`;
   }).join('');
-  return `<h1>${$t`Outlets`}</h1><div class="one">${board('outlet', '', state.mode)}</div>
+  return `<h1>${$t`Outlets`}</h1>${periodRow()}<div class="one">${board('outlet', '', state.mode)}${rankNote()}</div>
   <section class="section"><h2>${$t`Who is read`}</h2><p class="sub">${$t`Fourteen outlets. Ten were first read on 12 Dec 2026 in two rounds. Round 1: DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2: WELT, then the four next most important news sites by a stated rule (see <a href="#/method">Method</a>): t-online and FOCUS online (largest reach), tagesschau.de (public broadcaster) and taz (to cover the left end of the spectrum). ZDFheute, Berliner Zeitung, n-tv and Junge Freiheit followed on 29 Dec 2026 and count from that day. Each outlet's page lists its forecasts on open and decided questions.`}</p><div class="grid3 cards">${cards}</div></section>`;
 }
 
 function pageOutlet(o) {
   if (!OUT[o]) return $t('<h1>Not found</h1>');
   const fs = F.filter(f => f.outlet === o), st = JB.scan_stats[o] || {};   // outlets added after the pilot have no pilot scan
-  const row = scoreRows('outlet', '').find(r => r.id === o);
+  const row = scoreRows('outlet', '', hard(), o)[0];
   const js = JB.journalists.filter(j => j.outlets.includes(o));
   const openF = fs.filter(f => outcomeOf(f.q) == null), resF = fs.filter(f => outcomeOf(f.q) != null);
   return `<div class="qhead"><span class="chip">${esc(OUT[o].kind)}</span><a class="chip" href="https://www.${esc(OUT[o].site)}" target="_blank" rel="noopener">${esc(OUT[o].site)}</a></div>
   <h1 class="ohead">${logo(o, 'big')}${esc(OUT[o].name)}</h1>
+  ${periodRow()}
   ${scoreSummary(row)}
+  ${pointsSection('outlet', o)}
   <div class="grid2 ogrid section">
     <div class="card"><h3>${$t`How it was scanned`}</h3><p class="small">${esc(OUT[o].access)}</p>
       <div class="kv">${st.fetched != null ? `<div>${$t`Links found`}</div><div class="num">${st.links_found}</div><div>${$t`Pages read`}</div><div class="num">${st.fetched}</div>` : ''}
@@ -723,33 +818,34 @@ function pageOutlet(o) {
       ${st.rss_teasers ? `<div>${$t`RSS teasers`}</div><div class="num">${st.rss_teasers}</div>` : ''}
       <div>${$t`Forecast articles`}</div><div class="num">${new Set(fs.map(f => f.article)).size}</div></div>
       <p class="sub" style="margin-top:8px">${$t`<a href="#/scan">Scan log →</a> · <a href="#/checks">Coding profile →</a>`}</p></div>
-    <div class="card"><h3>${$t`Journalists with forecasts`}</h3><ul class="list cols">${js.map(j => { const n = F.filter(f => f.journalists.includes(j.id)).length; return `<li><a href="#/j/${j.id}">${esc(j.name)}</a> <span class="muted small num" data-tip="${$t`${n} forecast${n > 1 ? 's' : ''}`}">${n}</span></li>`; }).join('') || $t('<li class="muted">Desk and agency copy only.</li>')}</ul></div>
+    <div class="card"><h3>${$t`Journalists with forecasts`}</h3><ul class="list cols">${js.map(j => { const n = F.filter(f => f.journalists.includes(j.id)).length; return `<li><a href="#/j/${j.id}">${esc(j.name)}</a> <span class="muted small num" data-tip="${$t`${n} forecast${n > 1 ? 's' : ''}`}">${n}</span></li>`; }).join('') || (fs.length ? $t('<li class="muted">Desk and agency copy only.</li>') : $t('<li class="muted">None yet.</li>'))}</ul></div>
   </div>
-  <section class="section card"><h3>${$t`Forecasts on open questions (${openF.length})`}</h3>${forecastTable(openF, { showOutlet: false })}</section>
+  <section class="section card"><h3>${$t`Forecasts on open questions (${openF.length})`}</h3>${openF.length ? forecastTable(openF, { showOutlet: false }) : $t('<p class="muted small">None yet.</p>')}</section>
   <section class="section card"><h3>${$t`Forecasts on decided questions (${resF.length})`}</h3>${resF.length ? forecastTable(resF, { showOutlet: false }) : $t('<p class="muted small">None yet.</p>')}</section>`;
 }
 
 function pageJournalists() {
   return `<h1>${$t`Journalists`}</h1><p class="sub">${$t`Named authors of forecast-bearing articles. Agency copy (dpa, AFP, Reuters …) and desk credits count for the outlet only.`}</p>
-  <div class="one">${board('journalist', '', state.mode)}</div>`;
+  ${periodRow()}<div class="one">${board('journalist', '', state.mode)}${rankNote()}</div>`;
 }
 
 function pageJournalist(j) {
   const p = J[j];
   if (!p) return $t('<h1>Not found</h1>');
   const fs = F.filter(f => f.journalists.includes(j));
-  const row = scoreRows('journalist', '').find(r => r.id === j);
+  const row = scoreRows('journalist', '', hard(), j)[0];
   const openF = fs.filter(f => outcomeOf(f.q) == null), resF = fs.filter(f => outcomeOf(f.q) != null);
   return `<div class="qhead">${p.outlets.map(o => `<span class="chip">${outletLink(o)}</span>`).join('')}</div>
-  <h1>${esc(p.name)}</h1>${scoreSummary(row)}
-  <section class="section card"><h3>${$t`Forecasts on open questions (${openF.length})`}</h3>${forecastTable(openF, { showByline: false })}</section>
+  <h1>${esc(p.name)}</h1>${periodRow()}${scoreSummary(row)}
+  ${pointsSection('journalist', j)}
+  <section class="section card"><h3>${$t`Forecasts on open questions (${openF.length})`}</h3>${openF.length ? forecastTable(openF, { showByline: false }) : $t('<p class="muted small">None yet.</p>')}</section>
   <section class="section card"><h3>${$t`Forecasts on decided questions (${resF.length})`}</h3>${resF.length ? forecastTable(resF, { showByline: false }) : $t('<p class="muted small">None yet.</p>')}</section>`;
 }
 
 function pageBeats() {
   const cards = Object.entries(BEATS).map(([k, v]) => {
     const qs = QS.filter(q => q.beat === k), n = F.filter(f => Q[f.q].beat === k).length;
-    const outs = OIDS.filter(o => qs.some(q => o in standing(q.id).outlets));
+    const outs = OIDS.filter(o => qs.some(q => o in standing(q.id, VQ(q.id)).outlets));
     return `<tr><td class="qt"><a href="#/b/${k}">${esc(v)}</a></td><td class="logos wide">${outs.map(o => logo(o)).join('')}</td><td class="r num">${qs.length}</td><td class="r num">${n}</td><td class="r num">${qs.filter(q => outcomeOf(q.id) != null).length}</td></tr>`;
   }).join('');
   return `<h1>${$t`Beats`}</h1><p class="sub">${$t`Each question has one beat, assigned from its subject.`}</p><div class="one"><table><thead><tr><th>${$t`Beat`}</th><th class="wide">${$t`Outlets`}</th><th class="r">${$t`Questions`}</th><th class="r">${$t`Forecasts`}</th><th class="r">${$t`Decided`}</th></tr></thead><tbody>${cards}</tbody></table></div>`;
@@ -758,8 +854,8 @@ function pageBeats() {
 function pageBeat(b) {
   if (!BEATS[b]) return $t('<h1>Not found</h1>');
   const qs = QS.filter(q => q.beat === b).sort((a, c) => (a.closes < c.closes ? -1 : 1));
-  return `<div class="qhead">${$t`<a class="chip" href="#/beats">Beats</a>`}</div><h1>${esc(BEATS[b])}</h1>
-  <div class="grid2 section"><div class="card">${board('outlet', b, state.mode)}</div><div class="card">${board('journalist', b, state.mode)}</div></div>
+  return `<div class="qhead">${$t`<a class="chip" href="#/beats">Beats</a>`}</div><h1>${esc(BEATS[b])}</h1>${periodRow()}
+  <div class="grid2 section"><div class="card">${board('outlet', b, state.mode)}</div><div class="card">${board('journalist', b, state.mode)}</div></div>${rankNote()}
   <section class="section card"><h3>${$t`Questions`}</h3>${questionTable(qs)}</section>`;
 }
 
@@ -840,6 +936,8 @@ function pageMethod() {
   <p>${$t`A confident correct forecast earns about +100, 50 % earns 0, and a confident wrong forecast earns about −900 (−330 at the codebook's 95 % cap). The rule is symmetric, so how a question is phrased (YES or NO) does not change anyone's score.`}</p>
   <span class="formula">${$t`relative = 100 × (log₂ p − log₂ p̄)`}</span>
   <p>${$t`p̄ is the consensus: the mean of the outlets' standing forecasts on that question, one vote per outlet, so five articles averaging 25 % make 25 % worth 0 points. It exists only where at least two outlets forecast the question. An outlet's standing forecast is the mean, over its bylines, of each byline's latest reading; a journalist's is their latest reading.`}</p>
+  <p>${$t`Points, hit rate, confidence and vagueness count only articles from the chosen period. The default starts on the day from which the reading and the set of outlets stayed the same: 13 Dec 2026, when the daily runs began. It moves to 29 Dec 2026, when four outlets joined, once 20 decided questions have an article published since then. An outlet is ranked only if it was read during the whole period.`}</p>
+  <p>${$t`Confidence is the average distance from the open middle: 50 % leaves everything open, 100 % is certain, whichever way it points. Vague is the share of statements coded as open (C0), “could” (C−1) or facts without a tendency (P0). Both are averaged per article, on open and decided questions.`}</p>
 
   <h2 class="section">${$t`6 · Attribution`}</h2>
   <p>${$t`Named authors are credited as journalists, every co-author in full. Agency credits (dpa, AFP, Reuters, epd, KNA, SID) and desk credits (“DER SPIEGEL”, “WELT”, “tagesschau.de”, “ZDFheute”, “FOCUS-online-Redaktion”, ARD studios) count for the outlet only.`}</p>
@@ -1047,8 +1145,9 @@ function pageChecks() {
   if (!anyRes) {
     rankBlock = `<p class="empty-note">${$t`No question has resolved, so there is no ranking to test yet. Once questions resolve, this table ranks every outlet under all ${VARIANTS.length} variants and marks outlets whose rank changes. ${nextResolutions('')} To try it now, set a test outcome on a question page (it stays in this browser and is labelled as unverified).`}</p>`;
   } else {
+    const nIn = QS.filter(q => outcomeOf(q.id) != null && standing(q.id, V0()).nOut).length;
     const ranks = VARIANTS.map(v => {
-      const rows = scoreRows('outlet', '', v).filter(r => r.abs != null);
+      const rows = scoreRows('outlet', '', v.coder === 'second' ? v : { ...v, hard: true, ...period() }).filter(r => r.abs != null);
       const vals = rows.map(r => r.abs);
       return Object.fromEntries(rows.map(r => [r.id, { rank: sharedRank(r.abs, vals), abs: r.abs }]));
     });
@@ -1058,7 +1157,7 @@ function pageChecks() {
       const stable = rs.every(x => x === rs[0]);
       return `<tr><td>${outletLink(o)}</td>${ranks.map(R => `<td class="r num">${R[o] ? `<b>${R[o].rank}</b> <span class="val">${scoreTxt(R[o].abs)}</span>` : '—'}</td>`).join('')}<td>${stable ? $t('yes') : $t('<b>rank changes</b>')}</td></tr>`;
     }).join('')}</tbody></table></div>
-    <p class="sub" style="margin-top:8px">${$t`Rank (ties share a rank) and mean score per variant, on ${nResolved()} resolved question${nResolved() > 1 ? 's' : ''}${QS.some(q => isLocal(q.id)) ? $t(', including outcomes set locally in this browser (not verified)') : ''}. A ranking is reported only if it holds in all ${VARIANTS.length} columns.`}</p>`;
+    <p class="sub" style="margin-top:8px">${$t`Rank (ties share a rank) and mean score per variant, on ${nIn} resolved question${nIn > 1 ? 's' : ''}${QS.some(q => isLocal(q.id)) ? $t(', including outcomes set locally in this browser (not verified)') : ''}. A ranking is reported only if it holds in all ${VARIANTS.length} columns.`} ${$t`The first coder's columns cover articles ${periodTxt()}, the second coder's only the pilot's.`}</p>`;
   }
 
   const fz = JB.freeze;
@@ -1117,7 +1216,7 @@ function pageChecks() {
 /* ---------- router ---------- */
 const focusKey = el => { if (!el || !view.contains(el)) return null; for (const a of ['data-filters', 'data-mode', 'data-scale', 'data-coder', 'data-strict', 'data-qstatus', 'id']) if (el.hasAttribute(a)) return `[${a}${a === 'data-strict' ? '' : `="${el.getAttribute(a)}"`}]`; return null; };
 function render() {
-  const fk = focusKey(document.activeElement);
+  const was = document.activeElement, fk = focusKey(was), top0 = fk ? was.getBoundingClientRect().top : 0;
   memo.clear();
   pilotBanner();
   const h = location.hash.replace(/^#\/?/, '');
@@ -1152,7 +1251,7 @@ function render() {
   foldLists(); fitTables();
   view.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.classList.contains('on')));
   const back = fk && view.querySelector(fk);
-  if (back) back.focus({ preventScroll: true });
+  if (back) { back.focus({ preventScroll: true }); window.scrollBy(0, back.getBoundingClientRect().top - top0); }   // the control stays where it was
 }
 /* ---------- phones ---------- */
 /* Long lists start short; the rows carry a class that only the phone layout hides. */

@@ -55,11 +55,35 @@ window.JB_DE = {
   'No question in this view is decided yet, so nobody is ranked. Listed by number of questions forecast. {0}': 'In dieser Ansicht ist noch keine Frage entschieden, deshalb gibt es keine Rangfolge. Sortiert nach der Zahl der Fragen mit Prognose. {0}',
   'No {0} has {1} decided questions yet, so nobody is ranked. Listed by number of questions forecast; scores in grey. {2}':
     (kind, n, next) => `${kind === 'outlet' ? 'Kein Medium' : 'Niemand'} hat hier schon ${n} entschiedene Fragen, deshalb gibt es keine Rangfolge. Sortiert nach der Zahl der Fragen mit Prognose, Punkte in Grau. ${next}`,
-  'Ranked only with at least {0} decided questions; the others follow in grey. Scores on few questions are noisy and not evidence of quality.': 'Einen Rang gibt es ab {0} entschiedenen Fragen; die anderen folgen in Grau. Bei wenigen Fragen schwanken die Punkte stark. Sie belegen keine Qualität.',
+  // period, points and tone
+  'Points, hit rate, confidence and vagueness count only articles from the chosen period. The default starts on the day from which the reading and the set of outlets stayed the same: 13 Dec 2026, when the daily runs began. It moves to 29 Dec 2026, when four outlets joined, once 20 decided questions have an article published since then. An outlet is ranked only if it was read during the whole period.':
+    'Punkte, Trefferquote, Konfidenz und Vagheit zählen nur Artikel aus dem gewählten Zeitraum. Der Standard beginnt an dem Tag, seit dem gleich gelesen wurde und die Auswahl der Medien gleich blieb: am 13. Dezember 2026, dem Beginn der täglichen Läufe. Er rückt auf den 29. Dezember 2026 vor, als vier Medien dazukamen, sobald es zu 20 entschiedenen Fragen Artikel seit diesem Tag gibt. Einen Rang bekommt ein Medium nur, wenn es im ganzen Zeitraum gelesen wurde.',
+  'Confidence is the average distance from the open middle: 50 % leaves everything open, 100 % is certain, whichever way it points. Vague is the share of statements coded as open (C0), “could” (C−1) or facts without a tendency (P0). Both are averaged per article, on open and decided questions.':
+    'Die Konfidenz zeigt, wie sicher ein Artikel klingt, egal in welche Richtung: 50 % lässt alles offen, 100 % ist ganz sicher. Vage ist der Anteil der Aussagen, die als offen (C0), „könnte“ (C−1) oder Fakten ohne Tendenz (P0) eingestuft sind. Beides wird je Artikel gemittelt, zu offenen und entschiedenen Fragen.',
+  'Period': 'Zeitraum', 'since {0}': 'seit {0}', 'on {0}': 'am {0}', '{0} to {1}': 'vom {0} bis {1}', ' (default)': ' (Standard)', ', all {0} outlets': ', alle {0} Medien',
+  'the last 7 days': 'die letzten 7 Tage', 'since {0}, with the pilot': 'seit {0}, mit Pilot', 'choose dates': 'selbst wählen', 'from': 'von', 'to': 'bis',
+  '{0}: read only for part of the period, so not ranked.': '{0}: nur in einem Teil des Zeitraums gelesen, deshalb ohne Rang.',
+  'A click on the points shows how they came about. A rank needs at least {0} decided questions; on so few, points swing widely and are no evidence of quality. Confidence and vagueness also depend on which questions someone writes about.':
+    'Ein Klick auf die Punkte zeigt, wie sie entstanden sind. Einen Rang gibt es ab {0} entschiedenen Fragen; bei so wenigen schwanken die Punkte stark und belegen keine Qualität. Konfidenz und Vagheit hängen auch davon ab, über welche Fragen jemand schreibt.',
+  "The second coder read only the pilot's articles, so the period does not apply here.": 'Der Zweitcodierer hat nur die Artikel des Piloten gelesen, deshalb gilt der Zeitraum hier nicht.',
+  '{0} points, show how they came about': '{0} Punkte, Entstehung zeigen', 'Points': 'Punkte', 'Chance given': 'Chance dafür', 'How the points came about': 'Wie die Punkte entstanden sind',
+  'One question: <b>{0}</b> points.': 'Eine Frage: <b>{0}</b> Punkte.', 'Mean of the {0} questions: <b>{1}</b> points.': 'Durchschnitt der {0} Fragen: <b>{1}</b> Punkte.',
+  '100 = certain and right, 0 = 50 %, minus = on the wrong side; the surer the mistake, the more it costs.': '100 = ganz sicher und richtig, 0 = 50 %, minus = auf der falschen Seite; je sicherer der Irrtum, desto teurer.',
+  '0 = as good as the consensus of all outlets, plus = closer to the outcome.': '0 = so gut wie der Konsens aller Medien, plus = näher am Ausgang.',
+  "An outlet's chance is the mean of each author's latest article.": 'Die Chance eines Mediums ist der Schnitt aus dem jeweils letzten Artikel jedes Autors.', 'What counts is the latest article.': 'Es zählt der jeweils letzte Artikel.',
+  '<span class="wide">Decided / open</span><span class="nar">dec. / open</span>': '<span class="wide">Entschieden / offen</span><span class="nar">entsch. / offen</span>',
+  'Questions with a forecast in the period: decided / still open': 'Fragen mit einer Prognose im Zeitraum: entschieden / noch offen',
+  'How sure the articles sound on average, whichever way they point: 50 % = leaves it open, 100 % = certain': 'Wie sicher die Artikel im Schnitt klingen, egal in welche Richtung: 50 % = ganz offen, 100 % = ganz sicher',
+  'Vague': 'Vage', 'Share of statements that leave the outcome open: “open”, “could”, or facts without a tendency': 'Anteil der Aussagen, die den Ausgang offen lassen: „offen“, „könnte“ oder Fakten ohne Tendenz',
+  'No question with an article from this period is decided yet.': 'Zu Artikeln aus diesem Zeitraum ist noch keine Frage entschieden.', 'No forecast in this period yet.': 'In diesem Zeitraum noch keine Prognose.',
+  'All articles on this question appeared outside the period ({0}). It is shown, but does not count towards the points of any outlet or journalist.': 'Alle Artikel zu dieser Frage erschienen außerhalb des Zeitraums ({0}). Sie wird gezeigt, zählt aber nicht für die Punkte der Medien und Journalisten.',
+  'Only articles {0} count here. Earlier or later ones are shown in grey in the list below.': 'Hier zählen nur Artikel {0}. Frühere oder spätere stehen unten grau in der Liste.',
+  'questions decided / open': 'Fragen entschieden / offen', 'vague statements': 'vage Aussagen', '<li class="muted">None yet.</li>': '<li class="muted">Noch keine.</li>',
+  "The first coder's columns cover articles {0}, the second coder's only the pilot's.": 'Die Spalten des Erstcodierers umfassen Artikel {0}, die des Zweitcodierers nur die des Piloten.',
   'Mean points relative to the consensus of all outlets on the same question; 0 = same as the consensus': 'Mittlere Punkte gegenüber dem Konsens aller Medien bei derselben Frage; 0 = gleichauf mit dem Konsens',
   'Mean log score: +100 confidently right, 0 at 50 %, about −900 confidently wrong': 'Mittlere logarithmische Punktzahl: +100 sicher und richtig, 0 bei 50 %, etwa −900 sicher und falsch',
   'Relative': 'Relativ', 'Score': 'Punkte', 'Decided': 'Entschieden', 'Open': 'Offen',
-  '<tr><td colspan="5" class="muted">No forecasts in this beat.</td></tr>': '<tr><td colspan="5" class="muted">Keine Prognosen in diesem Ressort.</td></tr>',
+  '<tr><td colspan="6" class="muted">No forecasts in this view.</td></tr>': '<tr><td colspan="6" class="muted">Keine Prognosen in dieser Auswahl.</td></tr>',
   'Next to be decided: ': 'Als Nächstes entschieden: ', 'second coder: ': 'Zweitcodierer: ', ' · weak': ' · schwach', ' · teaser': ' · Teaser',
   'One outlet: {0}': 'Ein Medium: {0}', 'All {0} outlets: {1}': 'Alle {0} Medien: {1}', '{0} outlets, from {1} to {2}; consensus {3}': '{0} Medien, von {1} bis {2}; Konsens {3}',
   '<span class="status-open">open</span>': '<span class="status-open">offen</span>', 'YES': 'JA', 'NO': 'NEIN', ' <span class="tag-local">local</span>': ' <span class="tag-local">lokal</span>',
@@ -91,7 +115,7 @@ window.JB_DE = {
     'Ein Strich je Artikel, geordnet nach Tagen bis zum Ausgang. {0} von {1} Artikeln lagen auf der richtigen Seite von 50 %, {2} genau bei 50 %, {3} auf der falschen Seite. Im Mittel klangen sie {4} sicher.',
   '<span style="top:{0}px">right</span><span style="top:{1}px">50 %</span>': '<span style="top:{0}px">richtig</span><span style="top:{1}px">50 %</span>', 'wrong': 'falsch',
   '<span>{0}</span><span>the day itself</span>': '<span>{0}</span><span>der Tag selbst</span>', '{0} days before': '{0} Tage vorher',
-  'Each line is one of {0} articles on decided questions; the longer, the surer it sounded. {1}': 'Jeder Strich ist einer von {0} Artikeln zu entschiedenen Fragen; je länger, desto sicherer klang er. {1}',
+  'Each line is one of {0} articles on decided questions, published {1}; the longer, the surer it sounded. {2}': 'Jeder Strich ist einer von {0} Artikeln zu entschiedenen Fragen, erschienen {1}; je länger, desto sicherer klang er. {2}',
   'the latest {0}': 'den neuesten {0}', '{0} questions ended NO.': '{0} Fragen endeten mit NEIN.',
   '{0} ended YES, which flatters articles that expect things to happen.': '{0} endeten mit JA. Das begünstigt Artikel, die Ereignisse erwarten.',
   'All decided questions': 'Alle entschiedenen Fragen', 'All but one question': 'Alle Fragen bis auf eine',
@@ -139,8 +163,8 @@ window.JB_DE = {
   'Score = 100 × (1 + log₂ p of the outcome). Relative = 100 × (log₂ p − log₂ consensus) for the same outcome; the consensus itself scores 0.': 'Punkte = 100 × (1 + log₂ p des Ausgangs). Relativ = 100 × (log₂ p − log₂ Konsens) für denselben Ausgang; der Konsens selbst erhält 0.',
 
   /* outlets, journalists, beats */
-  '{0}</span> <span class="muted num">{1} points</span>': '{0}</span> <span class="muted num">{1} Punkte</span>', '<th>Outlet</th>': '<th>Medium</th>', '<th>Byline</th>': '<th>Autor</th>', '<th>Outcome</th>': '<th>Ausgang</th>',
-  'Question · article': 'Frage · Artikel', 'Published': 'Erschienen', 'Rule': 'Regel', 'questions forecast': 'Fragen mit Prognose', 'mean score': 'mittlere Punkte', 'mean relative score ({0} shared)': 'mittlere relative Punkte ({0} gemeinsam)',
+  '{0}</span> <span class="muted num">{1}</span>': '{0}</span> <span class="muted num">{1}</span>', '{0} points': '{0} Punkte', 'outside the period': 'außerhalb des Zeitraums', '<th>Outlet</th>': '<th>Medium</th>', '<th>Byline</th>': '<th>Autor</th>', '<th>Outcome</th>': '<th>Ausgang</th>',
+  'Question · article': 'Frage · Artikel', 'Published': 'Erschienen', 'Rule': 'Regel', 'mean score': 'mittlere Punkte', 'mean relative score ({0} shared)': 'mittlere relative Punkte ({0} gemeinsam)',
   '{0} · {1} · round {2}': '{0} · {1} · Runde {2}', '{0} · {1} · since {2}': '{0} · {1} · seit {2}', 'Forecasts': 'Prognosen', '{0} on {1} questions': '{0} zu {1} Fragen', 'Pages read': 'Gelesene Seiten', '(+ {0} RSS teasers)': '(+ {0} RSS-Teaser)',
   'Who is read': 'Wer gelesen wird',
   "Fourteen outlets. Ten were first read on 12 Dec 2026 in two rounds. Round 1: DIE ZEIT, DER SPIEGEL, BILD, FAZ, Süddeutsche Zeitung. Round 2: WELT, then the four next most important news sites by a stated rule (see <a href=\"#/method\">Method</a>): t-online and FOCUS online (largest reach), tagesschau.de (public broadcaster) and taz (to cover the left end of the spectrum). ZDFheute, Berliner Zeitung, n-tv and Junge Freiheit followed on 29 Dec 2026 and count from that day. Each outlet's page lists its forecasts on open and decided questions.":
