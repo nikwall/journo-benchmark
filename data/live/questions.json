@@ -696,5 +696,88 @@
    "Federal Government"
   ],
   "occasion": null
+ },
+ {
+  "id": "Q80",
+  "beat": "world",
+  "title": "Russia and Ukraine exchange 1,400 prisoners by New Year",
+  "question": "Will Russia and Ukraine carry out the announced exchange of about 700 prisoners of war each by 1 Jan 2027?",
+  "criteria": "YES if between 29 Dec 2026 and 1 Jan 2027 Russia and Ukraine hand over at least 600 prisoners of war each, in one or more exchanges, as reported by both governments or two major agencies. NO otherwise.",
+  "closes": "2027-01-01",
+  "check": "Agency reports; Russian Defence Ministry and Ukrainian coordination staff",
+  "match": "Tagesschau, taz and ZDFheute report the exchange as agreed.",
+  "derivation": "Both sides announced the exchange for 30 and 31 December.",
+  "deciders": [
+   "Russian government",
+   "Ukrainian government",
+   "US government (mediator)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q81",
+  "beat": "politics-de",
+  "title": "Bundestag ends the secret vote for Chancellor by the end of 2027",
+  "question": "Will the Bundestag change its rules of procedure by the end of 2027 so that the Chancellor is no longer elected by secret ballot?",
+  "criteria": "YES if the Bundestag adopts, by 31 Dec 2027, a change of its rules of procedure under which the Chancellor is elected in an open or recorded vote. NO otherwise.",
+  "closes": "2027-12-31",
+  "check": "Bundestag plenary record",
+  "match": "Welt, Spiegel, ZDFheute, Berliner Zeitung, Junge Freiheit, Focus and Tagesschau report the plan of the SPD.",
+  "derivation": "The SPD group wants a motion for an open vote; the CDU/CSU group rejects it.",
+  "deciders": [
+   "Bundestag (majority of the votes cast)",
+   "CDU/CSU parliamentary group",
+   "SPD parliamentary group"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q82",
+  "beat": "world",
+  "title": "Rubio testifies in the Senate on Cuba by the end of January",
+  "question": "Will US Secretary of State Marco Rubio testify before the Senate Foreign Relations Committee on the attack on Cuba by 31 Jan 2027?",
+  "criteria": "YES if Rubio appears in person before the Senate Foreign Relations Committee between 3 and 31 Jan 2027 and answers questions on the attack on Cuba, in public or behind closed doors. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "US Senate Foreign Relations Committee, hearing schedule; agency reports",
+  "match": "n-tv, Zeit, SZ, Focus and Bild report the summons.",
+  "derivation": "The incoming committee chairman asked Rubio to testify on 27 January.",
+  "deciders": [
+   "Senate Foreign Relations Committee (Democratic chairman from January)",
+   "Marco Rubio",
+   "US President"
+  ],
+  "occasion": "hearing of the Senate Foreign Relations Committee, 27 Jan 2027"
+ },
+ {
+  "id": "Q83",
+  "beat": "world",
+  "title": "A chamber of Congress votes against further attacks on Cuba by the end of January",
+  "question": "Will the US House or Senate pass a resolution or bill against further military action in Cuba by 31 Jan 2027?",
+  "criteria": "YES if the House of Representatives or the Senate passes, between 3 and 31 Jan 2027, a resolution or bill that forbids military action against Cuba or makes it depend on the approval of Congress. One chamber is enough; a veto does not matter. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "Congress.gov; House and Senate roll call votes",
+  "match": "Bild and taz report the plan of the Democrats.",
+  "derivation": "The Democrats, who take over both chambers in January, announced a resolution.",
+  "deciders": [
+   "US House of Representatives (majority)",
+   "US Senate (majority)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q84",
+  "beat": "economy",
+  "title": "Unicredit gets its candidates onto the Commerzbank supervisory board in February",
+  "question": "Will a shareholder meeting elect at least one of Unicredit's candidates to the supervisory board of Commerzbank by 28 Feb 2027?",
+  "criteria": "YES if a shareholder meeting of Commerzbank elects, by 28 Feb 2027, at least one person proposed by Unicredit to the supervisory board. NO otherwise, also if the meeting is called off or postponed beyond that date.",
+  "closes": "2027-02-28",
+  "check": "Commerzbank, voting results of the extraordinary general meeting",
+  "match": "n-tv reports the plan and the protest of the supervisory board; the voting results are published.",
+  "derivation": "Unicredit, with almost 50 per cent of the shares, asked for an extraordinary meeting on 4 February.",
+  "deciders": [
+   "Shareholders of Commerzbank (Unicredit holds almost 50 per cent)",
+   "Commerzbank (calls the meeting)"
+  ],
+  "occasion": "extraordinary general meeting of Commerzbank, 4 Feb 2027"
  }
 ]

@@ -16948,5 +16948,1565 @@
   "evidence": "The Chancellor does not rule out a higher value added tax for 2027.",
   "flag": "",
   "coded": "2026-12-28 15:15 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "id31685475",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Schwesig is the designated chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Schwesig is called the designated head of the SPD.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "russland-ukraine-gefangenenaustausch-108.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll ... beginnen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A two-day ceasefire is to begin on New Year's Eve.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "!6241636",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Reihe von Feuerpausen",
+  "evidence": "The prisoner exchanges coincide with a series of ceasefires over Christmas and New Year, which takes the second one for granted.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "article6b339557a4f50cb842f6bed4",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "soll eigentlich beginnen",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Zelensky says the second phase of the ceasefire should begin, but Russia plans a massive attack before it.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q64",
+  "art": "russland-ukraine-gefangenenaustausch-108.html",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "both sides agreed on three ceasefires"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Moscow and Kyiv agreed on three ceasefires, including one over Orthodox Christmas.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q10",
+  "art": "!6235314",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "no majority in the Bundestag"
+  ],
+  "presupposition": "",
+  "evidence": "Interview; a member of the Federal Government says that there is no political majority in the Bundestag for ban proceedings at present.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q76",
+  "art": "!6235314",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "no majority in the Bundestag"
+  ],
+  "presupposition": "",
+  "evidence": "Interview; a member of the Federal Government sees no majority in the Bundestag and is against simply putting a motion for ban proceedings to the vote.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q48",
+  "art": "!6240976",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Bundesrat adopted the resolution for the group"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Bundesrat agreed on an examination shortly before Christmas, which is credited to Özdemir.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "1b985ad1-ee22-4179-b9f9-bfac43b1abfd",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "vorgesehene",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Readers' debate; the fuel price cap is planned from 6 January 2027.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "auto-reisen-aenderungen-2027-spritpreisdeckel-deutschlandticket-fuehrerschein-li.3579710",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "löst ... ab",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In the overview of changes for 2027 the price cap replaces the fuel rebate.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "175a1453-ded4-48d5-8084-b3dc6c87283c",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "greift ab Anfang Januar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The fuel price cap applies from the beginning of January.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "10742396",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "startet im Januar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The fuel price cap starts in January, when the fuel rebate ends.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "bc026bf5-7da4-4dd6-9b18-373ca8078e00",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "geltende",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Review of the year; experts doubt that the cap, which applies from 5 January, will lower prices.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "!6241215",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "komme",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An environmental group says that a largely ineffective price cap is now coming.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "175a1453-ded4-48d5-8084-b3dc6c87283c",
+  "rule": "C+3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "besiegelt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The government has sealed the end of the 12-noon rule, listed among the changes that apply from 2027.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "bc026bf5-7da4-4dd6-9b18-373ca8078e00",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wieder abgeschafft wird",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Review of the year; the 12-noon rule worked so badly that it is being abolished again.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "id31685468",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "quoted",
+  "src": "headline",
+  "cue": "Werden ... nicht gewinnen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A German Olympic champion says that the team will not win the tournament this year. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "f75f637b-99dc-4a11-ae79-7959ad80c734",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "werden ... nicht gewinnen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A German Olympic champion says that the team will not win the tournament this year. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "article6b335ff4a4f50cb842f6b85e",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "werden ... nicht gewinnen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A German Olympic champion says that the team will not win the tournament this year. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "afd9125c-9bf6-47c3-ba4e-f5dabae5ff76",
+  "rule": "C-2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "nur Außenseiter",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The German jumpers are called mere outsiders in the fight for the overall win.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "article6b329fb35a25007e0a36eddd",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "German jumpers in a crisis"
+  ],
+  "presupposition": "",
+  "evidence": "The German team is called crisis-ridden and only meets the minimum in the first qualification.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "6b328de2d4ca574e749cc91d",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "no German in the top three this season"
+  ],
+  "presupposition": "",
+  "evidence": "The German jumpers are having their worst season in 16 years, without a place in the top three.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "article6b329fb35a25007e0a36eddd",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Lindvik won the qualification"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first qualification of the tournament in Oberstdorf.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "6b328de2d4ca574e749cc91d",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Lindvik won the qualification"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first qualification of the tournament in Oberstdorf.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "afd9125c-9bf6-47c3-ba4e-f5dabae5ff76",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Lindvik won the qualification"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first qualification of the tournament in Oberstdorf.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "201809695",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "zählt ... zu den Favoriten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik is counted among the favourites of the tournament after the scandal about his suit.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "80bf0ec6-83a4-473b-b3ea-10511604c6c4",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "einer der Favoriten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The last German winner calls Lindvik one of the favourites and expects a lot from him.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "id31685468",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Zu den Favoriten",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik is counted among the favourites for the first event in Oberstdorf, next to the top favourite Embacher.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "f75f637b-99dc-4a11-ae79-7959ad80c734",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Zu den Favoriten",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik is counted among the favourites for the first event in Oberstdorf, next to the top favourite Embacher.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "article6b335ff4a4f50cb842f6b85e",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Zu den Favoriten",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik is counted among the favourites for the first event in Oberstdorf, next to the top favourite Embacher.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q43",
+  "art": "id31611001",
+  "rule": "P-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "not passed before the last session of the year"
+  ],
+  "presupposition": "",
+  "evidence": "The Bundestag has not passed the law because the coalition argues about how to pay for it, and the last session of the Bundesrat this year is over.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q75",
+  "art": "id31611001",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "vorbehaltlich",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The child allowance in the reform is given as the amount for 2027, subject to the final approval.",
+  "flag": "The cue is on the approval by the Bundesrat, a later step than the vote in the Bundestag.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q45",
+  "art": "101595672",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "besten Aussichten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Aigner, nominated by CDU, CSU and SPD and supported by the Greens, has the best prospects of a majority.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q45",
+  "art": "bsw-kujat-bundespraesident-100.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "besten Aussichten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Aigner, nominated by CDU, CSU and SPD and supported by the Greens, has the best prospects of a majority.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q45",
+  "art": "id31686031",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "besten Aussichten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Aigner, nominated by CDU, CSU and SPD and supported by the Greens, has the best prospects of a majority.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q45",
+  "art": "6b335c37a4f50cb842f6b808",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Als Favoritin gilt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Aigner, nominated by CDU, CSU and SPD and supported by the Greens, is considered the favourite.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q45",
+  "art": "bsw-nominiert-ex-general-kujat-als-bundespraesidenten.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Als Favoritin gilt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Aigner, who has the support of CDU, CSU, SPD and Greens, is considered the favourite.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q45",
+  "art": "bsw-bundespraesident-wahl-kandidat-kujat-100.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Mit hoher Wahrscheinlichkeit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Aigner will very probably be elected Federal President.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q45",
+  "art": "10742572",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "dürfte",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Aigner will probably become the first woman in the office.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "article6b3285d75a25007e0a36ebce",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "die künftige rot-grün-rote Regierung",
+  "evidence": "The alliance of Die Linke, Greens and SPD is called the future government of Berlin, which takes the election of its mayor for granted.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "article6b33407ba11b8fcd3184cdf1",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "möglicherweise",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Eralp is said to become Governing Mayor possibly.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "was-wird-jetzt-aus-der-ministerpraesidentenkonferenz-ost.html",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "Eralp is the designated mayor"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Eralp is called the designated Governing Mayor.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "37dcb632-84d2-4875-9ba2-a4729d6fb9c2",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "gilt ... als offen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Eralp would become mayor if the members of all three parties agree, and the vote in the SPD is considered open.",
+  "flag": "The headline already calls Eralp the new head of Berlin, which leans towards yes.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "article6b3355055a25007e0a36f463",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "will sich ... wählen lassen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Eralp wants to be elected on 21 January, after positive votes of the party members, while an SPD group campaigns for a no.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q50",
+  "art": "6b3367cba11b8fcd3184d050",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "glaube ich, dass",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Matthäus calls the title race more open than for a long time but believes that Bayern will win it in the end.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b3367cba11b8fcd3184d050",
+  "rule": "C+1",
+  "about": "complement",
+  "voice": "reported",
+  "src": "body",
+  "cue": "glaube ich, dass",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Matthäus calls the title race more open than for a long time but believes that Bayern will win it in the end. Mirrored for Dortmund.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q51",
+  "art": "kuba-trump-unter-druck-100.html",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "steht ... noch aus",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The decision on the Pentagon budget is still outstanding, and the Democrats take over both chambers in January.",
+  "flag": "The cue is on the vote of Congress as such, not on passage before 3 January.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q51",
+  "art": "17273fe5-1a0f-464c-9df0-a12b74669299",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "bislang nicht ... entschieden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Congress has not yet decided on the Pentagon budget for next year, which puts the government under pressure.",
+  "flag": "The cue is on the vote of Congress as such, not on passage before 3 January.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q67",
+  "art": "article6b32696b5a25007e0a36e8d0",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "möglich",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hopp has played superbly, so a win in the third round is possible.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q67",
+  "art": "6b338ae45a25007e0a36f9e9",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hopp could be waiting in the final, for which he would have to win the third round.",
+  "flag": "The cue is on the final, which needs several more wins.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q68",
+  "art": "id31671880",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "Noch ... die Favoritin",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Le Pen is still the favourite in the race for the presidency but faces more and more competition.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q71",
+  "art": "marktbericht-dax-kuba-100.html",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "reported",
+  "src": "body",
+  "cue": "will ... nicht unterzeichnen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Market report; Trump does not want to sign the bill but will not veto it either. Mirrored.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "101594578",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Trump says no further attacks are planned"
+  ],
+  "presupposition": "",
+  "evidence": "Column; Trump says that he plans no further attacks, which the author doubts because the same was said about Iran.",
+  "flag": "The author does not believe the statement, so the column leans further towards yes than the rule.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "!6241226",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Trump says no further attacks are planned"
+  ],
+  "presupposition": "",
+  "evidence": "Trump said that no further attack is planned as long as Cuba does not strike back.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "faq-usa-kuba-angriffe-100.html",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Trump says no further attacks are planned"
+  ],
+  "presupposition": "",
+  "evidence": "Trump said that the US has no further attacks planned for the time being.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "797b10c1-67b0-4cfb-9802-9286cc0ddc16",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Trump threatens further attacks"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump threatened further attacks if Cuba takes military action against the US.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "!6241227",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Trump threatens further attacks"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump said that the US is not finished yet if things do not develop to its satisfaction.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "usa-kuba-angriff-104.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Trump threatens further attacks"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump said that the US is not finished yet if things do not develop to its satisfaction.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "id31685290",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Trump threatens further attacks"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump said that the US is not finished yet if things do not develop to its satisfaction.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "6b327aa8d4ca574e749cc782",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Trump threatens further attacks"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The headline says that Trump threatens Cuba with further attacks.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "id31684982",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Trump threatens further attacks"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump threatened further attacks if Cuba does not give the right answers.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "usa-kuba-regierung-donald-trump-nachrichtenpodcast",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Trump threatens further attacks"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump says that the US is not finished in Cuba yet.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "befd88b8-2da2-4035-95fd-74eaeafe773e",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "geht von weiteren Angriffen aus",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An expert on the US expects further air strikes on Cuba but no ground troops.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "6b32b2145a25007e0a36ef27",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "headline",
+  "cue": "nur „Phase eins“",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The headline calls the strike only the first phase, and an expert suspects that regime change is the aim.",
+  "flag": "The reading rests on an implication: a first phase suggests that another follows.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "!6241229",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "möglich",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An expert on Cuba calls further strikes possible.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "5fc36895-ba70-4083-95a9-fc5c6a525758",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "nicht ausschließen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A military expert does not rule out similar attacks in future, while Trump says that they are not the plan at present.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "101595490",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "schließt ... nicht aus",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump does not rule out new attacks and says that there could be more.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "6b335f3447b4567d899e2d40",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "für möglich",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An expert on the US considers further attacks possible.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "220e6a9b-1e67-46b9-8b8c-1c65de9d646d",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "jederzeit möglich",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An expert on foreign policy says that further attacks are possible at any time, tomorrow or next month.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q80",
+  "art": "russland-ukraine-gefangenenaustausch-108.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "sollen ... in Freiheit kommen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Russia and Ukraine both confirmed an exchange of 700 prisoners each, who are to be free by New Year.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q80",
+  "art": "!6241636",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "werden ... austauschen",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A Russian member of parliament says that 700 prisoners each will be exchanged this week.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q80",
+  "art": "ukraine-russland-konflikt-blog-102.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "geplant",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Representatives of both sides say that an exchange of 700 prisoners each is planned for 30 and 31 December.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "article6b32ec85a11b8fcd3184cbcf",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group prepares a motion to change the rules"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The leadership of the SPD group wants an open vote and is preparing a motion to change the rules of procedure.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "spd-geheime-kanzlerwahl-abschaffen-100.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group prepares a motion to change the rules"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The leadership of the SPD group calls for an open vote and wants to prepare a motion to change the rules of procedure.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "d929cfb5-6172-4d29-80ae-ac9867627221",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group prepares a motion to change the rules"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The SPD wants to prepare a motion and pass it on to the committee in charge.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "spd-will-jetzt-die-geheime-kanzlerwahl-abschaffen.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group announces a motion"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The SPD group announced that it will table a motion to change the rules of procedure.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "6b335f6147b4567d899e2d47",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group demands the change"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The headline says that the SPD group wants to abolish the secret vote.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "4f812307-258e-4e0d-87fe-99bd37af9816",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group leader demands the change"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A leading member of the SPD group wants to abolish the secret vote.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "spd-wiese-geheime-kanzlerwahl-100.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group prepares a motion to change the rules"
+  ],
+  "steps_no": [
+   "CDU/CSU group spokesman rejects it"
+  ],
+  "presupposition": "",
+  "evidence": "The SPD is preparing a motion for an open vote, but the legal spokesman of the CDU/CSU group rejects the idea.",
+  "flag": "A motion ranks above a rejection in the step test, although it needs the votes of the CDU/CSU.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "10742321",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "SPD group leader demands the change"
+  ],
+  "steps_no": [
+   "CDU/CSU group spokesman rejects it"
+  ],
+  "presupposition": "",
+  "evidence": "The SPD demands an open vote and is considering a motion; the CDU/CSU rejects the change.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "id31685141",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "committee chairman called Rubio to a hearing on 27 January"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Democrats have scheduled a hearing, and Rubio was asked to testify before the Senate committee on 27 January.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "id31685290",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "committee chairman called Rubio to a hearing on 27 January"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The incoming chairman asked Rubio to testify before the Senate committee on 27 January.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "kuba-angriff-usa-trump-kongress-rubio-hegseth-li.3602161",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Congress summons Rubio"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The headline says that Congress summons Rubio after the attack on Cuba.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "marco-rubio-chris-coons-kuba-militaerschlag-senat-gxe",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "soll ... aussagen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Rubio is to testify before the Senate at the end of January.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "220e6a9b-1e67-46b9-8b8c-1c65de9d646d",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "muss Ende Januar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An expert on foreign policy says that Rubio has to justify the attack before the committee at the end of January.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "6b32c7ffa11b8fcd3184ca9d",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll ... aussagen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Rubio is to testify before the Foreign Relations Committee of the Senate.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q83",
+  "art": "6b32c7ffa11b8fcd3184ca9d",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "incoming majority announces a resolution for next week"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Democrats, who take control of Congress in early January, announced a resolution for next week that is to forbid further military action against Cuba.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q83",
+  "art": "!6241227",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "gilt als wahrscheinlich",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Democrats will probably try to stop Trump by law from further strikes once they have the majority in January.",
+  "flag": "The cue is on the attempt, a necessary step, not on passage in one chamber.",
+  "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q84",
+  "art": "id31686322",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "will ... möglichst schnell",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Unicredit, which has de facto control, wants to replace a large part of the supervisory board at the meeting on 4 February, against the protest of the board.",
+  "flag": "",
+  "coded": "2026-12-29 13:52 CET"
  }
 ]

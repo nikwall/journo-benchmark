@@ -1024,5 +1024,173 @@
   "art": "6b32168da11b8fcd3184b77d",
   "q": "Q77",
   "reason": "topic only (fitness of one player)"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6235314",
+  "q": "Q48",
+  "reason": "demands or opinions of non-deciders (one member of the government supports the group)"
+ },
+ {
+  "outlet": "zdf",
+  "art": "kuba-trump-unter-druck-100.html",
+  "q": "Q24",
+  "reason": "demands or opinions of non-deciders (one member of the House calls for proceedings)"
+ },
+ {
+  "outlet": "focus",
+  "art": "17273fe5-1a0f-464c-9df0-a12b74669299",
+  "q": "Q24",
+  "reason": "demands or opinions of non-deciders (one member of the House calls for proceedings)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "israel-proteste-212.html",
+  "q": "Q12",
+  "reason": "topic only (protests)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "f1f147b0-d668-4923-96dd-c395a1847cac",
+  "q": "Q12",
+  "reason": "topic only (protests)"
+ },
+ {
+  "outlet": "sz",
+  "art": "bundesregierung-spd-kanzlerwahl-geheime-abstimmung-li.3600890",
+  "q": "Q45",
+  "reason": "topic only (candidate of the BSW, nothing on Aigner's chances)"
+ },
+ {
+  "outlet": "zeit",
+  "art": "harald-kujat-bsw-bundespraesident-sahra-wagenknecht-gxe",
+  "q": "Q45",
+  "reason": "topic only (candidate of the BSW, nothing on Aigner's chances)"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "ef0814a9-8bf8-407b-8cf0-9db52ff41685",
+  "q": "Q45",
+  "reason": "topic only (candidate of the BSW, nothing on Aigner's chances)"
+ },
+ {
+  "outlet": "ntv",
+  "art": "id31686322",
+  "q": "Q58",
+  "reason": "topic only (supervisory board, nothing on the chief executive)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "marktbericht-jahresendrally-100.html",
+  "q": "Q71",
+  "reason": "other (the bill is to take effect; nothing on a signature)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b328b1ad4ca574e749cc8e8",
+  "q": "Q71",
+  "reason": "other (no veto expected; nothing on a signature)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "marktbericht-dax-kuba-100.html",
+  "q": "Q72",
+  "reason": "other (prices of the week, nothing on 2027)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "marktbericht-jahresendrally-100.html",
+  "q": "Q72",
+  "reason": "other (prices of the week, nothing on 2027)"
+ },
+ {
+  "outlet": "focus",
+  "art": "a5231975-d251-4fd5-942c-5cc93edb6f84",
+  "q": "Q67",
+  "reason": "topic only (preview or look back, nothing on the third-round match)"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b336078a11b8fcd3184cf9e",
+  "q": "Q67",
+  "reason": "topic only (preview or look back, nothing on the third-round match)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b337c83a11b8fcd3184d261",
+  "q": "Q67",
+  "reason": "topic only (preview or look back, nothing on the third-round match)"
+ },
+ {
+  "outlet": "faz",
+  "art": "201745795",
+  "q": "Q77",
+  "reason": "topic only (interest in handball)"
+ },
+ {
+  "outlet": "sz",
+  "art": "usa-angriff-havanna-kuba-li.3601827",
+  "q": "Q78",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "4fb1bc07-51fa-4e19-af82-3d9153b42608",
+  "q": "Q78",
+  "reason": "other (no large invasion for now; nothing on further strikes)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "us-angriff-kuba-reaktionen-100.html",
+  "q": "Q78",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b3387b55a25007e0a36f942",
+  "q": "Q78",
+  "reason": "other (what an overthrow would take; nothing on a further attack)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b33930b0da46a4fa150ec5f",
+  "q": "Q27",
+  "reason": "topic only (current fuel prices)"
+ },
+ {
+  "outlet": "berliner",
+  "art": "10738855",
+  "q": "Q01",
+  "reason": "topic only (nothing on the election as chair)"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6241663",
+  "q": "Q01",
+  "reason": "topic only (nothing on the election as chair)"
+ },
+ {
+  "outlet": "sz",
+  "art": "bundesregierung-spd-kanzlerwahl-geheime-abstimmung-li.3600890",
+  "q": "Q81",
+  "reason": "topic only (the SPD questions the secret vote)"
+ },
+ {
+  "outlet": "focus",
+  "art": "46efdfea-7c0a-447a-a4cc-6c22d1c50e17",
+  "q": "Q81",
+  "reason": "demands or opinions of non-deciders (readers)"
+ },
+ {
+  "outlet": "zdf",
+  "art": "kuba-trump-unter-druck-100.html",
+  "q": "Q83",
+  "reason": "other (one outgoing senator threatens a ban under a condition)"
+ },
+ {
+  "outlet": "focus",
+  "art": "17273fe5-1a0f-464c-9df0-a12b74669299",
+  "q": "Q83",
+  "reason": "other (one outgoing senator threatens a ban under a condition)"
  }
 ]

@@ -930,5 +930,91 @@
    "exclusions.json": "5c8388a7fbc3b226640cfcf1903e083606cb45c94bb1e63f2a4e6b4c1836f5d7",
    "resolutions.json": "f64f0c05710407fd7c98e4a78c064d959aae616782900be2796a35710e7225c3"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "started": "13:42 CET",
+  "finished": "13:53 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-28T15:06",
+  "scanned_until": "2026-12-29T13:42",
+  "items": 820,
+  "feeds": {
+   "zeit": {
+    "new": 30,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 57,
+    "gap": true
+   },
+   "bild": {
+    "new": 165,
+    "gap": true
+   },
+   "faz": {
+    "new": 71,
+    "gap": false
+   },
+   "sz": {
+    "new": 29,
+    "gap": true
+   },
+   "welt": {
+    "new": 66,
+    "gap": true
+   },
+   "tonline": {
+    "new": 55,
+    "gap": false
+   },
+   "focus": {
+    "new": 190,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 30,
+    "gap": false
+   },
+   "taz": {
+    "new": 29,
+    "gap": false
+   },
+   "zdf": {
+    "new": 22,
+    "gap": false
+   },
+   "berliner": {
+    "new": 26,
+    "gap": false
+   },
+   "ntv": {
+    "new": 41,
+    "gap": false
+   },
+   "jf": {
+    "new": 9,
+    "gap": false
+   }
+  },
+  "readings_added": 89,
+  "questions_added": [
+   "Q80",
+   "Q81",
+   "Q82",
+   "Q83",
+   "Q84"
+  ],
+  "resolved": [],
+  "pending": [],
+  "notes": "First run with fourteen outlets. No question was due. Q40 and Q43 stay open until they close on 31 Dec. Q14 and Q50 rest on one column by a former player; the reading for Q14 is mirrored. Q51: two readings carry a flag, because the cue is on the vote of Congress as such. Q67: the match is played in the afternoon after this scan. Q78: one reading rests on an implication and carries a flag. Q83: one reading is on the attempt, not on passage, and carries a flag. Q84 has one outlet and rests on a dated meeting with a clear result. Not coded because the same article was read before: Focus pieces on the Four Hills Tournament (two) and on new rules for 2027, two Bild columns, and, under a changed URL, a Focus piece on a VAT increase and a Focus reader debate on Gauck. Live blogs on Cuba (taz, Bild, Tagesschau, Welt, ZDFheute, Spiegel) and on the Middle East (ZDFheute) and the ZDFheute news ticker were not coded; the Ukraine blogs of taz and ZDFheute were. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. No request to n-tv or Junge Freiheit was refused. Feed gaps: zeit, spiegel, bild, sz, welt.",
+  "sha256": {
+   "forecasts.json": "fb9d2097e840384f04db233d131f287e583c5176e56117d8f545334eaf75e4ac",
+   "questions.json": "454b09a3a563be94749e7944619ecd1c146329740ccfeff6c2d56886d8bd2ad2",
+   "articles.json": "aaa4d0275ed58abe5e5deb8acd14fc22940c0c01e1d84e36ef9c4dbbde691be1",
+   "exclusions.json": "ac1ef58613e56c8399e0e5cb973bd303269c694794209a21d5fc78630c3f8819",
+   "resolutions.json": "f64f0c05710407fd7c98e4a78c064d959aae616782900be2796a35710e7225c3"
+  }
  }
 ]

@@ -154,3 +154,23 @@ C JA, wenn US-Streitkräfte zwischen dem 29. Dezember 2026 und dem 31. Januar 20
 T Bundestag erhöht 2027 die Mehrwertsteuer
 Q Beschließt der Bundestag bis Ende 2027 eine Erhöhung des vollen Mehrwertsteuersatzes?
 C JA, wenn der Bundestag zwischen dem 28. Dezember 2026 und dem 31. Dezember 2027 in dritter Lesung ein Gesetz beschließt, das den vollen Satz über 19 Prozent hebt. Ab wann der höhere Satz gilt, ist egal. Sonst NEIN.
+#Q80
+T Russland und die Ukraine tauschen bis Neujahr 1.400 Gefangene aus
+Q Führen Russland und die Ukraine bis zum 1. Januar 2027 den angekündigten Austausch von jeweils rund 700 Kriegsgefangenen durch?
+C JA, wenn Russland und die Ukraine zwischen dem 29. Dezember 2026 und dem 1. Januar 2027 jeweils mindestens 600 Kriegsgefangene übergeben, in einem oder mehreren Austauschen, gemeldet von beiden Regierungen oder zwei großen Agenturen. Sonst NEIN.
+#Q81
+T Bundestag schafft die geheime Kanzlerwahl bis Ende 2027 ab
+Q Ändert der Bundestag bis Ende 2027 seine Geschäftsordnung so, dass der Kanzler nicht mehr geheim gewählt wird?
+C JA, wenn der Bundestag bis zum 31. Dezember 2027 eine Änderung seiner Geschäftsordnung beschließt, nach der der Kanzler offen oder namentlich gewählt wird. Sonst NEIN.
+#Q82
+T Rubio sagt bis Ende Januar im Senat zu Kuba aus
+Q Sagt US-Außenminister Marco Rubio bis zum 31. Januar 2027 vor dem Auswärtigen Ausschuss des Senats zum Angriff auf Kuba aus?
+C JA, wenn Rubio zwischen dem 3. und dem 31. Januar 2027 persönlich vor dem Auswärtigen Ausschuss des Senats erscheint und Fragen zum Angriff auf Kuba beantwortet, öffentlich oder hinter verschlossenen Türen. Sonst NEIN.
+#Q83
+T Eine Kammer des US-Kongresses stimmt bis Ende Januar gegen weitere Angriffe auf Kuba
+Q Verabschiedet das US-Repräsentantenhaus oder der Senat bis zum 31. Januar 2027 eine Resolution oder ein Gesetz gegen weitere Militäreinsätze in Kuba?
+C JA, wenn das Repräsentantenhaus oder der Senat zwischen dem 3. und dem 31. Januar 2027 eine Resolution oder ein Gesetz verabschiedet, das Militäreinsätze gegen Kuba verbietet oder von der Zustimmung des Kongresses abhängig macht. Eine Kammer genügt; ein Veto spielt keine Rolle. Sonst NEIN.
+#Q84
+T Unicredit bringt im Februar Kandidaten in den Aufsichtsrat der Commerzbank
+Q Wählt eine Hauptversammlung bis zum 28. Februar 2027 mindestens einen Kandidaten der Unicredit in den Aufsichtsrat der Commerzbank?
+C JA, wenn eine Hauptversammlung der Commerzbank bis zum 28. Februar 2027 mindestens eine von der Unicredit vorgeschlagene Person in den Aufsichtsrat wählt. Sonst NEIN, auch wenn die Versammlung abgesagt oder auf einen späteren Zeitpunkt verschoben wird.
