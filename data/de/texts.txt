@@ -126,3 +126,7 @@ United Nations press releases; Security Council and General Assembly decisions =
 WTA official rankings = WTA-Weltrangliste
 White House / Xinhua readouts = Mitteilungen des Weißen Hauses / von Xinhua
 insolvenzbekanntmachungen.de / company statement = insolvenzbekanntmachungen.de / Mitteilung des Unternehmens
+News channel's site (RTL Deutschland) = Nachrichtenseite des Senders ntv (RTL Deutschland)
+National weekly and news site (Berlin) = Überregionale Wochenzeitung und Nachrichtenseite (Berlin)
+Read from its RSS feeds since 29 Dec 2026; article pages fetched over HTTP. Videos and paid content are left out. Most articles carry no author's name and count for the outlet only. = Seit dem 29. Dezember 2026 über die RSS-Feeds gelesen, Artikelseiten direkt abgerufen. Videos und bezahlte Inhalte bleiben außen vor. Die meisten Artikel nennen keine Autoren und zählen nur für das Medium.
+Read from its RSS feed since 29 Dec 2026; article pages fetched over HTTP. Paid articles are flagged in the page data; for those only headline and teaser are used. = Seit dem 29. Dezember 2026 über den RSS-Feed gelesen, Artikelseiten direkt abgerufen. Bezahlartikel sind in den Seitendaten gekennzeichnet; von ihnen werden nur Überschrift und Teaser verwendet.

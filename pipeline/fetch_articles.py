@@ -8,8 +8,8 @@ import sys, re, json, html, hashlib, time, urllib.request, concurrent.futures as
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9"})
+def get(url, ua=None):
+    req = urllib.request.Request(url, headers={"User-Agent": ua or UA, "Accept-Language": "de-DE,de;q=0.9"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", errors="replace")
 
@@ -58,9 +58,9 @@ def authors(j):
             names.append(x.strip())
     return names
 
-def one(url):
+def one(url, ua=None):
     try:
-        h = get(url)
+        h = get(url, ua)
     except Exception as e:
         return {"url": url, "error": str(e)}
     j = jsonld(h)

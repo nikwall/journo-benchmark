@@ -75,7 +75,7 @@ def level_of(f):
 
 AGENCY = re.compile(r'^(dpa|afp|reuters|ap|epd|kna|sid|dpa/sid|dpa-afx|bloomberg)$|pressedienst|nachrichten-agentur', re.I)
 DESKRX = re.compile(r'^(ard|zdf|zdfheute|ndr|wdr|swr|br|mdr|hr|rbb)\b|studio|redaktion|tagesschau|t-online|spot on news|teleschau', re.I)
-DESK = {'der spiegel', 'spiegel', 'bild', 'süddeutsche zeitung', 'sz', 'f.a.z.', 'faz', 'zeit online', 'die zeit', 'berliner zeitung',
+DESK = {'der spiegel', 'spiegel', 'bild', 'süddeutsche zeitung', 'sz', 'f.a.z.', 'faz', 'zeit online', 'die zeit', 'berliner zeitung', 'n-tv', 'ntv', 'ntv.de', 'n-tv.de', 'n-tv nachrichten', 'junge freiheit',
         'alle entwicklungen im liveblog', ''}
 PLACES = {'new york', 'berlin', 'brüssel', 'münchen', 'frankfurt', 'washington', 'madrid', 'paris', 'london',
           'erlangen', 'rom', 'jerusalem', 'tel aviv', 'moskau', 'kiew', 'peking', 'wien', 'garmisch-partenkirchen'}

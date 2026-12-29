@@ -58,9 +58,10 @@ python -I pipeline/daily_scan.py scan ../journo_benchmark_raw
 
 This writes `../journo_benchmark_raw/<date>/items.json`. It holds every feed item since the last run, with page text where the page is free. Note each outlet whose `gap` is true: its feeds did not reach back to the last run.
 
-Twelve outlets are read. The two added on 29 Dec 2026 count from that day (`START` in `daily_scan.py`), and older items are not read back in:
+Fourteen outlets are read. The four added on 29 Dec 2026 count from that day (`START` in `daily_scan.py`), and older items are not read back in:
 - `zdf` (ZDFheute): an article page also carries the captions of embedded videos, and the same caption recurs on several pages. Code only what the article itself says.
 - `berliner` (Berliner Zeitung): its pages are fetched one after the other with a pause, about 1.5 seconds each. The scan therefore takes one to two minutes. Do not speed it up: the site answers fast requests with 429.
+- `ntv` (n-tv) and `jf` (Junge Freiheit): both are asked under a plain reader's name (`READER`), because their rules bar bots that collect training data and leave other readers in. n-tv pages carry headlines of embedded videos inside the paragraphs (they start with a length such as “01:29 min”): code only what the article itself says. If either site starts to refuse the requests, do not change the name. Its items then keep headline and teaser; say so in the run report.
 
 ### 3 · Readings on open questions
 

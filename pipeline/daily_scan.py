@@ -1,4 +1,4 @@
-"""Daily scan: read the twelve outlets' RSS feeds, fetch new article pages, and search them.
+"""Daily scan: read the fourteen outlets' RSS feeds, fetch new article pages, and search them.
 
 usage:
   python -I pipeline/daily_scan.py scan <raw_root> [--since 2026-12-12T22:00]
@@ -38,28 +38,35 @@ FEEDS = {
     'taz': ['https://taz.de/!p4608;rss/'],
     'zdf': ['https://www.zdfheute.de/rss/zdf/nachrichten'],
     'berliner': ['https://www.berliner-zeitung.de/feed.xml'],
+    'ntv': ['https://www.n-tv.de/rss'] + [f'https://www.n-tv.de/{x}/rss' for x in ('politik', 'wirtschaft', 'sport', 'panorama')],
+    'jf': ['https://jungefreiheit.de/feed/'],
 }
 # outlets added after the pilot count from the day they were added; older items are not read back in
-START = {'zdf': '2026-12-29T00:00', 'berliner': '2026-12-29T00:00'}
+START = {o: '2026-12-29T00:00' for o in ('zdf', 'berliner', 'ntv', 'jf')}
+# asked under a plain reader's name, not a browser's: both sites bar bots that collect training data and leave other readers in
+READER = {o: 'Mozilla/5.0 (compatible; article-reader/1.0)' for o in ('ntv', 'jf')}
 # items that are not articles (videos, programme pages) or that the site keeps from automated readers (ZDF: two Bundesliga sections)
-ONLY = {'zdf': re.compile(r'https://www\.zdfheute\.de/(?!sport/fussball-(?:2-)?bundesliga)(?!.*\bvideo/)[a-z]')}
+ONLY = {'zdf': re.compile(r'https://www\.zdfheute\.de/(?!sport/fussball-(?:2-)?bundesliga)(?!.*\bvideo/)[a-z]'),
+        'ntv': re.compile(r'https://www\.n-tv\.de/(?!native/|mediathek/|incoming/)')}   # native: paid content
 # sentences of the page around the article: cookie notes, buttons, subscription offers
 FURNITURE = {
     'zdf': re.compile(r'^(Um dir eine optimale Website|Für die Darstellung von ZDFheute Infografiken|Erst wenn Sie hier klicken)'
                       r'|bevorzugt bei Google anzeigen|stets auf dem Laufenden bleiben\?'),
+    'jf': re.compile(r'^(ANMELDEN Deutschland|Mitkommentieren Schlagw|Die JF schon jeden)'),
     'berliner': re.compile(r'^(Mit dem Lesezeichen können Sie|Haben Sie noch keinen Account|Mit B\+ lesen Sie|svg\]|Diese App wird nicht mehr|'
                            r'Die Artikel-URL wurde|Die Zusammenfassung lässt sich|Was möchten Sie uns sagen|\d+ Applaus|Dieser Inhalt stammt von)|Artikel teilen mit:'
                            r'|[^.!?…:“”"»)]$'),   # no closing mark: the headline of another article, or an advert
 }
 ZDF_HEAD = re.compile(r'^Merkliste Suche.*?\d\d\.\d\d\.\d{4} \| \d\d:\d\d(?: \| ?)?')   # the menu runs into the opening lines
+NTV_HEAD = re.compile(r'^.*\bntv bei Google bevorzugen ?', re.S)
 PAUSE = {'berliner': 1.5}  # seconds between two pages: the site answers faster requests with 429
 NOWALL = {'zdf'}          # no paywall and no flag for it in the page data
 NOFETCH = {'sz'}          # bot check on article pages: teaser only, never bypassed
 CET = timezone(timedelta(hours=1))
 
 
-def get(url):
-    req = urllib.request.Request(url, headers={'User-Agent': fa.UA, 'Accept-Language': 'de-DE,de;q=0.9'})
+def get(url, name=None):
+    req = urllib.request.Request(url, headers={'User-Agent': name or fa.UA, 'Accept-Language': 'de-DE,de;q=0.9'})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode('utf-8', errors='replace')
 
@@ -89,7 +96,7 @@ def when(s):
 
 
 def feed_items(outlet, url):
-    x = get(url)
+    x = get(url, READER.get(outlet))
     out = []
     for b in re.findall(r'<item\b.*?</item>|<entry\b.*?</entry>', x, re.S):
         link = tag(b, 'link') or (re.search(r'<link[^>]*href="([^"]+)"', b) or [None, ''])[1]
@@ -108,6 +115,8 @@ def last_run_end():
 def tidy(outlet, paras):
     if outlet == 'zdf':
         paras = [p for p in (ZDF_HEAD.sub('', p) for p in paras) if len(p) >= 50 and not p.startswith('Merkliste Suche')]
+    if outlet == 'ntv':
+        paras = [p for p in (NTV_HEAD.sub('', p) for p in paras) if p]
     skip = FURNITURE.get(outlet)
     return [p for p in paras if not (skip and skip.search(p))]
 
@@ -130,7 +139,7 @@ def pages(todo):
     fast = [i for i in todo if i['outlet'] not in PAUSE]
     with cf.ThreadPoolExecutor(max_workers=6 + len(PAUSE)) as ex:
         slow = [ex.submit(slowly, o) for o in PAUSE]
-        yield from zip(fast, ex.map(lambda i: fa.one(i['url']), fast))
+        yield from zip(fast, ex.map(lambda i: fa.one(i['url'], READER.get(i['outlet'])), fast))
         for s in slow:
             yield from s.result()
 
@@ -142,7 +151,7 @@ def scan(raw_root, since):
         oldest = {}
         for u in urls:
             try:
-                its = feed_items(o, u)
+                its = feed_items(o, u) or (time.sleep(3) or feed_items(o, u))   # a feed is now and then served empty
                 ds = [it['date'] for it in its if it['date']]
                 if ds:
                     oldest[u] = min(ds)

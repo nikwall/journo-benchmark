@@ -2,5 +2,9 @@
 "zdf":     {"name":"ZDFheute","short":"ZDFheute","slot":11,"site":"zdfheute.de","logo":"logos/zdf.png","kind":"Public broadcaster's news site (ZDF)","since":"2026-12-29",
             "access":"Read from its RSS feed since 29 Dec 2026; article pages fetched over HTTP. No paywall. Videos are left out, and so are the two Bundesliga sections that the site closes to several AI readers."},
 "berliner":{"name":"Berliner Zeitung","short":"Berliner Z.","slot":12,"site":"berliner-zeitung.de","logo":"logos/berliner.png","kind":"Regional daily and news site (Berlin)","since":"2026-12-29",
-            "access":"Read from its RSS feed since 29 Dec 2026; article pages fetched over HTTP. Paid articles (B+) are flagged in the page data; for those only headline and teaser are used."}
+            "access":"Read from its RSS feed since 29 Dec 2026; article pages fetched over HTTP. Paid articles (B+) are flagged in the page data; for those only headline and teaser are used."},
+"ntv":     {"name":"n-tv","short":"n-tv","slot":13,"site":"n-tv.de","logo":"logos/ntv.png","kind":"News channel's site (RTL Deutschland)","since":"2026-12-29",
+            "access":"Read from its RSS feeds since 29 Dec 2026; article pages fetched over HTTP. Videos and paid content are left out. Most articles carry no author's name and count for the outlet only."},
+"jf":      {"name":"Junge Freiheit","short":"Junge Freih.","slot":14,"site":"jungefreiheit.de","logo":"logos/jf.png","kind":"National weekly and news site (Berlin)","since":"2026-12-29",
+            "access":"Read from its RSS feed since 29 Dec 2026; article pages fetched over HTTP. Paid articles are flagged in the page data; for those only headline and teaser are used."}
 }

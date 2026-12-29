@@ -17,19 +17,27 @@ On 12 Dec 2026 the pilot read the homepages of ten outlets and fetched the linke
 - taz, so that the left end of the political spectrum is covered (WELT and BILD cover the right, FAZ the centre-right).
 - n-tv.de was the runner-up.
 
-**Added on 29 Dec 2026:** ZDFheute and Berliner Zeitung. 18 further outlets were checked that day. An outlet was added if it met all four conditions:
+**Added on 29 Dec 2026:** ZDFheute, Berliner Zeitung, n-tv and Junge Freiheit. 18 further outlets were checked that day. An outlet was added if it met all four conditions:
 - an RSS feed that reaches back at least one day, so that one run a day misses little;
 - article pages that open without a login or a bot check (single paid articles are allowed, as with the other outlets);
-- no ban on AI readers in its robots.txt;
+- no rule of the site against this kind of reading, in robots.txt or in its notices. A ban on collecting data to train AI models is no obstacle, because nothing is trained here;
 - enough articles a day to appear on several questions (Cicero, with 6, was left out).
 
-n-tv, Tagesspiegel, Handelsblatt, WirtschaftsWoche, Frankfurter Rundschau, Merkur, DW, nd, Junge Freiheit and manager magazin name AI readers in robots.txt and bar them; stern, RND and Kicker refused the page request; Deutschlandfunk's news feed reaches back one hour; no feed was found for Capital.
+n-tv and Junge Freiheit were left out at first, because their robots.txt names AI bots. A closer reading the same day showed that both bar only bots that collect training data.
 
-- **Start:** both count from 29 Dec 2026. Older articles are not read back in.
+Eight outlets have rules against this kind of reading and can join only with their permission:
+- Handelsblatt, WirtschaftsWoche, nd and manager magazin bar Claude's readers beyond training;
+- Tagesspiegel, DW and manager magazin allow automated access or data mining only with permission;
+- Frankfurter Rundschau and Merkur let AI agents read for one user's own information, but not for publication.
+
+Of the others, stern, RND and Kicker refused the page request; Deutschlandfunk's news feed reaches back one hour; no feed was found for Capital.
+
+- **Start:** all four count from 29 Dec 2026. Older articles are not read back in.
 - **ZDFheute:** videos are left out, and so are the two Bundesliga sections that the site closes to several AI readers.
 - **Berliner Zeitung:** pages are fetched one after the other with a pause, because the site limits fast requests.
-- **Terms:** both sites allow private, non-commercial use only. A commercial edition needs their permission.
-- **Known limit:** scores compare outlets on the questions each has written about. The two later outlets have fewer and newer questions, so their scores are not comparable with the others' until enough questions they covered are decided.
+- **n-tv:** videos and paid content are left out.
+- **Terms:** ZDFheute, Berliner Zeitung and Junge Freiheit allow private, non-commercial use only; n-tv reserves all rights. A commercial edition needs their permission.
+- **Known limit:** scores compare outlets on the questions each has written about. The four later outlets have fewer and newer questions, so their scores are not comparable with the others' until enough questions they covered are decided.
 
 All five were fetched over plain HTTP. WELTplus articles count as paywalled (from WELT's own access flag); FOCUS does not flag access, so its articles are listed as "not flagged".
 
@@ -97,7 +105,7 @@ Take p as the forecaster's probability of the outcome that occurred, clamped to 
 
 ## 5 Attribution
 
-Named authors are credited as journalists, every co-author in full. Agency credits (dpa, AFP, Reuters, epd, KNA, SID) and desk credits ("DER SPIEGEL", "WELT", "tagesschau.de", "ZDFheute", "FOCUS-online-Redaktion", ARD studios) count for the outlet only. Datelines that appear in bylines, such as "Berlin" or "New York", are dropped.
+Named authors are credited as journalists, every co-author in full. Agency credits (dpa, AFP, Reuters, epd, KNA, SID) and desk credits ("DER SPIEGEL", "WELT", "tagesschau.de", "ZDFheute", "n-tv NACHRICHTEN", "FOCUS-online-Redaktion", ARD studios) count for the outlet only. Datelines that appear in bylines, such as "Berlin" or "New York", are dropped.
 
 ## 6 Coding freeze
 
