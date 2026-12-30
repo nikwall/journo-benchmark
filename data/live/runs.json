@@ -1016,5 +1016,93 @@
    "exclusions.json": "ac1ef58613e56c8399e0e5cb973bd303269c694794209a21d5fc78630c3f8819",
    "resolutions.json": "f64f0c05710407fd7c98e4a78c064d959aae616782900be2796a35710e7225c3"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "started": "07:07 CET",
+  "finished": "07:20 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-29T13:42",
+  "scanned_until": "2026-12-30T07:06",
+  "items": 632,
+  "feeds": {
+   "zeit": {
+    "new": 29,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 40,
+    "gap": true
+   },
+   "bild": {
+    "new": 119,
+    "gap": true
+   },
+   "faz": {
+    "new": 60,
+    "gap": false
+   },
+   "sz": {
+    "new": 26,
+    "gap": true
+   },
+   "welt": {
+    "new": 36,
+    "gap": true
+   },
+   "tonline": {
+    "new": 34,
+    "gap": false
+   },
+   "focus": {
+    "new": 134,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 18,
+    "gap": false
+   },
+   "taz": {
+    "new": 27,
+    "gap": false
+   },
+   "zdf": {
+    "new": 24,
+    "gap": false
+   },
+   "berliner": {
+    "new": 25,
+    "gap": false
+   },
+   "ntv": {
+    "new": 54,
+    "gap": false
+   },
+   "jf": {
+    "new": 6,
+    "gap": false
+   }
+  },
+  "readings_added": 89,
+  "questions_added": [
+   "Q85",
+   "Q86",
+   "Q87",
+   "Q88",
+   "Q89"
+  ],
+  "resolved": [
+   "Q67"
+  ],
+  "pending": [],
+  "notes": "Q67 resolved with NO: Hopp lost on 29 Dec. Q40 and Q43 stay open until they close on 31 Dec; Q06 and Q80 until 1 Jan. Q85 to Q89 are new. Q86: Spiegel is coded from the headline, which calls the jump possible, and carries a flag. Q87: all readings rest on one Forsa poll and are weak; Zeit and Junge Freiheit report the same poll without a word on the majority of the coalition. Q89: the Bild reading rests on an internal list that is not final. Q78: one reading depends on a condition and carries a flag; Tagesschau's forecast by an expert stands only in a link and was not coded. Not coded because the same article was read before under another URL: Focus pieces on a VAT increase and on the first event of the Four Hills Tournament, an SZ piece on Ukraine and a Welt live report on Cuba. Live blogs and news tickers on Cuba, on Ukraine and of ZDFheute were not coded, nor a video version of a Bild article on ski jumping. A YouGov poll in which 48 per cent expect Merz to be out of office by the end of 2027 gave no question: it reports what the public expects, not a forecast by an expert or a step by a decider. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. No request to n-tv or Junge Freiheit was refused. Feed gaps: zeit, spiegel, bild, sz, welt.",
+  "sha256": {
+   "forecasts.json": "c4e0cee45d1faaaa07fa98031f3969a6ef11e8891d0b93b1c9a176b30d53bad7",
+   "questions.json": "4b993bae734dd38ab00dd126ba4f002a1d973ac1a7659a52f2c25b0f9ac4f38e",
+   "articles.json": "ece81ee42a4b643ac528d4be1de3ce05105263d205bc38fe2bd1ec4e35c86362",
+   "exclusions.json": "8ba31d4452890641e858bdd421283426bb9d9506ec9a523200432af6abff8fc9",
+   "resolutions.json": "e28c390267da3f30917d9154b98370775fc3230902aeb5cbaa78d1d015f1a0b6"
+  }
  }
 ]

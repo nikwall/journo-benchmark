@@ -18508,5 +18508,1576 @@
   "evidence": "Unicredit, which has de facto control, wants to replace a large part of the supervisory board at the meeting on 4 February, against the protest of the board.",
   "flag": "",
   "coded": "2026-12-29 13:52 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "6b339a2f0da46a4fa150ed27",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "sollen die Waffen schweigen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The weapons are to be silent from the end of December to 2 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "ukraine-angriff-waffenruhe-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "steht ... bevor",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The next ceasefire, on New Year's Eve and New Year's Day, is now ahead.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "2026-zahlen-zufriedenheit-rzepka-zdfheute-update-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll ... in Kraft treten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The next two-day ceasefire is to take effect this evening.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q06",
+  "art": "id31688394",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "steht ... bevor",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The next ceasefire, on New Year's Eve and New Year's Day, is now ahead.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q64",
+  "art": "ukraine-angriff-waffenruhe-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "folgt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A further ceasefire follows for the Orthodox Christmas on 6 and 7 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q64",
+  "art": "id31688394",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "folgt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A further ceasefire follows for the Orthodox Christmas on 6 and 7 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q80",
+  "art": "6b339a2f0da46a4fa150ed27",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "sollen ... austauschen",
+  "adjust": [
+   "A1"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Ukrainian negotiator announced that both sides are to exchange 700 prisoners each on Wednesday.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q80",
+  "art": "ukraine-angriff-waffenruhe-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "wollen ... austauschen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Both sides want to exchange 700 prisoners each today and tomorrow.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q80",
+  "art": "2026-zahlen-zufriedenheit-rzepka-zdfheute-update-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "geplant",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A prisoner exchange between the two sides is planned for Wednesday and New Year's Eve.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q45",
+  "art": "!6241660",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Mit großer Wahrscheinlichkeit dürfte",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Aigner will very probably be elected at the end of January; the parties behind her have a comfortable majority.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "id31687200",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "die künftigen Parteichefs",
+  "evidence": "Schwesig is called one of the future party leaders, which takes her election for granted.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "id31687200",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "die künftigen Parteichefs",
+  "evidence": "Heil is called one of the future party leaders, which takes his election for granted.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q75",
+  "art": "6b3353d95a25007e0a36f436",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "will ... möglichst zügig umsetzen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The coalition wants to put the income tax reform, already agreed among the partners, into effect as quickly as possible.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q79",
+  "art": "3a8d84c5-da7d-47db-87a9-5631ae8e8151",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "rechnet ... mit",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An economist who advises the government expects higher value added tax, given the gaps in the budget up to 2030.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "0052e404-c755-446d-8540-574555665a77",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "SPD demands the change"
+  ],
+  "steps_no": [
+   "CDU/CSU group deputy leader objects"
+  ],
+  "presupposition": "",
+  "evidence": "The SPD wants an open vote, but the CDU/CSU objects.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "SPD group proposes the change"
+  ],
+  "steps_no": [
+   "CDU/CSU group deputy leader rejects it"
+  ],
+  "presupposition": "",
+  "evidence": "The deputy leader of the CDU/CSU group rejects the proposal from the SPD group.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "!6241690",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD demands the change"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Comment; the SPD demands an end to the secret vote.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "id31687322",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group prepares a motion to change the rules"
+  ],
+  "steps_no": [
+   "CDU/CSU group rejects it",
+   "Left rejects it"
+  ],
+  "presupposition": "",
+  "evidence": "The SPD is preparing a motion to change the rules of procedure, but the CDU/CSU group and the Left reject the idea.",
+  "flag": "A motion ranks above a rejection in the step test, although it needs the votes of the CDU/CSU.",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q17",
+  "art": "2308be65-b02f-4356-a954-ca8b73355d57",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "für Ende Januar angekündigten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An expert on care says what the results announced for the end of January have to deliver.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q13",
+  "art": "spanien-regierungsbildung-fejioo-100.html",
+  "rule": "C+3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "gilt als sicher",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The election of Feijóo as prime minister is considered certain; the date of the vote is not yet fixed but is to come soon.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q13",
+  "art": "201812370",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "the King asked Feijóo to form a government"
+  ],
+  "steps_no": [
+   "Vox does not commit itself"
+  ],
+  "presupposition": "",
+  "evidence": "The King asked Feijóo to form a government, but Vox does not want to commit itself.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q13",
+  "art": "vox-partei-spanien-santiago-abascal-alberto-nunez-feijoo-ministerpraesident",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "dürfte",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Feijóo will probably become head of government; Vox supports him.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "e6b344165a11b8fcd3184e45c",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "entfällt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The 12-noon rule is dropped on 1 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "55e04f2e-5e6d-4173-b7e3-715193467201",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "entfällt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The 12-noon rule is dropped on 1 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "101595086",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "noch bis zum Jahreswechsel",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The 12-noon rule applies only until the turn of the year; from 1 January prices may rise at any time.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Das Ende des ... als 12-Uhr-Regel bekannten Gesetzes",
+  "evidence": "The end of the 12-noon rule at the turn of the year feeds the fear of higher prices, which takes the end for granted.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "id31687051",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "gilt ... ab",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The first maximum price is set on 5 January and applies from 6 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "e6b344165a11b8fcd3184e45c",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "gelten dann",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The first nationwide maximum prices apply from noon on 6 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "55e04f2e-5e6d-4173-b7e3-715193467201",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "gelten dann",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The first nationwide maximum prices apply from noon on 6 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "101595086",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Voraussichtlich ... soll",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The price cap is expected to apply from 6 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "greift ab",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The price cap applies from 6 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "6b315406986b620c933eb775",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "best German only 21st in the World Cup"
+  ],
+  "presupposition": "",
+  "evidence": "Before the first event the best German is only 21st in the World Cup; an expert trusts him to spring a surprise.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "vierschanzentournee-oberstdorf-ski-springen",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "no German among the best 15 in the first event"
+  ],
+  "presupposition": "",
+  "evidence": "For the first time no German finished among the best 15 in Oberstdorf.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "skispringen-vierschanzentournee-maenner-oberstdorf-100.html",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "best German 16th in the first event"
+  ],
+  "presupposition": "",
+  "evidence": "The Germans had nothing to do with the fight for the podium in the first event.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "id31687739",
+  "rule": "C-3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "abhaken",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Germans can already write off the podium of the tournament after the first event.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "201813852",
+  "rule": "C-3",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "abhaken",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Germans have to write off the podium of the tournament after one event.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "skispringen-vierschanzentournee-maenner-oberstdorf-dsv-debakel-100.html",
+  "rule": "C-3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "außer Reichweite",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A first German overall win in 25 years is out of reach after the first event.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "3602675",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "best German in midfield in the first event"
+  ],
+  "presupposition": "",
+  "evidence": "The best German finished only in midfield in the first event.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "e6b33955b5a25007e0a36fc0a",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "worst German start to the tournament"
+  ],
+  "presupposition": "",
+  "evidence": "The Germans have never started the tournament so weakly.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "4c0bf4e5-ec57-434c-a7b0-23a6e4250fba",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Germans further behind than ever in the first event"
+  ],
+  "presupposition": "",
+  "evidence": "The Germans are further behind than ever before.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "6b33e4383f69e5304bc8eeb0",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "best German 16th in the first event"
+  ],
+  "presupposition": "",
+  "evidence": "The German team crashed in the first event, with 16th place as its best result.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "vierschanzentournee-oberstdorf-ski-springen",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "won the first event"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first event in Oberstdorf.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "skispringen-vierschanzentournee-maenner-oberstdorf-100.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "won the first event"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first event ahead of last year's winner.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "3602675",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "won the first event"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first event ahead of Prevc.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "4c0bf4e5-ec57-434c-a7b0-23a6e4250fba",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "won the first event"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first event ahead of Prevc.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "skispringen-vierschanzentournee-maenner-oberstdorf-dsv-debakel-100.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "won the first event"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first event.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "6b33e4383f69e5304bc8eeb0",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "won the first event"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik won the first event ahead of last year's winner.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "id31687739",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Favoritenrolle",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik lived up to his role as favourite at the start of the tournament and won clearly.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "e6b33955b5a25007e0a36fc0a",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Topfavorit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A top favourite won the first event, a perfect start for his aim of winning the tournament.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "201813852",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "Topfavorit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik is called the top favourite.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "2026-zahlen-zufriedenheit-rzepka-zdfheute-update-100.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "einer der Topfavoriten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik, one of the top favourites, dominated the first event.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "usa-angriff-kuba-102.html",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Trump denied plans for further attacks"
+  ],
+  "presupposition": "",
+  "evidence": "Trump denied that there are plans for further attacks.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "us-angriff-kuba-voelkerrecht-100.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "dürften",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A political scientist expects the US to raise the pressure, first economic and then military, if Cuba does not give in.",
+  "flag": "The forecast depends on a condition and speaks of military pressure, not of a strike.",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "e6b3459ce5a25007e0a370ad9",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "alle Optionen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump says that he keeps all options open to defend the country, while Rubio holds talks with Cuba.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "a42bd667-b8af-4382-bb91-17c8ea67b737",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "alle Optionen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump says that he keeps all options open to defend the country, while Rubio holds talks with Cuba.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "id31688112",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "alle Optionen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump says that he keeps all options open to defend the country, while Rubio holds talks with Cuba.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "usa-angriff-kuba-102.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Rubio agreed informally to testify"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "According to a Democratic senator, Rubio agreed informally to testify before senators.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "usa-angriff-kuba-104.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "incoming majority wants to summon Rubio"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Democrats, who take over the majority on 3 January, want to call Rubio before the committee.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "101595630",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "committee chairman called Rubio to a hearing on 27 January"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The incoming chairman asked Rubio to testify before the committee on 27 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q83",
+  "art": "usa-angriff-kuba-rechtslage-folgen-trump-konsequenzen-100.html",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Congress could pass a joint resolution that calls on the president to end the fighting.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q83",
+  "art": "usa-angriff-kuba-102.html",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Congress could act against further attack plans, for example with a joint resolution.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q83",
+  "art": "!6241713",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "leader of the incoming House majority announces a resolution for next week"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The leader of the Democrats in the House announced a war powers resolution on Cuba for next week.",
+  "flag": "The article calls a two-thirds majority against a veto very unlikely; the question needs only one chamber.",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q71",
+  "art": "id31686603",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Trump warns against the export controls"
+  ],
+  "presupposition": "",
+  "evidence": "In a message to Republicans in Congress, Trump is said to have warned that the stricter export controls would make a Chinese attack on Taiwan inevitable.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q14",
+  "art": "6b33d14f6f599241500ff209",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "Dortmund third after a defeat"
+  ],
+  "presupposition": "",
+  "evidence": "Dortmund are third after a defeat in Leipzig and avoid any talk of the title.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q15",
+  "art": "6b3383cca11b8fcd3184d379",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Hertha top of the table"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hertha lead the second division and are about to sign a striker for the promotion race.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q85",
+  "art": "3593860",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "headline",
+  "cue": "will im Februar ... befragen",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A House committee wants to question the heads of leading AI companies in February.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q85",
+  "art": "6b33e6372e7f6136c9ba83cc",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "nehmen ... teil",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The five tech bosses take part in a hearing on 9 February.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q85",
+  "art": "id31687848",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "sollen im Februar ... befragt werden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The heads of five tech companies are to be questioned in Congress on 9 February.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "6b33930b0da46a4fa150ec5f",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "Ich rechne damit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An expert expects prices to rise by 25 to 30 cents in the first week of January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "id31687051",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "rechnet ... mit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The oil industry expects prices to rise by up to 30 cents at the beginning of the year and adds up 26 to 29 cents.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "e6b344165a11b8fcd3184e45c",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "mutmaßlich",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An association of filling stations expects Super E10 to cost about 20 cents more from New Year.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "8ce1a792-3596-468d-a833-ee53b170d3b1",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "möglich",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The headline calls a jump of 20 to 25 cents possible.",
+  "flag": "The teaser says that fuel will probably become clearly dearer, which leans further towards yes than the headline.",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "101595086",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "prognostiziert",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The oil industry forecasts a rise of up to 30 cents from 1 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "rechnet ... mit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The motoring club ADAC expects a rise of about 20 cents in the first days of January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "2026-zahlen-zufriedenheit-rzepka-zdfheute-update-100.html",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Prices could rise by about 20 cents in the new year.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "55e04f2e-5e6d-4173-b7e3-715193467201",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "quoted",
+  "src": "headline",
+  "cue": "wird ab 1. Januar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The headline quotes the association of filling stations: fuel becomes 25 cents dearer from 1 January.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q87",
+  "art": "e4b81ebb-aab5-4bce-abaf-5702c23ad4fe",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "majority for CDU and Greens in the latest poll"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In a new poll the coalition of CDU and Greens would still have a narrow majority.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q87",
+  "art": "id31687519",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "majority for CDU and Greens in the latest poll"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In a new poll the coalition of CDU and Greens would still have a narrow majority.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q87",
+  "art": "e6b33e9f42e7f6136c9ba8414",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "majority for CDU and Greens in the latest poll"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In a new poll the coalition has only a very narrow majority, with 46 per cent where 45.5 are needed.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q87",
+  "art": "6b33e1b02e7f6136c9ba8375",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnten ... weiter regieren",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "According to the poll CDU and Greens could go on governing with a very narrow majority, but it could get tight.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q88",
+  "art": "id31687881",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Favorit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Littler is the favourite, and after the exit of many rivals everything is set for his third title in a row.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q88",
+  "art": "101549218",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "keineswegs garantiert",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The competition for Littler is strong, and another win is by no means guaranteed.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q88",
+  "art": "6b342f245a25007e0a370a3c",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "reached the quarter-final"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Littler reached the quarter-final.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q88",
+  "art": "201813987",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "won his match while rivals went out"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "More favourites are out, while Littler lived up to his role.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q88",
+  "art": "id31687159",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "haushoher Favorit",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Littler, the best player in the world, is the clear favourite in his next match.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q88",
+  "art": "6b337c83a11b8fcd3184d261",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "two of three main rivals out"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Two of the three main rivals of Littler are out by the third round.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q89",
+  "art": "6b33aab65a25007e0a36fea6",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll ... entschieden werden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "37 stores are on a list for closure and the decision is to come in January, but the list is not final and depends on rents and the future owner.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q89",
+  "art": "c1a241e1-d2b8-4dcd-9f26-af98aa8faec3",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll im Januar entschieden werden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The future of each store is to be decided in January, with about 45 seen as fit to continue, but it depends on the future owner.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
+ },
+ {
+  "q": "Q89",
+  "art": "galeria-insolvenz-106.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll nun im Januar entschieden werden",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The future of each store is now to be decided in January, with about 45 seen as fit to continue, but it depends on the future owner.",
+  "flag": "",
+  "coded": "2026-12-30 07:20 CET"
  }
 ]

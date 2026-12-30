@@ -779,5 +779,77 @@
    "Commerzbank (calls the meeting)"
   ],
   "occasion": "extraordinary general meeting of Commerzbank, 4 Feb 2027"
+ },
+ {
+  "id": "Q85",
+  "beat": "science",
+  "title": "Tech bosses testify on AI in the US House in February",
+  "question": "Will at least three of the heads of OpenAI, Anthropic, Google, Meta and SpaceX testify before the House Energy and Commerce Committee by 28 Feb 2027?",
+  "criteria": "YES if at least three of Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk answer questions at a hearing of the House Energy and Commerce Committee between 3 Jan and 28 Feb 2027, in person or by video. NO otherwise.",
+  "closes": "2027-02-28",
+  "check": "House Energy and Commerce Committee, hearing schedule and video; agency reports",
+  "match": "SZ, Bild and n-tv report the hearing planned for 9 February.",
+  "derivation": "The incoming chairman of the committee called five company heads to a hearing on 9 February.",
+  "deciders": [
+   "House Energy and Commerce Committee (Democratic chairman from January)",
+   "the five company heads"
+  ],
+  "occasion": "hearing of the House Energy and Commerce Committee, 9 Feb 2027"
+ },
+ {
+  "id": "Q86",
+  "beat": "energy-climate",
+  "title": "Super E10 costs at least 15 cents more after the turn of the year",
+  "question": "Will the average price of Super E10 in Germany on 4 Jan 2027 be at least 15 cents per litre higher than on 30 Dec 2026?",
+  "criteria": "YES if the nationwide daily average price of a litre of Super E10 on 4 Jan 2027 is at least 15.0 cents above the daily average on 30 Dec 2026, per ADAC or, if ADAC gives no figures for these days, per clever-tanken.de. NO otherwise.",
+  "closes": "2027-01-05",
+  "check": "ADAC fuel price reports; clever-tanken.de daily averages",
+  "match": "Seven outlets report how much dearer fuel is expected to become.",
+  "derivation": "The fuel rebate ends on 31 December, and associations expect a jump of 20 to 30 cents.",
+  "deciders": [],
+  "occasion": "end of the fuel rebate on 31 Dec 2026"
+ },
+ {
+  "id": "Q87",
+  "beat": "politics-de",
+  "title": "CDU and Greens keep their majority in North Rhine-Westphalia",
+  "question": "Will CDU and Greens together win a majority of the seats in the state election in North Rhine-Westphalia on 25 Apr 2027?",
+  "criteria": "YES if CDU and Greens together hold more than half of the seats in the new Landtag, per the preliminary official result. NO otherwise. Whether they form a government again does not matter.",
+  "closes": "2027-04-30",
+  "check": "Landeswahlleiter of North Rhine-Westphalia, preliminary official result",
+  "match": "Focus, n-tv, Welt and Bild report a very narrow majority in a poll.",
+  "derivation": "A Forsa poll gives the governing coalition 46 per cent, just enough for a majority.",
+  "deciders": [],
+  "occasion": "state election in North Rhine-Westphalia, 25 Apr 2027"
+ },
+ {
+  "id": "Q88",
+  "beat": "sport",
+  "title": "Luke Littler wins the darts World Championship again",
+  "question": "Will Luke Littler win the 2027 PDC World Darts Championship?",
+  "criteria": "YES if Littler wins the final of the 2027 PDC World Darts Championship. NO otherwise.",
+  "closes": "2027-01-05",
+  "check": "PDC match report",
+  "match": "n-tv, t-online, FAZ and Bild write about his chances or his way to the quarter-final.",
+  "derivation": "The defending champion is in the quarter-final, while many of the seeded players are out.",
+  "deciders": [],
+  "occasion": "final of the 2027 PDC World Darts Championship, January 2027"
+ },
+ {
+  "id": "Q89",
+  "beat": "economy",
+  "title": "Galeria names at least 20 stores for closure by the end of January",
+  "question": "Will it be announced by 31 Jan 2027 that at least 20 Galeria department stores are to close?",
+  "criteria": "YES if Galeria, its insolvency administrator or a buyer announces between 30 Dec 2026 and 31 Jan 2027 that at least 20 of the 83 stores are to close, by name or as a number. The three closures already announced count. Internal lists reported by the media do not count. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "Company press releases; agency reports",
+  "match": "Bild, Focus and Tagesschau report that the decision is due in January.",
+  "derivation": "The insolvency proceedings open on 1 January, and the future of each store is to be decided in January.",
+  "deciders": [
+   "insolvency administrator Frank Kebekus",
+   "the future owner",
+   "landlords"
+  ],
+  "occasion": null
  }
 ]

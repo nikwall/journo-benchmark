@@ -1192,5 +1192,77 @@
   "art": "17273fe5-1a0f-464c-9df0-a12b74669299",
   "q": "Q83",
   "reason": "other (one outgoing senator threatens a ban under a condition)"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b33f2875a25007e0a37063c",
+  "q": "Q81",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "faz",
+  "art": "201812860",
+  "q": "Q81",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "655c2002-ebc8-46a4-84bf-f58813ac4637",
+  "q": "Q81",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "ntv",
+  "art": "id31687200",
+  "q": "Q68",
+  "reason": "topic only (a conditional about a win of Le Pen)"
+ },
+ {
+  "outlet": "zdf",
+  "art": "tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+  "q": "Q19",
+  "reason": "other (only the caption of an embedded video names the plan of the European Parliament)"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "usa-angriff-kuba-104.html",
+  "q": "Q78",
+  "reason": "other (the forecast stands only in a link to another article)"
+ },
+ {
+  "outlet": "bild",
+  "art": "6b346f44a11b8fcd3184e4bf",
+  "q": "Q78",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "8955a673-fdf2-4c45-a48d-ef72aee67492",
+  "q": "Q78",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "welt",
+  "art": "6b33d1fe6f599241500ff227",
+  "q": "Q78",
+  "reason": "other (unclear whether the quoted headline is about strikes or about the UN session)"
+ },
+ {
+  "outlet": "zdf",
+  "art": "us-angriff-kuba-voelkerrecht-100.html",
+  "q": "Q83",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "zeit",
+  "art": "landtagswahl-nrw-umfrage-cdu-afd-forsa",
+  "q": "Q87",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "jf",
+  "art": "rekordwert-afd-holt-im-nrw-wahlkampf-auf.html",
+  "q": "Q87",
+  "reason": "topic only"
  }
 ]

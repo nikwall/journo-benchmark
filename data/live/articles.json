@@ -11178,5 +11178,807 @@
   "access": "free",
   "source": "daily rss 2026-12-29",
   "id": "L20261229-090"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/kuba-demos-gegen-trump-in-berlin-jubel-bei-exilkubanern-in-miami-a-8955a673-fdf2-4c45-a48d-ef72aee67492#ref=rss",
+  "title": "Kuba: Demos gegen Trump in Berlin, Jubel bei Exilkubanern in Miami",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-29T13:51",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-001"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Warum-der-Kuba-Angriff-Taiwan-gefaehrlich-werden-koennte-id31686603.html",
+  "title": "Fatales Signal an China?: Warum der Kuba-Angriff Taiwan gefährlich werden könnte",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T14:08",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-002"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/ukraine-krieg-sechs-tote-bei-russischen-luftangriffen-6b339a2f0da46a4fa150ed27",
+  "title": "Putin bombardiert weiter - Sechs Tote! Selenskyj warnt vor nächster Raketenwelle",
+  "authors": [
+   "Uwe Freitag"
+  ],
+  "date": "2026-12-29T14:18",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-003"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/hertha-bsc-herthas-stuermer-deal-fast-perfekt-6b3383cca11b8fcd3184d379",
+  "title": "Angriff im Aufstiegskampf - Neuer Hertha-Stürmer im Anflug",
+  "authors": [
+   "Carsten Priefer"
+  ],
+  "date": "2026-12-29T14:37",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-004"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/news/galeria-insolvenz-startet-zum-1-januar-mehrere-angebote_c1a241e1-d2b8-4dcd-9f26-af98aa8faec3.html",
+  "title": "Galeria-Insolvenz startet zum 1. Januar – mehrere Angebote",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-29T14:51",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-005"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/politik/deutschland/abschaffung-der-geheimen-kanzlerwahl-die-cdu-ist-dagegen-a-0052e404-c755-446d-8540-574555665a77#ref=rss",
+  "title": "Geheime Kanzlerwahl: Warum die CDU dagegen ist",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-29T14:53",
+  "access": "paid",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-006"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Wahl-des-Bundespraesidenten/!6241660/",
+  "title": "Wahl des Bundespräsidenten: Wagenknechts Generalissimus",
+  "authors": [
+   "Rainer Rutz"
+  ],
+  "date": "2026-12-29T14:54",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-007"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/im-januar-entscheidet-sich-das-schicksal-von-37-galeria-kaufhaeusern-6b33aab65a25007e0a36fea6",
+  "title": "Insolvenz-Start 1. Januar - Diese 37 Galeria-Häuser stehen vor der Schließung",
+  "authors": [
+   "Jan Schumann"
+  ],
+  "date": "2026-12-29T14:57",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-008"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/mehr-sport/philipp-raimund-hannawald-traut-ihm-tournee-ueberraschung-zu-6b315406986b620c933eb775",
+  "title": "Heute erstes Springen der Vierschanzentournee - Diesem Adler macht Hannawald Hoffnung",
+  "authors": [
+   "Kristina Ellwanger"
+  ],
+  "date": "2026-12-29T14:58",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-009"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/friedrich-merz-48-prozent-sehen-ihn-ende-2027-nicht-mehr-im-amt-6b3353d95a25007e0a36f436",
+  "title": "Umfrage - Fast jeder Zweite glaubt an Merz-Aus bis Ende 2027",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-29T15:06",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-010"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/politik/ausland/usa-angriff-kuba-rechtslage-folgen-trump-konsequenzen-100.html",
+  "title": "US-Angriff auf Kuba: Drohen Trump jetzt Konsequenzen?",
+  "authors": [
+   "ZDFheute"
+  ],
+  "date": "2026-12-29T15:06",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-011"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/wirtschaft/Mineraloelwirtschaft-rechnet-mit-Preishammer-beim-Tanken-id31687051.html",
+  "title": "Rabattaktion läuft aus: Mineralölwirtschaft rechnet mit Preishammer beim Tanken",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T15:13",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-012"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+  "title": "Auch London distanziert sich von US-Angriffen auf Kuba",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-29T15:47",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-013"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
+  "title": "Insolvenzverfahren für Warenhauskette Galeria beginnt am 1. Januar",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-29T16:01",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-014"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Aussenpolitik-koennte-2027-fuer-Streit-in-der-Koalition-sorgen-id31687200.html",
+  "title": "Ukraine, Israel, Kuba: Außenpolitik könnte 2027 für Streit in der Koalition sorgen",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T16:32",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-015"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/kritiker-der-pflegereform-stehen-mit-dem-ruecken-zur-wand_2308be65-b02f-4356-a954-ca8b73355d57.html",
+  "title": "Kritiker der Pflegereform: „Stehen mit dem Rücken zur Wand“",
+  "authors": [
+   "Thomas Knieling"
+  ],
+  "date": "2026-12-29T16:36",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-016"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+  "title": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-29T16:38",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-017"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/politik/bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890",
+  "title": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage, CDU widerspricht",
+  "authors": [
+   "Alle Entwicklungen im Liveblog"
+  ],
+  "date": "2026-12-29T16:54",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-018"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/sport/Max-Hopp-kracht-nach-Nervenschlacht-aus-der-Darts-WM-id31687159.html",
+  "title": "Nur noch ein Deutscher dabei: Max Hopp kracht nach Nervenschlacht aus der Darts-WM",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T17:00",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-019"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Nach-dem-US-Angriff-auf-Kuba/!6241713/",
+  "title": "Nach dem US-Angriff auf Kuba: Demokraten kündigen Widerstand an",
+  "authors": [
+   "Hansjürgen Mai"
+  ],
+  "date": "2026-12-29T17:01",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-020"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Geheime-Kanzlerwahl/!6241690/",
+  "title": "Geheime Kanzlerwahl: Sag mir, wo du stehst",
+  "authors": [
+   "Rainer Rutz"
+  ],
+  "date": "2026-12-29T17:03",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-021"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/deutschland/2026-12/landtagswahl-nrw-umfrage-cdu-afd-forsa",
+  "title": "Landtagswahl in NRW: CDU-Vorsprung auf AfD in Nordrhein-Westfalen schrumpft",
+  "authors": [
+   "DIE ZEIT: Deutschland - Alexander Eydlin"
+  ],
+  "date": "2026-12-29T17:14",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-022"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html",
+  "title": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T17:21",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-023"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/deutschland/nrw-cdu-und-linke-verlieren-afd-und-spd-mit-leichtem-plus_e4b81ebb-aab5-4bce-abaf-5702c23ad4fe.html",
+  "title": "NRW: CDU und Linke verlieren – AfD und SPD mit leichtem Plus",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-29T17:26",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-024"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/ausland/spanien-koenig-felipe-beauftragt-pp-chef-feijoo-mit-regierungsbildung-accg-201812370.html",
+  "title": "Auftrag des Königs: Spaniens Konservative ringen um die Regierungsbildung",
+  "authors": [
+   "Hans-Christian Rößler"
+  ],
+  "date": "2026-12-29T17:30",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-025"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/video6b33d1fe6f599241500ff227/un-sicherheitsrat-zu-kuba-deutet-nichts-darauf-hin-dass-da-noch-etwas-groesseres-folgen-wird.html",
+  "title": "„Deutet nichts darauf hin, dass da noch etwas Größeres folgen wird“",
+  "authors": [],
+  "date": "2026-12-29T17:30",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-026"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Vorsprung-der-CDU-auf-die-AfD-schrumpft-in-NRW-id31687519.html",
+  "title": "Landtagswahl im April: Vorsprung der CDU auf die AfD schrumpft in NRW",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T17:51",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-027"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2026-12/vox-partei-spanien-santiago-abascal-alberto-nunez-feijoo-ministerpraesident",
+  "title": "Spanien: Spanischer Oppositionsführer Feijóo mit Regierungsbildung beauftragt",
+  "authors": [
+   "DIE ZEIT: Ausland - Jona Spreter, Alexander Eydlin"
+  ],
+  "date": "2026-12-29T18:16",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-028"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/sport/2026-12/vierschanzentournee-oberstdorf-ski-springen",
+  "title": "Vierschanzentournee : Marius Lindvik gewinnt Auftaktspringen in Oberstdorf",
+  "authors": [
+   "DIE ZEIT: Sport - Iven Yorick Fenker"
+  ],
+  "date": "2026-12-29T18:27",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-029"
+ },
+ {
+  "outlet": "jf",
+  "url": "https://jungefreiheit.de/deutschland/rekordwert-afd-holt-im-nrw-wahlkampf-auf.html",
+  "title": "Rekordwert: AfD holt im NRW-Wahlkampf auf",
+  "authors": [
+   "Online Redaktion"
+  ],
+  "date": "2026-12-29T18:40",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-030"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-100.html",
+  "title": "Lindvik dominiert bei Auftakt der Vierschanzentournee",
+  "authors": [
+   "ZDFheute"
+  ],
+  "date": "2026-12-29T18:51",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-031"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/sport/skispringen-oberstdorf-vierschanzentournee-geiger-wellinger-raimund-pleite-krise-li.3602675",
+  "title": "Auftakt der Vierschanzentournee: Lindvik gewinnt vor Prevc, die Deutschen springen hinterher",
+  "authors": [
+   "Von Sebastian Winter, Oberstdorf"
+  ],
+  "date": "2026-12-29T18:58",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-032"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/article6b33e9f42e7f6136c9ba8414/umfrage-cdu-in-nrw-nur-noch-fuenf-punkte-vor-afd-wuests-koalition-erreicht-hauchduenne-mehrheit.html",
+  "title": "CDU in NRW nur noch fünf Punkte vor AfD – Wüst-Koalition erreicht hauchdünne Mehrheit",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-29T19:03",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-033"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/sport/Lindvik-gewinnt-in-Oberstdorf-Deutsche-historisch-schwach-id31687739.html",
+  "title": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T19:06",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-034"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/wintersport/article6b33955b5a25007e0a36fc0a/vierschanzentournee-enttaeuschend-so-schwach-waren-die-deutschen-noch-nie.html",
+  "title": "„Enttäuschend“ – So schwach waren die Deutschen zum Tournee-Start noch nie",
+  "authors": [
+   "Melanie Haack"
+  ],
+  "date": "2026-12-29T19:08",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-035"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/politik/newsblog-ki-us-kongress-ki-chefs-befragung-li.3593860",
+  "title": "Newsblog zu KI: US-Kongress will im Februar führende KI-Chefs befragen",
+  "authors": [
+   "Alle wichtigen Entwicklungen im Newsblog"
+  ],
+  "date": "2026-12-29T19:10",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-036"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/musk-zuckerberg-altman-amodei-pichai-tech-giganten-muessen-zu-ki-vor-kongress-aussagen-6b33e6372e7f6136c9ba83cc",
+  "title": "Elon Musk, Mark Zuckerberg, Sam Altman - Tech-Giganten müssen zu KI vor US-Kongress aussagen",
+  "authors": [
+   "Daniel Puskepeleitis"
+  ],
+  "date": "2026-12-29T19:21",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-037"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/nrw-umfrage-afd-rueckt-wuests-cdu-immer-naeher-6b33e1b02e7f6136c9ba8375",
+  "title": "Neue NRW-Umfrage - AfD holt auf! Wüsts Vorsprung schmilzt",
+  "authors": [
+   "Uwe Freitag"
+  ],
+  "date": "2026-12-29T19:22",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-038"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b33f2875a25007e0a37063c/bundesregierung-in-der-krise-es-ist-scheinpolitik-gegen-rechts-so-wird-man-keine-waehler-zurueckgewinnen.html",
+  "title": "„Es ist Scheinpolitik gegen rechts – so wird man keine Wähler zurückgewinnen“",
+  "authors": [],
+  "date": "2026-12-29T19:30",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-039"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-marius-lindvik-siegt-vor-domen-prevc-dsv-adler-historisch-schlecht-a-4c0bf4e5-ec57-434c-a7b0-23a6e4250fba#ref=rss",
+  "title": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
+  "authors": [
+   "Cedric Voigt"
+  ],
+  "date": "2026-12-29T19:51",
+  "access": "paid",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-040"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/sport/wintersport/vierschanzentournee-schlechtester-start-der-deutschen-skispringer-in-75-jahren-201813852.html",
+  "title": "Tournee-Auftakt: Debakel mit Ansage für die deutschen Skispringer",
+  "authors": [
+   "Stephan Klemm, Oberstdorf"
+  ],
+  "date": "2026-12-29T20:01",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-041"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-dsv-debakel-100.html",
+  "title": "DSV-Adler historisch schlecht: \"Keine einfache Zeit für uns\"",
+  "authors": [
+   "ZDFheute"
+  ],
+  "date": "2026-12-29T20:17",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-042"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/politik/inland/wahl-des-bundeskanzlers-geheim-ist-besser-201812860.html",
+  "title": "Bundeskanzlerwahl: Geheim ist besser",
+  "authors": [
+   "Thomas Jansen"
+  ],
+  "date": "2026-12-29T20:19",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-043"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/US-Kongress-laedt-Tech-Elite-vor-id31687848.html",
+  "title": "Anhörung zur Regulierung von KI: US-Kongress lädt Tech-Elite vor",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T20:34",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-044"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+  "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-29T21:24",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-045"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/sport/Schock-Aus-von-Michael-van-Gerwen-macht-die-Darts-WM-noch-verrueckter-id31687881.html",
+  "title": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-29T21:45",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-046"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/politik/ausland/us-angriff-kuba-voelkerrecht-100.html",
+  "title": "Angriff auf Kuba: US-Regierung agiert \"nach Lust und Laune\"",
+  "authors": [
+   "ZDFheute"
+  ],
+  "date": "2026-12-29T22:36",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-047"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/sport/mehr-sport/darts/id_101549218/darts-wm-spielplan-2027-ex-weltmeister-beendet-maerchen-schindler-hofft.html",
+  "title": "Darts-WM Spielplan 2027: Ex-Weltmeister beendet Märchen – Schindler hofft",
+  "authors": [
+   "Kim Steinke",
+   "t-online"
+  ],
+  "date": "2026-12-29T23:00",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-048"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/mehr-sport/auftakt-zur-75-vierschanzentournee-in-oberstdorf-historisches-deutsches-skisprung-debakel-6b33e4383f69e5304bc8eeb0",
+  "title": "Auftakt zur 75. Vierschanzentournee in Oberstdorf - Historisches deutsches Skisprung-Debakel",
+  "authors": [
+   "Kristina Ellwanger"
+  ],
+  "date": "2026-12-29T23:58",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-049"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/mehr-sport/unfassbare-szene-bei-darts-wm-littler-gegner-trifft-die-scheibe-nicht-6b342f245a25007e0a370a3c",
+  "title": "Unfassbare Szene bei Darts-WM - Littler-Gegner trifft die Scheibe nicht",
+  "authors": [
+   "René Walther"
+  ],
+  "date": "2026-12-30T00:00",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-050"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/wirtschaft/article6b344165a11b8fcd3184e45c/benzin-und-diesel-20-bis-25-cent-pro-liter-tankstellenverband-rechnet-mit-drastischem-preissprung-ab-neujahr.html",
+  "title": "20 bis 25 Cent pro Liter – Tankstellenverband rechnet mit drastischem Preissprung ab Neujahr",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-30T00:33",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-051"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss",
+  "title": "Preissprung bei Benzin und Diesel um 20 bis 25 Cent pro Liter möglich",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-30T00:35",
+  "access": "paid",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-052"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/sport/mehr-sport/van-gerwen-und-greaves-verpassen-einzug-ins-achtelfinale-201813987.html",
+  "title": "Darts-WM: Van Gerwen und Greaves verpassen Einzug ins Achtelfinale",
+  "authors": [],
+  "date": "2026-12-30T01:31",
+  "access": "teaser",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-053"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b3459ce5a25007e0a370ad9/nach-us-militaerschlag-kuba-koennte-waffentechnik-aus-iran-haben-so-trump-rubio-betont-keine-vorherrschaft-anzustreben.html",
+  "title": "Kuba könnte Waffentechnik aus Iran haben, so Trump – Rubio betont, „keine Vorherrschaft“ anzustreben",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-30T02:21",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-054"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/politik/ausland/trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba_a42bd667-b8af-4382-bb91-17c8ea67b737.html",
+  "title": "Trump: Rubio führt „äußerst gute Gespräche“ mit Kuba",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2026-12-30T02:42",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-055"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html",
+  "title": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-30T03:20",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-056"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101595086/adac-empfiehlt-spritpreise-steigen-unbedingt-heute-tanken.html",
+  "title": "ADAC empfiehlt: Spritpreise steigen – unbedingt heute tanken",
+  "authors": [
+   "Markus Abrahamczyk",
+   "t-online"
+  ],
+  "date": "2026-12-30T03:30",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-057"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/nach-militaerschlag-usa-wollen-kuba-laut-rubio-nicht-beherrschen-6b346f44a11b8fcd3184e4bf",
+  "title": "Nach Militärschlag - Rubio: Wir wollen Kuba nicht beherrschen",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2026-12-30T04:11",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-058"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/borussia-dortmund-2027-comebacks-titelhoffnung-und-millionen-poker-6b33d14f6f599241500ff209",
+  "title": "Die heißesten BVB-Fragen für 2027 - Droht schon im Winter der Schlotterbeck-Knall?",
+  "authors": [
+   "Jörg Weiler"
+  ],
+  "date": "2026-12-30T04:49",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-059"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+  "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2026-12-30T04:59",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-060"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss",
+  "title": "News: Wahlgeheimnis in Deutschland, Gefahren der KI, Trumps Angriff auf Kuba",
+  "authors": [
+   "Sebastian Fischer"
+  ],
+  "date": "2026-12-30T05:37",
+  "access": "paid",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-061"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+  "title": "So teuer könnten Diesel und Benzin nach Silvester werden",
+  "authors": [
+   "Tobias Bluhm"
+  ],
+  "date": "2026-12-30T05:52",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-062"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101595630/kuba-us-botschafter-verteidigt-trumps-befehl-vor-der-un.html",
+  "title": "Kuba: US-Botschafter verteidigt Trumps Befehl vor der UN",
+  "authors": [
+   "Anna-Lena Janzen",
+   "dpa",
+   "afp"
+  ],
+  "date": "2026-12-30T06:37",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-063"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/briefing/2026-zahlen-zufriedenheit-rzepka-zdfheute-update-100.html",
+  "title": "2026 in Zahlen - war es für Sie ein gutes Jahr?",
+  "authors": [
+   "Dominik Rzepka"
+  ],
+  "date": "2026-12-30T06:40",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-064"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/panorama/welt/tankstellenverband-erwartet-preissprung-ab-1-januar_55e04f2e-5e6d-4173-b7e3-715193467201.html",
+  "title": "„Fahren Sie tanken“ – Tankstellenverband: Sprit wird ab 1. Januar 25 Cent teurer",
+  "authors": [
+   "FOCUS-online-Redaktion / dpa"
+  ],
+  "date": "2026-12-30T06:47",
+  "access": "unknown",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-065"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151#ref=rss",
+  "title": "Steuern: Wirtschaftsweiser hält höhere Abgaben für kaum vermeidbar",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-30T06:57",
+  "access": "paid",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-066"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Ukraine-meldet-kurz-vor-Waffenruhe-Toten-und-Verletzte-id31688394.html",
+  "title": "Stromausfall in Industriestadt: Ukraine meldet kurz vor Waffenruhe Toten und Verletzte",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-30T07:06",
+  "access": "free",
+  "source": "daily rss 2026-12-30",
+  "id": "L20261230-067"
  }
 ]

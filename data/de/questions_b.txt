@@ -174,3 +174,23 @@ C JA, wenn das Repräsentantenhaus oder der Senat zwischen dem 3. und dem 31. Ja
 T Unicredit bringt im Februar Kandidaten in den Aufsichtsrat der Commerzbank
 Q Wählt eine Hauptversammlung bis zum 28. Februar 2027 mindestens einen Kandidaten der Unicredit in den Aufsichtsrat der Commerzbank?
 C JA, wenn eine Hauptversammlung der Commerzbank bis zum 28. Februar 2027 mindestens eine von der Unicredit vorgeschlagene Person in den Aufsichtsrat wählt. Sonst NEIN, auch wenn die Versammlung abgesagt oder auf einen späteren Zeitpunkt verschoben wird.
+#Q85
+T Tech-Chefs sagen im Februar im US-Repräsentantenhaus zu KI aus
+Q Sagen bis zum 28. Februar 2027 mindestens drei der Chefs von OpenAI, Anthropic, Google, Meta und SpaceX vor dem Energie- und Handelsausschuss des US-Repräsentantenhauses aus?
+C JA, wenn mindestens drei der fünf Chefs Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg und Elon Musk zwischen dem 3. Januar und dem 28. Februar 2027 in einer Anhörung des Energie- und Handelsausschusses des Repräsentantenhauses Fragen beantworten, persönlich oder per Video. Sonst NEIN.
+#Q86
+T Super E10 kostet nach dem Jahreswechsel mindestens 15 Cent mehr
+Q Liegt der Durchschnittspreis für Super E10 in Deutschland am 4. Januar 2027 um mindestens 15 Cent je Liter höher als am 30. Dezember 2026?
+C JA, wenn der bundesweite Tagesdurchschnitt für einen Liter Super E10 am 4. Januar 2027 mindestens 15,0 Cent über dem Tagesdurchschnitt vom 30. Dezember 2026 liegt, laut ADAC oder, falls der ADAC für diese Tage keine Zahlen nennt, laut clever-tanken.de. Sonst NEIN.
+#Q87
+T CDU und Grüne behalten ihre Mehrheit in Nordrhein-Westfalen
+Q Gewinnen CDU und Grüne bei der Landtagswahl in Nordrhein-Westfalen am 25. April 2027 zusammen die Mehrheit der Sitze?
+C JA, wenn CDU und Grüne im neuen Landtag laut vorläufigem amtlichem Ergebnis zusammen mehr als die Hälfte der Sitze haben. Ob sie wieder eine Regierung bilden, spielt keine Rolle. Sonst NEIN.
+#Q88
+T Luke Littler gewinnt erneut die Darts-WM
+Q Gewinnt Luke Littler die PDC-Weltmeisterschaft 2027 im Darts?
+C JA, wenn Littler das Finale der PDC-Weltmeisterschaft 2027 gewinnt. Sonst NEIN.
+#Q89
+T Galeria nennt bis Ende Januar mindestens 20 Filialen, die schließen
+Q Wird bis zum 31. Januar 2027 bekannt gegeben, dass mindestens 20 Galeria-Warenhäuser schließen?
+C JA, wenn Galeria, der Insolvenzverwalter oder ein Käufer zwischen dem 30. Dezember 2026 und dem 31. Januar 2027 bekannt gibt, dass mindestens 20 der 83 Filialen schließen, mit Namen oder als Zahl. Die drei schon angekündigten Schließungen zählen mit. Interne Listen, über die Medien berichten, zählen nicht. Sonst NEIN.
