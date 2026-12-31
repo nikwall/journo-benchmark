@@ -32,7 +32,7 @@ python -I pipeline/daily_scan.py find ../journo_benchmark_raw/us/<date>/items.js
 
 ## Coding
 
-- The definitions and output fields are those of `data/codebook_1.1_test_instructions.md`. Where it names a German cue word, use the English list of the same rule in `data/us/codebook.json`.
+- The coder instruction is `data/us/coder_instructions.md`: codebook 1.1 with the English cue words and a list of points that come up often in US texts.
 - "is expected to" is C+1, like "voraussichtlich". "will" and "is set to" are C+2. "could", "may" and "might" are C−1.
 - **Copy from agencies and partners.** Many US sites carry stories by AP, States Newsroom, Stateline, KFF Health News or The Conversation. Such a story counts for the outlet that printed it, not for a journalist there. If the same story appears at several outlets, code it once per outlet and write `same text as <outlet>` in `flag`.
 - **National copy on local sites.** National NPR stories at KCUR, KBIA, KSMU and WBUR, and national or world agency copy at any local site, are left out: they are not the outlet's own reporting.

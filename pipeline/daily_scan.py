@@ -93,6 +93,25 @@ if US:
     NOWALL = {o for o, c in CONF.items() if c.get('free')}
     NOFETCH = {o for o, c in CONF.items() if c.get('teaser_only')}
     fa.LANG = 'en-US,en;q=0.9'
+
+    def own_article(h):
+        """The page from its headline to the end of its own article. Several sites print further articles below it; their text must not be coded."""
+        m = re.search(r'<h1\b', h)
+        if not m:
+            return h
+        rest = h[m.start():]
+        if 'data-frozen-sections' in h:                          # these pages load whole articles one below the other
+            b = rest.find('body-description')
+            ids = re.findall(r'<article\s+elid="(\d+)"', h[:m.start() + max(b, 0)])
+            for a in re.finditer(r'<article\s+elid="(\d+)"', rest):
+                if ids and a.start() > b >= 0 and a.group(1) != ids[-1]:
+                    return rest[:a.start()]
+            return rest
+        for e in re.finditer(r'</article>', rest):
+            if sum(len(fa.strip(p)) for p in re.findall(r'<p\b[^>]*>(.*?)</p>', rest[:e.end()], re.S)) > 800:
+                return rest[:e.end()]
+        return rest
+    fa.TRIM = own_article
     # page furniture only: a word like 'support' or 'donations' alone also opens real paragraphs
     fa.BOILER = re.compile(r'(\b(we|this (web)?site) uses? cookies|\b(accept|manage|reject) (all )?cookies|^(please )?(subscribe|sign up|sign in|log in|donate|follow us|click here|join us)\b|'
                            r'\b(subscribe|sign up) (to|for) (our|the|my|a|free)\b.*\b(newsletter|e-?mails?|alerts?)|\bour (free )?newsletter|^advertisement\b|\b(privacy policy|terms of (use|service))\b|'

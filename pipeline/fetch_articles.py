@@ -9,6 +9,7 @@ import sys, re, json, html, hashlib, time, urllib.request, concurrent.futures as
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
 LANG = "de-DE,de;q=0.9"
+TRIM = None      # US edition: cuts a page down to its own article
 
 def get(url, ua=None):
     req = urllib.request.Request(url, headers={"User-Agent": ua or UA, "Accept-Language": LANG})
@@ -83,7 +84,7 @@ def one(url, ua=None):
         "section": j.get("articleSection", "") if isinstance(j.get("articleSection", ""), str) else ", ".join(j.get("articleSection")),
         "free": free,
         "spiegel_plus": ("paywall-purchase-button" in h) if "spiegel.de" in url else None,
-        "paras": body(h),
+        "paras": body(TRIM(h) if TRIM else h),
     }
 
 if __name__ == "__main__":
