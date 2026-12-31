@@ -67,7 +67,7 @@ class Rules:
         except urllib.error.HTTPError as e:
             return e.code, ''
         except Exception as e:
-            return 0, type(e).__name__
+            return 0, f"{type(e).__name__} {getattr(e, 'reason', '')}".strip()[:90]
 
     def host(self, url):
         p = urllib.parse.urlsplit(url)

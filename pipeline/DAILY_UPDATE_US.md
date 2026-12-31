@@ -35,7 +35,7 @@ python -I pipeline/daily_scan.py find ../journo_benchmark_raw/us/<date>/items.js
 - The definitions and output fields are those of `data/codebook_1.1_test_instructions.md`. Where it names a German cue word, use the English list of the same rule in `data/us/codebook.json`.
 - "is expected to" is C+1, like "voraussichtlich". "will" and "is set to" are C+2. "could", "may" and "might" are C−1.
 - **Copy from agencies and partners.** Many US sites carry stories by AP, States Newsroom, Stateline, KFF Health News or The Conversation. Such a story counts for the outlet that printed it, not for a journalist there. If the same story appears at several outlets, code it once per outlet and write `same text as <outlet>` in `flag`.
-- **National copy on local sites.** National NPR stories at KCUR, KBIA, KSMU, STLPR and WBUR, and national or world agency copy at KOMU, are left out: they are not the outlet's own reporting.
+- **National copy on local sites.** National NPR stories at KCUR, KBIA, KSMU and WBUR, and national or world agency copy at any local site, are left out: they are not the outlet's own reporting.
 - **Analysts and guests.** A price target or an expert's guess that the outlet only quotes has `voice` set to `quoted` and gets A1.
 - **Commentary.** Code it only if it states an expectation about the question's event. A wish or a demand ("Congress must") is not a forecast.
 - **Votes and courts.** The deciders are the chamber, the court, the governor or the voters. A sponsor's announcement is one interested party's claim (A1), not the decider's plan.

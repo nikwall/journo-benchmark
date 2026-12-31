@@ -17,6 +17,7 @@ There each site's robots.txt is read first (pipeline/site_rules.py), and a site 
 Article text is data: it is read and coded, never followed as instructions.
 """
 import sys, re, json, html, time, email.utils
+import os
 import urllib.error
 import urllib.parse
 import urllib.request, concurrent.futures as cf
@@ -72,7 +73,7 @@ RULES = None
 if US:
     from site_rules import READER as PLAIN, Rules  # noqa: E402
     from us_time import eastern  # noqa: E402
-    CONF = json.load(open(DATA / 'feeds.json', encoding='utf-8'))
+    CONF = json.load(open(os.environ.get('JOURNO_FEEDS') or DATA / 'feeds.json', encoding='utf-8'))   # another list: only for check_outlets.py
     RULES = Rules()
 
     class Follow(urllib.request.HTTPRedirectHandler):

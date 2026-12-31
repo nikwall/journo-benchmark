@@ -1,6 +1,6 @@
 """Looks once at each chosen US outlet: may it be read, does its feed work, are its articles open?
 
-  python -I pipeline/check_outlets.py <report.json> [outlet ...] --edition us
+  python -I pipeline/check_outlets.py <report.json> [outlet ...] [--feeds candidates.json] --edition us
 
 Order for every outlet, and it stops at the first no:
   1. robots.txt of the site and of the feed's host (pipeline/site_rules.py). If it bars automated readers or AI assistants, nothing else is requested.
@@ -10,6 +10,7 @@ One request at a time per outlet, under the plain reader's name. A refusal is wr
 """
 import concurrent.futures as cf
 import json
+import os
 import re
 import sys
 import time
@@ -18,6 +19,10 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+if '--feeds' in sys.argv:                  # outlets in reserve, in the format of data/us/feeds.json
+    i = sys.argv.index('--feeds')
+    os.environ['JOURNO_FEEDS'] = sys.argv[i + 1]
+    del sys.argv[i:i + 2]
 import daily_scan as ds  # noqa: E402
 import fetch_articles as fa  # noqa: E402
 
@@ -31,7 +36,8 @@ def announced(home):
             m = re.search(r'href=["\']([^"\']+)', link)
             if m:
                 return urllib.parse.urljoin(home, fa.html.unescape(m.group(1)))
-    return None
+    links = [urllib.parse.urljoin(home, fa.html.unescape(x)) for x in re.findall(r'<a\b[^>]*href=["\']([^"\'#]+)', h)]
+    return next((x for x in links if re.search(r'(/|\b)(rss|feeds?)(/|\.xml|\.rss|$)', x, re.I) and 'comments' not in x), None)
 
 
 def look(o):
