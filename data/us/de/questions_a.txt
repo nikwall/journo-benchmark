@@ -1,0 +1,80 @@
+#U01
+T Repräsentantenhaus stimmt bis Mitte Januar gegen weitere Kampfhandlungen in Kuba
+Q Verabschiedet das US-Repräsentantenhaus bis zum 15. Januar 2027 eine Resolution gegen weitere Kampfhandlungen in Kuba?
+C JA, wenn das Repräsentantenhaus zwischen dem 3. und dem 15. Januar 2027 in namentlicher Abstimmung eine Resolution annimmt, die auch dem Senat vorgelegt wird und den Präsidenten anweist, Kampfhandlungen gegen Kuba zu beenden oder zu unterlassen. Was der Senat beschließt und ob der Präsident ein Veto einlegt, spielt keine Rolle. Sonst NEIN.
+#U02
+T Weiterer US-Militärschlag gegen Kuba bis Ende März
+Q Führen die USA bis zum 31. März 2027 einen weiteren Militärschlag auf kubanischem Gebiet aus?
+C JA, wenn US-Streitkräfte zwischen dem 31. Dezember 2026 und dem 31. März 2027 ein Ziel auf kubanischem Boden oder in kubanischen Hoheitsgewässern aus der Luft, mit Raketen, Drohnen oder Bodentruppen angreifen und die US-Regierung das bestätigt oder zwei der Agenturen AP, Reuters und AFP darüber berichten. Beschlagnahmte Schiffe und Cyberangriffe zählen nicht. Sonst NEIN.
+#U03
+T Díaz-Canel ist Ende 2027 nicht mehr Präsident Kubas
+Q Verliert Miguel Díaz-Canel bis zum 31. Dezember 2027 das Amt des kubanischen Präsidenten?
+C JA, wenn Miguel Díaz-Canel zu irgendeinem Zeitpunkt bis zum 31. Dezember 2027 nicht mehr Präsident Kubas ist, durch Rücktritt, Absetzung, Tod oder Flucht, und zwei der Agenturen AP, Reuters und AFP darüber berichten. Sonst NEIN.
+#U04
+T USA greifen Iran bis Ende März erneut an
+Q Fliegen die USA zwischen dem 1. Januar und dem 31. März 2027 Luftangriffe auf iranisches Gebiet?
+C JA, wenn US-Streitkräfte zwischen dem 1. Januar und dem 31. März 2027 mindestens ein Ziel auf iranischem Boden mit Flugzeugen, Raketen oder Drohnen angreifen und die US-Regierung das bestätigt oder zwei der Agenturen AP, Reuters und AFP darüber berichten. Angriffe auf See und Angriffe Israels allein zählen nicht. Sonst NEIN.
+#U05
+T Oberstes Gericht nimmt einen Fall zu Prognosemärkten an
+Q Nimmt der Supreme Court bis zum 30. Juni 2027 einen Fall zu der Frage an, ob Bundesstaaten Verträge auf Sportergebnisse an Prognosemärkten regulieren dürfen?
+C JA, wenn der Supreme Court bis zum 30. Juni 2027 mindestens einen Fall zu der Frage zur Verhandlung annimmt, ob Bundesstaaten Verträge auf Sportergebnisse an Prognosemärkten regulieren oder verbieten dürfen, etwa die Fälle von Kalshi, Crypto.com oder Robinhood. Eine Rückgabe an ein unteres Gericht ohne Verhandlung zählt nicht. Sonst NEIN.
+#U06
+T Gericht geht gegen bezahlten Frühzugang zu Trumps Beiträgen vor
+Q Erlässt das Bundesgericht in New York bis zum 30. Juni 2027 eine Verfügung gegen den bezahlten Frühzugang zu Präsident Trumps Beiträgen?
+C JA, wenn das Bundesbezirksgericht für den Süden New Yorks bis zum 30. Juni 2027 eine vorläufige oder dauerhafte Verfügung gegen den bezahlten Frühzugang zu den Truth-Social-Beiträgen des Präsidenten erlässt. Es zählt, wenn sie den Verkauf verbietet oder einschränkt, wenn sie dem Personal des Weißen Hauses amtliche Mitteilungen dort untersagt, solange zahlende Kunden sie früher sehen, oder wenn sie den Klägern gleichen Zugang verschafft. Ob ein höheres Gericht sie später aussetzt, spielt keine Rolle. Sonst NEIN.
+#U07
+T New Yorker Kinderschutzgesetz für soziale Medien gilt ab 25. Januar
+Q Tritt der SAFE for Kids Act in New York am 25. Januar 2027 in Kraft?
+C JA, wenn das Gesetz am 26. Januar 2027 gilt, also kein Gericht es insgesamt gestoppt hat und weder das Parlament noch die Generalstaatsanwaltschaft den Beginn verschoben haben. Ein Gerichtsbeschluss oder eine Zusage, die nur bestimmte Unternehmen schützt, etwa die Mitglieder von NetChoice, zählt weder als Stopp noch als Verschiebung. Sonst NEIN.
+#U08
+T Agrarministerium erwartet für 2027 deutlich weniger Hilfen für Farmer
+Q Liegen die direkten Staatshilfen für Farmer in der ersten Prognose des US-Agrarministeriums für 2027 mindestens 10 Milliarden Dollar unter denen von 2026?
+C JA, wenn die erste Prognose des Agrarministeriums (Economic Research Service) zum Einkommen der Landwirtschaft 2027 bis zum 31. März 2027 erscheint und die direkten Staatshilfen für Farmer im Jahr 2027 darin mindestens 10 Milliarden Dollar unter dem Wert liegen, den dieselbe Veröffentlichung für 2026 nennt. Sonst NEIN, auch wenn bis dahin keine Prognose erscheint.
+#U09
+T 2027 werden in den USA mehr neue Elektroautos verkauft als 2026
+Q Werden 2027 in den USA mehr neue reine Elektroautos verkauft als 2026?
+C JA, wenn nach der Schätzung von Cox Automotive (Kelley Blue Book), die bis zum 31. Januar 2028 erscheint, 2027 in den USA mehr neue batterieelektrische Autos verkauft wurden als 2026. Sonst NEIN.
+#U10
+T US-Behörde lässt das Psilocybin-Mittel COMP360 spätestens am 4. Juli zu
+Q Lässt die US-Arzneimittelbehörde FDA bis zum 4. Juli 2027 COMP360 zu, ein synthetisches Psilocybin gegen Depressionen?
+C JA, wenn die FDA COMP360 von Compass Pathways bis zum 4. Juli 2027 zur Behandlung therapieresistenter Depressionen zulässt. Eine neue Einstufung durch die Drogenbehörde DEA ist nicht nötig. Sonst NEIN.
+#U11
+T Texanische Impfregel für Privatschulen gilt ab 17. Januar
+Q Tritt die texanische Regel zu Impfausnahmen an staatlich geförderten Privatschulen am 17. Januar 2027 in Kraft?
+C JA, wenn die Regel des texanischen Finanzchefs (Comptroller), nach der Privatschulen im staatlichen Programm zur Schulgeldförderung Impfausnahmen aus Gewissensgründen anerkennen müssen, am 18. Januar 2027 gilt, also kein Gericht sie gestoppt und die Behörde sie weder zurückgezogen noch verschoben hat. Stoppt ein Gericht sie nur für die Schulen der Kläger, gilt sie ebenfalls als gestoppt. Sagt die Behörde öffentlich oder vor Gericht zu, die Regel vorerst nicht durchzusetzen, gilt sie als verschoben. Sonst NEIN.
+#U12
+T Sieben Zoll Regen in Los Angeles binnen einer Woche
+Q Fallen in der Innenstadt von Los Angeles bis zum 7. Januar 2027 binnen sieben Tagen mindestens 7 Zoll Regen (178 Liter je Quadratmeter)?
+C JA, wenn der Nationale Wetterdienst an seiner Station in der Innenstadt von Los Angeles für sieben aufeinanderfolgende Tage, die zwischen dem 31. Dezember 2026 und dem 7. Januar 2027 enden, zusammen mindestens 7,00 Zoll Regen misst. Sonst NEIN.
+#U13
+T Bears verlängern den Vertrag von Caleb Williams per Option
+Q Ziehen die Chicago Bears bis zum 31. Mai 2027 die Option auf ein fünftes Vertragsjahr mit Quarterback Caleb Williams?
+C JA, wenn die Chicago Bears bis zum 31. Mai 2027 die Option für die Saison 2028 ziehen oder mit Williams einen längeren Vertrag schließen, der sie ersetzt, und das Team oder die NFL das mitteilt. Sonst NEIN.
+#U14
+T Patriots erreichen die NFL-Play-offs
+Q Erreichen die New England Patriots in dieser Saison die Play-offs der NFL?
+C JA, wenn die New England Patriots nach dem Ende der Hauptrunde zu den sieben AFC-Teams in den Play-offs der Saison 2026 gehören. Sonst NEIN.
+#U15
+T Massachusetts ändert seine Gesetze zur Akteneinsicht und zur Prüfung des Parlaments
+Q Wird der Entwurf, der in Massachusetts die per Volksentscheid beschlossenen Regeln zur Akteneinsicht und zur Prüfung des Parlaments ändert, bis zum 10. Januar 2027 Gesetz?
+C JA, wenn der am 29. Dezember 2026 an Gouverneurin Maura Healey übermittelte Entwurf bis zum 10. Januar 2027 Gesetz wird, mit ihrer Unterschrift, ohne sie oder gegen ihr Veto. Sonst NEIN, auch wenn sie ihn am Ende der Sitzungsperiode verfallen lässt.
+#U16
+T Massachusetts beschließt sein Wirtschaftspaket noch in dieser Sitzungsperiode
+Q Schickt das Parlament von Massachusetts das Gesetz zur Wirtschaftsförderung noch vor Ende der Sitzungsperiode an Gouverneurin Healey?
+C JA, wenn beide Kammern eine gemeinsame Fassung des Gesetzes zur Wirtschaftsförderung beschließen und sie der Gouverneurin schicken, bevor am 6. Januar 2027 das neue Parlament vereidigt wird. Eine abgespeckte Fassung zählt, wenn sie aus den Verhandlungen über dieses Gesetz hervorgeht. Ein eigenes Gesetz zu einem einzelnen Punkt zählt nicht. Sonst NEIN.
+#U17
+T Massachusetts beschließt sein Gesetz für bezahlbare Energie noch in dieser Sitzungsperiode
+Q Schickt das Parlament von Massachusetts das Gesetz für bezahlbare Energie noch vor Ende der Sitzungsperiode an Gouverneurin Healey?
+C JA, wenn beide Kammern eine gemeinsame Fassung des Gesetzes für bezahlbare Energie beschließen und sie der Gouverneurin schicken, bevor am 6. Januar 2027 das neue Parlament vereidigt wird. Eine abgespeckte Fassung zählt, wenn sie aus den Verhandlungen über dieses Gesetz hervorgeht. Ein eigenes Gesetz zu einem einzelnen Punkt zählt nicht. Sonst NEIN.
+#U18
+T Missouri schafft seine Steuer auf Lebensmittel ab
+Q Beschließt das Parlament von Missouri in der Sitzungsperiode 2027, die Umsatzsteuer des Bundesstaats auf Lebensmittel abzuschaffen?
+C JA, wenn beide Kammern bis zum 14. Mai 2027 ein Gesetz beschließen, das die Umsatzsteuer des Bundesstaats von 1,225 Prozent auf Lebensmittel sofort oder zu einem festen Datum abschafft. Ein niedrigerer Satz zählt nicht. Die Unterschrift des Gouverneurs ist nicht nötig. Sonst NEIN.
+#U19
+T Missouri beschließt ein neues Gesetz zur Bewertung von Schulen
+Q Beschließt das Parlament von Missouri in der Sitzungsperiode 2027 den Gesetzentwurf von Senatorin Jill Carter zur Bewertung von Schulen?
+C JA, wenn beide Kammern bis zum 14. Mai 2027 den „Education Freedom Act“ beschließen oder ein anderes Gesetz, das die Leistungsberichte des Bundesstaats über die Schulen abschafft und die Bewertung der Schulen den Schulbezirken überlässt. Die Unterschrift des Gouverneurs ist nicht nötig. Sonst NEIN.
+#U20
+T Kansas City zählt 2027 weniger Tötungsdelikte als 2026
+Q Zählt Kansas City in Missouri 2027 weniger Tötungsdelikte als 2026?
+C JA, wenn die Polizei von Kansas City in ihrer bis zum 15. Januar 2028 veröffentlichten Statistik für 2027 weniger Tötungsdelikte zählt als für 2026. Sonst NEIN.

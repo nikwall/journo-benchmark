@@ -142,6 +142,7 @@ def creators(block):
     """US edition: every author the feed names, not only the first; Atom keeps name, address and e-mail apart."""
     out = [tag(m.group(0), 'dc:creator') for m in re.finditer(r'<dc:creator\b[^>]*>.*?</dc:creator>', block, re.S)]
     out = out or [tag(m.group(1), 'name') or fa.strip(html.unescape(m.group(1))) for m in re.finditer(r'<author\b[^>]*>(.*?)</author>', block, re.S)]
+    out = [re.sub(r'\S+@\S+', '', re.sub(r'\S+@\S+\s*\(([^)]*)\)', r'\1', a)).strip() for a in out]  # an RSS author can be "address (name)"
     return [a for a in dict.fromkeys(out) if a]
 
 

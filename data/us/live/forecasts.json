@@ -1,1 +1,822 @@
-[]
+[
+ {
+  "q": "U01",
+  "art": "from-national-security-to-war-powers-missouri-lawmakers-react-to-cuba-strikes",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "House Democrats plan to introduce a war powers resolution when the new Congress convenes",
+   "incoming Foreign Affairs chair says the Cuba resolution comes to the House next Tuesday"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The incoming committee chair says a Cuba war powers resolution should reach the House next Tuesday, and Democrats plan to introduce it in January.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U01",
+  "art": "key-senator-launches-probe-of-trumps-corrupt-grab-for-red-cross-hq",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "House targets Jan. 5 for the vote, according to the incoming Foreign Affairs chair"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The incoming Foreign Affairs chair says the House aims to vote on Jan. 5 on limiting further military action in Cuba.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U01",
+  "art": "a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "incoming Speaker Jeffries announces that House Democrats will advance a war powers resolution on Cuba"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The incoming Speaker has announced that House Democrats will move a resolution against hostilities in Cuba, which the author expects to have no effect on Trump.",
+  "flag": "The article's 'won't work' is about the effect on the president, not about the vote in the House.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U01",
+  "art": "opposition-to-trumps-war-and-illegal-blockade-on-cuba-approaches-turning-point-at-un-us-congress",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "is expected to veto this",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "is expected to veto this",
+  "evidence": "The new Democratic majority, sworn in on January 3, plans to open with war powers resolutions on Cuba in both chambers, and a presidential veto is anticipated.",
+  "flag": "The plan is about the start of the resolutions. That they pass is only implied by the expected veto.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U02",
+  "art": "the-worlds-bully",
+  "rule": "C-2",
+  "about": "complement",
+  "voice": "own",
+  "src": "body",
+  "cue": "seems unlikely to me",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The author doubts that Trump will stop at a single strike and expects further attacks to look necessary.",
+  "flag": "The level may be higher than the author's lean: the article also says that no one knows what comes next and that this may have been it.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U02",
+  "art": "opinion-trump-cuba-airstrikes-war-powers-international-law",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "Trump frames the raid as the first phase of a campaign and threatens to go further if Havana does not negotiate"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump has presented the raid as only the first phase and signaled an open-ended military posture toward Cuba.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U02",
+  "art": "from-national-security-to-war-powers-missouri-lawmakers-react-to-cuba-strikes",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "may not be the end of it",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A Republican congressman relays that the president has left open further action against Cuba, and himself thinks it could go on until the government is replaced.",
+  "flag": "The rule puts 'may' below the middle, although the passage leans towards further attacks.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U02",
+  "art": "megadonors-reportedly-think-the-whole-cuba-situation-makes-rubio-more-presidential",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "Trump administration maintains its threats to attack Havana again"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The administration is standing by its threats of another attack on Havana despite warnings from allies.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U02",
+  "art": "global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "Trump again warns of a threat from Cuba and does not back down"
+  ],
+  "steps_no": [
+   "Trump sends Rubio to deliver terms and hints that diplomacy remains possible"
+  ],
+  "presupposition": "",
+  "evidence": "Trump defends the strikes and repeats his warnings but also points to talks, and he does not disclose his next move.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U03",
+  "art": "the-worlds-bully",
+  "rule": "C-2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "is unlikely to push",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The author doubts that the attack will move Diaz-Canel and the other leaders to accept the exile on offer.",
+  "flag": "The doubt is about the effect of this one attack; the author expects further attacks.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U03",
+  "art": "a-u-s-invasion-of-cuba-would-be-an-unmitigated-disaster",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "own",
+  "src": "body",
+  "cue": "won’t fold",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The author expects the regime and its armed forces to hold out and fight even if US troops land.",
+  "flag": "The sentence assumes a US invasion and is about the regime, not about Díaz-Canel himself.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U03",
+  "art": "inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "on the verge of collapse",
+  "adjust": [
+   "A1",
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump keeps claiming that the Cuban government is about to collapse, and he appears to hope the strike will bring it down.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U03",
+  "art": "global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+  "rule": "P0",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "Trump declares that Cuba will be free and sends Rubio to deliver US terms"
+  ],
+  "steps_no": [
+   "Diaz-Canel orders his government to keep up defense preparations for the year ahead"
+  ],
+  "presupposition": "",
+  "evidence": "Trump promises a free Cuba and has terms delivered, while Díaz-Canel prepares his government to hold out through the coming year.",
+  "flag": "The article does not speak of Díaz-Canel's departure; 'free Cuba' only implies a change of government.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U04",
+  "art": "iran-says-its-more-ready-any-time-resume-warfare-us",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "may include more military action",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The next steps against Iran may include more military action; the president says he has not decided.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U04",
+  "art": "trump-strikes-iran-securing-strait-hormuz-must-come-first",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "weighs renewed military action",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The president is considering new military action against Iran.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U05",
+  "art": "will-the-threat-of-court-reform-make-scotus-more-cautious",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The court may soon decide what happens to the petitions on prediction markets; the teaser names no direction.",
+  "flag": "The teaser says when the court may decide, not which way it leans.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U05",
+  "art": "trump-signs-bill-banning-death-bets-on-prediction-markets-they-were-already-effectively-banned",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "will likely address",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Supreme Court is likely to take up the question of prediction market contracts before others settle it.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U06",
+  "art": "court-rules-trump-scheme-to-sell-early-access-to-his-truth-social-posts-unconstitutional",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "court found the scheme likely unconstitutional",
+   "findings of fact and law entered for the plaintiffs",
+   "motion to dismiss denied",
+   "plaintiffs filed for a preliminary injunction"
+  ],
+  "steps_no": [
+   "final ruling on the injunction motion deferred for more briefing"
+  ],
+  "presupposition": "",
+  "evidence": "The judge found the service likely unconstitutional and let the case go on, but put off the final ruling on the injunction motion.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U06",
+  "art": "headlines",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "federal judge ruled that the sale of early access is likely unconstitutional",
+   "lawsuit can proceed in January"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A federal judge found the paid early access likely unconstitutional, and the suit goes on in January.",
+  "flag": "The visible text does not mention an injunction; the reading rests on the ruling as a step towards one.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U06",
+  "art": "truth-socials-scheme-to-sell-early-access-to-trumps-posts-likely-violates-the-constitution-judge-says",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "the precise scope of the injunction",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "the precise scope of the injunction",
+  "evidence": "The judge holds back the injunction only until its exact reach is briefed, which takes for granted that one will come.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U06",
+  "art": "100k-month-truth-social-fees-for-preferential-access-to-presidents-posts-likely-unconstitutional",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "court concluded that the plaintiffs showed likely constitutional violations"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The court concluded that the paid early access likely violates the plaintiffs' constitutional rights.",
+  "flag": "The visible text does not mention an injunction; the reading rests on the ruling as a step towards one.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U06",
+  "art": "news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+  "rule": "C0",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "what restrictions are needed, if any",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The judge wants more information before settling whether and which limits to impose on the service.",
+  "flag": "The finding of a likely violation leans towards yes, which this sentence does not show.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U07",
+  "art": "new-internet-restrictions-take-effect-on-january-1",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "set to take effect on January 25",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The act has a fixed start date of January 25 but faces a court challenge by an industry group.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U07",
+  "art": "the-supreme-court-wraps-up-2026",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "set to take effect on January 25",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The act is due to start on January 25, while tech companies or trade groups challenge it in court.",
+  "flag": "The sentence is quoted from an article in Reason.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U08",
+  "art": "kansas-farmers-struggle-despite-near-record-high-taxpayer-subsidies",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "expects farm subsidies to plunge next year",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An agricultural economist expects farm payments to fall sharply in 2027, by around 20 billion dollars.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U09",
+  "art": "massachusetts-electric-vehicle-sales-2026-down-used-evs-hybrids",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "expects sales of new EVs to pick up slightly",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A market analyst expects a small nationwide rise in new electric car sales, helped by new models.",
+  "flag": "The analyst names no year; the look back at 2026 suggests 2027.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U10",
+  "art": "psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "Could Get FDA Approval in 2027",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The FDA may approve the psilocybin therapy in 2027; the target date for the decision is July 4.",
+  "flag": "The article also cites an analyst who puts the chance of approval at 75 to 85 percent, so the headline's 'could' understates its lean.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U11",
+  "art": "texas-catholic-schools-must-allow-for-conscience-objections-to-vaccines-texas-law-says",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "goes into effect Jan. 17, 2027",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The adopted rule takes effect on January 17, 2027.",
+  "flag": "The bishops say they will fight the rule, but the article names no lawsuit yet.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U11",
+  "art": "texas-bishops-sue-to-block-state-rule-that-would-mandate-vaccine-exemptions-at-catholic-schools",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "goes into effect Jan. 17, 2027",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The rule has a start date of January 17, but the bishops have sued to have it blocked before then.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U12",
+  "art": "blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain",
+  "rule": "P0",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "the upper half of the forecast range, 5 to 9 inches, passes the mark"
+  ],
+  "steps_no": [
+   "the lower half stays below it"
+  ],
+  "presupposition": "",
+  "evidence": "The weather service expects 5 to 9 inches in most of the region through Friday, so the mark lies in the middle of the range.",
+  "flag": "The forecast is for the region, not for the downtown station, and ends on Friday.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U12",
+  "art": "what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "as will be the case in Los Angeles",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A meteorologist says Los Angeles will get seven inches of rain within seven days.",
+  "flag": "Earlier in the interview the same expert only says that the city could see seven or eight inches, so the level may be too high.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U12",
+  "art": "powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
+  "rule": "P0",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "the upper half of the forecast range, 5 to 9 inches, passes the mark"
+  ],
+  "steps_no": [
+   "the lower half stays below it"
+  ],
+  "presupposition": "",
+  "evidence": "Forecasters expect 5 to 9 inches in most of the region through Friday, so the mark lies in the middle of the range.",
+  "flag": "The forecast is for the region, not for the downtown station, and ends on Friday.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U12",
+  "art": "massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "storm's heaviest rain forecast for Los Angeles County from Thursday afternoon into Friday",
+   "more than a foot possible in parts of the county by Saturday"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The county is forecast to get some of the heaviest rain, with over a foot possible in places by Saturday.",
+  "flag": "No amount is given for downtown Los Angeles.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U13",
+  "art": "caleb-williams-lions-fans-voting-for-him-pro-bowl-smart.html",
+  "rule": "C+3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "almost certainly will",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The outlet regards it as almost certain that the Bears will use the option after the quarterback's strong season.",
+  "flag": "The article names no date, which lowers the level, although the option has a deadline of its own.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U14",
+  "art": "mike-vrabel-bothered-press-conference-media-taking-pictures-practice-facility.html",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "playoff chances on the line",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Whether the Patriots reach the playoffs is still at stake in this week's game.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U15",
+  "art": "beacon-hill-lawmakers-end-of-year-legislation-public-records",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "both chambers passed the bill and sent it to the governor"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lawmakers passed the rewrite and sent it to the governor, who is reviewing it.",
+  "flag": "The governor can also let the bill lapse; the momentum comes from the legislature alone.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U15",
+  "art": "controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "has left her position on the measure unclear",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The governor has not said whether she will sign, veto or ignore the bill.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U16",
+  "art": "beacon-hill-lawmakers-end-of-year-legislation-public-records",
+  "rule": "C0",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "not something I can answer right now",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The House speaker leaves open whether the economic development bill will be finished in the coming days.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U16",
+  "art": "why-my-colleagues-must-act-now-on-ai",
+  "rule": "P0",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The bill is still being negotiated in conference and little time is left before the session ends on January 5.",
+  "flag": "The text is an opinion piece by a state senator. That time is short leans towards no, which the rule does not capture.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U16",
+  "art": "controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list",
+  "rule": "C0",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "not something I can answer right now",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The House speaker does not say whether the economic development bill will get done before the session ends.",
+  "flag": "The outlet adds that no breakthrough is expected this week, which leans towards no.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U17",
+  "art": "beacon-hill-lawmakers-end-of-year-legislation-public-records",
+  "rule": "C0",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "not something I can answer right now",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The House speaker leaves open whether the energy bill will be finished in the coming days.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U17",
+  "art": "controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list",
+  "rule": "C0",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "not something I can answer right now",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The House speaker does not say whether the energy affordability bill will get done before the session ends.",
+  "flag": "The outlet adds that no breakthrough is expected this week, which leans towards no.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U18",
+  "art": "grocery-tax-cut-could-cost-schools",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "several bills to end the state grocery tax filed for the 2027 session",
+   "governor puts the exemption at the top of his 2027 agenda"
+  ],
+  "steps_no": [
+   "House minority leader warns against it without replacement revenue"
+  ],
+  "presupposition": "",
+  "evidence": "The governor and more than a dozen lawmakers push to cut or end the grocery tax in the 2027 session, with bills already filed.",
+  "flag": "",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U19",
+  "art": "missouri-lawmakers-propose-changes-to-school-testing-and-accountability",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "Carter pursues her bill again for 2027",
+   "identical bill pre-filed by a Democratic senator"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Two senators from both parties bring the bill for the 2027 session, and its sponsor hopes it will pass this time.",
+  "flag": "The sponsor has pushed for the bill since 2023 without getting it passed, so filing it again says little about its chances.",
+  "coded": "2026-12-31 15:17 ET"
+ },
+ {
+  "q": "U20",
+  "art": "kansas-city-2026-review-crime-homicides-shootings",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "quoted",
+  "src": "body",
+  "cue": "certainly believe we can get there",
+  "adjust": [
+   "A1",
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The mayor is confident that the city can get below 100 homicides, which would be fewer than the 131 of 2026; no year is named.",
+  "flag": "The article is mainly about 2026; this hope is its only statement on later years.",
+  "coded": "2026-12-31 15:17 ET"
+ }
+]

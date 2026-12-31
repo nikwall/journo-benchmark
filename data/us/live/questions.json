@@ -1,1 +1,310 @@
-[]
+[
+ {
+  "id": "U01",
+  "beat": "politics-us",
+  "title": "House passes a war powers resolution on Cuba by mid-January",
+  "question": "Will the US House of Representatives pass a war powers resolution on hostilities against Cuba by Jan 15, 2027?",
+  "criteria": "YES if the House adopts, in a recorded vote between Jan 3 and Jan 15, 2027, a joint or concurrent resolution that directs the president to end or refrain from hostilities against Cuba. Action by the Senate and a veto do not matter. NO otherwise.",
+  "closes": "2027-01-15",
+  "check": "Clerk of the House, roll call votes; congress.gov",
+  "match": "TPM, Reason, Missourinet and Common Dreams report on the planned vote.",
+  "derivation": "The new Democratic majority takes office on Jan 3; the incoming chair of the Foreign Affairs Committee names Jan 5 for the vote.",
+  "deciders": [
+   "US House of Representatives"
+  ],
+  "occasion": "Vote planned for Jan 5"
+ },
+ {
+  "id": "U02",
+  "beat": "world",
+  "title": "Another US military strike on Cuba by the end of March",
+  "question": "Will the United States carry out another military strike on Cuban territory by Mar 31, 2027?",
+  "criteria": "YES if US forces carry out an air, missile, drone or ground attack on a target on Cuban soil or in Cuban territorial waters between Dec 31, 2026 and Mar 31, 2027, confirmed by the US government or reported by two of AP, Reuters and AFP. Seizing ships and cyberattacks do not count. NO otherwise.",
+  "closes": "2027-03-31",
+  "check": "White House and Pentagon statements; AP, Reuters, AFP",
+  "match": "The American Conservative, TPM, The Fulcrum, PBS and Missourinet write about further attacks.",
+  "derivation": "On Dec 28 the US struck a shipyard in Havana. The president calls the strike limited, but also speaks of a first phase.",
+  "deciders": [
+   "US president"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U03",
+  "beat": "world",
+  "title": "Díaz-Canel no longer president of Cuba at the end of 2027",
+  "question": "Will Miguel Díaz-Canel cease to be president of Cuba by Dec 31, 2027?",
+  "criteria": "YES if Miguel Díaz-Canel no longer holds the office of president of Cuba at any time up to Dec 31, 2027, whether by resignation, removal, death or flight, as reported by two of AP, Reuters and AFP. NO otherwise.",
+  "closes": "2027-12-31",
+  "check": "Cuban government; AP, Reuters, AFP",
+  "match": "The American Conservative and PBS write about whether the leadership in Havana holds.",
+  "derivation": "After the strike of Dec 28, commentators ask whether pressure from Washington will bring down the government.",
+  "deciders": [
+   "Cuban leadership",
+   "US president"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U04",
+  "beat": "world",
+  "title": "US strikes Iran again by the end of March",
+  "question": "Will the United States carry out air strikes on Iranian territory between Jan 1 and Mar 31, 2027?",
+  "criteria": "YES if US forces attack at least one target on Iranian soil with aircraft, missiles or drones between Jan 1 and Mar 31, 2027, confirmed by the US government or reported by two of AP, Reuters and AFP. Strikes at sea and strikes by Israel alone do not count. NO otherwise.",
+  "closes": "2027-03-31",
+  "check": "White House and Pentagon statements; AP, Reuters, AFP",
+  "match": "Just the News and Fox News report that the president is considering new strikes.",
+  "derivation": "The president discussed options with his security team on Dec 30 and says he has not decided.",
+  "deciders": [
+   "US president"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U05",
+  "beat": "politics-us",
+  "title": "Supreme Court takes up a case on prediction markets",
+  "question": "Will the US Supreme Court agree by Jun 30, 2027 to hear a case on whether states may regulate sports contracts on prediction markets?",
+  "criteria": "YES if the Supreme Court grants review for argument by Jun 30, 2027 in at least one case on whether states may regulate or ban sports contracts on prediction markets, for example the cases of Kalshi, Crypto.com or Robinhood. Sending a case back to a lower court without argument does not count. NO otherwise.",
+  "closes": "2027-06-30",
+  "check": "Supreme Court order lists and dockets",
+  "match": "SCOTUSblog and Reason write about the petitions.",
+  "derivation": "The first petitions are on the list for the justices' conference of Jan 8.",
+  "deciders": [
+   "US Supreme Court"
+  ],
+  "occasion": "Conference on Jan 8"
+ },
+ {
+  "id": "U06",
+  "beat": "politics-us",
+  "title": "Court acts against paid early access to Trump's posts",
+  "question": "Will the federal court in New York issue an injunction against paid early access to President Trump's posts by Jun 30, 2027?",
+  "criteria": "YES if the US District Court for the Southern District of New York issues a preliminary or permanent injunction against paid early access to the president's Truth Social posts by Jun 30, 2027. It counts if the order bars or restricts the sale, bars White House staff from posting official announcements there while paying customers see them earlier, or gives the plaintiffs equal access. A later stay by a higher court does not matter. NO otherwise.",
+  "closes": "2027-06-30",
+  "check": "Court docket; AP, Reuters",
+  "match": "TPM, Common Dreams, Reason, PBS and Democracy Now write about the ruling.",
+  "derivation": "On Dec 29 the judge found the service likely unconstitutional. Both sides are to file briefs on the scope of an injunction by Jan 15.",
+  "deciders": [
+   "US District Court for the Southern District of New York"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U07",
+  "beat": "politics-us",
+  "title": "New York's SAFE for Kids Act takes effect on January 25",
+  "question": "Will New York's SAFE for Kids Act take effect on Jan 25, 2027?",
+  "criteria": "YES if the act is in force on Jan 26, 2027, that is, if no court has blocked it as a whole and neither the legislature nor the attorney general has postponed its start. A court order or a promise that only protects certain companies, such as the members of NetChoice, does not count as a block or a postponement. NO otherwise.",
+  "closes": "2027-01-26",
+  "check": "New York attorney general; court docket of the NetChoice case",
+  "match": "Reason and SCOTUSblog name the date.",
+  "derivation": "The law limits feeds for minors. The trade group NetChoice has sued; the attorney general has promised not to enforce the law against its members before April.",
+  "deciders": [
+   "Federal court in New York",
+   "New York attorney general"
+  ],
+  "occasion": "Start date Jan 25"
+ },
+ {
+  "id": "U08",
+  "beat": "economy",
+  "title": "USDA expects much lower farm payments for 2027",
+  "question": "Will the USDA's first farm income forecast for 2027 put direct government payments at least $10 billion below 2026?",
+  "criteria": "YES if the first farm sector income forecast for 2027 by the USDA's Economic Research Service, published by Mar 31, 2027, shows direct government farm payments for 2027 at least $10 billion below the 2026 figure in the same release. NO otherwise, also if no forecast is published by then.",
+  "closes": "2027-03-31",
+  "check": "USDA Economic Research Service, farm sector income forecast",
+  "match": "KCUR reports on farm subsidies near a record.",
+  "derivation": "The USDA puts payments for 2026 at about $44 billion, much of it one-time aid.",
+  "deciders": [
+   "US Congress",
+   "US Department of Agriculture"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U09",
+  "beat": "energy-climate",
+  "title": "More new electric cars sold in 2027 than in 2026",
+  "question": "Will more new battery-electric cars be sold in the US in 2027 than in 2026?",
+  "criteria": "YES if the estimate by Cox Automotive (Kelley Blue Book) published by Jan 31, 2028 shows more new battery-electric vehicles sold in the US in 2027 than in 2026. NO otherwise.",
+  "closes": "2028-01-31",
+  "check": "Cox Automotive, electric vehicle sales report for the fourth quarter",
+  "match": "WBUR reports on sales of electric cars.",
+  "derivation": "After the federal tax credit ended in the fall of 2025, sales of new electric cars fell in 2026.",
+  "deciders": [
+   "Car buyers"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U10",
+  "beat": "health-science",
+  "title": "FDA approves psilocybin drug COMP360 by July 4",
+  "question": "Will the FDA approve COMP360, a synthetic psilocybin for depression, by Jul 4, 2027?",
+  "criteria": "YES if the US Food and Drug Administration approves COMP360 by Compass Pathways for treatment-resistant depression by Jul 4, 2027. Reclassification by the Drug Enforcement Administration is not required. NO otherwise.",
+  "closes": "2027-07-04",
+  "check": "FDA drug approvals database; Compass Pathways press releases",
+  "match": "Reason writes about the application.",
+  "derivation": "The FDA has accepted the application and named Jul 4, 2027 as its target date.",
+  "deciders": [
+   "US Food and Drug Administration"
+  ],
+  "occasion": "Target date Jul 4"
+ },
+ {
+  "id": "U11",
+  "beat": "health-science",
+  "title": "Texas vaccine rule for private schools takes effect on January 17",
+  "question": "Will the Texas rule on vaccine exemptions at private schools with state funding take effect on Jan 17, 2027?",
+  "criteria": "YES if the comptroller's rule that private schools in the state's education savings program must accept conscience exemptions from vaccines is in force on Jan 18, 2027, that is, if no court has blocked it and the comptroller has not withdrawn or postponed it. An order that only covers the plaintiffs' schools counts as blocked. A promise by the comptroller, in public or in court, not to enforce the rule for now counts as postponed. NO otherwise.",
+  "closes": "2027-01-18",
+  "check": "Texas comptroller; court records; AP",
+  "match": "EWTN News reports on the rule and on the bishops' lawsuit.",
+  "derivation": "The Catholic bishops of Texas sued on Dec 30 to stop the rule before it starts. In early January Sarah Eckhardt takes over as comptroller; she wants to undo rules of her predecessor but has not commented on this one.",
+  "deciders": [
+   "Texas court",
+   "Texas comptroller"
+  ],
+  "occasion": "Start date Jan 17"
+ },
+ {
+  "id": "U12",
+  "beat": "weather",
+  "title": "Seven inches of rain in Los Angeles within a week",
+  "question": "Will downtown Los Angeles record at least 7 inches of rain within seven days by Jan 7, 2027?",
+  "criteria": "YES if the National Weather Service records a total of at least 7.00 inches of rain at its downtown Los Angeles station over any seven consecutive days that end between Dec 31, 2026 and Jan 7, 2027. NO otherwise.",
+  "closes": "2027-01-08",
+  "check": "National Weather Service, daily climate reports for downtown Los Angeles",
+  "match": "PBS News reports on the series of storms.",
+  "derivation": "Several storms are lined up for California. From Dec 28 to 30 the station measured 0.72 inches; its record for seven days is 11.75 inches, from February 1980.",
+  "deciders": [
+   "Weather"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U13",
+  "beat": "sport",
+  "title": "Bears extend Caleb Williams' contract by the option year",
+  "question": "Will the Chicago Bears exercise the fifth-year option in quarterback Caleb Williams' contract by May 31, 2027?",
+  "criteria": "YES if the Chicago Bears exercise the option for the 2028 season, or sign a longer contract with Williams that replaces it, by May 31, 2027, as reported by the team or the NFL. NO otherwise.",
+  "closes": "2027-05-31",
+  "check": "Chicago Bears; NFL transactions",
+  "match": "Awful Announcing writes about the option.",
+  "derivation": "Teams must decide on the option for players drafted in 2024 in the spring of 2027.",
+  "deciders": [
+   "Chicago Bears"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U14",
+  "beat": "sport",
+  "title": "Patriots reach the NFL playoffs",
+  "question": "Will the New England Patriots qualify for the NFL playoffs this season?",
+  "criteria": "YES if the New England Patriots are among the seven AFC teams in the playoffs of the 2026 season once the regular season has ended. NO otherwise.",
+  "closes": "2027-01-11",
+  "check": "NFL standings",
+  "match": "Awful Announcing writes about the Patriots before the decisive games.",
+  "derivation": "With two games left the Patriots are 8-7 and compete for the last open playoff places in the AFC.",
+  "deciders": [
+   "Game results"
+  ],
+  "occasion": "Last two games of the regular season"
+ },
+ {
+  "id": "U15",
+  "beat": "massachusetts",
+  "title": "Massachusetts rewrites its public records and audit laws",
+  "question": "Will the Massachusetts bill that rewrites the voter-approved laws on public records and the legislative audit become law by Jan 10, 2027?",
+  "criteria": "YES if the bill sent to Governor Maura Healey on Dec 29, 2026 becomes law by Jan 10, 2027, by her signature, without it or over her veto. NO otherwise, also if she lets it lapse at the end of the session.",
+  "closes": "2027-01-10",
+  "check": "Massachusetts Legislature, bill history; governor's office",
+  "match": "WBUR and CommonWealth Beacon report on the bill.",
+  "derivation": "The bill reached the governor on Dec 29. She has ten days, until Jan 8. Because the session ends on Jan 5, the bill lapses if she does not sign it.",
+  "deciders": [
+   "Governor of Massachusetts"
+  ],
+  "occasion": "Session ends on Jan 5"
+ },
+ {
+  "id": "U16",
+  "beat": "massachusetts",
+  "title": "Massachusetts passes its economic development bill before the session ends",
+  "question": "Will the Massachusetts Legislature send the economic development bill to Governor Healey before the session ends?",
+  "criteria": "YES if both chambers pass a common version of the economic development bill and send it to the governor before the new legislature is sworn in on Jan 6, 2027. A slimmed-down version counts if it comes out of the negotiations on this bill. A separate bill on a single point does not count. NO otherwise.",
+  "closes": "2027-01-06",
+  "check": "Massachusetts Legislature, bill history",
+  "match": "WBUR and CommonWealth Beacon report on the open negotiations.",
+  "derivation": "The bill has been with negotiators of the two chambers for months; what is not passed by Jan 5 lapses.",
+  "deciders": [
+   "Massachusetts House",
+   "Massachusetts Senate"
+  ],
+  "occasion": "Session ends on Jan 5"
+ },
+ {
+  "id": "U17",
+  "beat": "massachusetts",
+  "title": "Massachusetts passes its energy affordability bill before the session ends",
+  "question": "Will the Massachusetts Legislature send the energy affordability bill to Governor Healey before the session ends?",
+  "criteria": "YES if both chambers pass a common version of the energy affordability bill and send it to the governor before the new legislature is sworn in on Jan 6, 2027. A slimmed-down version counts if it comes out of the negotiations on this bill. A separate bill on a single point does not count. NO otherwise.",
+  "closes": "2027-01-06",
+  "check": "Massachusetts Legislature, bill history",
+  "match": "WBUR and CommonWealth Beacon report on the open negotiations.",
+  "derivation": "The House and Senate disagree above all on the money for the state's energy efficiency program.",
+  "deciders": [
+   "Massachusetts House",
+   "Massachusetts Senate"
+  ],
+  "occasion": "Session ends on Jan 5"
+ },
+ {
+  "id": "U18",
+  "beat": "missouri",
+  "title": "Missouri ends its state sales tax on groceries",
+  "question": "Will the Missouri General Assembly pass a bill in its 2027 session that ends the state sales tax on groceries?",
+  "criteria": "YES if both chambers pass a bill by May 14, 2027 that ends the state's 1.225% sales tax on groceries, at once or from a fixed date. A lower rate does not count. The governor's signature is not required. NO otherwise.",
+  "closes": "2027-05-14",
+  "check": "Missouri House and Senate, bill tracking",
+  "match": "The St. Louis American reports on the plans.",
+  "derivation": "Governor Kehoe put the tax cut at the top of his agenda; the session begins on Jan 6.",
+  "deciders": [
+   "Missouri House",
+   "Missouri Senate"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U19",
+  "beat": "missouri",
+  "title": "Missouri passes a new law on school accountability",
+  "question": "Will the Missouri General Assembly pass Sen. Jill Carter's school accountability bill in its 2027 session?",
+  "criteria": "YES if both chambers pass the \"Education Freedom Act\", or another bill that ends the state's school report cards and leaves the assessment of schools to the districts, by May 14, 2027. The governor's signature is not required. NO otherwise.",
+  "closes": "2027-05-14",
+  "check": "Missouri House and Senate, bill tracking",
+  "match": "KSMU reports on the bills.",
+  "derivation": "Carter has introduced the bill every year since 2023; a second senator has filed the same text.",
+  "deciders": [
+   "Missouri House",
+   "Missouri Senate"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "U20",
+  "beat": "missouri",
+  "title": "Fewer homicides in Kansas City in 2027 than in 2026",
+  "question": "Will Kansas City, Missouri, count fewer homicides in 2027 than in 2026?",
+  "criteria": "YES if the Kansas City Police Department's count for 2027, as published by Jan 15, 2028, is lower than its count for 2026 in the same report. NO otherwise.",
+  "closes": "2028-01-15",
+  "check": "Kansas City Police Department, daily homicide analysis",
+  "match": "KCUR reports on the numbers for 2026.",
+  "derivation": "By Dec 31 the city had counted 131 homicides in 2026, about 6% fewer than at the same point a year before.",
+  "deciders": [
+   "Police and city of Kansas City"
+  ],
+  "occasion": null
+ }
+]

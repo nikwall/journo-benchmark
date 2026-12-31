@@ -1,1 +1,207 @@
-[]
+[
+ {
+  "date": "2026-12-31",
+  "started": "14:39 ET",
+  "finished": "15:17 ET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-29T19:52",
+  "scanned_until": "2026-12-31T14:39",
+  "items": 331,
+  "feeds": {
+   "foxnews": {
+    "new": 25,
+    "gap": true
+   },
+   "pbs": {
+    "new": 20,
+    "gap": true
+   },
+   "stateline": {
+    "new": 3,
+    "gap": false
+   },
+   "conversation": {
+    "new": 3,
+    "gap": false
+   },
+   "propublica": {
+    "new": 2,
+    "gap": false
+   },
+   "tpm": {
+    "new": 7,
+    "gap": false
+   },
+   "democracynow": {
+    "new": 5,
+    "gap": false
+   },
+   "commondreams": {
+    "new": 3,
+    "gap": false
+   },
+   "reason": {
+    "new": 39,
+    "gap": false
+   },
+   "justthenews": {
+    "new": 14,
+    "gap": false
+   },
+   "federalist": {
+    "new": 4,
+    "gap": false
+   },
+   "insideclimate": {
+    "new": 3,
+    "gap": false
+   },
+   "mongabay": {
+    "new": 24,
+    "gap": false
+   },
+   "grist": {
+    "new": 0,
+    "gap": false
+   },
+   "fulcrum": {
+    "new": 11,
+    "gap": false
+   },
+   "scotusblog": {
+    "new": 4,
+    "gap": false
+   },
+   "tac": {
+    "new": 8,
+    "gap": false
+   },
+   "collegefix": {
+    "new": 9,
+    "gap": false
+   },
+   "ewtn": {
+    "new": 27,
+    "gap": false
+   },
+   "awful": {
+    "new": 15,
+    "gap": true
+   },
+   "wbur": {
+    "new": 26,
+    "gap": false
+   },
+   "cwbeacon": {
+    "new": 3,
+    "gap": false
+   },
+   "dotnews": {
+    "new": 6,
+    "gap": false
+   },
+   "cambridgeday": {
+    "new": 1,
+    "gap": false
+   },
+   "newtonbeacon": {
+    "new": 1,
+    "gap": false
+   },
+   "nblight": {
+    "new": 4,
+    "gap": false
+   },
+   "massterlist": {
+    "new": 0,
+    "gap": false
+   },
+   "worcesterg": {
+    "new": 4,
+    "gap": false
+   },
+   "plymouth": {
+    "new": 3,
+    "gap": false
+   },
+   "streetsblog": {
+    "new": 1,
+    "gap": false
+   },
+   "stlamerican": {
+    "new": 10,
+    "gap": true
+   },
+   "kcur": {
+    "new": 5,
+    "gap": false
+   },
+   "beaconkc": {
+    "new": 2,
+    "gap": false
+   },
+   "moindependent": {
+    "new": 2,
+    "gap": false
+   },
+   "kbia": {
+    "new": 0,
+    "gap": false
+   },
+   "ksmu": {
+    "new": 2,
+    "gap": false
+   },
+   "ozarkradio": {
+    "new": 10,
+    "gap": true
+   },
+   "missourinet": {
+    "new": 2,
+    "gap": false
+   },
+   "kwos": {
+    "new": 8,
+    "gap": false
+   },
+   "kzrg": {
+    "new": 15,
+    "gap": false
+   }
+  },
+  "readings_added": 45,
+  "questions_added": [
+   "U01",
+   "U02",
+   "U03",
+   "U04",
+   "U05",
+   "U06",
+   "U07",
+   "U08",
+   "U09",
+   "U10",
+   "U11",
+   "U12",
+   "U13",
+   "U14",
+   "U15",
+   "U16",
+   "U17",
+   "U18",
+   "U19",
+   "U20"
+  ],
+  "resolved": [],
+  "pending": [],
+  "notes": "First run of the US edition. Four readers went through all articles and listed 120 events with forward-looking statements; 20 became questions, chosen by how many outlets write about them, by a clear source for the outcome and by a spread over the beats. Two coders coded 110 masked pairs of article and question without seeing each other: they agreed in 108 on whether the article makes a statement, and in 40 of the 46 pairs that both coded on the level. Both coders are the same model, so their agreement overstates how clear the texts are. Differences were decided by the written rules; every pair is in data/us/double_coding/2026-12-31.json. Ten questions have readings from one outlet only. A national article by a partner newsroom at The St. Louis American was left out. The two bills in Massachusetts depend on the same deadline, so their outcomes are linked. Not taken as questions: the date of the Rose Parade, which was to be settled the same day, and the sale of city property in Kansas City, whose status is unclear. Feed gaps: foxnews, pbs, awful, stlamerican, ozarkradio. No new items: grist, massterlist, kbia. Afterwards three reviewers (the same model) looked for errors in the readings, the questions and the German texts. No level changed; seven readings got a different voice, cue, note or wording, and the criteria of seven questions became more precise before anything was published. A guest piece by a state senator counts for CommonWealth Beacon only.",
+  "sha256": {
+   "forecasts.json": "a30b9646756069e0b7445010e6554c1dcf0c7a27d5e0b3eccbbb774261394499",
+   "questions.json": "fc0ad9fdb1426796d635dc6c56b7020cc7c7b071e9a7958dfca7b146a61b6c8e",
+   "articles.json": "649574d31dc15906cc802b931ffe6f4967fd345b68d4d43868132bb374ae85a6",
+   "exclusions.json": "e654e5c11b78cf8a7c978afb1ee1a1f602b90c8f55bd614064145755ab4dc7ea",
+   "resolutions.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  }
+ }
+]

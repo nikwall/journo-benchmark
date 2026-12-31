@@ -1,0 +1,3847 @@
+{
+ "date": "2026-12-31",
+ "note": "Two coders, both claude-opus-5-6, coded the same masked excerpts without seeing each other. Differences were decided by the written rules.",
+ "pairs": 110,
+ "items": [
+  {
+   "q": "U01",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/the-worlds-bully/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "fulcrum",
+   "url": "https://thefulcrum.us/ethics-leadership/opinion-trump-cuba-airstrikes-war-powers-international-law",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "missourinet",
+   "url": "https://www.missourinet.com/2026/12/30/from-national-security-to-war-powers-missouri-lawmakers-react-to-cuba-strikes/",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "House Democrats plan to introduce a war powers resolution when the new Congress convenes",
+     "incoming Foreign Affairs chair says the Cuba resolution comes to the House next Tuesday"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "incoming committee chair says the resolution comes before the House next Tuesday",
+     "Democrats plan to introduce a war powers resolution when the new Congress convenes"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "tpm",
+   "url": "https://talkingpointsmemo.com/unsanctioned/key-senator-launches-probe-of-trumps-corrupt-grab-for-red-cross-hq",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "House targets Jan. 5 for the vote, according to the incoming Foreign Affairs chair"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "incoming House Foreign Affairs chair says the House is targeting Jan 5 for a vote"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might/",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "incoming Speaker Jeffries announces that House Democrats will advance a war powers resolution on Cuba"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "incoming Speaker Jeffries announces that House Democrats will advance a Cuba war powers resolution"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "conversation",
+   "url": "https://theconversation.com/the-constitutions-framers-all-agreed-on-one-thing-a-president-shouldnt-have-the-power-to-start-a-war-299678",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "tpm",
+   "url": "https://talkingpointsmemo.com/where-things-stand/megadonors-reportedly-think-the-whole-cuba-situation-makes-rubio-more-presidential",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U01",
+   "outlet": "commondreams",
+   "url": "https://www.commondreams.org/newswire/opposition-to-trumps-war-and-illegal-blockade-on-cuba-approaches-turning-point-at-un-us-congress",
+   "coder_1": {
+    "rule": "C+2",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "is planning to start off with",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Trump is expected to veto this",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+2",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "is planning to start off with",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "Trump is expected to veto this",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+2",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": "cue: the expected veto presupposes that the House passes the resolution"
+  },
+  {
+   "q": "U02",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/the-worlds-bully/",
+   "coder_1": {
+    "rule": "C-2",
+    "about": "complement",
+    "voice": "own",
+    "src": "body",
+    "cue": "seems unlikely to me",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C-2",
+    "about": "complement",
+    "voice": "own",
+    "src": "body",
+    "cue": "it seems unlikely",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C-2",
+    "about": "complement",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/a-u-s-invasion-of-cuba-would-be-an-unmitigated-disaster/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "fulcrum",
+   "url": "https://thefulcrum.us/ethics-leadership/opinion-trump-cuba-airstrikes-war-powers-international-law",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump frames the raid as the first phase of a campaign and threatens to go further if Havana does not negotiate"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump frames the raid as the first phase of a campaign and threatens to go further if Havana does not negotiate"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "ewtn",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-speaks-out-on-u-s-strikes-on-cuba",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "democracynow",
+   "url": "http://www.democracynow.org/2026/12/30/headlines",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "democracynow",
+   "url": "http://www.democracynow.org/2026/12/30/unsc_condemns_us_strikes_on_cuba",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "threat without direction"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "threat without direction"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "democracynow",
+   "url": "http://www.democracynow.org/2026/12/30/propublica_traces_trump_family_crypto_wallets",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "missourinet",
+   "url": "https://www.missourinet.com/2026/12/30/from-national-security-to-war-powers-missouri-lawmakers-react-to-cuba-strikes/",
+   "coder_1": {
+    "rule": "C-1",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "may not be the end of it",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C-1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "could trigger",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (judges the effect of a war powers resolution, no statement on another strike)"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/america-first-vs-israel-first-at-turning-point-usas-americafest/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "tpm",
+   "url": "https://talkingpointsmemo.com/where-things-stand/megadonors-reportedly-think-the-whole-cuba-situation-makes-rubio-more-presidential",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump administration maintains its threats to attack Havana again"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump administration keeps up its threats to attack Havana again"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+   "coder_1": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump again warns of a threat from Cuba and does not back down"
+    ],
+    "steps_no": [
+     "Trump sends Rubio to deliver terms and hints that diplomacy remains possible"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump does not back down and again warns of a threat from Cuba"
+    ],
+    "steps_no": [
+     "Rubio sent to deliver US terms, door to diplomacy possibly open"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P0",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "threat without direction"
+   },
+   "coder_2": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump's letter says US forces stay postured to respond should Cuba escalate"
+    ],
+    "steps_no": [
+     "Trump says Rubio is delivering terms and speaking with the Cuban side daily"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": "not coded",
+   "decision": "threat without direction"
+  },
+  {
+   "q": "U02",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/as-the-trump-era-wanes-the-rights-future-grows-uncertain/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U02",
+   "outlet": "stlamerican",
+   "url": "https://www.stlamerican.com/news/national-news/trump-links-black-lives-matter-to-cuba-in-unsubstantiated-claim/",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump threatens additional military action if Cuba retaliates"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump threatened additional military action if Cuba retaliates"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": "not coded",
+   "decision": "other: national copy by a partner newsroom, left out on a local site"
+  },
+  {
+   "q": "U02",
+   "outlet": "commondreams",
+   "url": "https://www.commondreams.org/newswire/opposition-to-trumps-war-and-illegal-blockade-on-cuba-approaches-turning-point-at-un-us-congress",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/the-worlds-bully/",
+   "coder_1": {
+    "rule": "C-2",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "is unlikely to push",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C-2",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "is unlikely to push",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C-2",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/a-u-s-invasion-of-cuba-would-be-an-unmitigated-disaster/",
+   "coder_1": {
+    "rule": "C+2",
+    "about": "complement",
+    "voice": "own",
+    "src": "body",
+    "cue": "won’t fold",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [
+     "Trump administration appears determined to overthrow the Cuban regime and has struck Havana"
+    ],
+    "steps_no": [
+     "Cuban military leadership stands by the Party leadership and is set to resist"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+2",
+    "about": "complement",
+    "adjust": [
+     "A2"
+    ]
+   },
+   "decision": "coder X: the outlet says the leadership would not fold; the step test applies only without a cue"
+  },
+  {
+   "q": "U03",
+   "outlet": "fulcrum",
+   "url": "https://thefulcrum.us/ethics-leadership/opinion-trump-cuba-airstrikes-war-powers-international-law",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "missourinet",
+   "url": "https://www.missourinet.com/2026/12/30/from-national-security-to-war-powers-missouri-lawmakers-react-to-cuba-strikes/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "demands or opinions of non-deciders"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+   "coder_1": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "on the verge of collapse",
+    "adjust": [
+     "A1",
+     "A2"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "on the verge of collapse",
+    "adjust": [
+     "A1",
+     "A2"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [
+     "A1",
+     "A2"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+   "coder_1": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "Trump declares that Cuba will be free and sends Rubio to deliver US terms"
+    ],
+    "steps_no": [
+     "Diaz-Canel orders his government to keep up defense preparations for the year ahead"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [
+     "Trump declares that Cuba will be free and has Rubio deliver US terms"
+    ],
+    "steps_no": [
+     "Diaz-Canel orders his government to keep up defense preparations for the year ahead"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P0",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/as-the-trump-era-wanes-the-rights-future-grows-uncertain/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U03",
+   "outlet": "stlamerican",
+   "url": "https://www.stlamerican.com/news/national-news/trump-links-black-lives-matter-to-cuba-in-unsubstantiated-claim/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/marc-thiessen-spends-nine-months-saying-the-war-will-be-over-in-14-days/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/a-u-s-invasion-of-cuba-would-be-an-unmitigated-disaster/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "kcur",
+   "url": "https://www.kcur.org/news/2026-12-30/kansas-farmers-struggle-despite-near-record-high-taxpayer-subsidies",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "federalist",
+   "url": "https://thefederalist.com/2026/12/30/the-federalist-staffs-2026-winners-and-losers-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-federalist-staffs-2026-winners-and-losers-of-the-year",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "democracynow",
+   "url": "http://www.democracynow.org/2026/12/30/headlines",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "democracynow",
+   "url": "http://www.democracynow.org/2026/12/30/unsc_condemns_us_strikes_on_cuba",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/america-first-vs-israel-first-at-turning-point-usas-americafest/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "reason",
+   "url": "https://reason.com/podcast/2026/12/30/2026-recap-socialism-on-the-rise-and-the-right-in-disarray/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/iran-war-day-306-iran-producing-hundreds-of-drones-per-month/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "justthenews",
+   "url": "https://justthenews.com/world/middle-east/iran-says-its-more-ready-any-time-resume-warfare-us",
+   "coder_1": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "hasn't decided whether to relaunch major strikes",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "hasn't decided whether",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": "as in the German edition: strikes under consideration are a possibility"
+  },
+  {
+   "q": "U04",
+   "outlet": "justthenews",
+   "url": "https://justthenews.com/government/white-house/trump-signs-bill-banning-chinese-vehicles-least-15-years",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "justthenews",
+   "url": "https://justthenews.com/world/middle-east/us-embassy-kuwait-warns-americans-middle-east-armed-attacks-iran-backed-houthis",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "threat without direction"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/as-the-trump-era-wanes-the-rights-future-grows-uncertain/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U04",
+   "outlet": "foxnews",
+   "url": "https://www.foxnews.com/opinion/trump-strikes-iran-securing-strait-hormuz-must-come-first",
+   "coder_1": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "teaser",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "teaser",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C-1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": "as in the German edition: strikes under consideration are a possibility"
+  },
+  {
+   "q": "U04",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U05",
+   "outlet": "moindependent",
+   "url": "https://missouriindependent.com/2026/12/30/repub/from-ai-to-affordability-state-attorneys-general-set-to-tackle-top-voter-concerns/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U05",
+   "outlet": "democracynow",
+   "url": "http://www.democracynow.org/2026/12/30/headlines",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U05",
+   "outlet": "scotusblog",
+   "url": "https://www.scotusblog.com/2026/12/will-the-threat-of-court-reform-make-scotus-more-cautious/",
+   "coder_1": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "teaser",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "teaser",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P0",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U05",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/31/trump-signs-bill-banning-death-bets-on-prediction-markets-they-were-already-effectively-banned/",
+   "coder_1": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "will likely address",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "will likely address",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "ewtn",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-speaks-out-on-u-s-strikes-on-cuba",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "commondreams",
+   "url": "https://www.commondreams.org/newswire/court-rules-trump-scheme-to-sell-early-access-to-his-truth-social-posts-unconstitutional",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "court found the scheme likely unconstitutional",
+     "findings of fact and law entered for the plaintiffs",
+     "motion to dismiss denied",
+     "plaintiffs filed for a preliminary injunction"
+    ],
+    "steps_no": [
+     "final ruling on the injunction motion deferred for more briefing"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "plaintiffs filed a motion for a preliminary injunction",
+     "court found the scheme likely unconstitutional",
+     "court denied the motion to dismiss"
+    ],
+    "steps_no": [
+     "court deferred the final ruling on the motion for more briefing"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "federalist",
+   "url": "https://thefederalist.com/2026/12/30/report-smuggling-identity-theft-and-fraud-are-routine-for-illegal-aliens/?utm_source=rss&utm_medium=rss&utm_campaign=report-smuggling-identity-theft-and-fraud-are-routine-for-illegal-aliens",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "federalist",
+   "url": "https://thefederalist.com/2026/12/30/the-federalist-staffs-2026-winners-and-losers-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-federalist-staffs-2026-winners-and-losers-of-the-year",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "democracynow",
+   "url": "http://www.democracynow.org/2026/12/30/headlines",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "federal judge ruled that the sale of early access is likely unconstitutional",
+     "lawsuit can proceed in January"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [
+     "court ruled the sale of early access likely unconstitutional",
+     "lawsuit can proceed in January"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "tpm",
+   "url": "https://talkingpointsmemo.com/the-brief/truth-socials-scheme-to-sell-early-access-to-trumps-posts-likely-violates-the-constitution-judge-says",
+   "coder_1": {
+    "rule": "C+2",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "the precise scope of the injunction",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "the precise scope of the injunction requires additional briefing",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+2",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "hold off on issuing",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "the precise scope of the injunction requires additional briefing",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+2",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "reason",
+   "url": "https://reason.com/volokh/2026/12/30/100k-month-truth-social-fees-for-preferential-access-to-presidents-posts-likely-unconstitutional/",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [
+     "court concluded that the plaintiffs showed likely constitutional violations"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [
+     "court ruled the paid preferential access likely unconstitutional"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+   "coder_1": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "what restrictions are needed, if any",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "what restrictions are needed, if any",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C0",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "federalist",
+   "url": "https://thefederalist.com/2026/12/31/why-gop-consultants-are-losing-the-social-media-generation-and-how-to-fix-it/?utm_source=rss&utm_medium=rss&utm_campaign=why-gop-consultants-are-losing-the-social-media-generation-and-how-to-fix-it",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U06",
+   "outlet": "federalist",
+   "url": "https://thefederalist.com/2026/12/31/more-moms-are-choosing-intentional-single-motherhood/?utm_source=rss&utm_medium=rss&utm_campaign=more-moms-are-choosing-intentional-single-motherhood",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U07",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/new-internet-restrictions-take-effect-on-january-1/",
+   "coder_1": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "set to take effect on January 25",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "set to take effect on January 25",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U07",
+   "outlet": "scotusblog",
+   "url": "https://www.scotusblog.com/2026/12/the-supreme-court-wraps-up-2026/",
+   "coder_1": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "set to take effect on January 25",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "set to take effect on January 25",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": "review: the sentence is quoted from another outlet, so the voice is reported"
+  },
+  {
+   "q": "U08",
+   "outlet": "kcur",
+   "url": "https://www.kcur.org/news/2026-12-30/kansas-farmers-struggle-despite-near-record-high-taxpayer-subsidies",
+   "coder_1": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "expects farm subsidies to plunge next year",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "expects farm subsidies to plunge next year",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U09",
+   "outlet": "reason",
+   "url": "https://reason.com/volokh/2026/12/30/tenants-refused-injunction-ordering-building-manager-to-include-creche-alongside-menorah-in-lobby/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated to the question)"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated article)"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U09",
+   "outlet": "reason",
+   "url": "https://reason.com/volokh/2026/12/30/no-preliminary-injunction-in-case-alleging-that-meta-used-ai-to-dismiss-employees-in-discriminatory-ways/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated to the question)"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated article)"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U09",
+   "outlet": "tac",
+   "url": "https://www.theamericanconservative.com/whither-brazilian-nationalism/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U09",
+   "outlet": "mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U09",
+   "outlet": "wbur",
+   "url": "https://www.wbur.org/news/2026/12/31/massachusetts-electric-vehicle-sales-2026-down-used-evs-hybrids",
+   "coder_1": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "expects sales of new EVs to pick up slightly",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "expects sales of new EVs to pick up slightly",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": "review: the analyst names no year"
+  },
+  {
+   "q": "U09",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U10",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/oregon-psilocybin-businesses-say-new-rules-would-muzzle-their-free-speech-and-keep-the-industry-from-growing/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U10",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/",
+   "coder_1": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "chance of approval between 75 percent and 85 percent",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C-1",
+    "about": "event",
+    "voice": "own",
+    "src": "headline",
+    "cue": "Could Get FDA Approval in 2027",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C-1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": "coder Y: the headline and the analyst are equally specific, so the outlet's own voice counts"
+  },
+  {
+   "q": "U10",
+   "outlet": "reason",
+   "url": "https://reason.com/2026/12/31/2026-was-a-year-of-extraordinary-human-progress-if-you-ignore-the-politics/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": "not coded",
+   "decision": "topic only"
+  },
+  {
+   "q": "U11",
+   "outlet": "ewtn",
+   "url": "https://www.ewtnnews.com/world/us/texas-catholic-schools-must-allow-for-conscience-objections-to-vaccines-texas-law-says",
+   "coder_1": {
+    "rule": "C+2",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "goes into effect Jan. 17, 2027",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+2",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "goes into effect Jan. 17, 2027",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+2",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U11",
+   "outlet": "ewtn",
+   "url": "https://www.ewtnnews.com/world/us/texas-bishops-sue-to-block-state-rule-that-would-mandate-vaccine-exemptions-at-catholic-schools",
+   "coder_1": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "goes into effect Jan. 17, 2027",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "goes into effect Jan. 17, 2027",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U12",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [
+     "weather service forecast of 5 to 9 inches in most areas through Friday",
+     "several more days of heavy rain expected"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "5 to 9 inches",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P0",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ]
+   },
+   "decision": "a range around the mark has no lean and no cue: P0"
+  },
+  {
+   "q": "U12",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
+   "coder_1": {
+    "rule": "C+2",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "as will be the case in Los Angeles",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+2",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "as will be the case in Los Angeles",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+2",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U12",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [
+     "forecast of 5 to 9 inches in most areas through Friday"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "5 to 9 inches",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P0",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ]
+   },
+   "decision": "a range around the mark has no lean and no cue: P0"
+  },
+  {
+   "q": "U12",
+   "outlet": "pbs",
+   "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [
+     "storm's heaviest rain forecast for Los Angeles County from Thursday afternoon into Friday",
+     "more than a foot possible in parts of the county by Saturday"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C-1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "could see more than a foot of rain",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": [
+     "A2"
+    ]
+   },
+   "decision": "coder X: \"could\" concerns other parts of the county, so the step test applies"
+  },
+  {
+   "q": "U13",
+   "outlet": "awful",
+   "url": "https://awfulannouncing.com/nfl/caleb-williams-lions-fans-voting-for-him-pro-bowl-smart.html",
+   "coder_1": {
+    "rule": "C+3",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "almost certainly will",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+3",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "almost certainly will",
+    "adjust": [
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+3",
+    "about": "event",
+    "adjust": [
+     "A3"
+    ]
+   },
+   "decision": ""
+  },
+  {
+   "q": "U14",
+   "outlet": "fulcrum",
+   "url": "https://thefulcrum.us/democracy/walls-of-the-duopoly-tripartisanship-independent-caucus",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated to the question)"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated article)"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U14",
+   "outlet": "awful",
+   "url": "https://awfulannouncing.com/nfl/mike-vrabel-bothered-press-conference-media-taking-pictures-practice-facility.html",
+   "coder_1": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "playoff chances on the line",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "playoff chances on the line",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C0",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U14",
+   "outlet": "awful",
+   "url": "https://awfulannouncing.com/orig/top-10-sports-media-stories-2026-russini-vrabel-buck-aikman-rodgers-torre.html",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U14",
+   "outlet": "awful",
+   "url": "https://awfulannouncing.com/nfl/49ers-chiefs-sunday-regular-season-record.html",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U15",
+   "outlet": "dotnews",
+   "url": "https://www.dotnews.com/2026/12/30/the-stories-well-be-watching-in-2027/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U15",
+   "outlet": "wbur",
+   "url": "https://www.wbur.org/news/2026/12/30/beacon-hill-lawmakers-end-of-year-legislation-public-records",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "both chambers passed the bill and sent it to the governor"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "both chambers passed the rewrite and sent it to the governor"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U15",
+   "outlet": "cwbeacon",
+   "url": "https://commonwealthbeacon.org/government/state-government/controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list/",
+   "coder_1": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "has left her position on the measure unclear",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "left her position on the measure unclear",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C0",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U15",
+   "outlet": "plymouth",
+   "url": "https://www.plymouthindependent.org/airport-agrees-to-drop-suit-accusing-town-of-meddling/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated to the question)"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated article)"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U16",
+   "outlet": "wbur",
+   "url": "https://www.wbur.org/news/2026/12/30/beacon-hill-lawmakers-end-of-year-legislation-public-records",
+   "coder_1": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "not something I can answer right now",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "not something I can answer right now",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C0",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U16",
+   "outlet": "cwbeacon",
+   "url": "https://commonwealthbeacon.org/opinion/why-my-colleagues-must-act-now-on-ai/",
+   "coder_1": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P0",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P0",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": "review: an opinion piece by a member of the Senate is a party's voice"
+  },
+  {
+   "q": "U16",
+   "outlet": "cwbeacon",
+   "url": "https://commonwealthbeacon.org/government/state-government/controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list/",
+   "coder_1": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "not something I can answer right now",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "not something I can answer right now",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C0",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U16",
+   "outlet": "worcesterg",
+   "url": "https://theworcesterguardian.org/f/worcester-in-2026-a-billion-dollar-city-confronts-its-growing-pains/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated to the question)"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated article)"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U16",
+   "outlet": "nblight",
+   "url": "https://newbedfordlight.org/cedc-sues-irs-treasury-over-immigrants-access-to-refundable-tax-credits/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated to the question)"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "other (unrelated article)"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U17",
+   "outlet": "wbur",
+   "url": "https://www.wbur.org/news/2026/12/30/beacon-hill-lawmakers-end-of-year-legislation-public-records",
+   "coder_1": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "not something I can answer right now",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "not something I can answer right now",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C0",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U17",
+   "outlet": "wbur",
+   "url": "https://www.wbur.org/news/2026/12/30/new-england-2026-climate-news",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U17",
+   "outlet": "nblight",
+   "url": "https://newbedfordlight.org/legislature-approves-money-for-fire-station-9-snap-workers/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U17",
+   "outlet": "cwbeacon",
+   "url": "https://commonwealthbeacon.org/energy/your-energy-bill-is-funding-renewable-trash-burning-and-recycling-programs-beacon-hill-isnt-likely-to-stop-it/",
+   "coder_1": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "coder_2": {
+    "rule": "NONE",
+    "about": "",
+    "voice": "",
+    "src": "",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": "topic only"
+   },
+   "used": "not coded",
+   "decision": ""
+  },
+  {
+   "q": "U17",
+   "outlet": "cwbeacon",
+   "url": "https://commonwealthbeacon.org/government/state-government/controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list/",
+   "coder_1": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "not something I can answer right now",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C0",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "not something I can answer right now",
+    "adjust": [],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C0",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U18",
+   "outlet": "stlamerican",
+   "url": "https://www.stlamerican.com/business/grocery-tax-cut-could-cost-schools/",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "several bills to end the state grocery tax filed for the 2027 session",
+     "governor puts the exemption at the top of his 2027 agenda"
+    ],
+    "steps_no": [
+     "House minority leader warns against it without replacement revenue"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "lawmakers of both parties filed bills for the 2027 session to end the state grocery tax",
+     "governor put the exemption at the top of his 2027 agenda"
+    ],
+    "steps_no": [
+     "House minority leader doubts the timing unless the lost revenue is replaced"
+    ],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U19",
+   "outlet": "ksmu",
+   "url": "https://www.ksmu.org/news/2026-12-31/missouri-lawmakers-propose-changes-to-school-testing-and-accountability",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "Carter pursues her bill again for 2027",
+     "identical bill pre-filed by a Democratic senator"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "own",
+    "src": "body",
+    "cue": "",
+    "adjust": [],
+    "steps_yes": [
+     "a second senator pre-filed a bill identical to Carter's"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "P+1",
+    "about": "event",
+    "adjust": []
+   },
+   "decision": ""
+  },
+  {
+   "q": "U20",
+   "outlet": "kcur",
+   "url": "https://www.kcur.org/news/2026-12-31/kansas-city-2026-review-crime-homicides-shootings",
+   "coder_1": {
+    "rule": "P+1",
+    "about": "event",
+    "voice": "reported",
+    "src": "body",
+    "cue": "",
+    "adjust": [
+     "A2"
+    ],
+    "steps_yes": [
+     "city plans more money for police technology and violence prevention",
+     "homicides fell 6% in 2026"
+    ],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "coder_2": {
+    "rule": "C+1",
+    "about": "event",
+    "voice": "quoted",
+    "src": "body",
+    "cue": "certainly believe we can get there",
+    "adjust": [
+     "A1",
+     "A3"
+    ],
+    "steps_yes": [],
+    "steps_no": [],
+    "presupposition": "",
+    "exclude_reason": ""
+   },
+   "used": {
+    "rule": "C+1",
+    "about": "event",
+    "adjust": [
+     "A1",
+     "A3"
+    ]
+   },
+   "decision": "coder Y: the mayor's belief is a cue; the decline in 2026 is no step in 2027"
+  }
+ ]
+}

@@ -40,7 +40,7 @@ def strings(o):
 def shown(data):
     """The English sentences the app shows from the data; names, dates and cue words stay as they are."""
     for q in data["questions"]:
-        yield from (q["title"], q["question"], q["criteria"], q.get("match"), q.get("derivation"))
+        yield from (q["title"], q["question"], q["criteria"], q.get("check"), q.get("match"), q.get("derivation"))
     for f in data["forecasts"]:
         yield from (f["evidence"], f.get("flag"), (f.get("corrected") or {}).get("reason"))
         yield from ((f.get("second") or {}).get(k) for k in ("statement", "flag"))

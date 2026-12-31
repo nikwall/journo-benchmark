@@ -85,7 +85,7 @@ PREFIX = re.compile(r'^(von|kommentar von|kolumne von|essay von|gastbeitrag von|
 
 if US:
     AGENCY = re.compile(r'\b(associated press|reuters|agence france|bloomberg|cnn newsource|cnn wire|newsnation|nexstar media wire|tribune news service|'
-                        r'states newsroom|stateline|kff health news|the conversation|npr|scripps news group|news service of|prnewswire|pr newswire|stacker)\b|^(ap|afp|upi|cnn)$', re.I)
+                        r'states newsroom|stateline|missouri independent|commonwealth beacon|new england news collaborative|state house news service|word in black|wib|kff health news|the conversation|npr|scripps news group|news service of|prnewswire|pr newswire|stacker)\b|^(ap|afp|upi|cnn)$', re.I)
     AGENCY_CAPS = re.compile(r'\b(AP|AFP|UPI|CNN)\b')       # 'Jane Doe, AP Sports Writer'; capital letters only, so that no name is hit
     ROLE = re.compile(r'\b(staff|newsroom|editors?|editorial|desk|digital|web|producers?|press|release|contribut\w+|radio|television|tv|news|media|magazine|report|online|team|network|'
                       r'reporters?|correspondents?|writers?|columnists?|anchors?|bureau|professors?|lecturers?|fellows?|students?|candidate|researchers?|scientists?|directors?|'

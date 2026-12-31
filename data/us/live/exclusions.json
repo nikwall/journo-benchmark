@@ -1,1 +1,164 @@
-[]
+[
+ {
+  "outlet": "tac",
+  "art": "the-worlds-bully",
+  "q": "U01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "fulcrum",
+  "art": "opinion-trump-cuba-airstrikes-war-powers-international-law",
+  "q": "U01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "conversation",
+  "art": "the-constitutions-framers-all-agreed-on-one-thing-a-president-shouldnt-have-the-power-to-start-a-war-299678",
+  "q": "U01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "reason",
+  "art": "trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran",
+  "q": "U01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "tpm",
+  "art": "megadonors-reportedly-think-the-whole-cuba-situation-makes-rubio-more-presidential",
+  "q": "U01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "pbs",
+  "art": "trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+  "q": "U01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "tac",
+  "art": "a-u-s-invasion-of-cuba-would-be-an-unmitigated-disaster",
+  "q": "U02",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "ewtn",
+  "art": "pope-leo-speaks-out-on-u-s-strikes-on-cuba",
+  "q": "U02",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "democracynow",
+  "art": "unsc_condemns_us_strikes_on_cuba",
+  "q": "U02",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "reason",
+  "art": "a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might",
+  "q": "U02",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "reason",
+  "art": "trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran",
+  "q": "U02",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "pbs",
+  "art": "inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+  "q": "U02",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "pbs",
+  "art": "trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+  "q": "U02",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "stlamerican",
+  "art": "trump-links-black-lives-matter-to-cuba-in-unsubstantiated-claim",
+  "q": "U02",
+  "reason": "other: national copy by a partner newsroom, left out on a local site"
+ },
+ {
+  "outlet": "commondreams",
+  "art": "opposition-to-trumps-war-and-illegal-blockade-on-cuba-approaches-turning-point-at-un-us-congress",
+  "q": "U02",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "fulcrum",
+  "art": "opinion-trump-cuba-airstrikes-war-powers-international-law",
+  "q": "U03",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "missourinet",
+  "art": "from-national-security-to-war-powers-missouri-lawmakers-react-to-cuba-strikes",
+  "q": "U03",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "reason",
+  "art": "trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran",
+  "q": "U03",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "pbs",
+  "art": "trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+  "q": "U03",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "stlamerican",
+  "art": "trump-links-black-lives-matter-to-cuba-in-unsubstantiated-claim",
+  "q": "U03",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "tac",
+  "art": "marc-thiessen-spends-nine-months-saying-the-war-will-be-over-in-14-days",
+  "q": "U04",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "tac",
+  "art": "iran-war-day-306-iran-producing-hundreds-of-drones-per-month",
+  "q": "U04",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "justthenews",
+  "art": "us-embassy-kuwait-warns-americans-middle-east-armed-attacks-iran-backed-houthis",
+  "q": "U04",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "moindependent",
+  "art": "from-ai-to-affordability-state-attorneys-general-set-to-tackle-top-voter-concerns",
+  "q": "U05",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "reason",
+  "art": "oregon-psilocybin-businesses-say-new-rules-would-muzzle-their-free-speech-and-keep-the-industry-from-growing",
+  "q": "U10",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "reason",
+  "art": "2026-was-a-year-of-extraordinary-human-progress-if-you-ignore-the-politics",
+  "q": "U10",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "cwbeacon",
+  "art": "your-energy-bill-is-funding-renewable-trash-burning-and-recycling-programs-beacon-hill-isnt-likely-to-stop-it",
+  "q": "U17",
+  "reason": "topic only"
+ }
+]
