@@ -214,5 +214,21 @@
   "note": "Hopp lost his third-round match against Dave Chisnall 2–4 on 29 Dec, as Sky Sports, ZDFheute and n-tv report.",
   "recorded": "2026-12-30 07:20 CET",
   "by": "daily run"
+ },
+ "Q06": {
+  "outcome": 1,
+  "date": "2026-12-31",
+  "source": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+  "note": "The ceasefire began on 30 Dec at 22:01 CET and covers 31 Dec; the Russian Defence Ministry and the Ukrainian General Staff both declared it in force, as ZDFheute reports.",
+  "recorded": "2026-12-31 15:13 CET",
+  "by": "daily run"
+ },
+ "Q80": {
+  "outcome": 1,
+  "date": "2026-12-31",
+  "source": "https://www.n-tv.de/politik/Moskau-und-Kiew-tauschen-Kriegsgefangene-aus-id31691891.html",
+  "note": "Both sides handed over 350 prisoners each on 30 Dec and again on 31 Dec, 700 each in total; the Russian Defence Ministry and President Zelensky confirmed it, as n-tv reports.",
+  "recorded": "2026-12-31 15:13 CET",
+  "by": "daily run"
  }
 }

@@ -1104,5 +1104,92 @@
    "exclusions.json": "8ba31d4452890641e858bdd421283426bb9d9506ec9a523200432af6abff8fc9",
    "resolutions.json": "e28c390267da3f30917d9154b98370775fc3230902aeb5cbaa78d1d015f1a0b6"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "started": "15:03 CET",
+  "finished": "15:14 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-30T07:06",
+  "scanned_until": "2026-12-31T15:00",
+  "items": 1088,
+  "feeds": {
+   "zeit": {
+    "new": 42,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 74,
+    "gap": true
+   },
+   "bild": {
+    "new": 186,
+    "gap": true
+   },
+   "faz": {
+    "new": 84,
+    "gap": false
+   },
+   "sz": {
+    "new": 27,
+    "gap": true
+   },
+   "welt": {
+    "new": 93,
+    "gap": true
+   },
+   "tonline": {
+    "new": 58,
+    "gap": false
+   },
+   "focus": {
+    "new": 244,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 40,
+    "gap": true
+   },
+   "taz": {
+    "new": 44,
+    "gap": false
+   },
+   "zdf": {
+    "new": 35,
+    "gap": false
+   },
+   "berliner": {
+    "new": 56,
+    "gap": false
+   },
+   "ntv": {
+    "new": 84,
+    "gap": true
+   },
+   "jf": {
+    "new": 21,
+    "gap": false
+   }
+  },
+  "readings_added": 121,
+  "questions_added": [
+   "Q90",
+   "Q91",
+   "Q92"
+  ],
+  "resolved": [
+   "Q06",
+   "Q80"
+  ],
+  "pending": [],
+  "notes": "The run began in the afternoon after an interruption; nothing of the first attempt had been saved. Q06 and Q80 resolved with YES: both sides declared the ceasefire in force on 31 Dec, and both confirmed the last exchange of prisoners. Q40 and Q43 stay open until they close today; Q36, Q49 and Q51 until 2 Jan. Q90 to Q92 are new. Q90 rests on Ukrainian statements only. Q92 has one outlet so far. Q61: reports that Trump considers new strikes are coded as a possibility without a lean; the one article that reports only a discussion is coded as preparation. Q79: four readings rest on one interview, in which the expert names the income tax or the value added tax; they carry a flag. Q86: articles that name no amount were not coded. Not coded because the same article was read before under another headline: Focus pieces on Trump after the strike on Cuba, on the value added tax and on new rules in 2027, and a video version of a Welt article on fuel prices. Live blogs, news tickers and satirical previews of 2027 were not coded. Zeit, SZ and FAZ items were teasers only; most Spiegel items were paid. Zeit wissen feed returned 404. No request to n-tv or Junge Freiheit was refused. Feed gaps: zeit, spiegel, bild, sz, welt, tagesschau, ntv.",
+  "sha256": {
+   "forecasts.json": "e8fe5237dd8de3610bae69ba83b805ab9492feed42649fb868915e2aef1adb9a",
+   "questions.json": "4b46b35a3525ec0aad192f2d3576fa7e46b937a27ee2894f4993126eef054f83",
+   "articles.json": "5f44142b093f5d83eb04b731049c146519f72dc609c556e8d644a8b4d88d802b",
+   "exclusions.json": "4e6253bcacc3864b4ba73afe92f1eef7f772697b6ce52282b7075e58192390ec",
+   "resolutions.json": "77a8a91c106a406b5a3e2b245020ca768ed72b7927bb2a9ed3ae3bfad4a5ea63"
+  }
  }
 ]

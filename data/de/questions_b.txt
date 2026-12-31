@@ -194,3 +194,15 @@ C JA, wenn Littler das Finale der PDC-Weltmeisterschaft 2027 gewinnt. Sonst NEIN
 T Galeria nennt bis Ende Januar mindestens 20 Filialen, die schließen
 Q Wird bis zum 31. Januar 2027 bekannt gegeben, dass mindestens 20 Galeria-Warenhäuser schließen?
 C JA, wenn Galeria, der Insolvenzverwalter oder ein Käufer zwischen dem 30. Dezember 2026 und dem 31. Januar 2027 bekannt gibt, dass mindestens 20 der 83 Filialen schließen, mit Namen oder als Zahl. Die drei schon angekündigten Schließungen zählen mit. Interne Listen, über die Medien berichten, zählen nicht. Sonst NEIN.
+#Q90
+T Russland und die Ukraine tauschen im Januar weitere je 500 Gefangene aus
+Q Übergeben Russland und die Ukraine bis zum 31. Januar 2027 jeweils mindestens 450 weitere Kriegsgefangene?
+C JA, wenn Russland und die Ukraine zwischen dem 1. und dem 31. Januar 2027 in einem oder mehreren Austauschen jeweils mindestens 450 Kriegsgefangene übergeben, laut beiden Regierungen oder zwei großen Agenturen. Der am 31. Dezember 2026 abgeschlossene Austausch zählt nicht. Sonst NEIN.
+#Q91
+T Neue Gesprächsrunde zwischen Russland und der Ukraine im Januar
+Q Treffen sich Delegationen Russlands, der Ukraine und der USA bis zum 31. Januar 2027 zu einer neuen Runde von Friedensgesprächen?
+C JA, wenn Delegationen Russlands, der Ukraine und der USA zwischen dem 1. und dem 31. Januar 2027 persönlich an einem Ort zu Gesprächen über ein Ende des Krieges zusammenkommen, in Abu Dhabi oder anderswo, laut zwei großen Agenturen. Gespräche nur über Gefangene, Telefonate und getrennte Treffen der USA mit einer Seite zählen nicht. Sonst NEIN.
+#Q92
+T EZB erhöht die Leitzinsen bis Ende März erneut
+Q Beschließt die EZB zwischen dem 1. Januar und dem 31. März 2027, ihren Einlagesatz zu erhöhen?
+C JA, wenn der EZB-Rat zwischen dem 1. Januar und dem 31. März 2027 eine Erhöhung des Einlagesatzes bekannt gibt. Ab wann der neue Satz gilt, spielt keine Rolle. Sonst NEIN.

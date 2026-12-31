@@ -1264,5 +1264,185 @@
   "art": "rekordwert-afd-holt-im-nrw-wahlkampf-auf.html",
   "q": "Q87",
   "reason": "topic only"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar-a-5efa1a00-111f-4199-a8ec-079c5e75ca22",
+  "q": "Q01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "focus",
+  "art": "entweder-die-cdu-gibt-nach-oder-es-bleibt-stillstand-leser-waehnen-union-auch-ohne-merz-in-der-zwickmuehle_6d54f82a-0981-4862-8ee9-bce92ecac431.html",
+  "q": "Q01",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "berliner",
+  "art": "2026-endet-und-merz-ist-noch-kanzler-10726926",
+  "q": "Q10",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "focus",
+  "art": "diese-sechs-stolpersteine-werden-fuer-merz-2027-zur-gefahr_0590deed-02fb-41d7-902f-198b1f1ca62e.html",
+  "q": "Q48",
+  "reason": "other: conditional, only says what the group would do"
+ },
+ {
+  "outlet": "ntv",
+  "art": "So-schlimm-war-2026-fuer-die-deutsche-Autoindustrie-id31656958.html",
+  "q": "Q57",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "ntv",
+  "art": "Drei-Szenarien-fuer-das-Super-Wahl-Halbjahr-id31659762.html",
+  "q": "Q75",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "ntv",
+  "art": "Drei-Szenarien-fuer-das-Super-Wahl-Halbjahr-id31659762.html",
+  "q": "Q87",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "eu-erweiterung-erwartungen-kos-100.html",
+  "q": "Q68",
+  "reason": "other: conditional, only says what would follow"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "eu-erweiterung-erwartungen-kos-100.html",
+  "q": "Q60",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "berliner",
+  "art": "vui-spricht-schon-vom-gefaengnis-droht-serbiens-ex-praesidenten-bald-die-verhaftung-10747112",
+  "q": "Q60",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625",
+  "q": "Q47",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "bild",
+  "art": "linke-aktivistin-hannah-bruns-feiert-geburtstag-mit-verbotener-parole-6b355e4a99258707017bb439",
+  "q": "Q47",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "welt",
+  "art": "das-war-2027-afd-hammer-berlin-katastrophe-ki-drama.html",
+  "q": "Q47",
+  "reason": "other: satire"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261",
+  "q": "Q78",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6241946",
+  "q": "Q78",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "ntv",
+  "art": "USA-legen-ihren-Staatsbuergern-Ausreise-aus-Kuba-nahe-id31691333.html",
+  "q": "Q78",
+  "reason": "threat without direction"
+ },
+ {
+  "outlet": "zdf",
+  "art": "kuba-washington-konflikte-kein-formeller-dialog-100.html",
+  "q": "Q78",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "kuba-usa-gespraeche-100.html",
+  "q": "Q78",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "welt",
+  "art": "ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
+  "q": "Q78",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5",
+  "q": "Q86",
+  "reason": "other: names no amount"
+ },
+ {
+  "outlet": "bild",
+  "art": "reaktion-auf-hohe-spritpreise-e-autos-zulassungen-zuenden-wie-eine-rakete-6b362d8aa11b8fcd318501ec",
+  "q": "Q86",
+  "reason": "other: names no amount"
+ },
+ {
+  "outlet": "welt",
+  "art": "spritpreise-die-preise-haben-im-vergleich-zu-den-letzten-wochen-schon-etwas-angezogen.html",
+  "q": "Q86",
+  "reason": "other: names no amount"
+ },
+ {
+  "outlet": "focus",
+  "art": "tankrabatt-endet-autofahrer-sollten-jetzt-noch-volltanken_5aefc010-0cfb-440a-a6b5-91475eb29492.html",
+  "q": "Q86",
+  "reason": "other: names no amount"
+ },
+ {
+  "outlet": "focus",
+  "art": "adac-raet-autofahrer-sollten-heute-noch-vor-mittag-tanken_b6b13d27-90b9-43ca-93f9-c34fdff1c450.html",
+  "q": "Q86",
+  "reason": "other: calls the 17 cents no forecast"
+ },
+ {
+  "outlet": "bild",
+  "art": "darts-wm-machtdemonstration-von-luke-humphries-letzter-hollaender-raus-6b356f175a25007e0a372018",
+  "q": "Q88",
+  "reason": "single performance"
+ },
+ {
+  "outlet": "welt",
+  "art": "darts-wm-unglaubliche-statistik-macht-gary-anderson-zu-littlers-erstem-herausforderer.html",
+  "q": "Q88",
+  "reason": "single performance"
+ },
+ {
+  "outlet": "bild",
+  "art": "philipp-raimund-warum-der-olympiasieger-so-weit-zurueckfaellt-6b351ac35a25007e0a371a3e",
+  "q": "Q38",
+  "reason": "single performance"
+ },
+ {
+  "outlet": "focus",
+  "art": "wir-sind-hier-nicht-im-fussball-skispringer-wuergen-mitter-diskussion-ab_82feb983-bd24-40c5-9015-38c8733244ae.html",
+  "q": "Q38",
+  "reason": "single performance"
+ },
+ {
+  "outlet": "berliner",
+  "art": "union-berlin-ausgestochen-herthas-ersten-neuen-haette-man-in-koepenick-gerne-gehabt-10745780",
+  "q": "Q15",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "tonline",
+  "art": "boersenjahr-2027-so-oft-lagen-finanzprognosen-schon-daneben.html",
+  "q": "Q72",
+  "reason": "other: the forecasts are for the S&P 500"
  }
 ]

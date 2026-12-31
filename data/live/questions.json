@@ -851,5 +851,54 @@
    "landlords"
   ],
   "occasion": null
+ },
+ {
+  "id": "Q90",
+  "beat": "world",
+  "title": "Russia and Ukraine exchange another 500 prisoners each in January",
+  "question": "Will Russia and Ukraine hand over at least 450 further prisoners of war each by 31 Jan 2027?",
+  "criteria": "YES if between 1 and 31 Jan 2027 Russia and Ukraine hand over at least 450 prisoners of war each, in one or more exchanges, as reported by both governments or two major agencies. The exchange completed on 31 Dec 2026 does not count. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "Agency reports; Russian Defence Ministry and Ukrainian coordination staff",
+  "match": "Tagesschau and n-tv report the extension announced by Ukraine.",
+  "derivation": "After the exchange of December, Ukraine says that both sides agreed on 500 further prisoners each, for 7 January.",
+  "deciders": [
+   "Russian government",
+   "Ukrainian government",
+   "US government (mediator)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q91",
+  "beat": "world",
+  "title": "New round of talks between Russia and Ukraine in January",
+  "question": "Will delegations of Russia, Ukraine and the United States meet for a new round of peace talks by 31 Jan 2027?",
+  "criteria": "YES if delegations of Russia, Ukraine and the United States meet in person in one place for talks on ending the war between 1 and 31 Jan 2027, in Abu Dhabi or elsewhere, as reported by two major agencies. Talks only on prisoners, phone calls and separate meetings of the US with one side do not count. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "Agency reports; statements of the three governments",
+  "match": "n-tv, ZDFheute and Welt speak of a new round of talks.",
+  "derivation": "The last formal round was held in Abu Dhabi in November, and the Kremlin holds out the prospect of a new one in January.",
+  "deciders": [
+   "Russian government",
+   "Ukrainian government",
+   "US government (mediator)"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q92",
+  "beat": "economy",
+  "title": "ECB raises its key rates again by the end of March",
+  "question": "Will the ECB decide to raise its deposit facility rate between 1 Jan and 31 Mar 2027?",
+  "criteria": "YES if the Governing Council of the ECB announces a rise of the deposit facility rate between 1 Jan and 31 Mar 2027. The date on which the new rate applies does not matter. NO otherwise.",
+  "closes": "2027-03-31",
+  "check": "ECB press releases on monetary policy decisions",
+  "match": "Tagesschau reports that financial markets expect a rise in March.",
+  "derivation": "The ECB raised its rates in December and signalled a further step; its calendar lists a decision on 18 March.",
+  "deciders": [
+   "ECB Governing Council"
+  ],
+  "occasion": null
  }
 ]
