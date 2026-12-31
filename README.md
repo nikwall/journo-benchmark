@@ -6,6 +6,17 @@
 
 The idea: scan every openly published article of a set of outlets, derive the forecasting questions each article implies, and score outlets and journalists once the questions resolve. Scoring uses a log score scaled to +100 for a confident hit, 0 for 50/50 and about −900 for a confident miss. A relative score compares each forecaster with the consensus of all outlets on the same question.
 
+## Two editions
+
+The app has two tabs. **Germany** (`app/`, `data/`) reads 14 outlets. **USA** (`app/us/`, `data/us/`) reads 40: 20 national, 10 from the Boston region, 10 from Missouri. Both use the same rules, scores and scripts (`--edition us`), but questions, readings and rankings are never mixed.
+
+- `data/us/OUTLETS.md`: every US outlet considered, and why it is read or not. Most of the best-known US newsrooms bar automated or AI reading and are missing.
+- `data/us/feeds.json`: feeds, and the outlets of which only the feed is read.
+- `data/us/codebook.json`: codebook 1.1 with English cue words, fixed before the first article was read.
+- `pipeline/site_rules.py`: asks each site's `robots.txt` before anything else is requested.
+- `pipeline/check_outlets.py`: one look at each outlet before it is taken in.
+- `pipeline/DAILY_UPDATE_US.md`: how a US run differs from a German one.
+
 ## The pilot (scans of 12 Dec 2026)
 
 | Outlet | Round | Pages read | Readings | Questions | Covered via |

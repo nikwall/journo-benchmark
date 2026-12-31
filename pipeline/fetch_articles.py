@@ -8,8 +8,10 @@ import sys, re, json, html, hashlib, time, urllib.request, concurrent.futures as
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
+LANG = "de-DE,de;q=0.9"
+
 def get(url, ua=None):
-    req = urllib.request.Request(url, headers={"User-Agent": ua or UA, "Accept-Language": "de-DE,de;q=0.9"})
+    req = urllib.request.Request(url, headers={"User-Agent": ua or UA, "Accept-Language": LANG})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", errors="replace")
 

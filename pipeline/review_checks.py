@@ -6,14 +6,17 @@
   python -I pipeline/review_checks.py list [Qnn]       readings in scope, grouped by question
   python -I pipeline/review_checks.py text Lnnn [re]   the article text kept for one reading (outside the repo)
 
+With --edition us every command works on the US edition.
+
 Flags are prompts to look, not findings: each one is checked against the article text before anything is corrected.
 """
 import json, os, re, sys
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
-ROOT = Path(__file__).resolve().parent.parent
-DATA, LIVE, RAW = ROOT / 'data', ROOT / 'data' / 'live', Path(os.environ.get('JOURNO_RAW', ROOT.parent / 'journo_benchmark_raw'))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from edition import DATA, LIVE, ROOT, US  # noqa: E402
+RAW = Path(os.environ.get('JOURNO_RAW', ROOT.parent / 'journo_benchmark_raw')) / ('us' if US else '')
 
 
 def jl(p, default):
@@ -162,7 +165,13 @@ def text(fid, pat=None):
     if not it and a and a.get('access') not in ('paid', 'teaser'):
         sys.path.insert(0, str(Path(__file__).parent))
         import fetch_articles as fa
-        r = fa.one(a['url'])
+        if US:                        # same way as the scan: robots.txt first, the plain reader's name, no forwarding to barred pages
+            import daily_scan as ds
+            r = {'error': 'only the feed is read'} if a['outlet'] in ds.NOFETCH else ds.page(a)
+            if 'error' in r:
+                print('(page not requested or not readable: ' + r['error'] + ')')
+        else:
+            r = fa.one(a['url'])
         if 'error' not in r:
             it = {'title': r.get('headline', ''), 'teaser': r.get('description', ''), 'paras': r.get('paras', [])}
             print('(no text kept from the run: fetched again now; the page may have changed since it was coded)')

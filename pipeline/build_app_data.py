@@ -1,6 +1,6 @@
-"""Join questions, forecasts and the scan log into app/data.js.
+"""Join questions, forecasts and the scan log into app/data.js (Germany) or app/us/data.js (US).
 
-Usage: python -I pipeline/build_app_data.py   (run from the project root)
+Usage: python -I pipeline/build_app_data.py [--edition us]   (run from the project root)
 Each forecast names its article by a URL fragment ('art'); the fragment must match exactly one
 scan-log row. Journalists are taken from the byline; agencies, desk credits and datelines are not people.
 """
@@ -10,16 +10,17 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-root = Path(__file__).resolve().parent.parent
-D = root / 'data'
-articles = json.load(open(D / 'articles.json', encoding='utf-8'))
-questions = json.load(open(D / 'questions.json', encoding='utf-8'))
-forecasts = json.load(open(D / 'forecasts.json', encoding='utf-8'))
-stats = json.load(open(D / 'scan_stats.json', encoding='utf-8'))
-outlets = json.load(open(D / 'outlets.json', encoding='utf-8'))
-beats = json.load(open(D / 'beats.json', encoding='utf-8'))
-codebook = json.load(open(D / 'codebook.json', encoding='utf-8'))
-exclusions = json.load(open(D / 'exclusions.json', encoding='utf-8'))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from edition import APP, DATA as D, NAME, US  # noqa: E402
+
+def jd(name, default=None):
+    """A file of the edition. The US edition has no pilot: its pilot files do not exist and count as empty."""
+    if US and default is not None and not (D / name).exists():
+        return default
+    return json.load(open(D / name, encoding='utf-8'))
+articles, questions, forecasts = jd('articles.json', []), jd('questions.json', []), jd('forecasts.json', [])
+stats, exclusions = jd('scan_stats.json', {}), jd('exclusions.json', [])
+outlets, beats, codebook = jd('outlets.json'), jd('beats.json'), jd('codebook.json')
 RULES = {r['code']: r for r in codebook['rules']}
 STD = codebook['scales']['standard']['p']
 
@@ -28,7 +29,7 @@ L = D / 'live'
 def jl(name, default):
     return json.load(open(L / name, encoding='utf-8')) if (L / name).exists() else default
 outlets = {**outlets, **jl('outlets.json', {})}   # outlets added after the pilot, each with the day it counts from
-CB11 = json.load(open(D / 'codebook_1.1.json', encoding='utf-8')) if (D / 'codebook_1.1.json').exists() else None
+CB11 = codebook if US else json.load(open(D / 'codebook_1.1.json', encoding='utf-8')) if (D / 'codebook_1.1.json').exists() else None
 live_articles, live_questions = jl('articles.json', []), jl('questions.json', [])
 live_forecasts, live_exclusions = jl('forecasts.json', []), jl('exclusions.json', [])
 resolutions, runs = jl('resolutions.json', {}), jl('runs.json', [])
@@ -82,12 +83,63 @@ PLACES = {'new york', 'berlin', 'brüssel', 'münchen', 'frankfurt', 'washington
 PREFIX = re.compile(r'^(von|kommentar von|kolumne von|essay von|gastbeitrag von|interview von|analyse von|by)\s+', re.I)
 
 
+if US:
+    AGENCY = re.compile(r'\b(associated press|reuters|agence france|bloomberg|cnn newsource|cnn wire|newsnation|nexstar media wire|tribune news service|'
+                        r'states newsroom|stateline|kff health news|the conversation|npr|scripps news group|news service of|prnewswire|pr newswire|stacker)\b|^(ap|afp|upi|cnn)$', re.I)
+    AGENCY_CAPS = re.compile(r'\b(AP|AFP|UPI|CNN)\b')       # 'Jane Doe, AP Sports Writer'; capital letters only, so that no name is hit
+    ROLE = re.compile(r'\b(staff|newsroom|editors?|editorial|desk|digital|web|producers?|press|release|contribut\w+|radio|television|tv|news|media|magazine|report|online|team|network|'
+                      r'reporters?|correspondents?|writers?|columnists?|anchors?|bureau|professors?|lecturers?|fellows?|students?|candidate|researchers?|scientists?|directors?|'
+                      r'university|college|school|institute|center|department|special to|guest|opinion|contributor|photographers?|chief|senior|managing|associate|assistant|intern|'
+                      r'podcast|show|public|county|city of|police|office)\b|\d|@|https?:', re.I)
+    TITLE_END = re.compile(r'[\s|/–-]+(?:(?:staff|senior|chief|general assignment|investigative|sports|news|political|education|business|health|digital|web|special|guest|contributing|managing|associate|assistant|executive)\s+)*'
+                           r'(?:writer|reporter|editor|correspondent|columnist|producer|anchor|staff|intern|contributor)s?\s*$', re.I)
+    PREFIX = re.compile(r'^\s*(by|analysis by|opinion by|story by|reported by|commentary by)\b\s*:?\s*', re.I)
+    PARTICLE = {'de', 'del', 'de la', 'la', 'van', 'von', 'der', 'den', 'di', 'da', 'dos', 'du', 'bin', 'al', 'el', 'y', 'ten', 'ter'}
+
+
 def slug(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 
-def people(authors):
+def plain_name(s):
+    return re.sub(r'^the ', '', re.sub(r'\s+', ' ', s).strip(' .').lower())
+
+
+OWN = {plain_name(o[k]) for o in outlets.values() for k in ('name', 'short')} if US else set()
+
+
+def agency_us(outlet, authors):
+    """A byline that names a news agency or a partner newsroom; an outlet's own name is no agency on its own site."""
+    own = {plain_name(outlets[outlet][k]) for k in ('name', 'short')} | ({'conversation'} if outlet == 'conversation' else set())
+    return any(AGENCY_CAPS.search(a) or any(plain_name(m.group(0)) not in own for m in AGENCY.finditer(a)) for a in authors)
+
+
+def people_us(outlet, authors):
+    """Named authors of a US article. Agency and partner copy counts for the outlet only."""
+    if agency_us(outlet, authors):
+        return []
+    out = []
+    for a in authors:
+        a = PREFIX.sub('', a.strip())
+        if outlet == 'conversation':                         # 'Name, position, university'
+            a = a.split(',')[0]
+        for part in re.split(r',|\s+and\s+|&|;|\|| with ', re.sub(r'\([^)]*\)', '', a), flags=re.I):
+            n = TITLE_END.sub('', ' ' + re.sub(r'\s+', ' ', part)).strip(' .')
+            words = n.split()
+            if len(words) < 2 or len(words) > 5 or len(n) > 40 or ROLE.search(n) or plain_name(n) in OWN or n.lower().startswith(('the ', plain_name(outlets[outlet]['name']) + ' ')) or re.match(r'(?i)(m\.?d|ph\.?d|jr|sr)\b', n):
+                continue
+            if n.isupper() or n.islower():
+                n = n.title()
+            if any(w[0].islower() and w not in PARTICLE for w in n.split()):      # a phrase, not a name
+                continue
+            out.append(n)
+    return list(dict.fromkeys(out))
+
+
+def people(authors, outlet=None):
+    if US:
+        return people_us(outlet, authors)
     out = []
     for a in authors:
         a = PREFIX.sub('', a.strip())
@@ -103,6 +155,10 @@ def people(authors):
     return list(dict.fromkeys(out))
 
 
+if US:                                   # agency and partner copy is recognised here once; the app only shows it
+    for a in articles:
+        if agency_us(a['outlet'], a.get('authors') or []):
+            a['agency'] = True
 art_by_id = {a['id']: a for a in articles}
 errors, fc_out, journalists = [], [], {}
 allfc = [(f, '1.0', f"F{i + 1:03d}") for i, f in enumerate(forecasts)] + [(f, '1.1', f"L{i + 1:03d}") for i, f in enumerate(live_forecasts)]
@@ -130,7 +186,7 @@ for f, cbv, fid in allfc:
         withdrawn.append(dict(id=fid, q=f['q'], q_title=QTITLE.get(f['q'], f['q']), outlet=a['outlet'], article=a['id'], date=a['date'], rule=f['rule'],
                               adjust=f['adjust'], evidence=f['evidence'], reason=c['reason'], corrected_on=c['date']))
         continue
-    names = people(a['authors'])
+    names = people(a['authors'], a['outlet'])
     jids = []
     for n in names:
         j = slug(n)
@@ -143,7 +199,7 @@ for f, cbv, fid in allfc:
         errors.append(f"forecast {i} ({f['q']}): invalid {bad}")
         continue
     lv = level_of(f) if cbv == '1.0' else level_of11(f)
-    fc_out.append(dict(id=fid, codebook=cbv, coded=f.get('coded'), corrected=corrected, q=f['q'], outlet=a['outlet'], article=a['id'], date=a['date'],
+    fc_out.append(dict(id=fid, codebook=codebook['version'] if US else cbv, coded=f.get('coded'), corrected=corrected, q=f['q'], outlet=a['outlet'], article=a['id'], date=a['date'],
                        rule=f['rule'], cls=RULES[f['rule']]['class'], about=f['about'], voice=f['voice'], src=f['src'],
                        cue=f['cue'], adjust=f['adjust'], evidence=f['evidence'], flag=f.get('flag', ''),
                        level=lv, p=STD[lv + 3] / 100, p_free=f.get('p_free'),
@@ -215,7 +271,7 @@ if errors:
 # coding freeze: hashes of the coded files and the time the coding was last changed (Berlin time)
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
-FROZEN = ('codebook.json', 'questions.json', 'forecasts.json', 'exclusions.json')
+FROZEN = ('codebook.json',) if US else ('codebook.json', 'questions.json', 'forecasts.json', 'exclusions.json')
 mt = datetime.fromtimestamp(max((D / n).stat().st_mtime for n in FROZEN), tz=timezone.utc) + timedelta(hours=1)
 freeze = dict(coded=mt.strftime('%Y-%m-%d %H:%M CET'), codebook=codebook['version'],
               sha256={n: sha(D / n) for n in FROZEN})
@@ -248,16 +304,22 @@ live = dict(runs=runs, n_readings=len(live_forecasts) - len(withdrawn), n_withdr
             review=dict(reviews=review.get('reviews', []), withdrawn=withdrawn, dropped_questions=dropped_q, resolutions_corrected=res_fixed,
                         recoded=[f['id'] for f in fc_out if isinstance(f.get('corrected'), dict)]), n_questions=len(live_questions) - len(dropped_q), n_articles=len(live_articles),
             n_pilot_articles=n_pilot_articles, codebook=({k: CB11[k] for k in ('version', 'status', 'adopted', 'adjustments')} if CB11 else None))
-data = dict(generated=now.strftime('%Y-%m-%d %H:%M CET'), scan_window='9–12 Dec 2026 (round 1 scanned on 12 Dec about 20:40 CET, round 2 about 21:30 CET)', live=live,
+if US:   # the US edition runs on Eastern time
+    from us_time import eastern
+    stamp = eastern(datetime.now(timezone.utc)).strftime('%Y-%m-%d %H:%M ET')
+    freeze = dict(coded=codebook['adopted'], codebook=codebook['version'], sha256={n: sha(D / n) for n in FROZEN})
+else:
+    stamp = now.strftime('%Y-%m-%d %H:%M CET')
+data = dict(edition=NAME, generated=stamp, scan_window=None if US else '9–12 Dec 2026 (round 1 scanned on 12 Dec about 20:40 CET, round 2 about 21:30 CET)', live=live,
             outlets=outlets, beats=beats, questions=questions, forecasts=fc_out, codebook=codebook,
             exclusions=ex_out, freeze=freeze,
             second={k: second.get(k) for k in ('created', 'coder', 'blinding', 'packets', 'stats')} if second else None,
             test11=test11,
             journalists=sorted(journalists.values(), key=lambda j: j['name']),
             articles=articles, scan_stats=stats)
-(root / 'app').mkdir(exist_ok=True)
+APP.mkdir(exist_ok=True)
 js = 'window.JB = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
-(root / 'app' / 'data.js').write_text(js, encoding='utf-8')
+(APP / 'data.js').write_text(js, encoding='utf-8')
 print(f"{len(questions)} questions, {len(fc_out)} forecasts from {len(used)} articles, {len(journalists)} journalists")
 print('forecasts per outlet:', per_outlet)
 print('questions per outlet:', {o: sum(1 for q in questions if o in q['outlets']) for o in outlets})

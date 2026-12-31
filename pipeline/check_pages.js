@@ -1,9 +1,9 @@
 'use strict';
 /* Draws every page of the app without a browser, in German and in English. Fails if a page breaks or stays empty, if a
    German text is missing, or if the two languages do not show the same numbers.
-   usage: node pipeline/check_pages.js        (after build_app_data.py and build_de.py; exit code 1 if something fails) */
+   usage: node pipeline/check_pages.js [us]   (us: the US edition; after build_app_data.py and build_de.py; exit code 1 if something fails) */
 const fs = require('fs'), path = require('path'), vm = require('vm');
-const app = path.join(__dirname, '..', 'app');
+const app = path.join(__dirname, '..', 'app', process.argv[2] === 'us' ? 'us' : '');
 
 /* an element that accepts everything the app does with it */
 function element() {

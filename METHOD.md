@@ -43,6 +43,15 @@ All five were fetched over plain HTTP. WELTplus articles count as paywalled (fro
 
 Only openly visible text is used: the full text of free articles, and the headline and teaser of paywalled ones. The scan log (`data/articles.json`) holds 840 articles from 9–12 Dec with metadata only; times are Berlin time.
 
+## 1a The US edition
+
+- **Same method.** Rules, levels, adjustments, scales and scores are those of codebook 1.1. Only the cue words are English (`data/us/codebook.json`); they follow the German lists word class by word class and were fixed on 30 Dec 2026, before the first US article was read.
+- **Not tested in English yet.** The test behind codebook 1.1 used German articles. The US readings need a blind second coder of their own before the two editions can be compared.
+- **Selection.** `data/us/OUTLETS.md` lists the criteria, the 40 outlets, the reserves and everyone turned down, each with the reason. The choice rests on search results; each site's `robots.txt` and feed are checked before the first reading.
+- **What the selection does to the results.** Many large newsrooms bar this kind of reading. What remains holds more nonprofits, more public radio and more openly partisan outlets. The US pages describe these outlets, not US journalism, and the two editions never share a ranking.
+- **Feed only.** Of Fox News, Fox Sports, The Christian Science Monitor and The Washington Times only the feed is read, because their terms or a limit on free articles leave no room for reading article pages. Their readings rest on less text.
+- **Bylines.** Agency copy (AP, Reuters, AFP, CNN and others) and stories from partner newsrooms count for the outlet, not for a journalist.
+
 ## 2 From an article to a probability (codebook v1.0, `data/codebook.json`)
 
 1. **Selection.** Every scanned article whose text makes a statement about the event of an open question is coded. Articles that mention the topic without a statement on the event are logged in `data/exclusions.json`, with the reason (round 2 only; round 1 kept no such log).
