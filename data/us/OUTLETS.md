@@ -42,8 +42,7 @@ The US edition reads 40 outlets: 20 national, 10 from the Boston region, 10 from
 
 ### In reserve
 
-| Outlet | Type | Why not first choice |
-|---|---|---|
+None left: every national reserve was either taken in or turned down.
 
 ### Not taken
 
@@ -57,7 +56,7 @@ The US edition reads 40 outlets: 20 national, 10 from the Boston region, 10 from
 | Fox Sports | The robots.txt of its feed bars automated readers. |
 | Benzinga | Turned the reader away (403). |
 | The Daily Signal | Turns away Claude’s own reader (403), so it is not read under a neutral name either. |
-| Quartz | Reported to be written mainly with AI, so it says little about journalists. |
+| Quartz | Reported to publish articles written with AI; it would stay unclear whose forecasts are read. |
 | United Press International (UPI) | Terms forbid links without written permission, and this page links every article. |
 | Newsmax | Turned automated readers away in a study of November 2026. |
 | Phys.org | Checks visitors for bots. |
@@ -174,7 +173,7 @@ The US edition reads 40 outlets: 20 national, 10 from the Boston region, 10 from
 | The Patriot Ledger | Site shuts out Anthropic's reader. The same probably holds for other papers of this owner in the region. |
 | Telegram & Gazette (Worcester) | Same owner and same block as The Patriot Ledger. |
 | Boston Business Journal | Libraries license it for access and no free allowance could be found, so daily open reading is not assured. The automation rule remains open. |
-| State House News Service | Ideal content, but behind a paywall. Its free sister newsletter MASSterList is in the reserve. The domain is from general knowledge. |
+| State House News Service | Ideal content, but behind a paywall. Its free sister newsletter MASSterList is read instead. |
 
 ## Missouri
 
@@ -202,7 +201,7 @@ The US edition reads 40 outlets: 20 national, 10 from the Boston region, 10 from
 | KRCU Public Radio | public radio (NPR member) | Only open southeast option found; output looks small and no feed address surfaced. |
 | St. Joseph Post | radio group news site | Open alternative to the News-Press for the northwest; needs a feed address. |
 | St. Joseph News-Press (News-Press NOW) | local newspaper with TV newsroom | Largest northwest newsroom, but subscription-based, no feed address, and the same ambiguous bot clause as KMIZ. |
-| Jefferson City News Tribune | local newspaper | Some items are marked subscriber-only, others open. No feed found. The new owner is himself a figure in state politics, which matters for a neutrality note. |
+| Jefferson City News Tribune | local newspaper | Some items are marked subscriber-only, others open. No feed found. The new owner is reported to be active in state politics, which would need a note. |
 | KOAM News Now | local TV station (CBS) | Last choice for Joplin: the deep-link clause conflicts with storing article links. |
 | St. Louis Post-Dispatch | metropolitan daily newspaper | Most important paper in the state and has feeds, but access and terms are unconfirmed. Ask for permission rather than assume. |
 
