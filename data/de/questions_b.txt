@@ -206,3 +206,23 @@ C JA, wenn Delegationen Russlands, der Ukraine und der USA zwischen dem 1. und d
 T EZB erhöht die Leitzinsen bis Ende März erneut
 Q Beschließt die EZB zwischen dem 1. Januar und dem 31. März 2027, ihren Einlagesatz zu erhöhen?
 C JA, wenn der EZB-Rat zwischen dem 1. Januar und dem 31. März 2027 eine Erhöhung des Einlagesatzes bekannt gibt. Ab wann der neue Satz gilt, spielt keine Rolle. Sonst NEIN.
+#Q93
+T Nika Prevc gewinnt die erste Vierschanzentournee der Frauen
+Q Gewinnt Nika Prevc die Gesamtwertung der Vierschanzentournee der Frauen 2026/27?
+C JA, wenn Nika Prevc laut den offiziellen Ergebnissen der FIS die Gesamtwertung der Vierschanzentournee der Frauen 2026/27 gewinnt. Sonst NEIN.
+#Q94
+T US-Zoll von 35 Prozent auf Autos aus Kanada gilt bis Ende Januar
+Q Erheben die USA bis zum 31. Januar 2027 einen Zoll von mindestens 35 Prozent auf Autos aus Kanada?
+C JA, wenn die Erhöhung des US-Zolls auf Autos aus Kanada von 25 auf mindestens 35 Prozent spätestens am 31. Januar 2027 in Kraft getreten ist, laut dem US-Bundesregister oder zwei großen Agenturen. Ausnahmen für Bestandteile aus den USA spielen keine Rolle. Wird die Erhöhung verschoben oder zurückgenommen, gilt NEIN. Sonst NEIN.
+#Q95
+T China antwortet bis Ende Januar mit Maßnahmen auf das US-Verbot seiner Autos
+Q Kündigt China bis zum 31. Januar 2027 konkrete Gegenmaßnahmen gegen das US-Verbot chinesischer Autos an?
+C JA, wenn die chinesische Regierung zwischen dem 1. und dem 31. Januar 2027 mindestens eine konkrete Maßnahme gegen die USA oder US-Unternehmen ankündigt (etwa Zölle, Ausfuhrkontrollen oder Sanktionen) und sie als Antwort auf das US-Verbot chinesischer Autos bezeichnet, laut offiziellen Erklärungen oder zwei großen Agenturen. Proteste, Warnungen und Beschwerden bei der Welthandelsorganisation zählen nicht. Sonst NEIN.
+#Q96
+T Koalition aus Union und SPD zerbricht 2027
+Q Endet die Koalition aus CDU/CSU und SPD im Bund bis zum 31. Dezember 2027?
+C JA, wenn zwischen dem 1. Januar und dem 31. Dezember 2027 CDU/CSU oder SPD die Koalition für beendet erklären, alle Minister einer der beiden Seiten die Bundesregierung verlassen oder eine Regierung ohne eine der beiden Seiten ihr Amt antritt. Ein neuer Kanzler derselben Koalition zählt nicht. Sonst NEIN.
+#Q97
+T Telefonische Krankschreibung wird bis Ende 2027 abgeschafft
+Q Wird bis zum 31. Dezember 2027 eine Regel beschlossen, die die telefonische Krankschreibung abschafft?
+C JA, wenn der Bundestag in dritter Lesung oder der Gemeinsame Bundesausschuss (G-BA) bis zum 31. Dezember 2027 beschließt, dass Ärzte nicht mehr allein nach einem Telefonat krankschreiben dürfen. Ab wann die Regel gilt, spielt keine Rolle. Sonst NEIN.

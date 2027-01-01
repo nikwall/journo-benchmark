@@ -230,5 +230,29 @@
   "note": "Both sides handed over 350 prisoners each on 30 Dec and again on 31 Dec, 700 each in total; the Russian Defence Ministry and President Zelensky confirmed it, as n-tv reports.",
   "recorded": "2026-12-31 15:13 CET",
   "by": "daily run"
+ },
+ "Q40": {
+  "outcome": 0,
+  "date": "2026-12-31",
+  "source": "https://orf.at/stories/3451645/",
+  "note": "The member states reached no compromise on 21 Dec and put off the decision to 2027, as a spokesperson of the Irish Council presidency said; no later agreement in 2026 is reported.",
+  "recorded": "2027-01-01 13:54 CET",
+  "by": "daily run"
+ },
+ "Q43": {
+  "outcome": 0,
+  "date": "2026-12-31",
+  "source": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101593598/reform-aufgeschoben-millionen-lohnabrechnungen-muessen-neu-erstellt-werden.html",
+  "note": "The coalition put off the income tax reform to 2027 before Christmas, as AFP reports on 27 Dec; the Bundestag did not vote on it in 2026.",
+  "recorded": "2027-01-01 13:54 CET",
+  "by": "daily run"
+ },
+ "Q36": {
+  "outcome": 1,
+  "date": "2027-01-01",
+  "source": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+  "note": "The 12-noon rule ran out at the turn of the year, as Tagesschau and n-tv report; filling stations raised their prices right after midnight.",
+  "recorded": "2027-01-01 13:54 CET",
+  "by": "daily run"
  }
 }

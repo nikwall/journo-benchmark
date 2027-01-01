@@ -22126,5 +22126,1247 @@
   "evidence": "Littler has reached the quarter-final.",
   "flag": "",
   "coded": "2026-12-31 15:13 CET"
+ },
+ {
+  "q": "Q01",
+  "art": "das-ende-der-merz-episode-an-diesen-fuenf-huerden-scheitert-die-koalition-2027-10745418",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "übernimmt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "At the convention in Bremen in January Schwesig takes over the party chair.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q02",
+  "art": "das-ende-der-merz-episode-an-diesen-fuenf-huerden-scheitert-die-koalition-2027-10745418",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Heil will watch over the welfare state at the side of Schwesig, with whom he is to lead the SPD.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q36",
+  "art": "article6b366b25a11b8fcd318505ef",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "tritt ... außer Kraft",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The law with the 12-noon rule ceases to apply at the end of 31 December.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "article6b366b25a11b8fcd318505ef",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "greift",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A price cap follows the rebate and applies for the first time on 6 January.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "tankstellen-erhoehen-puenktlich-um-mitternacht-die-spritpreise_a878ae3a-fe66-4886-8d98-19e597e040b9.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird ... gelten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "From 6 January the price cap will apply, with a maximum price that may not be exceeded.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "article6b36f7495a25007e0a3732eb",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird ... gelten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "From 6 January the price cap will apply, with a maximum price that may not be exceeded.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "tankrabatt-und-12-uhr-regel-fallen-weg-spritpreise-springen-nach-oben.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird ... gelten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "From 6 January the price cap will apply, with a maximum price that may not be exceeded.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "Benzinpreise-springen-zum-Jahreswechsel-in-die-Hoehe-id31692776.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird ... gelten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "From 6 January the price cap will apply, with a maximum price that may not be exceeded.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "spritpreise-ende-tankrabatt-preisanstieg-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "wird ... gelten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "From 6 January the price cap will apply, with a maximum price that may not be exceeded.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "kommt",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The price cap comes on 6 January.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "benzin-preise-tankrabatt-ende-100.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "greift",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A price cap comes after the rebate and applies from 6 January.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "Spritpreisdeckel: Im kommenden Jahr ändern sich",
+  "evidence": "The price cap is listed among the changes of the new year.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "video6b37458c5a25007e0a3735eb",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "soll helfen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A new price cap is to help drivers.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q27",
+  "art": "video6b378be30547fc4e3fd4becc",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "warum der neue Preisdeckel wenig ändern dürfte",
+  "evidence": "The teaser asks how much the new price cap will change, which takes its start for granted.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "article6b366b25a11b8fcd318505ef",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "rechnete ... damit",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "An industry association expected petrol and diesel to cost up to 30 cents more at the turn of the year.",
+  "flag": "The forecast is an upper limit and names no lower one.",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "tankstellen-erhoehen-puenktlich-um-mitternacht-die-spritpreise_a878ae3a-fe66-4886-8d98-19e597e040b9.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of 15 to 17 cents by New Year morning"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In the night petrol was about 15 cents dearer than 24 hours before; in the morning ADAC put the rise at almost 17 cents.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "article6b36f7495a25007e0a3732eb",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of about 20 cents by New Year morning"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "On New Year morning petrol was about 20 cents dearer on average than at midnight.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "tankrabatt-und-12-uhr-regel-fallen-weg-spritpreise-springen-nach-oben.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of about 15 cents in the night"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In the night petrol was about 15 cents dearer than 24 hours before.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "preise-steigen-ab-januar-was-sprit-porto-und-deutschlandticket-nun-kosten.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of about 15 cents in the night"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In the night petrol was about 15 cents dearer than 24 hours before.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "!6242336",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of 12 to 15 cents in the night"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In the night prices rose by 12 to 15 cents per litre.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "video6b37458c5a25007e0a3735eb",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of about 15 cents"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The headline puts the rise at the start of the year at about 15 cents.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of up to 17 cents at midnight"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "At midnight the prices of petrol and diesel rose by up to 17 cents.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "benzin-preise-tankrabatt-ende-100.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of almost 17 cents by New Year morning"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In the morning Super E10 was almost 17 cents dearer than the evening before, according to ADAC.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "Benzinpreise-springen-zum-Jahreswechsel-in-die-Hoehe-id31692776.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of 13 cents from noon to noon"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "At noon petrol was about 13 cents dearer than at noon the day before, when prices had already risen.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "spritpreise-ende-tankrabatt-preisanstieg-100.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of almost 17 cents by New Year morning"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "In the morning Super E10 was almost 17 cents dearer than the evening before, according to ADAC.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of about 17 cents"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "According to ADAC fuel became about 17 cents dearer at the turn of the year.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q86",
+  "art": "nach-grossem-ansturm-viele-tankstellen-sind-noch-tagelang-ohne-sprit-6b36129120b5bc5974c4ace9",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "rise of 20 cents since the morning of 31 December"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Fuel is 20 cents dearer in total than on the morning of 31 December.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "DSV-Adler-fliegen-der-Weltspitze-in-Garmisch-deutlich-hinterher-id31692425.html",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [],
+  "steps_no": [
+   "best German 20th in the qualification"
+  ],
+  "presupposition": "",
+  "evidence": "In the qualification for the second event the best German came 20th and could not keep up with the top.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q38",
+  "art": "blog-aktuelle-ergebnisse-news-134.html",
+  "rule": "C-3",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "nichts mehr zu tun",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Germans already have nothing to do with the overall win.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "DSV-Adler-fliegen-der-Weltspitze-in-Garmisch-deutlich-hinterher-id31692425.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Favoriten auf den Gesamtsieg",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik is counted among the favourites for the overall win and came fourth in the qualification.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q70",
+  "art": "vierschanzentournee-wetter-chaos-neujahrsspringen-startet-frueher.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "Lindvik leads after the first event"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Lindvik leads the tournament after the first event.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q61",
+  "art": "plus6b365d78a11b8fcd31850537",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "mehren sich die Anzeichen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The signs of an escalation with Iran are growing, although experts see little chance of success for a new offensive.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q61",
+  "art": "krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2",
+  "rule": "P0",
+  "about": "event",
+  "voice": "reported",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The US President has discussed new strikes with members of his government, according to media reports.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q61",
+  "art": "iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "attack put off"
+  ],
+  "presupposition": "",
+  "evidence": "The headline says that Trump puts off an attack; the teaser calls him vague on possible strikes.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q61",
+  "art": "Trump-Iran-benimmt-sich-nicht-id31693401.html",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Trump says that nothing is imminent"
+  ],
+  "presupposition": "",
+  "evidence": "Trump denies that new strikes on Iran are about to begin.",
+  "flag": "The step test counts the denial of an imminent attack as a step towards no, although Trump keeps later strikes open.",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q61",
+  "art": "donald-trump-schwiegertochter-lara-zeigt-ihre-mega-muckis-6b3752fca11b8fcd3185101c",
+  "rule": "P-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [
+   "Trump says that nothing is imminent"
+  ],
+  "presupposition": "",
+  "evidence": "Trump leaves further strikes on Iran open but says that nothing is imminent at the moment.",
+  "flag": "The step test counts the denial of an imminent attack as a step towards no, although Trump keeps later strikes open.",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q64",
+  "art": "Kiew-meldet-Tote-und-Verletzte-trotz-Waffenruhe-id31692518.html",
+  "rule": "P+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [
+   "both sides agreed on the ceasefire"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Both sides have agreed on another ceasefire of 48 hours for 6 and 7 January.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "donald-trump-schliesst-bodentruppen-auf-kuba-nicht-aus-6b374a011b31058e323d4395",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "schließt ... nicht aus",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump does not rule out ground troops and leaves open whether he will order further strikes.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "article6b37960b5a25007e0a373c17",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "schließt nicht aus",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump does not rule out ground troops in Cuba.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q78",
+  "art": "!6235951",
+  "rule": "C+2",
+  "about": "complement",
+  "voice": "reported",
+  "src": "body",
+  "cue": "soll es ... nicht geben",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "According to Trump there are to be no further attacks.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q24",
+  "art": "kongress-nicht-informiert-wird-der-kuba-angriff-fuer-trump-zur-falle-6b33d84da11b8fcd3184de34",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "im Gespräch",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Impeachment proceedings are under discussion, and a Democrat has brought them up.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q82",
+  "art": "kongress-nicht-informiert-wird-der-kuba-angriff-fuer-trump-zur-falle-6b33d84da11b8fcd3184de34",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "geplant",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Hearings of Rubio under oath are planned once the Democrats take over Congress on Sunday.",
+  "flag": "The article does not name the committee.",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q83",
+  "art": "kongress-nicht-informiert-wird-der-kuba-angriff-fuer-trump-zur-falle-6b33d84da11b8fcd3184de34",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "vermutet",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A political scientist presumes that Congress will cut the money for military operations against Cuba.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q72",
+  "art": "jahresausblick-100.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "gehen ... aus",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Most market experts expect clearly rising share prices in 2027, with the DAX at 28,000 points or more at the end of the year.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q79",
+  "art": "Fratzscher-Mehrwertsteuer-Erhoehung-waere-wirtschaftlicher-Fehler-id31692246.html",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "schließt ... nicht aus",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Chancellor has not ruled out a higher value added tax, which the government has been considering for months.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q79",
+  "art": "steuererhoehungen-politik-gegen-die-mitte-201814610.html",
+  "rule": "P0",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A higher income tax and value added tax are under discussion in the federal government.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q81",
+  "art": "plus6b3511aec30273e51803e942",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "SPD group wants the change"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Comment; the SPD group wants to abolish the secret vote for Chancellor.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q75",
+  "art": "Das-aendert-sich-2027-bei-den-Steuern-id31611004.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "soll ... gelten",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Higher tax-free allowances and new top tax rates are presented as changes of 2027.",
+  "flag": "The article presents parts of the reform as settled, although the Bundestag has not yet voted.",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q75",
+  "art": "politik-geld-gesundheit-2027-wird-ein-jahr-der-herausforderungen-10729202",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "plant",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The government plans higher tax-free allowances and a higher child benefit.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q68",
+  "art": "2027-stehen-regierungen-auf-der-kippe.html",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "steht ... nicht fest",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Le Pen leads the polls and is called the favourite, but her win is not certain, and one poll sees her narrowly behind in a run-off.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q47",
+  "art": "!6241268",
+  "rule": "C0",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "ob ... überhaupt",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "It is open whether the three parties will form a government in Berlin at all.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q93",
+  "art": "bei-der-ersten-vierschanzentournee-der-frauen-deutsche-skisprung-sensation-6b3656895a25007e0a372ae2",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Top-Favoritin",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Prevc, called the top favourite, came second and took the overall lead.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q93",
+  "art": "vierschanzentournee-der-frauen-skisprung-heldin-kaempft-am-ard-mikro-mit-den-traenen-6b36745ba11b8fcd31850693",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "Top-Favoritin",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Prevc is called the top favourite and lies far ahead in the overall standings.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q93",
+  "art": "article6b366faf5a25007e0a372c5d",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "leads after two of four events"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Prevc takes the overall lead after the second event.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q93",
+  "art": "DSV-Adlerin-feiert-ueberraschenden-Erfolg-bei-Silvester-Springen-id31692287.html",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "könnte",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Prevc, who leads after the second event, could become the first winner of a women's tournament.",
+  "flag": "The article also reports her lead, which leans further towards yes than the cue.",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q93",
+  "art": "scharfenberg-vierschanzentournee-podest-garmisch-jubel-100.html",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "",
+  "adjust": [
+   "A2"
+  ],
+  "steps_yes": [
+   "leads after two of four events"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Prevc leads the overall standings at half-time.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q94",
+  "art": "US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "tritt ... in Kraft",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The rise applies within a week after the publication in the Federal Register, according to the White House.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q94",
+  "art": "article6b36f3e35a25007e0a3732cf",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "sollen ... in Kraft treten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The higher tariffs are to apply one week after their publication.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q94",
+  "art": "usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an_da2e3d38-1f2e-426a-b501-8a7f054cd799.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "sollen ... in Kraft treten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The higher tariffs are to apply one week after their publication.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q94",
+  "art": "usa-kanada-zoelle-autos-100.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "sollen ... in Kraft treten",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The higher tariffs are to apply one week after their publication, but Trump says that a deal with Canada is likely.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q94",
+  "art": "usa-donald-trump-erhoeht-die-autozoelle-fuer-kanada-auf-35-prozent-6b3738ab5a25007e0a373543",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "headline",
+  "cue": "steigen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump raises the tariffs on cars from Canada from 25 to 35 per cent.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q94",
+  "art": "usa-kanada-zoelle-autos-handelskonflikt",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "erhebt",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "Trump imposes new tariffs on cars from Canada, lower than first threatened.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q94",
+  "art": "usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "belegen",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The United States puts high tariffs on cars from Canada, and Canada threatens consequences.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q95",
+  "art": "us-importverbot-autos-china-donald-trump-gesetz-vergeltung-gxe",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "headline",
+  "cue": "kündigt ... an",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "China announces countermeasures but has given no details yet.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q95",
+  "art": "China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "will",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "China wants to announce in due course how it will answer the ban, and promises firm countermeasures.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q95",
+  "art": "china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289",
+  "rule": "P+1",
+  "about": "event",
+  "voice": "own",
+  "src": "teaser",
+  "cue": "",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [
+   "ministry announces countermeasures"
+  ],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The Ministry of Commerce threatens firm countermeasures, but there is no retaliation for now.",
+  "flag": "The teaser also says that there is no retaliation for now, which leans towards no for January.",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q96",
+  "art": "das-ende-der-merz-episode-an-diesen-fuenf-huerden-scheitert-die-koalition-2027-10745418",
+  "rule": "C+2",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "scheitern wird",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The coalition will fail in 2027 and break up over its disputes.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q96",
+  "art": "diese-sechs-stolpersteine-werden-fuer-merz-2027-zur-gefahr_0590deed-02fb-41d7-902f-198b1f1ca62e.html",
+  "rule": "C-1",
+  "about": "event",
+  "voice": "own",
+  "src": "body",
+  "cue": "denkbar",
+  "adjust": [],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "A break of the coalition over how the CDU deals with the AfD in Sachsen-Anhalt is conceivable.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q97",
+  "art": "article6b37124ea11b8fcd31850d65",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "geplante",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The coalition plans to end sick notes by telephone, but the work has been stuck for months.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
+ },
+ {
+  "q": "Q97",
+  "art": "Kassenaerzte-Chef-gegen-Aus-der-telefonischen-Krankschreibung-id31692991.html",
+  "rule": "C+1",
+  "about": "event",
+  "voice": "reported",
+  "src": "body",
+  "cue": "will",
+  "adjust": [
+   "A3"
+  ],
+  "steps_yes": [],
+  "steps_no": [],
+  "presupposition": "",
+  "evidence": "The government wants to end sick notes by telephone, but nothing has happened since the plans were presented.",
+  "flag": "",
+  "coded": "2027-01-01 13:54 CET"
  }
 ]

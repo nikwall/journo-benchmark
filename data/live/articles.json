@@ -13192,5 +13192,853 @@
   "access": "free",
   "source": "daily rss 2026-12-31",
   "id": "L20261231-102"
+ },
+ {
+  "outlet": "berliner",
+  "url": "https://www.berliner-zeitung.de/article/das-ende-der-merz-episode-an-diesen-fuenf-huerden-scheitert-die-koalition-2027-10745418",
+  "title": "Das Ende der Merz-Episode: Fünf Hürden, an denen die Koalition 2027 scheitern wird",
+  "authors": [
+   "Matthias Hochstätter"
+  ],
+  "date": "2027-01-01T05:55",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-001"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/article6b366b25a11b8fcd318505ef/tankrabatt-endet-duennhaeutige-kunden-chaos-an-den-zapfsaeulen-autofahrer-befuerchten-im-neuen-jahr-preis-schock.html",
+  "title": "„Dünnhäutige“ Kunden, Chaos an den Zapfsäulen – Autofahrer befürchten im neuen Jahr Preis-Schock",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-31T17:03",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-002"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/auto/tankstellen-erhoehen-puenktlich-um-mitternacht-die-spritpreise_a878ae3a-fe66-4886-8d98-19e597e040b9.html",
+  "title": "Tankstellen erhöhen pünktlich um Mitternacht die Spritpreise",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2027-01-01T01:48",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-003"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/wirtschaft/article6b36f7495a25007e0a3732eb/tankrabatt-ende-tankstellen-erhoehen-puenktlich-um-mitternacht-spitpreise-steigen-zum-jahreswechsel-drastisch-an.html",
+  "title": "Tankstellen erhöhen pünktlich um Mitternacht – Spitpreise steigen zum Jahreswechsel drastisch an",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2027-01-01T01:55",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-004"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101599008/tankrabatt-und-12-uhr-regel-fallen-weg-spritpreise-springen-nach-oben.html",
+  "title": "Tankrabatt und 12-Uhr-Regel fallen weg: Spritpreise springen nach oben",
+  "authors": [
+   "dpa"
+  ],
+  "date": "2027-01-01T09:09",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-005"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/wirtschaft/Benzinpreise-springen-zum-Jahreswechsel-in-die-Hoehe-id31692776.html",
+  "title": "Rabatt endet, 12-Uhr-Peak nicht: Benzinpreise springen zum Jahreswechsel in die Höhe",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2027-01-01T13:15",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-006"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html",
+  "title": "Teurer Sprit: Tankstellenverband spricht von Abzocke",
+  "authors": [
+   "ZDFheute"
+  ],
+  "date": "2027-01-01T13:19",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-007"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/tankrabatt-weg-steuern-steigen-nach-mitternacht-kam-der-tank-schock-6b3612781dbc9f294681e27d",
+  "title": "Tankrabatt weg, Steuern steigen - Nach Mitternacht kam der Tank-Schock",
+  "authors": [
+   "Stefan Schlagenhaufer"
+  ],
+  "date": "2027-01-01T07:53",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-008"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+  "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2027-01-01T13:11",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-009"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/was-sich-2027-aendert-mindestlohn-kindergeld-und-deutschlandticket-accg-201801773.html",
+  "title": "Der große Überblick: Das ändert sich alles 2027",
+  "authors": [
+   "Katja Gelinsky, Berlin"
+  ],
+  "date": "2026-12-31T17:12",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-010"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/video6b37458c5a25007e0a3735eb/tanken-wird-teurer-spritpreise-steigen-zum-jahresstart-um-rund-15-cent.html",
+  "title": "Spritpreise steigen zum Jahresstart um rund 15 Cent",
+  "authors": [],
+  "date": "2027-01-01T07:22",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-011"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/video6b378be30547fc4e3fd4becc/spritpreise-2027-tankstellenverband-spricht-nach-ende-des-tankrabatts-von-abzocke-durch-mineraloelkonzerne.html",
+  "title": "„Das ist einfach ein Stück Abzocke“",
+  "authors": [],
+  "date": "2027-01-01T12:52",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-012"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598866/preise-steigen-ab-januar-was-sprit-porto-und-deutschlandticket-nun-kosten.html",
+  "title": "Preise steigen ab Januar: Was Sprit, Porto und Deutschlandticket nun kosten",
+  "authors": [
+   "t-online",
+   "afp"
+  ],
+  "date": "2027-01-01T10:57",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-013"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Ende-des-Tankrabatts/!6242336/",
+  "title": "Ende des Tankrabatts: Spritpreise explodieren wie Silvesterfeuerwerk",
+  "authors": [],
+  "date": "2027-01-01T09:32",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-014"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss",
+  "title": "Spritpreise: Ende des Tankrabatts lässt Preise über Nacht steigen",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2027-01-01T13:28",
+  "access": "paid",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-015"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/inland/nach-grossem-ansturm-viele-tankstellen-sind-noch-tagelang-ohne-sprit-6b36129120b5bc5974c4ace9",
+  "title": "Sprung bei Benzin und Diesel - 12-Uhr-Regel weg: Tankstellen erhöhen trotzdem!",
+  "authors": [
+   "Stefan Schlagenhaufer"
+  ],
+  "date": "2027-01-01T13:32",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-016"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/sport/Wintersport/DSV-Adler-fliegen-der-Weltspitze-in-Garmisch-deutlich-hinterher-id31692425.html",
+  "title": "Quali für Neujahrsspringen: DSV-Adler fliegen der Weltspitze in Garmisch deutlich hinterher",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-31T19:01",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-017"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-134.html",
+  "title": "Kräftiger Wind: Neujahrsspringen beginnt früher",
+  "authors": [
+   "ZDFheute"
+  ],
+  "date": "2027-01-01T13:00",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-018"
+ },
+ {
+  "outlet": "tonline",
+  "url": "https://www.t-online.de/sport/wintersport/skispringen/id_101599362/vierschanzentournee-wetter-chaos-neujahrsspringen-startet-frueher.html",
+  "title": "Vierschanzentournee: Wetter-Chaos – Neujahrsspringen startet früher",
+  "authors": [
+   "sid"
+  ],
+  "date": "2027-01-01T12:54",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-019"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/plus6b365d78a11b8fcd31850537/gegenseitige-drohungen-warum-der-konflikt-um-den-iran-wieder-zu-eskalieren-droht.html",
+  "title": "Warum der Konflikt um den Iran wieder zu eskalieren droht",
+  "authors": [
+   "Daniel-Dylan Böhmer"
+  ],
+  "date": "2026-12-31T16:41",
+  "access": "paid",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-020"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
+  "title": "Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2026-12-31T22:58",
+  "access": "paid",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-021"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss",
+  "title": "Iran: Donald Trump wettert gegen Teheran und vertagt Angriff",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2027-01-01T05:24",
+  "access": "paid",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-022"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Trump-Iran-benimmt-sich-nicht-id31693401.html",
+  "title": "Sorge vor erneuter Eskalation: Trump: Iran benimmt sich nicht",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2027-01-01T11:51",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-023"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/unterhaltung/stars-und-leute/donald-trump-schwiegertochter-lara-zeigt-ihre-mega-muckis-6b3752fca11b8fcd3185101c",
+  "title": "Bei der Silvesterparty des US-Präsidenten - Starker Auftritt der Trump-Schwiegertochter",
+  "authors": [
+   "Jennifer Renk"
+  ],
+  "date": "2027-01-01T11:27",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-024"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Kiew-meldet-Tote-und-Verletzte-trotz-Waffenruhe-id31692518.html",
+  "title": "Tausende Angriffe registriert: Kiew meldet Tote und Verletzte trotz Waffenruhe",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-31T21:41",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-025"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/donald-trump-schliesst-bodentruppen-auf-kuba-nicht-aus-6b374a011b31058e323d4395",
+  "title": "Drohung gegen Regime in Havanna - Trump schließt Bodentruppen auf Kuba nicht aus",
+  "authors": [
+   "Vinzenz Mayer"
+  ],
+  "date": "2027-01-01T10:49",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-026"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b37960b5a25007e0a373c17/kuba-trump-schliesst-bodentruppen-nicht-aus-ex-praesident-castro-meldet-sich-erstmals-zu-wort.html",
+  "title": "Trump schließt Bodentruppen in Kuba nicht aus – Ex-Präsident Castro meldet sich erstmals zu Wort",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2027-01-01T13:23",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-027"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/US-Angriff-auf-Kuba/!6235951/",
+  "title": "US-Angriff auf Kuba: Völkerrecht war gestern – das hier ist die neue Weltordnung",
+  "authors": [
+   "Dominic Johnson"
+  ],
+  "date": "2026-12-31T16:58",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-028"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/kongress-nicht-informiert-wird-der-kuba-angriff-fuer-trump-zur-falle-6b33d84da11b8fcd3184de34",
+  "title": "Kongress nicht informiert - Wird der Kuba-Angriff für Trump zur Falle?",
+  "authors": [
+   "Herbert Bauernebel"
+  ],
+  "date": "2026-12-31T16:44",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-029"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+  "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+  "authors": [
+   "Claudia Wehrle"
+  ],
+  "date": "2027-01-01T10:10",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-030"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Fratzscher-Mehrwertsteuer-Erhoehung-waere-wirtschaftlicher-Fehler-id31692246.html",
+  "title": "Könnte Aufschwung gefährden: Fratzscher: Mehrwertsteuer-Erhöhung wäre \"wirtschaftlicher Fehler\"",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-31T16:25",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-031"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/steuererhoehungen-politik-gegen-die-mitte-201814610.html",
+  "title": "Steuererhöhungen: Politik gegen die Mitte",
+  "authors": [
+   "Julia Löhr"
+  ],
+  "date": "2026-12-31T15:32",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-032"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/debatte/plus6b3511aec30273e51803e942/spd-vorstoss-eigentlich-muesste-die-afd-eine-abschaffung-der-geheimen-kanzler-wahl-unterstuetzen.html",
+  "title": "Eigentlich müsste die AfD eine Abschaffung der geheimen Kanzler-Wahl unterstützen",
+  "authors": [
+   "Alan Posener"
+  ],
+  "date": "2027-01-01T11:33",
+  "access": "paid",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-033"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/ratgeber/Das-aendert-sich-2027-bei-den-Steuern-id31611004.html",
+  "title": "Was ändert sich 2027 …: ... bei den Steuern?",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2027-01-01T08:03",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-034"
+ },
+ {
+  "outlet": "berliner",
+  "url": "https://www.berliner-zeitung.de/article/politik-geld-gesundheit-2027-wird-ein-jahr-der-herausforderungen-10729202",
+  "title": "Politik, Geld, Gesundheit: 2027 wird ein Jahr der Herausforderungen",
+  "authors": [
+   "Marcus Weingärtner"
+  ],
+  "date": "2027-01-01T09:47",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-035"
+ },
+ {
+  "outlet": "jf",
+  "url": "https://jungefreiheit.de/ausland/2027-stehen-regierungen-auf-der-kippe.html",
+  "title": "2027 stehen Regierungen auf der Kippe",
+  "authors": [
+   "Mike Siemens"
+  ],
+  "date": "2027-01-01T08:15",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-036"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Ausblick-2027/!6241268/",
+  "title": "Ausblick 2027: Neues Jahr, neues Glück?",
+  "authors": [
+   "Barbara Dribbusch",
+   "Jasmin Kalarickal",
+   "Dirk Knipphals",
+   "Ralf Pauli",
+   "Leila van Rinsum",
+   "Andreas Rüttenauer"
+  ],
+  "date": "2026-12-31T16:49",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-037"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/mehr-sport/bei-der-ersten-vierschanzentournee-der-frauen-deutsche-skisprung-sensation-6b3656895a25007e0a372ae2",
+  "title": "Vierschanzentournee der Frauen - Deutsche Skisprung-Sensation!",
+  "authors": [
+   "Kristina Ellwanger",
+   "Pierre Schober"
+  ],
+  "date": "2026-12-31T16:38",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-038"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/mehr-sport/vierschanzentournee-der-frauen-skisprung-heldin-kaempft-am-ard-mikro-mit-den-traenen-6b36745ba11b8fcd31850693",
+  "title": "Deutsche Sensation - Skisprung-Heldin kämpft am ARD-Mikro mit den Tränen",
+  "authors": [
+   "Pierre Schober"
+  ],
+  "date": "2026-12-31T17:17",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-039"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/wintersport/article6b366faf5a25007e0a372c5d/vierschanzentournee-weiss-gar-nicht-ob-das-echt-ist-anna-fay-scharfenberg-sensationell-dritte.html",
+  "title": "„Weiß gar nicht, ob das echt ist“ – 20-jährige Deutsche springt sensationell auf das Podest",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2026-12-31T16:46",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-040"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/sport/Wintersport/DSV-Adlerin-feiert-ueberraschenden-Erfolg-bei-Silvester-Springen-id31692287.html",
+  "title": "\"Das ist unglaublich\": DSV-Adlerin feiert überraschenden Erfolg bei Silvester-Springen",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-31T16:54",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-041"
+ },
+ {
+  "outlet": "zdf",
+  "url": "https://www.zdfheute.de/sport/wintersport/scharfenberg-vierschanzentournee-podest-garmisch-jubel-100.html",
+  "title": "Anna-Fay Scharfenberg: Aus dem Windkanal aufs Tournee-Podest",
+  "authors": [
+   "Stephan Klemm"
+  ],
+  "date": "2026-12-31T19:59",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-042"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
+  "title": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2027-01-01T00:50",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-043"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/ausland/article6b36f3e35a25007e0a3732cf/donald-trump-handelsstreit-spitzt-sich-zu-usa-erhoehen-zoelle-auf-kanadische-autos.html",
+  "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2027-01-01T01:39",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-044"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/finanzen/news/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an_da2e3d38-1f2e-426a-b501-8a7f054cd799.html",
+  "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+  "authors": [
+   "FOCUS-online-Redaktion"
+  ],
+  "date": "2027-01-01T08:14",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-045"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+  "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+  "authors": [
+   "tagesschau.de"
+  ],
+  "date": "2027-01-01T07:02",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-046"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/politik/ausland-und-internationales/usa-donald-trump-erhoeht-die-autozoelle-fuer-kanada-auf-35-prozent-6b3738ab5a25007e0a373543",
+  "title": "Autozölle steigen auf 35 Prozent! - Trump eskaliert im Handelsstreit mit Kanada",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2027-01-01T06:49",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-047"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt",
+  "title": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
+  "authors": [
+   "DIE ZEIT: Ausland - Eva Casper, David Rech"
+  ],
+  "date": "2027-01-01T00:59",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-048"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss",
+  "title": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2027-01-01T11:29",
+  "access": "paid",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-049"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/wirtschaft/2027-01/us-importverbot-autos-china-donald-trump-gesetz-vergeltung-gxe",
+  "title": "Wirtschaftskrieg: China kündigt Gegenmaßnahmen zu US-Verbot chinesischer Autos an",
+  "authors": [
+   "DIE ZEIT: Wirtschaft - Sarah Kohler"
+  ],
+  "date": "2027-01-01T07:54",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-050"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html",
+  "title": "USA sperren China-Autos aus: China kündigt \"entschlossene\" Reaktion auf US-Autoverbot an",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2027-01-01T10:41",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-051"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss",
+  "title": "China: Handelsministerium droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2027-01-01T11:40",
+  "access": "paid",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-052"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/politik/deutschland/article6b37124ea11b8fcd31850d65/schwarz-rote-reformplaene-kleine-entlastung-fuer-die-praxen-kassenaerzte-wollen-telefonische-krankschreibung-erhalten.html",
+  "title": "„Kleine Entlastung für die Praxen“ – Kassenärzte wollen telefonische Krankschreibung erhalten",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2027-01-01T03:47",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-053"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Kassenaerzte-Chef-gegen-Aus-der-telefonischen-Krankschreibung-id31692991.html",
+  "title": "\"Kleine Entlastung für Praxen\": Kassenärzte-Chef gegen Aus der telefonischen Krankschreibung",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2027-01-01T05:29",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-054"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/von-oliver-blume-bis-manuela-schwesig-diese-sieben-persoenlichkeiten-werden-2027-wichtig-accg-201809604.html",
+  "title": "Wichtige Personalien: Diese Namen sollten Sie sich fürs neue Jahr merken",
+  "authors": [
+   "Sebastian Balzter, Patrick Bernau, Ralph Bollmann, Stefanie Diemand, Marcus Theurer"
+  ],
+  "date": "2027-01-01T12:20",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-055"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/die-debatte/wir-haben-einiges-erreicht-leser-widersprechen-merz-nach-seiner-neujahrsansprache_622689db-913e-4114-bc0d-3ceb4f982462.html",
+  "title": "„Wir haben einiges erreicht?“: Leser widersprechen Merz nach seiner Neujahrsansprache",
+  "authors": [
+   "Fabienne Rzitki"
+  ],
+  "date": "2027-01-01T08:54",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-056"
+ },
+ {
+  "outlet": "taz",
+  "url": "https://taz.de/Die-optimistische-Jahresvorschau/!6235956/",
+  "title": "Die optimistische Jahresvorschau: Darauf können wir uns freuen",
+  "authors": [
+   "Petra Schellen",
+   "Susanne Memarnia",
+   "Benno Stieber",
+   "Jo Seuß",
+   "Volker Oesterreich",
+   "Andreas Hergeth",
+   "Gernot Knödler",
+   "Miri Watson",
+   "Anna Rassloff"
+  ],
+  "date": "2027-01-01T12:02",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-057"
+ },
+ {
+  "outlet": "ntv",
+  "url": "https://www.n-tv.de/politik/Kubanischer-Machthaber-fordert-respektvolle-Gespraeche-mit-US-Regierung-id31692549.html",
+  "title": "Panzerfahrzeuge in Havanna: Kubanischer Machthaber fordert \"respektvolle\" Gespräche mit US-Regierung",
+  "authors": [
+   "n-tv NACHRICHTEN"
+  ],
+  "date": "2026-12-31T23:27",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-058"
+ },
+ {
+  "outlet": "spiegel",
+  "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss",
+  "title": "Donald Trump: US-Präsident erwartet Ausreise der Castro-Familie aus Kuba",
+  "authors": [
+   "DER SPIEGEL"
+  ],
+  "date": "2027-01-01T08:46",
+  "access": "paid",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-059"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/politik/ausland/2027-01/us-militaerangriff-kuba-donald-trump-castro-familie-raul-castro-marco-rubio-gxe",
+  "title": "US-Militärangriff auf Kuba: Trump rechnet nach Angriff mit Wegzug der Castro-Familie aus Kuba",
+  "authors": [
+   "DIE ZEIT: Ausland - Sarah Kohler"
+  ],
+  "date": "2027-01-01T09:20",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-060"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/fussball/fc-bayern-neuer-nachfolger-jonas-urbig-auf-afrika-safari-bei-elefanten-und-loewen-6b37585948556e2731458106",
+  "title": "Bayern-Keeper bei Elefanten und Löwen - Neuer-Nachfolger Urbig auf Afrika-Safari",
+  "authors": [
+   "BILD"
+  ],
+  "date": "2027-01-01T10:33",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-061"
+ },
+ {
+  "outlet": "welt",
+  "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b3764675a25007e0a3737f5/uli-hoeness-den-menschen-sollte-bewusst-sein-dass-sie-im-besten-land-der-welt-leben.html",
+  "title": "„Den Menschen sollte bewusst sein, dass sie im besten Land der Welt leben“",
+  "authors": [
+   "WELT"
+  ],
+  "date": "2027-01-01T10:33",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-062"
+ },
+ {
+  "outlet": "faz",
+  "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html",
+  "title": "Lange Schlangen: Tankrabatt endet mit „Chaos“ an Tankstellen",
+  "authors": [],
+  "date": "2026-12-31T16:09",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-063"
+ },
+ {
+  "outlet": "sz",
+  "url": "https://www.sueddeutsche.de/politik/bundesregierung-tankrabatt-spritpreise-preissprung-li.3600890",
+  "title": "Bundespolitik: Tankrabatt vorbei – Preissprung an den Zapfsäulen",
+  "authors": [
+   "Alle Entwicklungen im Liveblog"
+  ],
+  "date": "2027-01-01T09:48",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-064"
+ },
+ {
+  "outlet": "zeit",
+  "url": "https://www.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel",
+  "title": "Tankrabatt: Spritpreise steigen nach Ende des Tankrabatts",
+  "authors": [
+   "DIE ZEIT: Mobilitaet - Eva Casper, Tobias Würtz"
+  ],
+  "date": "2027-01-01T12:04",
+  "access": "teaser",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-065"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/die-debatte/was-fuer-ein-entspanntes-leben-fuehren-wir-e-fahrer-leserdebatte-zu-spritpreisen_fa5fec83-11da-4328-9cec-95cb778f4886.html",
+  "title": "„Was für ein entspanntes Leben führen wir E-Fahrer“: Leserdebatte zu Spritpreisen",
+  "authors": [
+   "Alexander Schiechel"
+  ],
+  "date": "2027-01-01T09:26",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-066"
+ },
+ {
+  "outlet": "bild",
+  "url": "https://www.bild.de/sport/mehr-sport/historische-regelaenderung-mitten-in-der-wm-stars-bald-bei-zwei-weltmeisterschaften-6b379b380547fc4e3fd4bffc",
+  "title": "Stars bald bei zwei Weltmeisterschaften? - Historische Regeländerung während der WM",
+  "authors": [
+   "René Walther"
+  ],
+  "date": "2027-01-01T13:42",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-067"
+ },
+ {
+  "outlet": "tagesschau",
+  "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
+  "title": "Diese positiven Trends brachte 2026",
+  "authors": [
+   "Laura Bisch"
+  ],
+  "date": "2026-12-31T16:29",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-068"
+ },
+ {
+  "outlet": "focus",
+  "url": "https://www.focus.de/kultur/leslie-mandoki-wir-muessen-wieder-lernen-die-zukunft-zu-gestalten_9e0a1c46-1b6f-464b-a032-9f5d3ae2d746.html",
+  "title": "Leslie Mandoki: Wir müssen wieder lernen, die Zukunft zu gestalten",
+  "authors": [
+   "Leslie Mandoki"
+  ],
+  "date": "2027-01-01T00:00",
+  "access": "unknown",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-069"
+ },
+ {
+  "outlet": "berliner",
+  "url": "https://www.berliner-zeitung.de/article/hertha-bsc-1-fc-union-berlin-aufstieg-abstiegskampf-bundesliga-glaskugel-2027-10709284",
+  "title": "Fischer wird Union-Trainer, Hertha feiert im März: Unsere Glaskugel kennt 2027",
+  "authors": [
+   "Nils Malzahn",
+   "Christian Kattner"
+  ],
+  "date": "2027-01-01T08:00",
+  "access": "free",
+  "source": "daily rss 2027-01-01",
+  "id": "L20270101-070"
  }
 ]

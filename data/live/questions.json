@@ -900,5 +900,83 @@
    "ECB Governing Council"
   ],
   "occasion": null
+ },
+ {
+  "id": "Q93",
+  "beat": "sport",
+  "title": "Nika Prevc wins the first women's Four Hills Tournament",
+  "question": "Will Nika Prevc win the overall 2026/27 Four Hills Tournament of the women?",
+  "criteria": "YES if Nika Prevc is the overall winner of the women's 2026/27 Four Hills Tournament (Vierschanzentournee), per the official FIS results. NO otherwise.",
+  "closes": "2027-01-07",
+  "check": "FIS official results / Vierschanzentournee",
+  "match": "Bild calls her the top favourite; n-tv says that she could become the first winner.",
+  "derivation": "She took the lead at half-time of the tournament, which is held for women for the first time; the final is in Bischofshofen on 5 January.",
+  "deciders": [],
+  "occasion": "final event of the women's 2026/27 Four Hills Tournament, Bischofshofen, January 2027"
+ },
+ {
+  "id": "Q94",
+  "beat": "economy",
+  "title": "US tariff of 35 per cent on Canadian cars in force by the end of January",
+  "question": "Will the United States collect a tariff of at least 35 per cent on cars from Canada by 31 Jan 2027?",
+  "criteria": "YES if the rise of the US tariff on cars from Canada from 25 to at least 35 per cent has entered into force on or before 31 Jan 2027, per the Federal Register or two major agencies. Exceptions for parts made in the United States do not matter. NO otherwise, also if the rise is postponed or withdrawn.",
+  "closes": "2027-01-31",
+  "check": "Federal Register; White House; agency reports",
+  "match": "Several outlets report that the higher tariff applies one week after its publication.",
+  "derivation": "The White House announced the rise on 31 December; the publication in the Federal Register is still to come, and Trump hints at a deal with Canada.",
+  "deciders": [
+   "US President and US government",
+   "Canadian government"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q95",
+  "beat": "economy",
+  "title": "China answers the US ban on its cars with measures by the end of January",
+  "question": "Will China announce concrete countermeasures against the US ban on Chinese cars by 31 Jan 2027?",
+  "criteria": "YES if the Chinese government announces, between 1 and 31 Jan 2027, at least one concrete measure against the United States or US companies (such as tariffs, export controls or sanctions) and describes it as an answer to the US ban on Chinese cars, per official statements or two major agencies. Protests, warnings and complaints at the World Trade Organization do not count. NO otherwise.",
+  "closes": "2027-01-31",
+  "check": "Chinese Ministry of Commerce; agency reports",
+  "match": "Zeit, n-tv and Spiegel report that the Ministry of Commerce announces countermeasures without details.",
+  "derivation": "The US ban applies from 1 January; the ministry says that it will name its answer in due course.",
+  "deciders": [
+   "Chinese government"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q96",
+  "beat": "politics-de",
+  "title": "Coalition of CDU/CSU and SPD breaks up in 2027",
+  "question": "Will the federal coalition of CDU/CSU and SPD end by 31 Dec 2027?",
+  "criteria": "YES if between 1 Jan and 31 Dec 2027 CDU/CSU or SPD declares the coalition ended, all ministers of one of the two sides leave the Federal Government, or a government without one of the two sides takes office. A new Chancellor of the same coalition does not count. NO otherwise.",
+  "closes": "2027-12-31",
+  "check": "Statements of the parties; Federal Government; agency reports",
+  "match": "Berliner Zeitung says that the coalition will fail in 2027; Focus calls a break conceivable.",
+  "derivation": "Both outlets look at the disputes and state elections that await the coalition in 2027.",
+  "deciders": [
+   "CDU and CSU",
+   "SPD",
+   "Federal Chancellor"
+  ],
+  "occasion": null
+ },
+ {
+  "id": "Q97",
+  "beat": "politics-de",
+  "title": "Sick notes by telephone abolished by the end of 2027",
+  "question": "Will a rule that abolishes sick notes by telephone be passed by 31 Dec 2027?",
+  "criteria": "YES if by 31 Dec 2027 the Bundestag in third reading or the Federal Joint Committee (G-BA) decides that doctors may no longer issue sick notes after a phone call alone. The date on which the rule applies does not matter. NO otherwise.",
+  "closes": "2027-12-31",
+  "check": "Bundestag plenary record; decisions of the Federal Joint Committee (G-BA)",
+  "match": "Welt and n-tv report that the coalition plans the end of sick notes by telephone but has not acted so far.",
+  "derivation": "The coalition leaders agreed on it in the summer of 2026; the Health Ministry is still examining how to put it into effect.",
+  "deciders": [
+   "Bundestag (CDU/CSU and SPD parliamentary groups)",
+   "Federal Ministry of Health",
+   "Federal Joint Committee (G-BA)"
+  ],
+  "occasion": null
  }
 ]

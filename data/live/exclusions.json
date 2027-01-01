@@ -1444,5 +1444,125 @@
   "art": "boersenjahr-2027-so-oft-lagen-finanzprognosen-schon-daneben.html",
   "q": "Q72",
   "reason": "other: the forecasts are for the S&P 500"
+ },
+ {
+  "outlet": "faz",
+  "art": "von-oliver-blume-bis-manuela-schwesig-diese-sieben-persoenlichkeiten-werden-2027-wichtig-accg-201809604.html",
+  "q": "Q01",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "focus",
+  "art": "wir-haben-einiges-erreicht-leser-widersprechen-merz-nach-seiner-neujahrsansprache_622689db-913e-4114-bc0d-3ceb4f982462.html",
+  "q": "Q10",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "taz",
+  "art": "!6235956",
+  "q": "Q47",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "ntv",
+  "art": "Kubanischer-Machthaber-fordert-respektvolle-Gespraeche-mit-US-Regierung-id31692549.html",
+  "q": "Q78",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "spiegel",
+  "art": "donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3",
+  "q": "Q78",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "zeit",
+  "art": "us-militaerangriff-kuba-donald-trump-castro-familie-raul-castro-marco-rubio-gxe",
+  "q": "Q78",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "jf",
+  "art": "2027-stehen-regierungen-auf-der-kippe.html",
+  "q": "Q26",
+  "reason": "other: reports only a condition that the Chancellor set"
+ },
+ {
+  "outlet": "bild",
+  "art": "fc-bayern-neuer-nachfolger-jonas-urbig-auf-afrika-safari-bei-elefanten-und-loewen-6b37585948556e2731458106",
+  "q": "Q59",
+  "reason": "topic only"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b3764675a25007e0a3737f5",
+  "q": "Q59",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "welt",
+  "art": "article6b366faf5a25007e0a372c5d",
+  "q": "Q38",
+  "reason": "single performance"
+ },
+ {
+  "outlet": "faz",
+  "art": "tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html",
+  "q": "Q86",
+  "reason": "other: names no amount"
+ },
+ {
+  "outlet": "berliner",
+  "art": "politik-geld-gesundheit-2027-wird-ein-jahr-der-herausforderungen-10729202",
+  "q": "Q86",
+  "reason": "other: names no amount"
+ },
+ {
+  "outlet": "sz",
+  "art": "bundesregierung-tankrabatt-spritpreise-preissprung-li.3600890",
+  "q": "Q86",
+  "reason": "other: names no amount"
+ },
+ {
+  "outlet": "zeit",
+  "art": "spritpreise-tankrabatt-thg-quote-deckel",
+  "q": "Q86",
+  "reason": "other: names no amount"
+ },
+ {
+  "outlet": "focus",
+  "art": "was-fuer-ein-entspanntes-leben-fuehren-wir-e-fahrer-leserdebatte-zu-spritpreisen_fa5fec83-11da-4328-9cec-95cb778f4886.html",
+  "q": "Q86",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "bild",
+  "art": "historische-regelaenderung-mitten-in-der-wm-stars-bald-bei-zwei-weltmeisterschaften-6b379b380547fc4e3fd4bffc",
+  "q": "Q88",
+  "reason": "other: concerns the title of another association"
+ },
+ {
+  "outlet": "tagesschau",
+  "art": "trends-2026-jahresrueckblick-100.html",
+  "q": "Q19",
+  "reason": "other: concerns the market, not the EU law"
+ },
+ {
+  "outlet": "focus",
+  "art": "leslie-mandoki-wir-muessen-wieder-lernen-die-zukunft-zu-gestalten_9e0a1c46-1b6f-464b-a032-9f5d3ae2d746.html",
+  "q": "Q79",
+  "reason": "demands or opinions of non-deciders"
+ },
+ {
+  "outlet": "berliner",
+  "art": "hertha-bsc-1-fc-union-berlin-aufstieg-abstiegskampf-bundesliga-glaskugel-2027-10709284",
+  "q": "Q15",
+  "reason": "other: satire"
+ },
+ {
+  "outlet": "berliner",
+  "art": "das-ende-der-merz-episode-an-diesen-fuenf-huerden-scheitert-die-koalition-2027-10745418",
+  "q": "Q87",
+  "reason": "topic only"
  }
 ]

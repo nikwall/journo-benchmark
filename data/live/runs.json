@@ -1191,5 +1191,95 @@
    "exclusions.json": "4e6253bcacc3864b4ba73afe92f1eef7f772697b6ce52282b7075e58192390ec",
    "resolutions.json": "77a8a91c106a406b5a3e2b245020ca768ed72b7927bb2a9ed3ae3bfad4a5ea63"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "started": "13:45 CET",
+  "finished": "13:55 CET",
+  "host": "laptop",
+  "coder_model": "claude-opus-5-6",
+  "since": "2026-12-31T15:00",
+  "scanned_until": "2027-01-01T13:44",
+  "items": 593,
+  "feeds": {
+   "zeit": {
+    "new": 34,
+    "gap": true
+   },
+   "spiegel": {
+    "new": 36,
+    "gap": true
+   },
+   "bild": {
+    "new": 100,
+    "gap": true
+   },
+   "faz": {
+    "new": 59,
+    "gap": false
+   },
+   "sz": {
+    "new": 22,
+    "gap": false
+   },
+   "welt": {
+    "new": 51,
+    "gap": true
+   },
+   "tonline": {
+    "new": 47,
+    "gap": false
+   },
+   "focus": {
+    "new": 98,
+    "gap": false
+   },
+   "tagesschau": {
+    "new": 22,
+    "gap": false
+   },
+   "taz": {
+    "new": 16,
+    "gap": false
+   },
+   "zdf": {
+    "new": 23,
+    "gap": false
+   },
+   "berliner": {
+    "new": 21,
+    "gap": false
+   },
+   "ntv": {
+    "new": 57,
+    "gap": true
+   },
+   "jf": {
+    "new": 7,
+    "gap": false
+   }
+  },
+  "readings_added": 70,
+  "questions_added": [
+   "Q93",
+   "Q94",
+   "Q95",
+   "Q96",
+   "Q97"
+  ],
+  "resolved": [
+   "Q36",
+   "Q40",
+   "Q43"
+  ],
+  "pending": [],
+  "notes": "The run began in the afternoon after an interruption; nothing of the first attempt had been saved. scanned_until is set to 13:44, the newest item that was out when the scan ran: one taz item carries the time 15:00, and taking that time would skip items published in between. Q36 resolved with YES, Q40 and Q43 with NO. Q49 and Q51 stay open until they close on 2 Jan. Q93 to Q97 are new. Q96 uses the Focus article already logged on 30 Dec, which is in the feed again under a new headline; it was not read again for older questions. The same holds for a Focus article on the value added tax. Q86: articles that report the rise measured on 1 Jan are coded as a result on the way (A2), since the question asks for the average of 4 Jan. Live blogs, tickers and satire were not coded. Zeit, SZ and FAZ items were teasers only; Spiegel items were paid. Zeit wissen feed returned 404. No request to n-tv or Junge Freiheit was refused. Feed gaps: zeit, spiegel, bild, welt, ntv.",
+  "sha256": {
+   "forecasts.json": "e1e0aaf8300c759bd22bd1c071e97c5578c3c94ad9ced28563595e163a889e8c",
+   "questions.json": "864edafaa39031be50bad809381c1fc245f5dc3a57cb1933e571600b81144e49",
+   "articles.json": "8ba1a2070f20197389dfe65a3991808009fce43d112ba2f131c10cf9c0a69fe7",
+   "exclusions.json": "98a25132b252884689369d6c1e2fbcf3e3dc05728984a950ddd6fc036483443d",
+   "resolutions.json": "cff66f984ab21a77b459812e5eef9b56856ae2b03867855a97326a2470f7df10"
+  }
  }
 ]
