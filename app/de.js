@@ -128,6 +128,9 @@ window.JB_DE = {
   'Changes of mind': 'Neue Einschätzungen', "An author's forecast moved, or another outlet joined.": 'Eine Prognose hat sich bewegt oder ein Medium kam hinzu.',
   'Next to be decided': 'Als Nächstes entschieden', 'closes {0} · consensus <span class="val">{1}</span>': 'Frist {0} · Konsens <span class="val">{1}</span>',
   'Where outlets differ most': 'Wo die Medien am weitesten auseinanderliegen',
+  "The eight open questions with the widest gap. Each pair of initials is one outlet's current forecast; the red line is their consensus.": 'Die acht offenen Fragen mit dem größten Abstand. Jedes Kürzel zeigt die aktuelle Prognose eines Mediums, die rote Linie den Konsens.',
+  "An outlet's initials stand for one article, or for as many as the number beside them. Faded: replaced by a later article of the same author. An outlet's standing forecast is the mean of the latest reading per author. The red line is the consensus.":
+    'Ein Kürzel steht für einen Artikel oder für so viele, wie die Zahl daneben sagt. Blass: durch einen späteren Artikel derselben Autoren ersetzt. Der Stand eines Mediums ist das Mittel der jeweils neuesten Einstufung je Autor. Die rote Linie ist der Konsens.',
   "The eight open questions with the widest gap. Each logo is one outlet's current forecast; the red line is their consensus.": 'Die acht offenen Fragen mit dem größten Abstand. Jedes Logo zeigt die aktuelle Prognose eines Mediums, die rote Linie den Konsens.',
 
   /* questions */
@@ -320,8 +323,8 @@ window.JB_DE = {
   /* ---------- the two editions ---------- */
   'Edition': 'Ausgabe', 'Germany': 'Deutschland', 'USA': 'USA', 'Region': 'Region', 'National': 'Überregional', 'Boston region': 'Region Boston', 'Missouri': 'Missouri', 'since {0}': 'seit {0}',
   'Forecasts in US news outlets, scored once the outcome is known': 'Prognosen in US-Medien, bewertet, sobald der Ausgang feststeht',
-  "Pilot build of the US edition. Forecasts are readings of article text under a published codebook, made by a language model; they are not statements by the outlets or journalists. Article titles link to the outlets' own pages; logos belong to the outlets and only identify them.":
-    'Pilotausgabe für die USA. Ein Sprachmodell liest die Prognosen nach einem veröffentlichten Codebuch aus den Artikeln heraus; es sind keine Aussagen der Medien oder Journalisten. Die Artikeltitel führen zu den Seiten der Medien; die Logos gehören den Medien und dienen nur der Zuordnung.',
+  "Pilot build of the US edition. Forecasts are readings of article text under a published codebook, made by a language model; they are not statements by the outlets or journalists. Article titles link to the outlets' own pages.":
+    'Pilotausgabe für die USA. Ein Sprachmodell liest die Prognosen nach einem veröffentlichten Codebuch aus den Artikeln heraus; es sind keine Aussagen der Medien oder Journalisten. Die Artikeltitel führen zu den Seiten der Medien.',
   'First answer:': 'Erste Antwort:', 'Then we will see whether the hit rate matches the confidence.': 'Dann zeigt sich, ob die Trefferquote zur Konfidenz passt.',
   'This edition starts with its first reading of the outlets.': 'Diese Ausgabe beginnt mit der ersten Lesung der Medien.',
   'The feeds have been read since {0} ({1} run{2}, last {3}; {4} reading{5}).':

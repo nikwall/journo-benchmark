@@ -68,7 +68,7 @@ const view = document.getElementById('view');
 /* ---------- helpers ---------- */
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const mean = xs => (xs.length ? xs.reduce((s, x) => s + x, 0) / xs.length : null);
-const pct = p => (p == null ? '—' : Math.round(p * 100) + ' %');
+const pct = p => (p == null ? '—' : Math.round(p * 100) + '\u00a0%');   // no line break before the sign
 const MON = { en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], de: ['Jan.', 'Feb.', 'März', 'April', 'Mai', 'Juni', 'Juli', 'Aug.', 'Sept.', 'Okt.', 'Nov.', 'Dez.'] };
 function fmtD(s, withTime = true) {
   if (!s) return '—';
@@ -98,6 +98,7 @@ const accessChip = (a, used) => {
 const initials = o => esc(OUT[o].short.replace(/^The /, '').split(/\s+/).map(w => w[0]).join('').slice(0, 2));   // until an outlet's logo is there
 const logo = (o, cls = '') => OUT[o].logo ? `<img class="logo ${cls}" src="${esc(OUT[o].logo)}" alt="" width="16" height="16" loading="lazy">` : `<span class="logo mono ${cls}" aria-hidden="true">${initials(o)}</span>`;
 const READ = OIDS.filter(o => !OUT[o].paused);   // an outlet whose site says no to the reader is marked `paused` with the reason
+const LOGOS = OIDS.some(o => OUT[o].logo);   // an edition without logos shows initials, and its captions say so
 const outletLink = o => `<a href="#/o/${o}" class="nowrap olink">${logo(o)}${esc(OUT[o].short)}</a>`;
 const legend = os => `<div class="legend">${os.map(o => `<span>${logo(o)}${esc(OUT[o].short)}</span>`).join('')}<span><svg width="14" height="16" aria-hidden="true"><line x1="7" y1="1" x2="7" y2="15" class="cons"/></svg>${$t`Consensus (mean of outlets)`}</span></div>`;
 
@@ -642,7 +643,7 @@ function pageHome() {
 
   <section class="section">
     <div class="section-head"><h2>${$t`Where outlets differ most`}</h2>${$t`<a href="#/questions">All questions →</a>`}</div>
-    <p class="sub">${$t`The eight open questions with the widest gap. Each logo is one outlet's current forecast; the red line is their consensus.`}</p>
+    <p class="sub">${LOGOS ? $t`The eight open questions with the widest gap. Each logo is one outlet's current forecast; the red line is their consensus.` : $t`The eight open questions with the widest gap. Each pair of initials is one outlet's current forecast; the red line is their consensus.`}</p>
     ${legend(US ? OIDS.filter(o => multi.some(q => o in standing(q.id).outlets)) : OIDS)}
     <div class="card" style="margin-top:10px">${agreementChart(multi)}</div>
   </section>`;
@@ -756,7 +757,7 @@ function pageQuestion(qid) {
     <div class="card">
       <div class="section-head"><h2>${$t`What each outlet implies`}</h2>${s.nOut > 1 ? variantNote() : $t('<span class="muted small">one outlet, no relative score</span>')}</div>
       ${s.nOut ? `<div class="dotrows"><div class="hd">${$t`Outlet`}</div><div class="hd">${axisHead()}</div><div class="hd v">${$t`Standing`}</div>${rowsOutlet}${consRow}</div>` : $t('<p class="muted small">No reading counts under the strict setting.</p>')}
-      <p class="sub" style="margin-top:10px">${$t`A logo stands for one article, or for as many as the number beside it. Faded: replaced by a later article of the same author. An outlet's standing forecast is the mean of the latest reading per author. The red line is the consensus.`}</p>${late ? `<p class="sub">${late}</p>` : ''}
+      <p class="sub" style="margin-top:10px">${LOGOS ? $t`A logo stands for one article, or for as many as the number beside it. Faded: replaced by a later article of the same author. An outlet's standing forecast is the mean of the latest reading per author. The red line is the consensus.` : $t`An outlet's initials stand for one article, or for as many as the number beside them. Faded: replaced by a later article of the same author. An outlet's standing forecast is the mean of the latest reading per author. The red line is the consensus.`}</p>${late ? `<p class="sub">${late}</p>` : ''}
     </div>
     <div class="card side">
       <h3>${$t`How it is decided`}</h3>
