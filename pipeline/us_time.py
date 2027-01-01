@@ -11,3 +11,7 @@ def eastern(t):
     t = t.astimezone(timezone.utc)
     summer = sunday(t.year, 3, 2) + timedelta(hours=7) <= t < sunday(t.year, 11, 1) + timedelta(hours=6)
     return t.astimezone(timezone(timedelta(hours=-4 if summer else -5)))
+
+
+if __name__ == '__main__':          # the day and time a US run records
+    print(eastern(datetime.now(timezone.utc)).strftime('%Y-%m-%d %H:%M ET'))

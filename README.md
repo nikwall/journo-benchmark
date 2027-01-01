@@ -15,7 +15,7 @@ The app has two tabs. **Germany** (`app/`, `data/`) reads 14 outlets. **USA** (`
 - `data/us/codebook.json`: codebook 1.1 with English cue words, fixed before the first article was read.
 - `pipeline/site_rules.py`: asks each site's `robots.txt` before anything else is requested.
 - `pipeline/check_outlets.py`: one look at each outlet before it is taken in.
-- `pipeline/DAILY_UPDATE_US.md`: how a US run differs from a German one.
+- `pipeline/DAILY_UPDATE_US.md`: the daily US run (13:00 Berlin time, 07:00 ET) and how it differs from the German one.
 
 ## The pilot (scans of 12 Dec 2026)
 
